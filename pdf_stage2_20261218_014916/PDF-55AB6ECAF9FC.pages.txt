@@ -1,0 +1,1400 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Research Article
+Viral Hepatitis
+B-cell characteristics deﬁne HCV reinfection outcome
+Authors
+Alexander P. Underwood, Money Gupta, Bing-Ru Wu, ., Heidi E. Drummer, Andrew R. Lloyd, Rowena A. Bull
+Correspondence
+r.bull@unsw.edu.au (R.A. Bull).
+Graphical abstract
+Repeated
+clearance Viremia
+Time
+CD52+ CD95+
+Failed
+re-clearance Viremia
+Time
+Highlights Impact and implications
+Protection from persistent reinfection was associated with HCV continues to have a major health burden globally. Limiexpansion of E2-speciﬁc B cells upon reinfection. tations in the health infrastructure for diagnosis and treatment,
+as well as high rates of reinfection, indicate that a vaccine that
+E2-speciﬁc B cells have a transcriptomic proﬁle associated
+can protect against chronic HCV infection will greatly complewith activation and proliferation prior to clearance
+ment current efforts to eliminate HCV-related disease. With
+of reinfection.
+alternative approaches to testing vaccines, such as controlled
+We observed evidence of antigen imprinting in HCV human inoculation trials under consideration, we desperately
+reinfection. need to identify the correlates of immune protection. In this
+study, in a small but rare cohort of high-risk injecting drug users
+who were reinfected multiple times, breadth of neutralisation
+was not associated with ultimate clearance of the reinfection
+event. Alternatively, characteristics of the HCV-speciﬁc B-cell
+response associated with B-cell proliferation were. This study
+indicates that humoral responses are important for protection
+and suggests that for genetically very diverse viruses, such as
+HCV, it may be beneﬁcial to look beyond just antibodies as
+correlates of protection.
+https://doi.org/10.1016/j.jhep.2024.04.004
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/by/4.0/). J. Hepatol. 2024, 81, 415–428
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+Viral Hepatitis
+B-cell characteristics deﬁne HCV reinfection outcome
+Alexander P. Underwood1,2,3,†, Money Gupta1,2,†, Bing-Ru Wu1,2, Auda A. Eltahla1,2, Irene Boo4, Jing Jing Wang5, David Agapiou2,
+Arunasingam Abayasingam1,2, Arnold Reynaldi2, Elizabeth Keoshkerian2, Yanran Zhao2, Nicholas Brasher1,2, Melanie R. Walker1,2, Jens Bukh3,
+Lisa Maher2, Tom Gordon5, Miles P. Davenport2, Fabio Luciani1,2, Heidi E. Drummer4,6,7, Andrew R. Lloyd2, Rowena A. Bull1,2,*
+Journal of Hepatology 2024. vol. 81 j 415–428
+Background & Aims: In individuals highly exposed to HCV, reinfection is common, suggesting that natural development of
+sterilising immunity is difﬁcult. In those that are reinfected, some will develop a persistent infection, while a small proportion
+repeatedly clear the virus, suggesting natural protection is possible. The aim of this study was to characterise immune responses
+associated with rapid natural clearance of HCV reinfection.
+Methods: Broad neutralising antibodies (nAbs) and Envelope 2 (E2)-speciﬁc memory B cell (MBC) responses were examined
+longitudinally in 15 individuals with varied reinfection outcomes.
+Results: Broad nAb responses were associated with MBC recall, but not with clearance of reinfection. Strong evidence of antigen
+imprinting was found, and the B-cell receptor repertoire showed a high level of clonality with ongoing somatic hypermutation of
+many clones over subsequent reinfection events. Single-cell transcriptomic analyses showed that cleared reinfections featured an
+activated transcriptomic proﬁle in HCV-speciﬁc B cells that rapidly expanded upon reinfection.
+Conclusions: MBC quality, but not necessarily breadth of nAb responses, is important for protection against antigenically diverse
+variants, which is encouraging for HCV vaccine development.
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under
+the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Introduction carcinoma.19,20 Therefore, investigation of factors associated
+with protective immunity should focus on those that rapidly
+In recent years, the identiﬁcation of broad neutralising anticlear their HCV infection.
+bodies (BnAbs) capable of neutralising diverse viral strains has
+The major target for BnAbs is the HCV envelope, which is a
+been a major focus of vaccine research for many RNA viheterodimer formed from envelope glycoprotein 1 and 2 (E1/ruses.1–3 Passive immunisation with BnAbs has been shown to
+E2). The majority of the well-characterised antibody epitopes
+successfully protect against HCV challenge in chimpanzees
+are found within E2,5,21–23 with some epitopes requiring bothand chimeric mouse models,4–8 and induction of BnAbs
+E1 and E2 together in a conformational state.24 On E2 alone,correlated with spontaneous clearance of primary infection,9
+the neutralising epitopes include antigenic region (AR)2, AR3/
+indicating that protection by antibodies is possible. However,
+domain B, domain C, domain D and domain E; and non-in high-risk individuals, HCV reinfection rates are high,10–12
+neutralising epitopes AR1 and domain A. A recent study in an
+indicating that natural development of sterilising immunity is
+injecting drug user (IDU) cohort suggested that antibodies
+likely to be rare. That said, acute HCV infection is usually
+targeting certain epitopes, notably AR3, may confer bet-asymptomatic,13 so the burden of disease is associated with
+ter protection.25
+the 75% of infections that result in persistent infection.
+In recent years, the role of different memory B cell (MBC)
+Therefore, any vaccine that can improve the natural clearance
+subsets in protection against reinfections with RNA viruses,
+of HCV would have a signiﬁcant impact on the health burden of
+such as inﬂuenza, has garnered much interest.26 The general
+HCV. In this regard, it is noteworthy that while only 25% of
+theory is that high afﬁnity, class-switched MBCs likely underpinprimary HCV infection episodes are naturally cleared,14,15 up to
+the best protection against the same or highly similar antigens,80% of HCV reinfection episodes are thought to be cleared,16
+as the antibodies secreted by these B cells, upon activation
+implying that partial protective immunity can be induced
+and further differentiation, can rapidly respond to the new viral
+following primary infection. Although spontaneous clearance of
+challenge.27 In the present study, HCV-speciﬁc antibody andHCV can happen after years of infection,17,18 this is still assoB-cell responses were assessed longitudinally in a rare cohort
+ciated with a higher risk of cirrhosis and hepatocellular
+of high-risk IDUs followed from unexposed status, through
+Keywords: HCV; reinfection; clearance; persistence; B cell; neutralising antibody.
+Received 22 August 2023; received in revised form 20 March 2024; accepted 3 April 2024; available online 10 April 2024
+* Corresponding author. Address: School of Biomedical Science, Faculty of Health and Medicine, UNSW, Sydney, NSW, Australia.
+E-mail address: r.bull@unsw.edu.au (R.A. Bull).
+† These authors contributed equally.
+https://doi.org/10.1016/j.jhep.2024.04.004
+Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+Research Article
+ViralHepatitis
+B-cell characteristics define HCV reinfection outcome
+Alexander P. Underwood1,2,3,†, Money Gupta1,2,†, Bing-Ru Wu1,2, Auda A. Eltahla1,2, Irene Boo4, Jing Jing Wang5, David Agapiou2,
+ArunasingamAbayasingam1,2,ArnoldReynaldi2,ElizabethKeoshkerian2,YanranZhao2,NicholasBrasher1,2,MelanieR.Walker1,2,JensBukh3,
+LisaMaher2,TomGordon5,MilesP.Davenport2,FabioLuciani1,2,HeidiE.Drummer4,6,7,AndrewR.Lloyd2,RowenaA.Bull1,2,*
+JournalofHepatology 2024.vol.81j415–428
+Background & Aims: In individuals highly exposed to HCV, reinfection is common, suggesting that natural development of
+sterilising immunity is difficult. In those that are reinfected, some will develop a persistent infection, while a small proportion
+repeatedlyclearthevirus,suggestingnaturalprotectionispossible.Theaimofthisstudywastocharacteriseimmuneresponses
+associatedwithrapid naturalclearance ofHCVreinfection.
+Methods: Broad neutralising antibodies (nAbs) and Envelope 2 (E2)-specific memory B cell (MBC) responses were examined
+longitudinally in15individuals withvariedreinfectionoutcomes.
+Results:BroadnAbresponseswereassociatedwithMBCrecall,butnotwithclearanceofreinfection.Strongevidenceofantigen
+imprintingwasfound,andtheB-cellreceptorrepertoireshowedahighlevelofclonalitywithongoingsomatichypermutationof
+manyclonesoversubsequentreinfectionevents.Single-celltranscriptomicanalysesshowedthatclearedreinfectionsfeaturedan
+activatedtranscriptomic profileinHCV-specificBcells thatrapidlyexpandeduponreinfection.
+Conclusions:MBCquality,butnotnecessarilybreadthofnAbresponses,isimportantforprotectionagainstantigenicallydiverse
+variants, whichisencouraging forHCVvaccinedevelopment.
+©2024TheAuthors.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.Thisisanopenaccessarticleunder
+theCCBYlicense(http://creativecommons.org/licenses/by/4.0/).
+Introduction carcinoma.19,20 Therefore, investigation of factors associated
+with protective immunity should focus on those that rapidly In recent years, the identification of broad neutralising anticleartheirHCVinfection. bodies(BnAbs)capableofneutralisingdiverseviralstrainshas
+ThemajortargetforBnAbsistheHCVenvelope,whichisa been a major focus of vaccine research for many RNA viruses.1–3PassiveimmunisationwithBnAbshasbeenshownto heterodimer formed from envelope glycoprotein 1 and 2 (E1/
+E2). The majority of the well-characterised antibody epitopes successfully protect against HCV challenge in chimpanzees –
+and chimeric mouse models,4–8 and induction of BnAbs are found within E2,5,21 23 with some epitopes requiring both
+24
+E1 and E2 together in a conformational state. On E2 alone, correlated with spontaneous clearance of primary infection,9
+the neutralising epitopes include antigenic region (AR)2, AR3/ indicating that protection by antibodies is possible. However,
+in high-risk individuals, HCV reinfection rates are high,10–12 domain B, domain C, domain D and domain E; and nonneutralising epitopes AR1 and domain A. A recent study in an indicating that natural development of sterilising immunity is
+injecting drug user (IDU) cohort suggested that antibodies likely to be rare. That said, acute HCV infection is usually
+targeting certain epitopes, notably AR3, may confer bet- 13
+asymptomatic, so the burden of disease is associated with 25
+terprotection. the 75% of infections that result in persistent infection.
+In recent years, the role of different memory B cell (MBC) Therefore, any vaccine that can improve the natural clearance
+subsets in protection against reinfections with RNA viruses, ofHCVwouldhaveasignificantimpactonthehealthburdenof
+such as influenza, has garnered much interest.26 The general
+HCV. In this regard, it is noteworthy that while only 25% of fi
+theoryisthathighaf nity,class-switchedMBCslikelyunderpin primaryHCVinfectionepisodesarenaturallycleared,14,15upto
+thebestprotectionagainstthesameorhighlysimilarantigens, 80%of HCVreinfection episodesare thoughtto becleared,16
+as the antibodies secreted by these B cells, upon activation implying that partial protective immunity can be induced
+andfurtherdifferentiation,canrapidlyrespondtothenewviral followingprimaryinfection.Althoughspontaneousclearanceof
+27 fi
+challenge. In the present study, HCV-speci c antibody and HCV can happen after years of infection,17,18 this is still assoB-cell responseswereassessedlongitudinally in arare cohort ciated with a higher risk of cirrhosis and hepatocellular
+of high-risk IDUs followed from unexposed status, through
+Keywords:HCV;reinfection;clearance;persistence;Bcell;neutralisingantibody.
+Received22August2023;receivedinrevisedform20March2024;accepted3April2024;availableonline10April2024
+* Correspondingauthor.Address:SchoolofBiomedicalScience,FacultyofHealthandMedicine,UNSW,Sydney,NSW,Australia.
+E-mailaddress:r.bull@unsw.edu.au(R.A.Bull).
+† Theseauthorscontributedequally.
+https://doi.org/10.1016/j.jhep.2024.04.004
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+natural clearance of a primary infection, and then subsequent 79 99 25 47 87 43 41 40 42
+reinfection events. To identify factors associated with clearance during post) 95, 81, 201 110 185 152 215 93, 86, 193, 189of reinfection, autologous and heterologous neutralisation, 191, 105, (estimated days 25, 162,mapping of B-cell epitopes and characterisation of B-cell point
+phenotypes and receptors from peripheral blood mononuclear
+cells (PBMCs) were assessed. Given that neutralisation of the Timeautologous viral strain, and neutralising breadth have both reinfection
+previously been associated with natural clearance of
+HCV,9,28,29 it was hypothesised that these factors would also
+be associated with natural clearance of HCV reinfection.
+to prior) 7995, 9981, 201 110 185 152 215 2578, 4773, 87 43 41 40 42 11 202, prior 191, 105,Materials and methods 13, reinfection days 162,Please see the supplementary information and CTAT table for point
+detailed materials and methods. Time (estimated
+Results
+Neutralising breadth in plasma prior to, and during,
+reinfection does not associate with outcome time (days) 935 378 685 248 631 1,309 371 825 489 416 2,164 882 49 105 592
+Stored clinical data, as well as collected plasma and PBMCs for 444, 589, 191, 120, 380,15 individuals from a prospective cohort of high-risk IDUs were infections 1,383, 1,022,
+selected for analyses on the basis of initial HCV-negative 815, Estimated 358,
+antibody and PCR status before primary infection resulting in betweennatural clearance, and then at least one reinfection episode
+(Table 1). For these 15 individuals, a total of 24 reinfection
+events (39 total infection events including primary infection)
+were documented with each event being deﬁned as resulting
+clearance (C, n = 16), or persistence (P, n = 8) depending on the in (days) 91 >365 >365 >365 364 167 >365 60 198 351 >365 51 303 >365 >365 120, 141, 257, 352, 122, 333, 103, 123, 261, 353, 136, 136,duration of viraemia (>365 days deﬁned as persistence). For duration 311, 269, 356,
+some individuals, multiple reinfection events resulted in clear- 113, 142, 135, 166, 778, 762,ance (up to 3 reinfection events, n = 7), including some with infection <180,
+342, of 167,divergent genotypes (Table 1). Estimated
+To determine if the breadth of HCV neutralisation in plasma
+was associated with clearance of HCV reinfection, a panel of 11
+heterologous HCV pseudoparticles (HCVpp) and six cell culture
+1a 3a 3a 1a 1a 3a 3a 3a 1b 1a Unk 3a 3a 3aHCV (HCVcc) systems representing the six major HCV geno-
+3a, 3a, 1a,
+types (1-6) were utilised to derive a ‘neutralisation score’ as a 3a, Unk, 3a, 1b, 3a, Unk, Unk, 3a, 1a,
+1a, 3a, 3a, 1b/3a, 3a, 1b, Infecting subtypesb Unk,1brepresentation of neutralising breadth in plasma (maximum 1a, Unk, Unk,
+score of 33 and 18 for HCVpp and HCVcc, respectively, 2b, 1b,
+Fig. 1A). Neutralisation scores were determined from a single
+time point from samples collected prior to reinfection events
+and within 7 months of the estimated reinfection date. These P Cincluded the 16 reinfection events that resulted in clearance C C, P P C C, C viraemia).
+with sampling at a median of 84 days pre-reinfection episode C, P, P C, C C C, C, C, C P C, C P P(IQR 42-159 days), and the eight persistent infection events Infection outcomesa C, C, C, C, C, C, P, C, C, C, C, C, C, C, C, days
+with sampling at a median of 71 days pre-reinfection (IQR 20- (>365 loads.
+178 days). The second comparison was performed during the
+viralreinfection event at a median of 84 days post reinfection (IQR 3 4 2 3 2 2 3 3 4 2 2 3 2 2 2
+low54-160 days) in 16 cleared reinfection events, and at a median persistence toof 104 days post reinfection (IQR 42-197 days) for eight identiﬁed infections P, due
+persistent reinfection events. Contrary to our hypothesis, neu- of
+tralising breadth both prior to, and during, reinfection did notdiffer between clearance and persistent reinfection outcomes summary. viraemia); identiﬁed Number(p >0.05, Fig. 1B). Further, neutralisation scores, both
+and during reinfection, did not correlate with a decreased prior to data days subtypeduration of viraemia in cleared reinfection events (Fig. 1C). (<365Given that neutralisation of HCV E1/E2 can vary greatly in Patient IDsensitivity and that this sensitivity has recently been classiﬁed 1. Unknowninto four different tiers,30 an alternative, but overlapping HCVpp clearance Subject 300062 300086 300089 300138 300144 300152 300155 300168 300212 300225 300272 300354 400087 0384MX 0984MX aC, bUnk,panel containing 11 HCVpp representing the four tiers was Table
+416 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+97,59 | 99,18,52 | 102 | 011,191 | 581 | 251 | 512,501 | 52,39 | 74,68,261 | 78 | 34 | 14,391 | 04 | 981 | 24
+97,59 | 99,18,31 | 102 | 011,191 | 581 | 251 | 512,501 | 52,87 | 74,37,261 | 78 | 34 | 14,202 | 04 | 24 | 11
+539,444 | 873,985,518 | 586 | 842,191 | 136 | 903,1 | 173,383,1 | 528,021 | 984,220,1,853 | 614 | 461,2 | 288,083 | 94 | 501 | 295
+19,021,311 | 563>,113,877,761 | 563>,962 | 563>,653,081< | 463,253 | 761,221 | 563>,162,267 | 06,141,241 | 891,333,661,243 | 153,301 | 563>,353 | 15,752,531 | 303,321 | 563>,631 | 563>,631
+b1,knU,knU | a1,a3,a3,b2 | a3,a3/b1 | a3,a3,knU | a1,a3 | a1,knU | a3,a3,a3 | a3,a1,b1 | a3,a3,a1,b1 | b1,knU | a1,a3 | knU,a1,a1 | a3,b1 | a3,a3 | a3,knU
+C,C,C | P,C,P,C | P,C | P,C,C | C,C | C,C | P,C,P | C,C,C | C,C,C,C | C,C | P,C | C,C,C | C,C | P,C | P,C
+3 | 4 | 2 | 3 | 2 | 2 | 3 | 3 | 4 | 2 | 2 | 3 | 2 | 2 | 2
+260003 | 680003 | 980003 | 831003 | 441003 | 251003 | 551003 | 861003 | 212003 | 522003 | 272003 | 453003 | 780004 | XM4830 | XM4890
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Research Article
+PriorA B 30 0.2066Prior 30 0.1926During>0.9999 C 30 HCVpp: 25 25 score 25 r = 0.391, p = 0.167 HCVpp: r = 0.979, p <0.0001 score
+HCVcc: r = 0.824, p <0.0001 20 20 20
+30 15 15 15
+score 25 105 105 105 20 Neutralisation 0 0 Neutralisation 0
+15 C P C P C P 0 90 180 270 360
+Duration of infection
+10
+12 12 0.2668 >0.9999 30 During HCVpp: 0.2320 Neutralisation 5 10 10 score 25 r = 0.330, p = 0.249
+8 8 20 HCVcc: 0 50%/40%
+r = 0.346, p = 0.225
+0 1 2 3 4 5 6 7 8 9 10 11 6 6 15
+No. HCVpp/HCVcc 4 4 10 HCVpp/HCVcc
+neutralised (50/40%) 2 2 5
+No. neutralized 0 0 Neutralisation 0
+C P C P C P 0 90 180 270 360
+Duration of infection
+D 300062 300086 300089 300138
+1×107 1×107 Viral 20 1×107 20 1×107 score 2025 1×108 25 1×108 25 1×108 25 1×108 1×106 1×106 20 Gt1a 1×106 1×106
+Gt3a 1×105 15 15 15 load Gt1a 1×105 Gt1b 1×105 15 Gt3a 1×105 1×104 1×104 1×104 Gt3a 1×104 10 Gt3a 10 10 10 1×103 1×103 1×103 1×103 Sero+
+5 Unk 1×102 (IU/ml)
+1×101 5 Gt2b 1×1021×101 5 Gt1b/Gt3a 1×1021×101 5 Sero+ 1×1021×101 Neutralisation 0 0 0 0
+0 360 720 1,080 1,440 1,800 0 3607201,0801,4401,8002,1602,5202,8803,240 01803605407209001,0801,2601,4401,620 01803605407209001,0801,2601,4401,6201,800
+300144 300152 300155 300168
+1×107 1×107 1×107 Viral 20 1×107 score 2025 1×108 25 1×108 25 1×108 25 Gt1b 1×108 20 20 Gt1a 1×106 1×106 1×106 1×106
+1×105 15 15 15 1×105 Gt3a 1×105 1×105 15 load Gt1a Gt1a Gt3a Gt3a 1×104 1×104 1×104 1×104
+10 Gt3a 10 10 10 1×103 1×103 1×103 1×103
+5 1×102 (IU/ml)
+1×101 5 Sero+ 1×1021×101 5 Gt3a 1×1011×102 5 1×1021×101 Neutralisation 0 0 0 0
+0 180 360 540 720 9001,0801,2601,440 0 180 3601,260 1,440 1,620 0 360 7201,0801,4401,8002,1602,5202,8803,240 0 180 360 540 720 9001,0801,2601,440
+300212 300225 300272 300354 25 1×108 25 1×108 25 1×108 25
+1×107 1×107 1×107 1×107 Viral score 20 1×108 20 20 20 Gt1b 1×106 1×106 1×106 1×106 Gt1a
+15 1×105 15 Gt1b 1×105 15 1×105 15 Gt1a 1×105 load
+Gt1a 1×104 1×104 1×104 10 Gt3a 1×104 10 1×103 10 Gt1a Gt3a Gt3a 1×103 10 1×103 1×103 5 1×102 5 Sero+ 1×102 5 1×102 5 Unk 1×102 (IU/ml)
+1×101 1×101 1×101 1×101 Neutralisation 0 0 0 0
+0 360 7201,0801,4401,8002,1602,5202,8803,240 0 180 360 540 720 9001,0801,2601,440 0 180 360 540 720 2,520 2,700 2,880 0 360 720 1,080 1,620
+400097 0384MX 0984MX
+1×107 1×107 1×107 Viral 20 score 2520 Gt1b 1×108 25 1×108 25 1×108 1×106 20 1×106 1×106 Gt3a Gt3a
+15 1×105 15 1×105 15 1×105 load
+1×104 1×104 1×104
+10 Gt3a 1×103 10 Gt3a 1×103 10 1×103
+5 1×102 5 1×102 5 Unk 1×102
+1×101 1×101 1×101 (IU/ml) Neutralisation 0 0 0
+0 180 360 0 180 360
+540 720 900 0 180 360 540 720 9001,0801,2601,440 Days post-infection Days post-infection
+Days post-infection
+Fig. 1. Analysis of neutralising breadth in HCV reinfection outcome and duration of infection. (A) Linear regression of neutralisation scores and the traditional
+means for measuring neutralising breadth (No. HCVpp or HCVcc neutralised at 50% and 40% respectively). (B) Comparison of neutralising breadth between cleared
+reinfections (light blue) and persistent reinfections (dark blue) for both HCVpp (circles) and HCVcc (triangles) immediately prior to reinfection (left) and during reinfection
+(right) using both the neutralising scores (top) and traditional means (bottom) was performed with a Mann-Whitney U test. (C) Linear regression of neutralisation scores
+with the estimated duration of infection in cleared reinfections. (D) Longitudinal analysis (days post infection, X axis) of neutralisation scores (black dotted line, left Y
+axis) and viral load in plasma (grey shading, right Y axis) in all 15 individuals. The infecting Gt is indicated. Sero+ indicates time point at which individuals tested positive
+for the commercial diagnostic anti-HCV antibody assay but did not have detectable HCV RNA. Unk (unknown) indicates that the genotype for this infection could not
+be determined due to too low viral load. The black arrows indicate the time point used for comparing ‘prior to’ reinfection and the red arrows indicate the time point
+used for comparing ‘during’ reinfection. Gt, genotype; HCVcc, cell culture HCV; HCVpp, HCV pseudoparticle. (This ﬁgure appears in color on the web.)
+Journal of Hepatology, September 2024. vol. 81 j 415–428 417
+[TABLE 1]
+| | | | | | | HCVpp | : r = 0.979, | p <0. | 0001 | | | | rocs | 25 | | 0.206 | 6 | | 2 | 5 | | 0.1926 | | >0.99 | 9 | 9 | | rocs | | 25 | | | | | | | | HCVp r = 0.3 | p: 91, p = 0. | 167
+| | | | | | | HCVcc: | r = 0.824, | p <0. | 0001 | | | | no | 20 | | | | | 2 | 0 | | | | | | | | no | | 20 | | | | | | | | | |
+| | | 30 | | | | | | | | | | | ita | 15 | | | | | 1 | 5 | | | | | | | | ita | | 15 | | | | | | | | | |
+| e | | | | | | | | | | | | | si | | | | | | | | | | | | | | | si | | | | | | | | | | | |
+| ro | | 25 | | | | | | | | | | | la | 10 | | | | | 1 | 0 | | | | | | | | la | | 10 | | | | | | | | | |
+| cs | | 20 | | | | | | | | | | | rtue | 5 | | | | | | 5 | | | | | | | | rtue | | 5 | | | | | | | | | |
+| noita | | 15 | | | | | | | | | | | N | 0 | | C | P | | | 0 | | C P | | C | P | | | N | | 0 | 0 | 90 | | 180 | 27 | 0 | 360 | | |
+| si | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | Du | r | ation of i | nfe | ction | | | |
+| la | | 10 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| rtu | | | | | | | | | | | | c | % | 12 | | | | | 1 | 2 | | 0.2668 | | >0.99 | 9 | 9 | | er | | 30 | | | | During | | | | | |
+| eN | | 5 | | | | | | | | | | cVC | 04/ | 10 | | 0.232 | 0 | | 1 | 0 | | | | | | | | ocs | | 25 | | | | | | | | HCVp r = 0.3 | p: 30, p = 0. | 249
+| | | 0 | | | | | | | | | | H/p | %05 | 8 | | | | | | 8 | | | | | | | | no | | 20 | | | | | | | | HCVc | c: p |
+| | | | 0 | 1 | 2 | 3 4 | 5 6 | 7 | 8 9 1 | 011 | | p | d | 6 | | | | | | 6 | | | | | | | | ita | | 15 | | | | | | | | r = 0.3 | 46, = 0. | 225
+| | | | | | | No. H | CVpp/H | CVc | c | | | VCH | ezila | 4 2 | | | | | | 4 2 | | | | | | | | silart | | 10 5 | | | | | | | | | |
+| | | | | | | neutral | ised (50 | /40 | %) | | | .oN | rtue | 0 | | | | | | 0 | | | | | | | | ueN | | 0 | | | | | | | | | |
+| | | | | | | | | | | | | | n | | | C | P | | | | | C P | | C | P | | | | | | 0 | 90 | | 180 | 27 | 0 | 360 | | |
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | D | ur | ation of | inf | ectio | n | | |
+D | | | | | | | 30006 | 2 | | | | | | 300 | 08 | 6 | | | | | | | | | 30 | 0 | 089 | | | | | | | | | 3 | 0013 | 8 | | |
+| er | 2 | 5 | | | | | | | 1×108 | 25 | | | | | | | | 1×108 | | 25 | | | | | | | | | | | 1×108 | 25 | | | | | | | 1×108 7 | Vir
+| ocs | 2 | 0 | | | | | | | 1×107 6 | 20 | | | | | | | | 1×107 | | 20 | | | | | | | | | | | 1×107 | 20 | | | | | | | 1×10 1×106 | al
+| noita | 1 | 5 | | | | | G | t1b | 1×10 1×105 1×104 | 15 | | | | Gt1 | a Gt | Gt 3a | 1a | 1×106 1×105 1×104 | | 15 | | | | | | Gt3a | | | | | 1×106 1×105 1×104 | 15 | | | | | Gt3a | | 1×105 1×104 | load (I
+| silart | 1 | 0 5 | Sero+ | | | Unk | | | 1×103 1×102 | 10 5 | | | | | | | | 1×103 1×102 | | 10 5 | | | | | | | | | | | 1×103 1×102 | 10 5 | | | Gt | 3a | | | 1×103 1×102 | U/ml
+| ue | | | | | | | | | 1×101 | | Gt2b | | | | | | | 1×101 | | | | Gt1b | /G | t3a | | | | | | | 1×101 | | | Sero+ | | | | | 1×101 | )
+| N | | 0 | | | | | | | | 0 | | | | | | | | | | 0 | | | | | | | | | | | | 0 | | | | | | | |
+| | | 0 | 360 | | 72 | 0 1,080 | 1,440 1,80 | 0 | | 0 3 | 60 720 1, | 080 1, | 440 1,8 | 00 2, | 160 2,520 | 2,880 3,24 | 0 | | | | 0 1 | 80 360 54 | 0 | 720 9 | 00 | 1,080 1,2 | 60 1,4 | 40 1, | 620 | | | | 0 | 180 360 540 | 720 | 900 1,080 | 1,260 1,440 1, | 620 1,800 | |
+| | | | | | | 30014 | 4 | | | | | | 30 | 01 | 52 | | | | | | | | | 30 | 0 | 155 | | | | | | | | | 3 | 001 | 68 | | |
+| e | 2 | 5 | | | | | | | 8 | 25 | | | | | | | | 8 | | 25 | | | | | | | | | | | 8 | 25 | | | | | | | 1×108 |
+| r | | | | | | | | | 1×10 | | | | | | | | | 1×10 | | | | | | | | | | | | | 1×10 | | | Gt1b | | | | | | Vi
+| ocs | 2 | 0 | | | | | | | 1×107 6 | 20 | | | | | | | | 1×107 6 | | 20 | | | | | | | | | | | 1×107 6 | 20 | | G | t1a | | | | 1×107 1×106 | ral l
+| noi | 1 | 5 | | | | | | | 1×10 1×105 | 15 | | | | | | | | 1×10 1×105 | | 15 | | | | | | | | Gt3 | a | | 1×10 1×105 | 15 | | | | | | | 1×105 | oad
+| ta | | | | Gt3 | a | | Gt1a | | 1×104 | | | | | | | Gt1a | | 1×104 | | | | Gt3a | | | | | | | | | 1×104 | | | | | | Gt3a | | 1×104 | (I
+| sila | 1 | 0 | | | | | | | 1×103 | 10 | | | | | | | | 1×103 | | 10 | | | | | | | | | | | 1×103 | 10 | | | | | | | 1×103 | U/
+| rtu | | 5 | | | | | | | 1×102 1 | 5 | Sero+ | | | | | | | 1×102 1 | | 5 | | | | | | G | t3a | | | | 1×102 1 | 5 | | | | | | | 1×102 1×101 | ml)
+| eN | | 0 | | | | | | | 1×10 | 0 | | | | | | | | 1×10 | | 0 | | | | | | | | | | | 1×10 | 0 | | | | | | | |
+| | | 0 | 180 | 360 | 54 | 0 720 900 | 1,080 1,260 | 1,440 | | 0 | 180 | | 360 1,2 | 60 | 1,44 | 0 1, | 620 | | | | 0 3 | 60 720 1,0 | 80 | 1,440 1, | 80 | 0 2,160 2 | ,520 2 | ,880 | 3,24 | 0 | | | 0 | 180 360 54 | 0 | 720 90 | 0 1,080 1,260 | 1,440 | |
+| e | 2 | 5 | | | | 30021 | 2 | | 8 | | | | 30 | 02 | 25 | | | | | 25 | | | | 30 | 0 | 272 | | | | | | | | | 3 | 0035 | 4 | | 8 |
+| rocs | 2 | 0 G | t1b | | | | | | 1×10 1×107 1×106 | 25 20 | | | | | | | | 1×108 1×107 1×106 | | 20 | | | | | | | | | | | 1×108 1×107 1×106 | 25 20 | | | | | | | 1×10 1×107 1×106 | Viral l
+| noit | 1 | 5 | | | | | | | 1×105 | 15 | | | | G | t1b | | | 1×105 | | 15 | | | | | | | Gt1a | | | | 1×105 | 15 | | Gt1a | | | | | 1×105 | oad
+| a | | | | | Gt | 1a | | | 1×104 | | | | | | | | | 1×104 | | | | Gt3a | | | | | | | | | 1×104 | | | Gt | 1a | | | | 1×104 | (I
+| sil | 1 | 0 | | | | | Gt3a G | t3a | 1×103 | 10 | | | | | | | | 1×103 | | 10 | | | | | | | | | | | 1×103 | 10 | | | | | | | 1×103 | U/
+| artu | | 5 | | | | | | | 1×102 1 | 5 S | ero+ | | | | | | | 1×102 1 | | 5 | | | | | | | | | | | 1×102 1 | 5 | | | | | | Unk | 1×102 1×101 | ml)
+| eN | | 0 | | | | | | | 1×10 | 0 | | | | | | | | 1×10 | | 0 | | | | | | | | | | | 1×10 | 0 | | | | | | | |
+| | | 0 | 360 7 | 20 1,0 | 80 | 1,440 1,800 2 | ,160 2,520 2,880 | 3,240 | | 0 | 180 360 | 540 | 720 | 90 | 0 1,080 | 1,260 1,44 | 0 | | | | 0 | 180 360 5 | 40 | 720 | | 2,520 | 2,700 | 2, | 880 | | | | 0 | 360 720 | 1,0 | 80 | 1,620 | | |
+| | | | | | | | 40 | 009 | 7 | | | | | | | | | 0384M | X | | | | | | | | | | | | | 0 | 9 | 84MX | | | | | |
+| | | | | e | | | | | | | | 8 | | 2 | 5 | | | | | | | | | | 8 | | | | | | | | | | | | 8 | | |
+| | | | | r | 2 | 5 | | | | | 1×10 | | | | | | | | | | | | 1 | ×10 | | | | | 2 | 5 | | | | | | | 1×10 | V | |
+| | | | | ocs | 2 | 0 | Gt1b | | | | 1×10 | 7 6 | | 2 | 0 | | | | | | | | 1 | ×10 | 7 6 | | | | 2 | 0 | | | | | | | 1×107 6 | iral | |
+| | | | | noi | 1 | 5 | | | | | 1×10 1×10 | 5 | | 1 | 5 | Gt3a | | Gt3a | | | | | 1 1 | ×10 ×10 | 5 | | | | 1 | 5 | | | | | | | 1×10 1×105 | loa | |
+| | | | | ta | | | | Gt3 | a | | 1×10 | 4 | | | | | | | | | | | 1 | ×10 | 4 | | | | | | | | | | | | 1×104 | d ( | |
+| | | | | silart | 1 | 0 5 | | | | | 1×10 1×10 | 3 2 | | 1 | 0 5 | | | | | | | | 1 1 | ×10 ×10 | 3 2 | | | | 1 5 | 0 | Unk | G | t3a | | | | 1×103 1×102 | IU/m | |
+| | | | | ueN | | 0 | | | | | 1×10 | 1 | | | 0 | | | | | | | | 1 | ×10 | 1 | | | | 0 | | | | | | | | 1×101 | l) | |
+| | | | | | | 0 | 180 | | 360 | | | | | | 0 | 180 | 36 | 0 540 | | 72 | 0 | 900 | | | | | | | | 0 | 180 360 | 540 | 72 | 0 900 080 | 260 | 440 | | | |
+| | | | | | | | Days po | st-i | nfection | | | | | | | D | ays | post-i | n | fec | tio | n | | | | | | | | | | | | 1, 1, | | 1, | | | |
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | Da | ys | p | ost-infec | tio | n | | | |
+Fi | g. | 1. | A | naly | sis | | ofneut | ralising | bre | adthin | HCV | rein | fe | ctio | n | outc | ome | an | ddura | ti | on | o | finfec | t | ion. | ( | A)L | ine | ar | re | gre | ssion | of | ne | utralisat | ion | sco | resand | the | traditio | nal
+m | ean | s | fo | rme | as | u | ringneu | tralising | bre | adth(N | o.H | CVpp | or | HC | V | ccn | eutral | ise | dat50 | % | a | nd | 40% | r | espe | c | tive | ly). | (B | ) | Co | mparis | on | of | neutrali | sin | gbr | eadthb | etwe | enclea | red
+re | infe | c | tio | ns(li | gh | t | blue)an | dpersis | tent | reinfec | tions | (dark | bl | ue) | fo | rbot | hHC | Vp | p(circle | s | )a | nd | HCVc | c | (tria | n | gles | )im | m | e | dia | telypri | or | to | reinfecti | on | (left) | anddu | ring | reinfect | ion
+(ri | ght | ) | usi | ngb | oth | t | heneut | ralising | sco | res(top | )and | tradi | tio | nal | me | ans | (bott | om) | wasp | e | rfo | rm | edwit | h | aM | a | nn- | Whi | tn | ey | U | test.(C | )L | in | earregre | ss | iono | fneutr | alisat | ionsco | res
+w | ith | th | ee | stim | at | e | ddurati | onofinf | ecti | onincl | eare | drein | fec | tion | s. | (D) | Longi | tud | inalan | a | lys | is | (days | p | osti | n | fect | ion, | X | a | xis | )ofne | utr | ali | sations | cor | es(b | lackdo | tted | line,lef | tY
+ax | is) | a | nd | viral | loa | d | inplas | ma(gre | ysh | ading,r | ightY | axis | )in | all | 15 | indi | vidua | ls. | Theinf | e | ctin | g | Gtisin | d | icat | e | d.S | ero | +i | nd | ic | atestim | e | po | intatwh | ic | hind | ividuals | test | edposi | tive
+fo | rth | e | co | mm | erc | ia | ldiagn | ostican | ti-H | CVanti | body | assa | yb | ut | did | not | have | de | tectabl | e | H | CV | RNA. | U | nk( | u | nkn | ow | n) | in | dic | atesth | at | th | egenoty | pe | fort | hisinfe | ction | could | not
+b | ede | t | erm | ine | dd | u | etotoo | lowvir | allo | ad.The | blac | karr | ow | sin | dic | ate | theti | me | point | u | se | df | orcom | p | arin | g | ‘pri | ort | o’ | re | inf | ection | an | d | thered | arr | ows | indicate | the | timep | oint
+us | ed | f | or | com | par | i | ng‘duri | ng’reinf | ecti | on.Gt, | geno | type; | H | CVc | c, | cell | cultu | re | HCV;H | C | V | pp | ,HCV | p | seu | d | opar | ticl | e. | (T | his | figure | ap | p | earsinc | ol | oron | thewe | b.) | |
+| | | | | | | | | | | J | ourn | al | of | H | epa | tolog | y, | Septe | | mb | er | 2024 | . | vol | . | 81 | j4 | 15 | –4 | 2 | 8 | | | | | | | | 4 | 17
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+used to further test if there was an association between neutralisation breadth and reinfection outcome (Fig. S1). At prereinfection, no signiﬁcant differences were detected in any of infection)
+the tiers. During reinfection, persistent infections were found to
+neutralise signiﬁcantly more HCVpp in tier 4 than cleared re- post autologous
+infections (p = 0.039, Fig. S1A), speciﬁcally, UKN4.11.1 (tier 4)
+of (days
+and UKN5.14.4 (tier 4) (p <0.05, Fig. S1B). 99 110 162
+93 42 Neutralisation scores were also examined longitudinally by point and and andindividual. Repeated clearance of HCV infection (deﬁned as and andclearance of two or more infections, n = 9) was associated with Time sequence 167 191 185 32 146 43 94
+low neutralisation scores in all but one individual (300212)
+(Fig. 1D). This individual developed potent neutralisation
+immediately after clearance of primary infection, which was
+then sustained longitudinally and was associated with clear-ance of at least three subsequent reinfections from heteroge- (Bmax/KD) binding 38.7 20.6nous viruses (Fig. 1D). In contrast, two individuals who 28.1 8.9 11.3
+developed a persistent reinfection (300086 and 300089) were and and and and and
+found to have potent neutralising breadth in plasma during the Average potentials 4.2 3.3 4.4 15.2 9.9 15.3 11.6
+primary infection, which then waned following viral clearance
+(Fig. 1D). Despite a broad anamnestic neutralising response
+upon reinfection in both individuals, the reinfection became
+persistent (Fig. 1D). For the other individuals who developed a in
+persistent secondary infection, neutralisation scores increased 4 2 2 2
+early in reinfection (approximately 110 days post reinfection), and 2 None None and1 and1 only2 and1and yet viraemia was found to persist. Taken together, this data Infectious HCVpp
+did not support an association between neutralising breadth
+and clearance of HCV reinfection.
+Outcome of HCV reinfection is not determined by virus-speciﬁc neutralisation, neutralising epitope availability or expression cells
+epitope speciﬁcities after 4 3 2 2 2
+As neutralising breadth was generally not found to be a HEK293T and and only and and only anddeterminant of reinfection outcome, where possible, autolo- Viable in 2 None 2 2 None 1 1 2 None 1 None
+gous E1/E2 proteins from reinfection were examined to see if
+reinfection outcomes could be determined by virus-speciﬁc
+neutralisation or epitope availability. Of the 24 reinfection
+events, 6 E1/E2s from cleared reinfections and 8 E1/E2s from
+persistent reinfections were able to be sequenced and adominant sequence was found (Table 2). After cloning and sequence
+expression in mammalian cells, 8/14 reinfecting E1/E2s were
+found to bind to a panel of nine well-characterised, represen-tative monoclonal antibodies (mAbs) targeting the known anti- consensus numbers)
+genic regions (AR1-5) and domains (domains A-E) within E1/E2
+(Table S1), suggesting that these proteins were folding prop- E1/E2 2erly. From these eight reinfecting E1/E2s, six were found to (infection and 3produce infectious HCVpp (2 cleared reinfections and 4 reinfections. 4 3 2 2 2
+and
+2 only and and onlypersistent reinfections, Table 2). To explore whether pre- HCV and (Gt1b) and only only andexisting virus-speciﬁc neutralisation, or early-developed virus- Autologous obtained None 2 1 2 2 None 3 1 1, None 2 None 1 1 2
+speciﬁc neutralisation, could determine reinfection outcome, from
+neutralising titres (inhibitory dilution of plasma required to
+neutralise 50% of the HCVpp expressing autologous E1/E2 E1/E2 of 3 4 2 3 2 2 3 3 4 2 2 3 2 2 2
+[ID50]) were determined for each respective individual, both
+prior to and during reinfection. Although the sample size was identiﬁed infections Numberlimited, no association between autologous neutralising titres autologousand reinfection outcome was found (Fig. 2A). To expand this
+analysis to include more autologous E1/E2s, the binding po-tentials (BP, maximal binding [Bmax]/dissociation constant Testing ID
+[Kd]) of all viable E1/E2s was determined using a panel of six 2.representative neutralising mAbs (Table S1) and the average of genotype. Subject 300062 300086 300089 300138 300144 300152 300155 300168 300212 300225 300272 300354 400087 0384MX 0984MXthese BP from all the mAbs was compared between reinfection Table Gt,
+418 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+| 99dna761 | | 011dna191 | 581 | | | 39dna23 | 261dna641 | | 34 | | | 24dna49 |
+| 1.82dna2.4 | | 9.8dna3.3 | 4.4 | | | 7.83dna2.51 | 3.11dna9.9 | | 3.51 | | | 6.02dna6.11 |
+| 4dna2 | | enoN | enoN | | | 2dna1 | 2dna1 | | ylno2 | | | 2dna1 |
+| 4dna2 | enoN | 3dna2 | ylno2 | | enoN | 2dna1 | 2dna1 | | ylno2 | | enoN | 2dna1 | enoN
+enoN | 4dna2 | 2dna)b1tG(1 | 3dna2 | ylno2 | enoN | ylno3 | 2dna1 | 3dna2,1 | enoN | ylno2 | enoN | 2dna1 | 2dna1 | ylno2
+3 | 4 | 2 | 3 | 2 | 2 | 3 | 3 | 4 | 2 | 2 | 3 | 2 | 2 | 2
+260003 | 680003 | 980003 | 831003 | 441003 | 251003 | 551003 | 861003 | 212003 | 522003 | 272003 | 453003 | 780004 | XM4830 | XM4890
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+Research Article
+outcomes (Fig. 2B). No signiﬁcant difference was found be- persistent reinfection outcome, when analysed prior to reintween cleared (n = 3) and persistent (n = 6) E1/E2 reinfection fection, was associated with a signiﬁcantly higher number of
+outcomes (p = 0.7302), suggesting that the ability for an Ab to IgG+ E2-speciﬁc B cells (p = 0.0091, Fig. 3C and Fig. S5C).
+bind to these neutralising epitopes is also not a predictor of More speciﬁcally, a signiﬁcant difference was observed in the
+reinfection outcome. Further, the average BP from reinfection RM B-cell subset prior to reinfection (p = 0.0032) (data not
+consensus E1/E2s was not signiﬁcantly correlated with the shown). No signiﬁcant difference in these two subsets was
+duration of viraemia in cleared reinfections (n = 8) (Fig. 2B). observed during the reinfection event (Fig. 3E and Fig. S5D).
+Longitudinal analyses indicated that cleared reinfections were
+associated with a signiﬁcant increase in IgG+ E2-speciﬁc B-cell
+No association between antibody epitope responses and
+frequencies following reinfection (p = 0.027, Fig. 3E and
+infection outcome Fig. S5E), whereas persistent reinfections were not (p = 0.578,
+To determine if the epitope speciﬁcities of the Abs in plasma Fig. 3F and Fig. S5F).
+were associated with reinfection outcome, epitope mapping As CD95 has been reported to be a marker for apoptosis
+was conducted using a competition-based ELISA involving the and B-cell exhaustion,33–35 differences in the frequency of
+panel of 9 mAbs described above. Mapping was performed CD95+ E2-speciﬁc B cells were compared between reinfection
+using recombinant H77 E1/E2 (genotype 1a) (Fig. 2C and outcomes. Prior to reinfection, the frequency of IgG+ CD95+ E2-
+Fig. S2). Mapping was only performed on plasma that had a speciﬁc B cells was found to be signiﬁcantly higher prior to
+binding optical density (OD450) to the H77 E1/E2 of 0.7 or more. persistent reinfections when compared to cleared reinfections
+To determine the hierarchy of the epitopes targeted, an epitope (p = 0.0078, Fig. S5G). Again, this difference was greater in the
+mapping score was determined as previously described.31 RM B-cell population (p = 0.0045, Fig. S5I). By contrast, the
+When the epitope mapping scores were compared between frequency of IgG+ CD95+ E2-speciﬁc B cells was not signiﬁ-
+reinfection outcomes, it was found that cleared reinfections had cantly different between cleared and persistent outcomes
+signiﬁcantly higher AR5-like Abs mapped (p = 0.0462, Fig. 2D). during reinfection (IgG+ E2-speciﬁc B cells p = 0.131 and RM B
+However, as there was a high level of conservation of the cells p = 0.170) (Fig. S5H,J).
+epitope hierarchy when examined longitudinally, it was possible
+that this ﬁnding was only signiﬁcant due to the representation
+Transcriptional proﬁling of HCV E2-speciﬁc B cells reveals
+of multiple cleared infections from individual 300212. When the
+differences by outcome prior to HCV reinfectionsame comparison was done using secondary infections only,
+thus representing each individual only once, this association To further explore potential differences in B-cell characteristics
+was not signiﬁcant (Fig. 2C). between cleared and persistent reinfection outcomes, singlecell transcriptomics was performed on 8 of the 12 individuals
+analysed by ﬂow cytometry (Table 3). This included a total of 14
+Class-switched HCV E2-speciﬁc memory B cell
+reinfections (C n = 8, P n = 6) with the same two time points:
+frequencies are associated with reinfection outcomes prior to reinfection and during reinfection. Overall, 1,863 single
+To explore if B-cell characteristics associated with reinfection E2-speciﬁc B cells were sequenced and this data was comoutcome, HCV E2-speciﬁc B cells from PBMCs were pheno- bined with previously published36 single-cell RNA sequencing
+typed (CD19+CD20+CD10-IgD-IgG+E2+) and compared be- (scRNAseq) data for 438 receptor binding domain (RBD)-spetween reinfection outcomes (Fig. S3). Of the 15 individuals with ciﬁc B cells (from 3 mild, 1 moderate and 3 severe SARS-CoV-2
+documented reinfection, 3 (300354, 0348MX and 300062) were convalescent individuals) and 63 non-antigen-speciﬁc B cells
+excluded as their plasma antibodies did not bind above back- from two healthy donors. In total, 1,340 cells were retained after
+ground levels to the E2 tetramers. The remaining 12 individuals quality control and integration (Table 3). Using an unsupervised
+represented a mix of reinfection outcomes (C = 11, P = 6). Only approach, six clusters were identiﬁed for the 15 individuals
+a single time point was used to represent prior and at reinfec- (Fig. S6A-C). We identiﬁed 407 differentially expressed genes
+tion for each infection (Fig. S4). E2-speciﬁc B cells were divided (DEGs), with a fold change >0.25 and adjusted p value <0.05,
+into naïve (IgD+) and class-switched (IgD-) phenotypes and across the six clusters (Fig. S6D, Tables S8). The transciptomic
+measured longitudinally (Fig. 3A and Fig. S4). Frequencies were data and phenotype data were analysed in combination for
+greater than the previously reported healthy control back- speciﬁc marker genes37 and phenotypes resulting in the
+ground level (0.049%) for all time points prior to reinfection assignment of the following B-cell subsets: activated (act)
+(Fig. S5B).32 IgG+ E2-speciﬁc B cells were further phenotyped MBC1, MBC1, MBC2, actMBC2, double-negative (DN)1 and
+into activated memory (CD21-, CD27+), resting memory (RM, DN2 (Fig. S6D). The ﬁrst cluster, actMBC1, showed upregulaCD21+, CD27+), intermediate memory (CD21+, CD27-) and tion of genes associated with activation and differed to actBC2
+tissue-like memory (CD21-, CD27-) B cells, and CD95 expres- which had increased expression of genes associated with
+sion was also examined within these subsets (Fig. S5G-J). An activation and proliferation. actBC1 was dominant in the prior
+initial principal component analysis on the frequencies of these to reinfection time point in the persistence group (48.9%),
+subsets (32 subsets when analysed based on a combination of whereas actBC2 was dominant in the prior to reinfection time
+the following expression of IgD, IgG, CD21, CD27 and CD95) at point in the clearance group (55.55%) and RBD-speciﬁc MBCs
+the time point prior to reinfection, but not during reinfection, from severe SARS-CoV-2 infection (25.86%) (Fig. S6E). MBC1
+showed that the E2-speciﬁc B cells formed two distinct was generally low in the HCV E2 MBCs but dominant in the
+phenotypic clusters based on infection outcome (Fig. 3B and RBD-speciﬁc MBCs from mild SARS-CoV-2 (68.25%) infection.
+Fig. S5A). Analysis of the different subsets showed that the The third cluster, MBC2 (C2) had low expression of activation
+Journal of Hepatology, September 2024. vol. 81 j 415–428 419
+[TABLE 1]
+outcomes (Fig. 2B). No significant difference was found be- | persistent reinfection outcome, when analysed prior to reintween cleared (n = 3) and persistent (n = 6) E1/E2 reinfection | fection, was associated with a significantly higher number of
+outcomes(p=0.7302),suggestingthattheabilityforanAbto | IgG+ E2-specific B cells (p = 0.0091, Fig. 3C and Fig. S5C).
+bind to these neutralising epitopes is also not a predictor of | More specifically, a significant difference was observed in the
+reinfection outcome. Further, the average BP from reinfection | RM B-cell subset prior to reinfection (p = 0.0032) (data not
+consensus E1/E2s was not significantly correlated with the | shown). No significant difference in these two subsets was
+duration ofviraemiainclearedreinfections(n=8)(Fig.2B). | observed during the reinfection event (Fig. 3E and Fig. S5D).
+| Longitudinal analyses indicated that cleared reinfections were
+| associatedwithasignificantincreaseinIgG+E2-specificB-cell
+Noassociationbetween antibodyepitoperesponses and | frequencies following reinfection (p = 0.027, Fig. 3E and
+infectionoutcome | Fig.S5E),whereaspersistentreinfectionswerenot(p=0.578,
+To determine if the epitope specificities of the Abs in plasma | Fig.3FandFig.S5F).
+were associated with reinfection outcome, epitope mapping | As CD95 has been reported to be a marker for apoptosis
+wasconductedusingacompetition-basedELISAinvolvingthe | and B-cell exhaustion,33–35 differences in the frequency of
+panel of 9 mAbs described above. Mapping was performed | CD95+E2-specificBcellswerecomparedbetweenreinfection
+using recombinant H77 E1/E2 (genotype 1a) (Fig. 2C and | outcomes.Priortoreinfection,thefrequencyofIgG+CD95+E2-
+Fig. S2). Mapping was only performed on plasma that had a | specific B cells was found to be significantly higher prior to
+bindingopticaldensity(OD )totheH77E1/E2of0.7ormore. 450 | persistent reinfections when compared to cleared reinfections
+Todeterminethehierarchyoftheepitopestargeted,anepitope | (p=0.0078,Fig.S5G).Again,thisdifferencewasgreaterinthe
+mapping score was determined as previously described.31 | RM B-cell population (p = 0.0045, Fig. S5I). By contrast, the
+When the epitope mapping scores were compared between | frequency of IgG+ CD95+ E2-specific B cells was not signifireinfectionoutcomes,itwasfoundthatclearedreinfectionshad | cantly different between cleared and persistent outcomes
+significantlyhigherAR5-likeAbsmapped(p=0.0462,Fig.2D). | duringreinfection(IgG+E2-specificBcellsp=0.131andRMB
+However, as there was a high level of conservation of the | cellsp=0.170)(Fig.S5H,J).
+epitopehierarchywhenexaminedlongitudinally,itwaspossible |
+fi fi |
+that this nding was only signi cant due to the representation | fi fi
+ofmultipleclearedinfectionsfromindividual300212.Whenthe | Transcriptionalpro lingofHCVE2-speci cBcellsreveals
+same comparison was done using secondary infections only, | differences byoutcome priortoHCVreinfection
+thus representing each individual only once, this association | TofurtherexplorepotentialdifferencesinB-cellcharacteristics
+wasnotsignificant(Fig.2C). | between cleared and persistent reinfection outcomes, single-
+| cell transcriptomics was performed on 8 of the 12 individuals
+| analysedbyflowcytometry(Table3).Thisincludedatotalof14
+Class-switched HCVE2-specificmemoryBcell | reinfections (C n = 8, P n = 6) with the same two time points:
+frequenciesareassociated withreinfectionoutcomes | priortoreinfectionandduringreinfection.Overall,1,863single
+To explore if B-cell characteristics associated with reinfection | E2-specific B cells were sequenced and this data was comoutcome, HCV E2-specific B cells from PBMCs were pheno- | bined with previously published36 single-cell RNA sequencing
+typed (CD19+CD20+CD10-IgD-IgG+E2+) and compared be- | (scRNAseq) data for 438 receptor binding domain (RBD)-spetweenreinfectionoutcomes(Fig.S3).Ofthe15individualswith | cificBcells(from3mild,1moderateand3severeSARS-CoV-2
+documentedreinfection,3(300354,0348MXand300062)were | convalescent individuals) and 63 non-antigen-specific B cells
+excludedas their plasmaantibodies didnotbindaboveback- | fromtwohealthydonors.Intotal,1,340cellswereretainedafter
+groundlevelstotheE2tetramers.Theremaining12individuals | qualitycontrolandintegration(Table3).Usinganunsupervised
+representedamixofreinfectionoutcomes(C=11,P=6).Only | approach, six clusters were identified for the 15 individuals
+asingle timepoint wasusedtorepresent priorandatreinfec- | (Fig. S6A-C). We identified 407 differentially expressed genes
+tionforeachinfection(Fig.S4).E2-specificBcellsweredivided | (DEGs), with a fold change >0.25 and adjusted p value <0.05,
+into naïve (IgD+) and class-switched (IgD-) phenotypes and | acrossthesixclusters(Fig.S6D,TablesS8).Thetransciptomic
+measuredlongitudinally(Fig.3AandFig.S4).Frequencieswere | data and phenotype data were analysed in combination for
+greater than the previously reported healthy control back- | specific marker genes37 and phenotypes resulting in the
+ground level (0.049%) for all time points prior to reinfection | assignment of the following B-cell subsets: activated (act)
+(Fig. S5B).32 IgG+ E2-specific B cells were further phenotyped | MBC1, MBC1, MBC2, actMBC2, double-negative (DN)1 and
+into activated memory (CD21-, CD27+), resting memory (RM, | DN2 (Fig. S6D). The first cluster, actMBC1, showed upregulaCD21+, CD27+), intermediate memory (CD21+, CD27-) and | tionofgenesassociatedwithactivationanddifferedtoactBC2
+tissue-like memory (CD21-, CD27-) B cells, and CD95 expres- | which had increased expression of genes associated with
+sion was also examined within these subsets (Fig. S5G-J). An | activation and proliferation. actBC1 was dominant in the prior
+initialprincipalcomponentanalysisonthefrequenciesofthese | to reinfection time point in the persistence group (48.9%),
+subsets(32subsetswhenanalysedbasedonacombinationof | whereas actBC2 was dominant in the prior to reinfection time
+thefollowingexpressionofIgD,IgG,CD21,CD27andCD95)at | pointintheclearancegroup(55.55%)andRBD-specificMBCs
+the time point prior to reinfection, but not during reinfection, | fromsevereSARS-CoV-2infection(25.86%)(Fig.S6E).MBC1
+showed that the E2-specific B cells formed two distinct | was generally low in the HCV E2 MBCs but dominant in the
+phenotypic clusters based on infection outcome (Fig. 3B and | RBD-specificMBCsfrommildSARS-CoV-2(68.25%)infection.
+Fig. S5A). Analysis of the different subsets showed that the | The third cluster, MBC2 (C2) had low expression of activation
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+50 50A 2,000 C B r = 0.54 (ID50) P
+1,500 BP 40 40 p = 0.17 titre 30 30
+1,000
+20 20 500 Average 10 10 Neutralising 0 0 0
+Prior During C P H77 0 180 360 540 720 900
+Duration of infection UKN3A13.6
+C 300086 300089 300138
+1×108 1×106 100 1×108 100 (%) 100 1×107
+80 80 1×105 Viral AR1BAR2A 80 1×1071×106 1×106
+1×104 AR3A B*Ab 60 1×105 60 1×105 60
+1×104 1×103 1×104 load AR4A 40 40 1×103 40 1×103 1×102
+AR5A
+20 1×102 20 1×102 20
+1×101 1×101 Sero+ 1×101 (IU/ml) CBH-4G Inhibition 0 0 0
+03607201,0801,4401,8002,1602,5202,8803,240 01803605407209001,0801,2601,4401,620 0 360 720 1,080 1,440 1,800 CBH-7HC84.26
+Days post-infection Days post-infection Days post-infection HCV1
+1.3 0.6 1.0 1.3 0.8 0.9 1.7 0.8 1.6 1st infection (C) 1st infection (C) 1.0 2.3 1.7 0.8 1.3 0.4 1.9 1.5 0.6 1st infection (C) Viral load
+1.6 1.2 1.2 0.7 0.8 1.0 0.8 2.0 0.6 2nd infection (P)
+0.9 1.1 1.2 0.7 0.9 1.3 1.1 1.1 0.9 2nd infection (C)
+1.1 0.5 0.5 2.1 1.2 1.4 1.4 1.6 1.2 3rd infection (C)
+2.1 1.6 0.8 1.1 0.5 1.7 1.3 0.6 infection (P) 1.1 0.9 1.7 1.0 0.9 1.2 1.0 1.1 0.7 3rd infection (P) 0.7 0.5 2nd 1.9 1.2 0.5 1.2 1.4 1.1 1.6 1.4 4th infection (P)
+AR1 AR2 AR3 AR4 AR5 A C D E binding AR1 AR2 AR3 AR4 AR5 A C D E binding AR1 AR2 AR3 AR4 AR5 A C D E binding Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain
+E1/E2 E1/E2 E1/E2
+300155 300168 300212
+3 (%) 100 1×1081×107 100 1×1081×107 100 1×1081×107 80 1×106 80 1×106 80 1×106 Viral
+2 OD450 B*Ab 60 1×105 60 1×105 60 1×105 1×104 1×104 1×104 load
+40 40 1×103 40 1×103 1×103 1 E1/E2 1×102 1×102 20 1×102 20 20
+1×101 1×101 1×101 0 (IU/ml) Inhibition 0 0 0
+03607201,0801,4401,8002,1602,5202,8803,240 0 180 360 540 1,080 1,260 1,440 03607201,0801,4401,8002,1602,5202,880 2.52.5
+Days post-infection Days post-infection Days post-infection 1.5
+1.1 1.0 1.2 0.9 1.2 0.7 1.2 1.1 0.8 1st infection (C) 0.7 0.7 1.0 1.3 1.0 0.9 1.9 1.0 0.8 EMS 1st infection (P) 1.1 1.2 1.0 1.2 0.9 1.0 0.9 0.9 0.9 1.0 1st infection (C)
+1.3 1.2 1.3 0.8 2.3 0.4 2.2 0.6 1.5 2nd infection (C)
+0.6 1.0 1.4 0.9 1.0 1.0 2.6 1.2 0.6 2nd infection (C) 0.5 1.4 1.5 1.6 1.0 1.9 0.5 1.5 1.1 0.5 3rd infection (C)
+0.7 0.9 1.8 1.3 1.9 0.7 1.7 0.9 0.7 infection (C) 1.0 1.4 0.7 2nd 0.8 0.9 1.1 2.4 1.0 0.6 3rd infection (P) 1.4 1.4 1.5 1.0 1.6 0.5 1.5 1.0 0.6 0 4th infection (C)
+AR1 AR2 AR3 AR4 AR5 A C D E binding AR1 AR2 AR3 AR4 AR5 A C D E binding AR1 AR2 AR3 AR4 AR5 A C D E binding Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain Domain
+E1/E2 E1/E2 E1/E2
+300272 0384MX 0984MX
+(%) 100 1×1081×107 100 1×1081×107 100 1×1081×107 Viral 80 1×106 80 1×106 80 1×106
+B*Ab 60 1×105 60 1×105 60 1×105 1×104 1×104 1×104 load
+40 1×103 40 1×103 40 1×103
+20 1×102 20 1×102 20 1×102 1×101 1×101 1×101 (IU/ml) Inhibition 0 0 0
+360 0 360 720 2,520 2,880 0 180
+540 720 900 01803605407209001,0801,2601,440 Days post-infection Days post-infection
+1st infection (C) 1st infection (C) Days post-infection
+1st infection (C) 0.8 1.5 0.8 1.3 1.0 1.4 0.9 1.1 0.8
+2nd infection (P) 1.3 0.9 1.5 0.7 1.0 0.8 2.4 1.3 0.7 2nd infection (P) 0.6 1.4 1.8 0.6 0.8 1.9 1.0 1.4 1.1
+A C D E A C D E 2nd infection (P) 0.7 1.7 0.8 1.3 1.4 0.9 1.1 1.1 0.7
+A C D E AR1 AR2 AR3 AR4 AR5 binding AR1 AR2 AR3 AR4 AR5 binding AR1 AR2 AR3 AR4 AR5 Domain Domain Domain Domain Domain Domain Domain Domain binding E1/E2 E1/E2 Domain Domain Domain Domain
+E1/E2
+D All reinfections Secondary only
+2.5 2.5 C *
+2.0 2.0 P
+EMS 1.51.0 1.51.0
+0.5 0.5
+0.0 0.0
+AR1AR2 BAR4AR5 A C D E AR1AR2 BAR4AR5 A C D E
+AR3/Domain DomainDomainDomainDomain AR3/Domain DomainDomainDomainDomain
+Fig. 2. Analysis of autologous E1/E2s via HCVpp neutralisation and binding potentials (Bmax/KD). (A) Comparison of neutralising titres (50% inhibitory dilution
+[ID50]) against HCVpp expressing autologous E1/E2s from consensus sequences from cleared (light blue, C) and persistent (dark blue, P) reinfections, both prior (left)
+and during (right) reinfection. (B) Comparison of BPs between cleared (blue, C) and persistent (red, P) reinfection outcomes (Mann-Whitney U test, left) with reference
+BPs to the H77 (Gt1a) and UKN3A13.6 (Gt3a). Linear regression analysis of BPs and duration of infection in those that cleared their reinfection (i.e., regardless of time to
+420 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+A | ) 05 | 2,0 | 00 | | | | | B | | 50 | | | | | | | | 50 | | | | | | |
+| DI( | | | | C P | | | | | 40 | | | | | | | | 40 | | r = p= | 0 0 | .54 .17 | | |
+| erti | 1,5 | 00 | | | | | | | PB | | | | | | | | 30 | | | | | | |
+| t g | 1,0 | 00 | | | | | | | 30 eg | | | | | | | | | | | | | | |
+| nisi | | | | | | | | | 20 are | | | | | | | | 20 | | | | | | |
+| lar | 5 | 00 | | | | | | | vA 10 | | | | | | | | 10 | | | | | | |
+| tu | | | | | | | | | | | | | | | | | | | | | | | |
+| eN | | 0 | | | | | | | 0 | | | | | | | | 0 | | | | | | |
+| | | Prior Durin | g | | | | | | C | | P | H77 13.6 | | | | | 0 1 | 80 | 360 | 5 | 40 720 900 | | |
+| | | | | | | | | | | | | N3A | | | | | | Du | ration o | f | infection | | |
+| | | | | | | | | | | | | UK | | | | | | | | | | | |
+C | | | | | | | | | | | | | | | | | | | | | | | | |
+| ) | | 300086 | | | | | | | 300089 | | | | | | | | 30013 | 8 | | | | | |
+| 100 %( 80 | | | | 1×108 1×107 | | | 100 80 | | | | | 1×108 1×107 | | 100 80 | | | | | | | Vira 1×106 1×105 | | AR | 1B
+| bA*B 60 | | | | 1×106 1×105 1×104 | | | 60 | | | | | 1×106 1×105 1×104 | | 60 | | | | | | | l load 1×104 1×103 | | AR AR | 2A 3A
+| 40 noi | | | | 1×103 | | | 40 | | | | | 1×103 | | 40 | | | | | | | (I 1×102 | | AR | 4A
+| 20 tibih | | | | 1×102 1×101 | | | 20 | | | | | 1×102 1×101 | | 20 | S | e | ro+ | | | | U/m 1×101 | | AR CB | 5A H-4G
+| 0 nI 0 | 360 | 720 080 440 800 160 520 880 | 240 | | | | 0 | 0 180 | 360 540 720 900 080 260 440 | 62 | 0 | | | 0 | 0 | | 360 720 080 | | 440 8 | 00 | l) | | CB | H-7
+| | | 1, 1, 1, 2, 2, 2, | 3, | | | | | | 1, 1, 1, | 1, | | | | | | | 1, | | 1, 1, | | | | HC | 84.26
+1st 2nd | infection (C infection (P | ) ) | Days post-infection 0.81.61.70.90.81.01.31.30.6 0.60.82.01.00.81.21.21.60.7 | | | | 1st | infection | (C) | Days post-infection 1.02.31.70.81.30.41.91.50.6 | | | | 1st 2nd | infection infection | (C) (C) | | Days post-infe 0.91.11.20.70.91.31 | ctio .11. | n 10.9 | | | | HC Vira | V1 l load
+3rd 4th | infection (C infection (P | ) ) | 1.61.21.41.41.20.52.11.10.5 1.41.11.61.41.20.51.91.20.5 | | | | 2nd | infection | (P) | 1.12.11.60.81.10.51.71.30.6 | | | | 3rd | infection | (P) | | 0.70.91.71.00.91.21 | .01. | 10.7 | | | | |
+| | | 1 2 3 4 5 A C D E | g | | | | | | 1R 2R 3R 4R 5R A C D E | | gn | | | | | | 1R 2R 3R 4R 5R A | C D | E | g | | | |
+| | | RA RA RA RA RA niam niam niam niam | nidnib | | | | | | A A A A A niamo niamo niamo niamo | | idnib | | | | | | A A A A A niamo | niamo niamo | niamo | nidnib | | | |
+| | | oD oD oD oD | 2 | | | | | | D D D D | | 2E | | | | | | D | D D | D | 2E | | | |
+| | | | E/1E | | | | | | | | /1E | | | | | | | | | /1E | | | |
+| ) | | 300155 | | | | | | | 300168 | | | | | | | | 30021 | 2 | | | | | |
+| 100 %( 80 b | | | | 1×108 1×107 | | | 100 80 | | | | | 1×108 1×107 | | 100 80 | | | | | | | Vira 1×108 1×107 | 3 | | 0
+| A*B 60 | | | | 1×106 1×105 1×104 | | | 60 | | | | | 1×106 1×105 1×104 | | 60 | | | | | | | l 1×106 load 1×105 1×104 | 2 | | 54DO
+| 40 no | | | | 1×103 | | | 40 | | | | | 1×103 | | 40 | | | | | | | (I 1×103 | 1 | | 2E/1
+| 20 itib | | | | 1×102 | | | 20 | | | | | 1×102 | | 20 | | | | | | | U/ 1×102 | | | E
+| ih | | | | 1×101 | | | | | | | | 1×101 | | | | | | | | | m 1×101 | 0 | |
+| 0 n | | | | | | | 0 | | | | | | | 0 | | | | | | | l) | | |
+| I 0 | 360 | 720 080 440 800 160 520 880 | 240 | | | | | 0 18 | 0 360 540 080 260 | | 440 | | | | 0 3 | 60 | 720 080 440 800 | 160 | 520 880 | | | 2. | 5 |
+1st | infection ( | P) | 1, 1, 1, 2, 2, 2, Days post-infection 0.81.01.90.91.00.71.01.30.7 | 3, | | | 1st | infection | (C) | 1, 1, Days post-infection 1.11.21.01.20.91.00.90.90.9 | | 1, | | 1st | infection | (C) | | 1, 1, 1, 2 Days post-infe 1.11.01.20.91.20.71 | , ctio .21. | 2, 2, n 10.8 | | | 2. 1. 1. | 5 5 0 | SME
+2nd 3rd | infection ( infection ( | C) P) | 0.61.22.61.01.00.91.01.40.6 0.61.02.41.10.90.81.01.40.7 | | | | 2nd | infection | (C) | 0.70.91.81.31.90.71.70.90.7 | | | | 2nd 3rd 4th | infection infection infection | (C) (C) (C) | | 1.31.21.30.82.30.42 1.41.51.61.01.90.51 1.41.41.51.01.60.51 | .21. .51. .51. | 50.6 10.5 00.6 | | | 0. 0 | 5 |
+| | | 1R 2R 3R 4R 5R A C D E | g | | | | | | 1 2 3 4 5 A C D E | | g | | | | | | 1 2 3 4 5 A | C D | E | g | | | |
+| | | A A A A A niamo niamo niamo niamo | nidnib | | | | | | RA RA RA RA RA niamo niamo niamo niamo | | nidnib | | | | | | RA RA RA RA RA niamo | niamo niamo | niamo | nidnib | | | |
+| | | D D D D | 2 | | | | | | D D D D | | 2 | | | | | | D | D D | D | 2 | | | |
+| | | | E/1E | | | | | | | | E/1E | | | | | | | | | E/1E | | | |
+| ) | | 300272 | | | | | | | 0384MX | | | | | | | | 0984M | X | | | | | |
+| %( 100 b 80 | | | | 1×108 1×107 | | | 100 80 | | | | | 1×108 1×107 | | 100 80 | | | | | | | Vira 1×108 1×107 | | |
+| A*B 60 | | | | 1×106 1×105 1×104 | | | 60 | | | | | 1×106 1×105 4 | | 60 | | | | | | | l 1×106 load 1×105 1×104 | | |
+| noi 40 | | | | 1×103 | | | 40 | | | | | 1×10 1×103 | | 40 | | | | | | | (I 1×103 | | |
+| tib 20 | | | | 1×102 | | | 20 | | | | | 1×102 | | 20 | | | | | | | U/ 1×102 | | |
+| ihn 0 | | | | 1×101 | | | 0 | | | | | 1×101 | | 0 | | | | | | | ml) 1×101 | | |
+| 0 I | | 360 720 2,520 | 2,880 | | | | | 0 | 180 360 540 720 | 90 | 0 | | | | 0 1 | 80 | 360 540 720 900 | 080 | 260 440 | | | | |
+| | | Days post-infection | | | | | | | Days post-infection | | | | | | | | | 1, | 1, 1, | | | | |
+1st | infection ( | C) | | | | | 1st | infection | (C) | | | | | | | | | Days post-infe | ctio | n | | | | |
+| | | | | | | | | | | | | | 1st | infection | (C) | | 0.81.50.81.31.01.40 | .91. | 10.8 | | | | |
+2nd | infection ( | P) | 1.30.91.50.71.00.82.41.30.7 | | | | 2nd | infection | (P) | 0.61.41.80.60.81.91.01.41.1 | | | | 2nd | infection | (P) | | 0.71.70.81.31.40.91 | .11. | 10.7 | | | | |
+| | | 1R 2R 3R 4R 5R A C D E | g | | | | | | 1R 2R 3R 4R 5R A C D E | | g | | | | | | | | | | | | |
+| | | A A A A A ni ni ni ni | ni | | | | | | A A A A A ni ni ni ni | | ni | | | | | | | | | | | | |
+| | | a a a a | dn | | | | | | a a a a | | dn | | | | | | 1R 2R 3R 4R 5R A | C D | E | gn | | | |
+| | | mo mo mo mo | ib | | | | | | mo mo mo mo | | ib | | | | | | A A A A A ni | ni ni | ni | id | | | |
+| | | D D D D | 2E | | | | | | D D D D | | 2E | | | | | | am | am am | am | nib | | | |
+| | | | /1E | | | | | | | | /1E | | | | | | oD | oD oD | oD | 2E | | | |
+| | | | | | | | | | | | | | | | | | | | | /1 | | | |
+| | | | | | | | | | | | | | | | | | | | | E | | | |
+D | | | | | | All re | inf | ection | s | | | | S | ec | ondar | y o | n | ly | | | | | | |
+| | | | 2.5 | | | | | | | | | 2.5 | | | | | | | C | | | | |
+| | | | | | | * | | | | | | | | | | | | | | | | | |
+| | | | 2.0 | | | | | | | | | 2.0 | | | | | | | P | | | | |
+| | | S | 1.5 | | | | | | | | | 1.5 | | | | | | | | | | | |
+| | | M | | | | | | | | | | | | | | | | | | | | | |
+| | | E | 1.0 | | | | | | | | | 1.0 | | | | | | | | | | | |
+| | | | 0.5 | | | | | | | | | 0.5 | | | | | | | | | | | |
+| | | | 0.0 | | | | | | | | | 0.0 | | | | | | | | | | | |
+| | | | A | R1 AR2 mai | B AR4 n | AR5 mai | A C n main main | D E main | | | | AR1 AR2 main | B AR | 4 AR5 main A m | C ain | mai | D E n main | | | | | | |
+| | | | | /Do | | Do | Do Do D | o | | | | /Do | | Do Do | Do | | Do | | | | | | |
+| | | | | AR3 | | | | | | | | AR3 | | | | | | | | | | | |
+Fig.2. | Analysis | o | fautologousE1/E | 2sv | iaHC | Vpp | ne | utralis | atio | nandbindingpo | te | nti | als(B /K max | ). D | (A)Co | m | p | arisonofne | utr | alising | t | itres(50%inhi | bi | tor | ydilution
+[ID50])ag | ainstH | CV | ppexpressingaut | ologo | usE1 | /E2s | fro | mcon | sens | ussequencesfro | m | cle | ared(light | blu | e,C)a | nd | p | ersistent(da | rk | blue, | P | )reinfections,b | o | th | prior(left)
+andduri | ng(righ | t)r | einfection.(B)Com | paris | onof | BPs | bet | ween | clea | red(blue,C)andp | e | rsist | ent(red,P | )re | infectio | n | o | utcomes(M | an | n-Whit | n | eyUtest,left) | wi | th | reference
+BPstot | heH77( | Gt | 1a)andUKN3A13.6 | (Gt3 | a).Li | nearr | egr | ession | ana | lysisofBPsandd | u | ratio | nofinfecti | oni | nthos | et | h | atclearedth | eir | reinfec | t | ion(i.e.,regardl | e | ss | oftimeto
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+Research Article
+GroupsA 250 1×108 B
+C
+1×107 P PBMC) 200
+1×106 2.5
+Viral (/106
+150 Gt1a Gt1a 1×105 1×104 load (14.8%) 0.0 cells Gt3a
+B 100
+1×103
+1×102 (IU/ml) Dim2
+50
+Gt2b -2.5 1×101 E2-specific 0
+0 360 7201,0801,4401,8002,1602,5202,8803,240 -5 0 5 10
+Days post-infection Dim1 (41.5%)
+C D E F 0.5781 200 0.0273 200 0.1570 200 0.0091 200
+150 150 150 150 PBMCs PBMCs PBMCs PBMCs
+100 100 100 100 IgG+/106 IgG+/106 IgG+/106 IgG+/106
+IgD- 50 IgD- 50 IgD- 50 IgD- 50
+E2+ E2+ E2+ E2+
+0 0 0 0
+C P C P Prior During Prior During
+Fig. 3. Longitudinal analysis of E2-speciﬁc B cells. (A) Representative longitudinal analysis (days post primary infection, X axis) of naïve (IgD+, light blue) and classswitched (IgD-, dark blue) E2-speciﬁc B cells in individual 300086 with multiple infection events. Viral load is represented by the grey shading (right Y axis). The Gt of
+each infection is shown above the grey shading for each respective infection. (B) Principal component analysis of the E2-speciﬁc B-cell subsets analysed at the prereinfection time point and separated based on infection outcome, cleared (light blue, C) and persistent (dark blue, P). (C) Comparison, with a linear mixed effects model,
+of the E2+IgD-IgG+-speciﬁc B-cell frequency within the total PBMC population between clearance and persistent at the pre-reinfection time point, and (D) at (during) the
+reinfection time point. (E) Analysis of the change in E2+IgD-IgG+ frequency at the pre- and during reinfection time points in cleared and (F) persistent outcomes. Gt,
+genotype; PBMC, peripheral blood mononuclear cell.
+markers and was dominant in persistent reinfection both at the clusters with an adjusted p value <0.05 and average log2 fold
+prior to (32.06%) and during reinfection (31.5%) time points. change >0.1.
+The last two clusters contained a low number of cells and re- The ﬁve transcriptomic clusters identiﬁed for the HCV E2-
+ported gene signatures similar to the previously described speciﬁc MBCs could be characterised by speciﬁc genes and
+MBCs: Cmem2 and DN2.37 In summary, the HCV E2-speciﬁc B pathways (Fig. S4B, Tables S2 and S3). The ﬁrst cluster, MBC1,
+cells exhibited different proportions of B-cell subsets to SARS- showed upregulation of genes associated with the UV
+CoV-2 and this was particularly evident at the prior to reinfec- response pathway. Prior to reinfection, this cluster was domition time point between cleared and persistent reinfec- nant in persistent reinfections. The second cluster was
+tion outcomes. enriched for TNF-a signalling via the NF-jB pathway and with
+To further explore differences between the HCV E2-speciﬁc genes associated with an activated MBC phenotype previously
+B cells from cleared and persistent reinfections, the HCV E2- reported in malaria38 and inﬂuenza,39 thus this cluster was
+speciﬁc B cells were analysed independently using unsuper- termed ‘activated memory B cell 1’ (actBC1). This actBC1
+vised clustering, resulting in the generation of ﬁve clusters cluster was dominant in cleared reinfection outcomes prior to
+(Fig. 4A) across the two outcomes (Fig. 4B). These clusters reinfection. The third cluster, termed ‘inhibitory memory B cell
+expressed a similar number of genes, with an average gene cluster’ was enriched with genes in the oxidative phosphoryexpression of 1,625 genes (range: 1,325-2,255), with cluster 4 lation pathway and with genes, such as CD52, which have been
+expressing the highest number of genes. A comparable number associated with inhibition of B-cell signalling.40 This cluster was
+of genes were expressed both prior to (median = 1,753) and present in higher proportions in persistent reinfections at both
+during reinfection (median = 1,560). DEG analysis identiﬁed 331 time points when compared to cleared reinfection outcomes.
+genes that were differentially expressed across the ﬁve distinct The fourth and ﬁfth clusters, termed ‘memory B cell cluster 2’
+=
+clearance) (right, n = 8). (C) Longitudinal analysis of epitope speciﬁcities in plasma using a competition-based ELISA with nine representative mAbs (see S Table 1) and
+H77 E1/E2 (Gt1a). % inhibition (left Y axis) of each mAb is represented by a different color (shown on the right) and the viral loads (right Y axis) are shown in grey.
+Heatmap of each infection shows the epitope hierarchy as an EMS (blue), whereby the higher the score, the higher the targeting of that epitope. Crosses indicate that
+the binding to the H77 E1/E2 was too low for epitope mapping to be completed. The red heatmap indicates the level of E1/E2 binding (OD450) for each respective time
+point. (D) Comparison of EMS scores (2-way ANOVA, corrected with Sidak’s multiple comparisons test) for each epitope between cleared (light blue, C) and persistent
+(dark blue, P) reinfection outcomes for all possible reinfections (left) and only secondary infections (right). *p<0.05. BPs, binding potentials; EMS, epitope mapping
+score; Gt, genotype; HCVpp, HCV pseudoparticle; mAbs, monoclonal antibodies. (This ﬁgure appears in color on the web.)
+Journal of Hepatology, September 2024. vol. 81 j 415–428 421
+[TABLE 1]
+A B 250 8 Groups
+)C 1×10 C
+MBP 1×107 200 P
+60 Vi 1×106 2.5
+1/( ral )% 1×105
+150 sll Gt1a Gt1a loa 8.4
+ec d 1×104 0.0 1(
+100 B Gt3a (IU/ 1×103 2m
+cific ml) iD 1×102
+50 ep -2.5
+s- Gt2b 1×101
+2
+0 E
+0 360 720 ,080 ,440 ,800 ,160 ,520 ,880 ,240
+1 1 1 2 2 2 3 -5 0 5 10
+Days post-infection Dim1 (41.5%)
+C D E F
+200 0.0091 200 0.1570 200 0.0273 200 0.5781
+sC sC sC sC
+150 MB 150 M 150 MB 150 MB
+BP P P P
+601 601 601 601
+100 /+G 100 /+ 100 /+ 100 /+
+GgI GgI GgI gI
+-D -D -D -D
+50 gI 50 gI 50 gI 50 gI
++2E +2E +2E +2E
+0 0 0 0
+C P C P Prior During Prior During
+Fig.3. LongitudinalanalysisofE2-specificBcells.(A)Representativelongitudinalanalysis(dayspostprimaryinfection,Xaxis)ofnaïve(IgD+,lightblue)andclassswitched(IgD-,darkblue)E2-specificBcellsinindividual300086withmultipleinfectionevents.Viralloadisrepresentedbythegreyshading(rightYaxis).TheGtof
+eachinfectionisshownabovethegreyshadingforeachrespectiveinfection.(B)PrincipalcomponentanalysisoftheE2-specificB-cellsubsetsanalysedattheprereinfectiontimepointandseparatedbasedoninfectionoutcome,cleared(lightblue,C)andpersistent(darkblue,P).(C)Comparison,withalinearmixedeffectsmodel,
+oftheE2+IgD-IgG+-specificB-cellfrequencywithinthetotalPBMCpopulationbetweenclearanceandpersistentatthepre-reinfectiontimepoint,and(D)at(during)the
+reinfectiontimepoint.(E)AnalysisofthechangeinE2+IgD-IgG+frequencyatthepre-andduringreinfectiontimepointsinclearedand(F)persistentoutcomes.Gt,
+genotype;PBMC,peripheralbloodmononuclearcell.
+markersandwasdominantinpersistentreinfectionbothatthe clusters with an adjusted p value <0.05 and average log2 fold
+prior to (32.06%) and during reinfection (31.5%) time points. change>0.1.
+The last two clusters contained a low number of cells and re- The five transcriptomic clusters identified for the HCV E2-
+ported gene signatures similar to the previously described specific MBCs could be characterised by specific genes and
+MBCs:Cmem2andDN2.37Insummary,theHCVE2-specificB pathways(Fig.S4B,TablesS2andS3).Thefirstcluster,MBC1,
+cellsexhibiteddifferentproportionsofB-cellsubsetstoSARS- showed upregulation of genes associated with the UV
+CoV-2 and this was particularly evident atthe prior to reinfec- response pathway. Prior to reinfection, this cluster was domition time point between cleared and persistent reinfec- nant in persistent reinfections. The second cluster was
+a j tionoutcomes. enriched for TNF- signalling via the NF- B pathway and with
+TofurtherexploredifferencesbetweentheHCVE2-specific genesassociatedwithanactivatedMBCphenotypepreviously
+B cells from cleared and persistent reinfections, the HCV E2- reported in malaria38 and influenza,39 thus this cluster was
+specific B cells were analysed independently using unsuper- termed ‘activated memory B cell 1’ (actBC1). This actBC1
+vised clustering, resulting in the generation of five clusters cluster was dominant in cleared reinfection outcomes prior to
+(Fig. 4A) across the two outcomes (Fig. 4B). These clusters reinfection. The third cluster, termed ‘inhibitory memory B cell
+expressed a similar number of genes, with an average gene cluster’ was enriched with genes in the oxidative phosphoryexpression of 1,625 genes (range: 1,325-2,255), with cluster 4 lationpathwayandwithgenes,suchasCD52,whichhavebeen
+expressingthehighestnumberofgenes.Acomparablenumber associatedwithinhibitionofB-cellsignalling.40Thisclusterwas
+of genes were expressed both prior to (median = 1,753) and present in higher proportions in persistent reinfections at both
+duringreinfection(median=1,560).DEGanalysisidentified331 time points when compared to cleared reinfection outcomes.
+genesthatweredifferentiallyexpressedacrossthefivedistinct The fourth and fifth clusters, termed ‘memory B cell cluster 2’
+=
+clearance)(right,n=8).(C)Longitudinalanalysisofepitopespecificitiesinplasmausingacompetition-basedELISAwithninerepresentativemAbs(seeSTable1)and
+H77E1/E2(Gt1a).%inhibition(leftYaxis)ofeachmAbisrepresentedbyadifferentcolor(shownontheright)andtheviralloads(rightYaxis)areshowningrey.
+HeatmapofeachinfectionshowstheepitopehierarchyasanEMS(blue),wherebythehigherthescore,thehigherthetargetingofthatepitope.Crossesindicatethat
+thebindingtotheH77E1/E2wastoolowforepitopemappingtobecompleted.TheredheatmapindicatesthelevelofE1/E2binding(OD450)foreachrespectivetime
+point.(D)ComparisonofEMSscores(2-wayANOVA,correctedwithSidak’smultiplecomparisonstest)foreachepitopebetweencleared(lightblue,C)andpersistent
+(darkblue,P)reinfectionoutcomesforallpossiblereinfections(left)andonlysecondaryinfections(right).*p<0.05.BPs,bindingpotentials;EMS,epitopemapping
+score;Gt,genotype;HCVpp,HCVpseudoparticle;mAbs,monoclonalantibodies.(Thisfigureappearsincolorontheweb.)
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+(MBC2) and ‘memory B cell cluster 3’ (MBC3), respectively,
+(%) 76.9 84.2 72.7 93.3 82.9 95.6 79.2 97.1 were represented at lower frequencies in all groups. MBC2 was Success rate enriched in fatty acid metabolism and glycolysis pathways.
+MBC3 was enriched in the estrogen response and coagulation
+and complement pathways.
+To further characterise potential differences between the
+BCRs 166 367 176 125 262 197 57 234 disease outcome groups, a supervised approach was also performed. Supervised DEG analysis found 93 DEGs across Identiﬁed outcome groups prior to reinfection, with an adjusted p value
+No. <0.05 (Table S4). Many of the genes highly expressed in the
+cleared reinfection outcomes were associated with cell activation. Gene set-enrichment analysis (GSEA) of the hallmark
+pathways identiﬁed enrichment of TNF-a signalling via NF-jB
+B QC 95 168 136 84 134 73 56 92 pathway in cleared reinfections at the prior to reinfection time
+after point (Fig. 4C). Genes signiﬁcantly over-expressed within TNFa signalling via NF-jB pathway included: CD69 (p = 2.2e-16), E2-speciﬁc DUSP1 (p = 3.962e-12), FOS (p = 1.13e-13), KLF6 (p = 7.392e- no. retained 12), CD80 (p = 0.187), CD83 (p = 2.017e-10) and JUNB (p =
+Total cells 3.108e-12)enrichment (Fig.of MAPK4D, TablesignallingS5). KEGGpathwayspathwayin clearedanalysisreinfectionsshowed
+at the prior to reinfection time point, which included the
+following leading edge genes FOS, DUSP2, DUSP1, JUN,
+CDC42, MAP3K8 and ATF4.
+216 436 242 134 316 206 72 241 In persistent reinfections, DEG analysis showed upregulated sorted expression of CD52 and human leukocyte antigen genes, such E2-speciﬁc cells as HLA-DQA1 and HLA-DQB1 prior to reinfection (Fig. 4D,sequences.
+no. B Tables S4 and S5). GSEA with the hallmark pathways reported
+BCR an upregulation of the oxidative phosphorylation pathway and
+Total analysis of the KEGG pathways reported enrichment of genes
+associated with proteasome and antigen processing and pre-identiﬁed sentation pathways, and pathways associated with several
+of 4 2 3 3 4 2 2 2 disease conditions, including viral myocarditis, systemic lupus
+for
+2 3 3 1 2 1 1 1 mune thyroid disease. Genes involved in these pathwaysnumber analysis numbers) and and and and and and and and erythematosus, type I diabetes mellitus, asthma and autoim- 1, 1, 2, 2, include HLA-DQB1, HLA-DOB, H3-3A, H4C3, HLA-DMB and selectedtotal B-cell ACTG1 (Table S5).
+the DEG analysis during reinfection showed only 39 genes that points (infection
+and were differentially expressed across outcomes and did not Time associate with any speciﬁc pathways in GSEA at an adjusted p
+value <0.05. The genes involved in TNF-a signalling via NF-jBanalysis pathways that were signiﬁcantly different at the prior to reinB-cell reinfectionfection time(Tablespoint S6showedand S7,noFig.signiﬁcant4E). differences during
+outcomesa viraemia). P C days Soluble CD52 levels correlate with HCV E2-speciﬁc B-cellE2-specﬁc C, P C C, frequency in persistent infection outcomefor P, P C, C, C, P C P (>365 Infection C, C, P, C, C, C, C, C, Surface expressed CD52 and soluble CD52 have been shown
+to reduce the responsiveness of B cells to B-cell receptor (BCR)
+engagement.40 Given that the observation of increased CD52selected persistence
+expression in HCV E2-speciﬁc B cells in persistent reinfections
+4 2 3 3 4 2 2 2 P,
+aligned with the observation of limited expansion in B-cell frequency upon reinfection in those with persistent outcomes,infections Number identiﬁed infections viraemia); soluble CD52 was measured by ELISA for the eight individuals
+and of
+days who were analysed by scRNAseq. Although not statistically
+signiﬁcant, the level of soluble CD52 prior to reinfection was
+(<365 higher for the persistent reinfection outcomes (Fig. 4F). Also, receptor.Individuals ID the level of soluble CD52 in plasma did not show a correlation
+3. B-cell with mean CD52 gene expression levels in the E2-speciﬁc clearance single B-cell transcriptomic data, though a negative correla- Subject 300086 300089 300155 300168 300212 300272 400087 0984MXTable BCR, aC, tion was found between soluble CD52 and E2-speciﬁc B-cell
+422 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+9.67 | 2.48 | 7.27 | 3.39 | 9.28 | 6.59 | 2.97 | 1.79
+661 | 763 | 671 | 521 | 262 | 791 | 75 | 432
+59 | 861 | 631 | 48 | 431 | 37 | 65 | 29
+612 | 634 | 242 | 431 | 613 | 602 | 27 | 142
+4dna3,2 | 2dna1 | 3dna2,1 | 3dna2,1 | 4dna3,2 | 2dna1 | 2dna1 | 2dna1
+P,C,P,C | P,C | P,C,P | C,C,C | C,C,C,C | P,C | C,C | P,C
+4 | 2 | 3 | 3 | 4 | 2 | 2 | 2
+680003 | 980003 | 551003 | 861003 | 212003 | 272003 | 780004 | XM4890
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+Research Article
+A ClustersMBC1 B OutcomeCleared C NES
+actBC1 Persistent TNFA SIGNALING VIA NFKB 2
+inhMBC
+MBC2 INFLAMMATORY RESPONSE 0
+MBC3 -2
+TGF BETA SIGNALING
+OXIDATIVE PHOSPHORYLATION UMAP_2 P C
+UMAP_1
+Prior to reinfectionD CD69 DUSP1 FOS KLF6
+**** **** **** ****
+4 4 4 3 3 3 3
+2 2 2 2
+1 1 1 1
+0 0 0 0
+P C P C P C P C
+CD80 CD83 JUNB CD52 expression n.s.
+**** **** ****
+Gene 3 2 2
+2
+2
+1 1 1 1
+0 0 0 0
+P C P C P C P C
+E During reinfection CD69 DUSP1 FOS KLF6
+n.s. n.s. n.s. *** 4
+3 3 4
+3 3
+2 2 2 2
+1 1 1 1
+0 0 0 0
+P C P C P C P C expression CD80 CD83 JUNB CD52
+2 Gene 2 n.s. 3 n.s. n.s. n.s. 4
+2 1 1 2 1
+0 0 0 0
+P C P C P C P C
+F 80 G 80 r = -0.833
+p = 0.008
+60 60 (ng/ml) (ng/ml)
+40 40 CD52 CD52
+20 20
+Soluble Soluble
+0 0
+Prior C During C Prior P During P Healthy 0 50 100 150 200
+E2+ IgD- IgG+/106 PBMCs
+Fig. 4. Transcriptomic analysis of reinfection cohort. (A) UMAP generated using single-cell RNA sequences of E2-speciﬁc MBCs across ﬁve clusters (MBC1,
+actBC1, inhMBC, MBC2 and MBC3) and (B) outcome (persistence and clearers). (C) GSEA showing hallmark pathways showing NES across cleared (C) and persistent
+(P) infection at the pre-reinfection time point. (D) Violin plots of the distribution of genes differentially expressed across cleared (light blue) and persistent (dark blue) prereinfection time points and the changes in these genes during (E) reinfection, Mann-Whitney U test. (F) Soluble CD52 levels in plasma as measured by ELISA in cleared
+(light blue) and persistent (dark blue) reinfection outcomes, both prior to and during reinfection. (G) Comparison of the soluble CD52 levels and the frequency of
+E2+IgD-IgG+ B cells. GSEA, gene set-enrichment analysis; (act/inh)MBCs, (activated/inhibitory) memory B cells; NES, normalized enrichment score; UMAP, uniform
+manifold approximation projection. (This ﬁgure appears in color on the web.)
+frequency in persistent reinfections (r=-0.833, p = 0.008) speciﬁc B cells sequenced, 1,584 (85.2%) BCRs were suc-
+(Fig. 4G), but not in cleared reinfections. cessfully reconstructed from the single cells (Table 3). An
+average of 28% (range 3-55%) of the E2-specﬁc B-cell clones
+were present in a previous sampling point (referred to here as
+Antigen-speciﬁc B-cell recall and clonal persistence do not
+being recalled), indicating maintenance of previously estabassociate with HCV reinfection outcome lished MBC responses (Fig. 5A). Further evidence of E2-
+To determine if there were any differences in the BCR repertoire speciﬁc recall was observed when the Ab repertoire, as
+between the different disease outcomes, the BCRs were ana- determined by mass spectrometry, and the B-cell repertoires
+lysed longitudinally for these 8 individuals, at time points prior were compared in individual 300089 (Fig. 5B). At primary
+to reinfection and during reinfection. Of the 1,863 HCV E2- infection, 29/90 (32.2%) of the BCR sequences were found as
+Journal of Hepatology, September 2024. vol. 81 j 415–428 423
+
+======================== PAGE 11 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+A 300086 300089 300155 300168
+(%) n = 166 n = 367 n = 176 n = 125
+20 20 20 20
+*
+15 ** 15 *** 15 15 Lorem germline 3%
+10 10 10 10 ipsum
+28% from 5 30% 5 37% 5 5 dolor
+sit
+0 0 0 0 Mutated 2nd 3rd 4th 1st 2nd 1st 2nd 3rd 1st 2nd 3rd
+300212 300272 400087 0984MX
+n = 262 n = 197 n = 57 n = 234
+(%)
+20 20 20 20
+55% 18%
+15 15 15 15 germline
+10 10 10 10
+16% from 5 5 34% 5 5
+0 0 0 0 Mutated 2nd 3rd 4th 1st 2nd 1st 2nd 1st 2nd
+1st infection 2nd infection 3rd infection 4th infection
+B C 100 D 25
+300089 r = 0.798
+p = 0.0056
+75 20
+0.6095 score
+(%) 15
+2nd Recall 50 10
+25 Neutralisation 5
+0 0
+C P 0 10 20 30 40 50 60 repertoire
+Post Recall (%) BCR E F 0.5368 10 0.3636 2.0
+(%) 8 SHM
+in 1.5
+6 1st germline change 1.0
+from 4 fold
+1st Post 2nd 0.5
+2 Mutated Average
+Ab repertoire 0 0.0
+C P C P
+Fig. 5. Longitudinal E2-speciﬁc B-cell analysis in individuals with multiple reinfection outcomes. (A) Above each graph is the subject ID with the total number of
+E2-speciﬁc BCR sequences successfully identiﬁed (See Table 3). BCR sequences that have been identiﬁed at multiple time points are shown in the circus plots, with
+each ribbon representing recalled clones. The percentage recall from the primary sampled time point is indicated. Each color represents a different infection time point.
+On the left of each circus plot is the respective recalled BCR sequences in relation to level of mutation from the germline (left Y axis). Comparisons were done using
+either the Wilcoxon t test (2 time points only) or the Kruskal-Wallis test and Dunn’s multiple comparison test (3 or more time points). *p <0.05, **p <0.01. (B) Heatmap
+comparison of the BCR and Ab repertoires for individual 300089 at primary infection (1st, red), post primary infection (post, yellow) and secondary infection (2nd, blue).
+(C) Comparison of the percentage recall (Mann-Whitney U test) of E2-speciﬁc B cells after the primary sampling time point between cleared (blue, C) and persistent
+(red, P) reinfection outcomes. (D) Linear regression analysis of the percentage recall of E2-speciﬁc B cells after the primary sampling time point and the neutralisation
+breadth found prior to reinfection. (E) Comparison of the level of mutation from the germline (Mann-Whitney U test) between cleared (light blue, C) and persistent (dark
+blue, P) reinfection outcomes. (F) Comparison of the average fold change in SHM (Mann-Whitney U test) between cleared (light blue, C) and persistent (dark blue, P)
+reinfection outcomes. BCR, B-cell receptor; SHM, somatic hypermutation. (This ﬁgure appears in color on the web.)
+Abs within plasma, but following clearance of the primary indicating that existing memory E2-speciﬁc B cells had likely
+infection, the proportion of BCR sequences that matched differentiated into antibody-secreting cells.
+plasma Abs was reduced (37/252 [14.7%]), indicating that, When the level of B-cell recall was compared between
+while plasma Abs were lost, E2-speciﬁc B cells remained in the reinfection outcomes (6 cleared reinfections, an average of
+circulation. At reinfection, the proportion of BCR sequences 22% BCRs were recalled [range 0-54%]; 5 persistent rethat matched plasma Abs increased again (40/175 [22.8%]), infections, average 25% BCRs recalled [range 14-37%])
+424 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+dn2 tsoP ts1 | | |
+| | | ts1 tsoP dn2
+[/TABLE]
+
+======================== PAGE 12 [text_layer] ========================
+Research Article
+(Fig. 5C), no signiﬁcant differences were found (p = 0.605). this study, 15 individuals who had naturally resolved a primary
+However, the level of recall from the previous infection corre- HCV infection were followed through multiple reinfection
+lated signiﬁcantly with neutralisation breadth scores at the prior events, with natural disease outcomes and the associated
+to reinfection time point (r = 0.798, p = 0.0056, Fig. 5D). immune responses compared. Surprisingly, neither the neuTo explore B-cell recall further, the level of somatic hyper- tralising breadth in plasma, nor the epitope speciﬁcities, were
+mutation (SHM) within B-cell clonotypes was compared across associated with clearance of HCV reinfection. However, the
+infections and between reinfection outcomes (Fig. 5E,F). HCV E2-speciﬁc B-cell responses did correlate with outcome.
+However, upon examination of E2-speciﬁc B-cell clonotypes In individuals who developed a reinfection that persisted for
+across infections, while some individuals (300086 and 300089) more than 1 year, a higher level of pre-existing class-switched
+had noticeable increases in SHM within their clonotypes at resting MBCs was found that, unlike the E2-speciﬁc B cells in
+reinfection (Fig. 5A), neither the average level of SHM within B- cleared reinfection outcomes, did not expand upon reinfection,
+cell clonotypes, nor the average change in SHM, were signiﬁ- and showed higher frequencies of CD95+ B cells and exprescantly different between reinfection outcomes (p = 0.3636, p = sion of genes associated with BCR inhibition. An additional
+0.5368 respectively, Fig. 5E,F). ﬁnding of interest in this study was the observation of boosting
+of primary autologous virus neutralisation titres, and highly
+Evidence of antigenic imprinting in HCV infection conserved epitope speciﬁcities between primary and subsequent reinfections, which indicated that HCV may induce ‘anTo explore recall further, autologous E1/E2s obtained from the
+tigen imprinting’ in a similar fashion to SARS-CoV-2 and
+primary infection (Table 2) were tested for neutralisation longiinﬂuenza.41,42 Overall, this study suggested that B-cell functudinally and compared to neutralisation against HCVpps cartionality may be a key consideration for successful protection
+rying autologous E1/E2 from secondary infection. This analysis
+against highly diverse RNA viruses.
+was possible in two individuals with cleared reinfections
+Despite some studies having shown an association of
+(300168, and 300212) and in one with a persistent reinfection
+BnAbs with natural clearance of primary HCV infection,9,29 and
+(0384MX) (due to limitations in the making of infectious
+with protection from viral challenge in animal models,4,6–8
+HCVpps). For all three individuals, the neutralisation titre
+neither neutralising breadth nor higher levels of virus-speciﬁc
+against the HCVpp carrying the primary infection E1/E2
+neutralisation in plasma were associated with reinfection outappeared to be boosted preferentially over a response more
+comes, although the small sample size in the autologous
+speciﬁc to the HCVpp carrying the secondary infection E1/E2
+analysis should be noted. It was noteworthy that of the three
+(Fig. 6). This observation was more prominent in the individual
+individuals who rapidly and repeatedly cleared >3 infections,
+with a persistent reinfection outcome where, despite an
+only one of them generated BnAbs (300212), the other two had
+ongoing infection from a different virus, the primary E1/E2
+narrowly directed nAb responses. In addition, neutralising
+continued to be targeted more than the secondary E1/E2.
+breadth in plasma was not found to correlate with a reduction in
+To understand recall at the antibody level, the epitope
+the duration of viraemia in reinfection events. This suggests
+mapping of each individual was analysed longitudinally for
+that neutralisation breadth alone, at the levels measured in our
+ﬂuctuations in the epitope hierarchy (Fig. 2C). With the excepstudy, was not a determinant of clearance of HCV reinfection.
+tion of individual 300086, the hierarchy of the epitopes targeted
+Interestingly, similar results have been reported in other
+remained conserved across multiple infection events and
+studies, whereby the breadth of neutralisation did not associate
+across persistent infections (Fig. 2C). This indicated that the
+with reinfection outcome43 and it has been suggested that a
+epitope speciﬁcities established during primary infection were
+strong cellular response can facilitate clearance in the absence
+maintained during reinfection or persistent infection regardless
+of BnAbs.44,45
+of infecting genotype or subtype, providing evidence of antiWith the very recent establishment of a neutralising tiered
+genic imprinting in HCV infection.
+system for HCV,30 assessment of the neutralising response to
+the different tiers of HCVpp was done to test whether the ability
+Discussion to neutralise more resistant strains of HCV may be more
+Identifying correlates of protection in natural immunity is critical important than just the ability to neutralise multiple HCV strains.
+to inform vaccine design for genetically diverse RNA viruses. In Despite this effort, persistent reinfections were found to have
+300168 300212 0384MX
+50 Primary virus 1×108 800 1×108 4,000 1×108
+Gt1b Secondary virus
+40 (ID50) 1×107 700 1×107 3,500 1×107 600 3,000 1×106 1×106 1×106 Gt3a Gt1a Viral
+Gt3a 500 2,500 1×105 1×105 1×105 30 titre
+Gt3a Gt1b 1×104 400 1×104 2,000 1×104 load
+20 1×103 300 Gt3a Gt3a 1×103 1,500 1×103
+10 1×102 200 Gt1a 1×102 1,000 1×102 (IU/ml) Neutralizing 1×101 100 1×101 500 1×101
+0 0 0
+0 180 360 540 720 900 1,080 1,260 1,440 0 360 720 1,080 1,440 1,800 2,160 2,520 2,880 0 180 360 540 720 900
+Days post-infection Days post-infection Days post-infection
+Fig. 6. Neutralisation titres (ID50) against autologous E1/E2s expressed on HCVpps. A longitudinal analysis (days post primary infection, X axis) of neutralising
+titres (left Y Axis) against HCV expressing autologous E1/E2s from primary infection (light blue) and secondary infection (dark blue) for subjects 300168 (left), 300212
+(middle) and 0384MX (right). The viral load is shown in grey (right Y axis) and the infecting genotype (Gt) is shown above the grey shading. HCVpp, HCV pseudoparticle.
+Journal of Hepatology, September 2024. vol. 81 j 415–428 425
+[TABLE 1]
+Research Article
+(Fig. 5C), no significant differences were found (p = 0.605). thisstudy,15individualswhohadnaturallyresolvedaprimary
+However, the level of recall from the previous infection corre- HCV infection were followed through multiple reinfection
+latedsignificantlywithneutralisationbreadthscoresattheprior events, with natural disease outcomes and the associated
+toreinfectiontimepoint(r=0.798,p=0.0056,Fig.5D). immune responses compared. Surprisingly, neither the neuTo explore B-cell recall further, the level of somatic hyper- tralising breadth in plasma, nor the epitope specificities, were
+mutation(SHM)withinB-cellclonotypeswascomparedacross associated with clearance of HCV reinfection. However, the
+infections and between reinfection outcomes (Fig. 5E,F). HCV E2-specific B-cell responses did correlate with outcome.
+However, upon examination of E2-specific B-cell clonotypes In individuals who developed a reinfection that persisted for
+acrossinfections,whilesomeindividuals(300086and300089) morethan1year,ahigherlevelofpre-existingclass-switched
+had noticeable increases in SHM within their clonotypes at resting MBCs was found that, unlike the E2-specific B cells in
+reinfection(Fig.5A),neithertheaveragelevelofSHMwithinB- clearedreinfectionoutcomes,didnotexpanduponreinfection,
+cell clonotypes, nor the average change in SHM, were signifi- and showed higher frequencies of CD95+ B cells and exprescantlydifferentbetweenreinfectionoutcomes(p=0.3636,p= sion of genes associated with BCR inhibition. An additional
+0.5368respectively,Fig.5E,F). findingofinterestinthisstudywastheobservationofboosting
+of primary autologous virus neutralisation titres, and highly
+Evidenceofantigenicimprinting inHCVinfection conserved epitope specificities between primary and subsequent reinfections, which indicated that HCV may induce ‘anToexplorerecallfurther,autologousE1/E2sobtainedfromthe
+tigen imprinting’ in a similar fashion to SARS-CoV-2 and primary infection (Table 2) were tested for neutralisation longiinfluenza.41,42 Overall, this study suggested that B-cell func- tudinally and compared to neutralisation against HCVpps cartionality may be a key consideration for successful protection ryingautologousE1/E2fromsecondaryinfection.Thisanalysis
+againsthighlydiverseRNAviruses. was possible in two individuals with cleared reinfections
+Despite some studies having shown an association of
+(300168, and 300212) and in one with a persistent reinfection 9,29
+BnAbswithnaturalclearanceofprimaryHCVinfection, and (0384MX) (due to limitations in the making of infectious –
+with protection from viral challenge in animal models,4,6 8 HCVpps). For all three individuals, the neutralisation titre
+neither neutralising breadth nor higher levels of virus-specific against the HCVpp carrying the primary infection E1/E2
+neutralisation in plasma were associated with reinfection out- appeared to be boosted preferentially over a response more
+specific to the HCVpp carrying the secondary infection E1/E2 comes, although the small sample size in the autologous
+analysis should be noted. It was noteworthy that of the three (Fig.6).Thisobservationwasmoreprominentintheindividual
+individuals who rapidly and repeatedly cleared >3 infections, with a persistent reinfection outcome where, despite an
+onlyoneofthemgeneratedBnAbs(300212),theothertwohad ongoing infection from a different virus, the primary E1/E2
+narrowly directed nAb responses. In addition, neutralising continuedtobetargetedmore thanthesecondaryE1/E2.
+breadthinplasmawasnotfoundtocorrelatewithareductionin To understand recall at the antibody level, the epitope
+the duration of viraemia in reinfection events. This suggests mapping of each individual was analysed longitudinally for
+fluctuationsintheepitopehierarchy (Fig.2C). Withtheexcep- thatneutralisationbreadthalone,atthelevelsmeasuredinour
+study, was not a determinant of clearance of HCV reinfection. tionofindividual300086,thehierarchyoftheepitopestargeted
+Interestingly, similar results have been reported in other remained conserved across multiple infection events and
+studies,wherebythebreadthofneutralisationdidnotassociate across persistent infections (Fig. 2C). This indicated that the
+epitope specificities established during primary infection were with reinfection outcome43 and it has been suggested that a
+strongcellularresponsecanfacilitateclearanceintheabsence
+maintainedduringreinfectionorpersistentinfectionregardless 44,45
+ofBnAbs. of infecting genotype or subtype, providing evidence of antiWith the very recent establishment of a neutralising tiered genicimprintinginHCVinfection.
+system for HCV,30 assessmentof the neutralising response to
+thedifferenttiersofHCVppwasdonetotestwhethertheability
+Discussion to neutralise more resistant strains of HCV may be more
+Identifyingcorrelatesofprotectioninnaturalimmunityiscritical importantthanjusttheabilitytoneutralisemultipleHCVstrains.
+toinformvaccinedesignforgeneticallydiverseRNAviruses.In Despite this effort, persistent reinfections were found to have
+300168 300212 0384MX
+50 Primary virus 1×108 800 1×108 4,000 1×108
+) 05 Gt1b Secondary virus 1×107 700 1×107 3,500 1×107
+40 DI( 1×106 600 1×106 3,000 Vira 1×106 Gt1a Gt3a
+30 ertit 1×105 500 1×105 2,500 l lo Gt3a 1×105
+gn Gt3a 1×104 400 Gt1b 1×104 2,000 ad 1×104
+20 izilart 1×103 300 Gt3a Gt3a 1×103 1,500 (IU/m 1×103 1×102 200 Gt1a 1×102 1,000 1×102
+10 ueN l) 1×101 100 1×101 500 1×101
+0 0 0
+0 180 360 540 720 900 1,0801,2601,440 0 360 720 1,0801,4401,8002,1602,5202,880 0 180 360 540 720 900
+Days post-infection Days post-infection Days post-infection
+Fig.6. Neutralisationtitres(ID 50)againstautologousE1/E2sexpressedonHCVpps.Alongitudinalanalysis(dayspostprimaryinfection,Xaxis)ofneutralising
+titres(leftYAxis)againstHCVexpressingautologousE1/E2sfromprimaryinfection(lightblue)andsecondaryinfection(darkblue)forsubjects300168(left),300212
+(middle)and0384MX(right).Theviralloadisshowningrey(rightYaxis)andtheinfectinggenotype(Gt)isshownabovethegreyshading.HCVpp,HCVpseudoparticle.
+JournalofHepatology,September2024.vol.81j415–428 425
+[/TABLE]
+
+======================== PAGE 13 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+higher neutralisation towards the more resistant HCVpp tier (tier that many MBCs are recruited back to the germinal centres and
+4) during reinfection, which is interesting, and may be some- undergo further selection. This provides a molecular basis
+thing inherent to the properties of the infecting virus. Despite behind the observation that multiple reinfection events lead to
+the lack of an association of pre-existing nAb breadth with increased nAb breadth in plasma.43,49 However, clones with a
+reinfection outcome, we believe that nAb activity is important longitudinal decrease in SHM were also observed, suggesting
+for clearance but additional factors are also important, such as that naïve B cells were also being recruited for the secondary
+the timing of nAb emergence, as we have shown that early immune response which may be important for the generation of
+emergence of strain-speciﬁc nAbs is highly associated with strain-speciﬁc responses. The strong relationship between the
+clearance of primary infection.46 Unfortunately, limited early level of BCR recall and neutralising breadth in this study is
+sampling of the reinfection event prevented a comparison of perhaps not surprising but is interesting as this, to the best of
+the kinetics of nAb emergence with outcome. our knowledge, has not been shown before for any virus.
+The B-cell analysis does support that the humoral re- Importantly, this ﬁnding potentially links neutralising breadth to
+sponses in the individuals with persistent reinfection were the level of imprinting that might be expected. Imprinting was
+suboptimal. Although the E2-speciﬁc B-cell frequencies were further supported by the conservation of the epitope hierarchy
+lower in the time point prior to cleared reinfections compared to over multiple infections, and by the fact that the magnitude of
+the time point prior to persistent reinfections, the E2-speciﬁc B- nAb titres towards primary autologous virus consistently
+cell frequencies did signiﬁcantly expand in the cleared re- exceeded that against the reinfecting virus, suggesting that
+infections to comparable levels at reinfection. Phenotypic and upon reinfection, there was an anamnestic reinforcement of
+transcriptomic proﬁling indicated that the E2-speciﬁc B cells immune responses towards the primary virus – a concept
+existing prior to persistent reinfection may be dysfunctional, as known as ‘back boosting’.50 The limited sample size in the nAb
+supported by the observation of a high number of CD95+ E2- imprinting analysis was due to difﬁculty in generating infectious
+speciﬁc B cells. CD95 is commonly known as an apoptotic or HCVpp for the different infections. Future studies in other coexhaustion marker,33–35 although non-antigen-speciﬁc B cells horts would be of great interest to conﬁrm the ﬁndings
+expressing CD95 in persistent HCV infection have been re- observed in this study.
+ported to be resistant to apoptosis.47 Interestingly, HIV ‘elite In the present study, immune responses were analysed
+controllers’ also had signiﬁcantly lower expression of CD95 on within a very rare population, for which there is very limited
+their activated MBCs.35 In this study, scRNAseq identiﬁed data available in the current literature. However, the relatively
+another marker associated with BCR dysfunction, speciﬁcally small sample size means further conﬁrmation of these ﬁndings
+CD52.40 Engagement of membrane bound CD52 has been is important. Also, as antigen-speciﬁc single-cell research is
+shown to inhibit BCR signalling,40 whereas soluble CD52 in B costly and labour intensive, only thousands (rather than huncells has been shown to inhibit Toll-like receptor and TNF re- dreds of thousands) of HCV E2-speciﬁc B cells and BCRs
+ceptor signalling to limit activation of NF-jB. The observation of were sampled. Also, only responses to the core E2 region
+increased CD52 RNA expression in persistent infection out- were analysed and it could be that different B-cell responses
+comes was concurrent with the observation of decreased target the E1/E2 heterodimer. In addition, successful cloning
+expression of the NF-kB pathway and inﬂammatory pathways. and expression of autologous E1/E2 proteins from reinfecting
+Genes associated with the NF-kB pathway have an important viruses was limited due to the lack of robust systems for
+role in cell proliferation and their increased expression in the characterisation of autologous HCV envelope proteins.
+E2-speciﬁc MBCs prior to clearance suggests these cells may Despite these limitations, the data presented here shows evbe primed and ready to respond. In addition, the E2-speciﬁc B idence that HCV is capable of inducing antigen imprinting in a
+cells prior to clearance had increased CD83 expression which manner consistent with other RNA viruses. While antigen
+has been shown to be important for early induction of anti- imprinting did not appear to associate with reinfection outinﬂuenza antibodies in mice.48 In summary, although it is comes, immunogen design against HCV will need to be
+likely that multiple mechanisms of dysfunction contribute to approached with caution, as the immune response against the
+failed protection, this study suggests that E2-speciﬁc MBCs’ primary exposure may inﬂuence subsequent immune recapacity to respond to the new infection is likely an important sponses. More importantly, this study highlighted B-cell sigfactor for subsequent clearance events. natures associated with poor reinfection outcome, which may
+Overall a high level of clonality in the E2-speciﬁc MBC be translatable to other viral infections. Understanding these
+repertoire was observed across the time points, with an in- B-cell signatures will be important for effective vaccine
+crease in SHM in many of the longitudinal clones suggesting development.
+Afﬁliations
+1School of Biomedical Science, Faculty of Medicine and Health, UNSW, Sydney, NSW, Australia; 2The Kirby Institute, Faculty of Medicine and Health, UNSW, Sydney,
+NSW, Australia; 3Copenhagen Hepatitis C Program (CO-HEP), Department of Infectious Diseases, Copenhagen University Hospital, Hvidovre and Department of
+Immunology and Microbiology, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark; 4Burnet Institute, Melbourne, VIC,
+Australia; 5Department of Immunology Flinders Medical Centre and Flinders University, SA Pathology Bedford Park, SA, Australia; 6Department of Microbiology,
+Monash University, Clayton, VIC, Australia; 7Department of Microbiology and Immunology, The Peter Doherty Institute for Infection and Immunity, University of
+Melbourne, Melbourne, VIC, Australia
+426 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+B-cell characteristics in HCV reinfection
+higherneutralisationtowardsthemoreresistantHCVpptier(tier thatmanyMBCsarerecruitedbacktothegerminalcentresand
+4) during reinfection, which is interesting, and may be some- undergo further selection. This provides a molecular basis
+thing inherent to the properties of the infecting virus. Despite behind the observation that multiple reinfection events lead to
+the lack of an association of pre-existing nAb breadth with increased nAb breadth in plasma.43,49 However, clones with a
+reinfection outcome, we believe that nAb activity is important longitudinal decrease in SHM were also observed, suggesting
+forclearancebutadditionalfactorsarealsoimportant,suchas that naïve B cells were also being recruited for the secondary
+the timing of nAb emergence, as we have shown that early immuneresponsewhichmaybeimportantforthegenerationof
+emergence of strain-specific nAbs is highly associated with strain-specificresponses.Thestrongrelationshipbetweenthe
+clearance of primary infection.46 Unfortunately, limited early level of BCR recall and neutralising breadth in this study is
+sampling of the reinfection event prevented a comparison of perhaps notsurprising but is interesting as this, to the bestof
+thekineticsofnAbemergencewithoutcome. our knowledge, has not been shown before for any virus.
+The B-cell analysis does support that the humoral re- Importantly,thisfindingpotentiallylinksneutralisingbreadthto
+sponses in the individuals with persistent reinfection were the level of imprinting that might be expected. Imprinting was
+suboptimal. Although the E2-specific B-cell frequencies were furthersupportedbytheconservationoftheepitopehierarchy
+lowerinthetimepointpriortoclearedreinfectionscomparedto over multiple infections, and bythe fact that the magnitude of
+thetimepointpriortopersistentreinfections,theE2-specificB- nAb titres towards primary autologous virus consistently
+cell frequencies did significantly expand in the cleared re- exceeded that against the reinfecting virus, suggesting that
+infections to comparable levels at reinfection. Phenotypic and upon reinfection, there was an anamnestic reinforcement of
+transcriptomic profiling indicated that the E2-specific B cells immune responses towards the primary virus – a concept
+existingpriortopersistentreinfectionmaybedysfunctional,as knownas‘backboosting’.50ThelimitedsamplesizeinthenAb
+supported by the observation of a high number of CD95+ E2- imprintinganalysiswasduetodifficultyingeneratinginfectious
+specific B cells. CD95 is commonly known as an apoptotic or HCVpp for the different infections. Future studies in other coexhaustion marker,33–35 although non-antigen-specific B cells horts would be of great interest to confirm the findings
+expressing CD95 in persistent HCV infection have been re- observedin thisstudy.
+ported to be resistant to apoptosis.47 Interestingly, HIV ‘elite In the present study, immune responses were analysed
+controllers’alsohadsignificantlylowerexpressionofCD95on within a very rare population, for which there is very limited
+their activated MBCs.35 In this study, scRNAseq identified data available in the current literature. However, the relatively
+another marker associated with BCR dysfunction, specifically smallsamplesizemeansfurtherconfirmationofthesefindings
+CD52.40 Engagement of membrane bound CD52 has been is important. Also, as antigen-specific single-cell research is
+shown to inhibit BCR signalling,40 whereas soluble CD52 in B costly and labour intensive, only thousands (rather than huncells has been shown to inhibit Toll-like receptor and TNF re- dreds of thousands) of HCV E2-specific B cells and BCRs
+j ceptorsignallingtolimitactivationofNF- B.Theobservationof were sampled. Also, only responses to the core E2 region
+increased CD52 RNA expression in persistent infection out- were analysed and it could be that different B-cell responses
+comes was concurrent with the observation of decreased target the E1/E2 heterodimer. In addition, successful cloning
+expressionoftheNF-kBpathwayandinflammatorypathways. and expression of autologous E1/E2 proteins from reinfecting
+Genes associated with the NF-kB pathway have an important viruses was limited due to the lack of robust systems for
+role in cell proliferation and their increased expression in the characterisation of autologous HCV envelope proteins.
+E2-specificMBCspriortoclearancesuggeststhesecellsmay Despite these limitations, the data presented here shows evbeprimedandreadytorespond.Inaddition,theE2-specificB idencethatHCViscapableofinducingantigenimprintingina
+cells prior to clearance had increased CD83 expression which manner consistent with other RNA viruses. While antigen
+has been shown to be important for early induction of anti- imprinting did not appear to associate with reinfection outinfluenza antibodies in mice.48 In summary, although it is comes, immunogen design against HCV will need to be
+likely that multiple mechanisms of dysfunction contribute to approachedwithcaution,astheimmuneresponseagainstthe
+failed protection, this study suggests that E2-specific MBCs’ primary exposure may influence subsequent immune recapacity to respond to the new infection is likely an important sponses. More importantly, this study highlighted B-cell sigfactorforsubsequentclearance events. natures associated with poor reinfection outcome, which may
+Overall a high level of clonality in the E2-specific MBC be translatable to other viral infections. Understanding these
+repertoire was observed across the time points, with an in- B-cell signatures will be important for effective vaccine
+crease in SHM in many of the longitudinal clones suggesting development.
+Affiliations
+1SchoolofBiomedicalScience,FacultyofMedicineandHealth,UNSW,Sydney,NSW,Australia;2TheKirbyInstitute,FacultyofMedicineandHealth,UNSW,Sydney,
+NSW, Australia; 3Copenhagen Hepatitis CProgram (CO-HEP), Department ofInfectious Diseases, Copenhagen University Hospital, Hvidovre and Department of
+Immunology and Microbiology, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark; 4Burnet Institute, Melbourne, VIC,
+Australia; 5Department of Immunology Flinders Medical Centre and Flinders University,SA Pathology Bedford Park,SA, Australia; 6Department ofMicrobiology,
+Monash University, Clayton, VIC, Australia; 7Department of Microbiology and Immunology, The Peter Doherty Institute for Infection and Immunity, University of
+Melbourne,Melbourne,VIC,Australia
+426 JournalofHepatology,September2024.vol.81j415–428
+[/TABLE]
+
+======================== PAGE 14 [text_layer] ========================
+Research Article
+Abbreviations [9] Osburn WO, Snider AE, Wells BL, et al. Clearance of hepatitis C infection is
+associated with the early appearance of broad neutralizing antibody reActMBC, activated MBC; BCR, B-cell receptor; BP, binding potentials; DEGs,
+sponses. Hepatology 2014;59:2140–2151.
+differentially expressed genes; DN, double-negative; EMS, epitope mapping
+[10] Grebely J, Pham ST, Matthews GV, et al. Hepatitis C virus reinfection and
+score; GSEA, gene set-enrichment analysis; HCVcc, cell culture HCV; HCVpp,
+superinfection among treated and untreated participants with recent infecHCV pseudoparticle; IDU, injecting drug user; MBC, memory B cell; PBMCs,
+tion. Hepatology 2012;55:1058–1069.
+peripheral blood mononuclear cells; SHM, somatic hypermutation.
+[11] Martinello M, Grebely J, Petoumenos K, et al. HCV reinfection incidence
+among individuals treated for recent infection. J Viral Hepat 2017;24:
+Financial support 359–370.
+Research support for the HITS-p cohort included grants from the National Health [12] Walker MR, Li H, Teutsch S, et al. Incident hepatitis C virus genotype disand Medical Research Council of Australia (NHMRC) – Project Nos. 2228887, tribution and multiple infection in Australian prisons. J Clin Microbiol
+1146082, Partnership no. 1016351, and Program Nos. 510488 and 1053206. The 2016;54:1855–1861.
+HITS-c cohort was supported by the UNSW Hepatitis C Vaccine Initiative and [13] Alter HJ, Conry-Cantilena C, Melpolder J, et al. Hepatitis C in asymptomatic
+NHMRC Project Grant no. 630483. The Kirby Institute is funded by the Australian blood donors. Hepatology 1997;26:29S–33S.
+Government of Health and Ageing. A.A.E., J.J.W., M.P.D., F.L., A.R.L. and R.A.B. [14] Gerlach JT, Diepolder HM, Zachoval R, et al. Acute hepatitis C: high rate of
+are supported by NHMRC Research Fellowships (Numbers: 1130128, 1090759, both spontaneous and treatment-induced viral clearance. Gastroenterology
+1128416, 1041897, 1084706, and 1080001). A.P.U is supported by The Novo 2003;125:80–88.
+Nordisk Foundation BRIDGE research fellowship. [15] Maheshwari A, Ray S, Thuluvath PJ. Acute hepatitis C. Lancet
+2008;372:321–332.
+Conﬂicts of interest [16] Osburn WO, Fisher BE, Dowd KA, et al. Spontaneous control of primary
+hepatitis C virus infection and immunity against persistent reinfection.
+The authors declare no conﬂicts of interest.
+Gastroenterology 2010;138:315–324.
+Please refer to the accompanying ICMJE disclosure forms for further details.
+[17] Bulteel N, Partha Sarathy P, Forrest E, et al. Factors associated with
+spontaneous clearance of chronic hepatitis C virus infection. J Hepatol
+Authors’ contributions 2016;65:266–272.
+Conceptualisation, R.A.B., A.A.E. & A.R.L. Methodology, A.P.U., B.R.W., A.A.E., [18] Raghuraman S, Park H, Osburn WO, et al. Spontaneous clearance of chronic
+I.B., J.J.W., D.A., A.A., N.B. & M.R.W. Software, A.P.U., B.R.W., M.G., A.R. & hepatitis C virus infection is associated with appearance of neutralizing
+J.J.W. Validation, A.P.U., B.R.W., I.B., J.J.W., D.A., A.A., N.B. & M.R.W. Formal antibodies and reversal of T-cell exhaustion. J Infect Dis 2012;205:763–771.
+Analysis, A.P.U., B.R.W., M.G., A.R. & J.J.W. Resources, R.A.B., A.R.L., A.A.E., [19] Chen SL, Morgan TR. The natural history of hepatitis C virus (HCV) infection.
+H.E.D., M.P.D., T.G., J.B. & L.M. Data Curation, A.P.U., M.G. & A.R. Writing - Int J Med Sci 2006;3:47–52.
+Original Draft, A.P.U. Writing – Review & Editing, A.P.U., R.A.B., A.R.L., H.E.D., [20] Kanwal F, Hoang T, Kramer JR, et al. Increasing prevalence of HCC and
+M.P.D., J.J.W., J.B. & T.G. Visualisation, A.P.U. B.R.W. & R.A.B. Supervision, cirrhosis in patients with chronic hepatitis C virus infection. Gastroenterology
+R.A.B., A.A.E., A.R.L., F.L., H.E.D., M.P.D. & T.G. Project Administration, R.A.B., 2011;140:1182–1188 e1181.
+A.R.L. & F.L. Funding Acquisition, R.A.B. & A.R.L. [21] Keck ZY, Xia J, Wang Y, et al. Human monoclonal antibodies to a novel
+cluster of conformational epitopes on HCV E2 with resistance to neutraliData availability statement zation escape in a genotype 2a isolate. Plos Pathog 2012;8:e1002653.
+[22] Owsianka AM, Tarr AW, Keck ZY, et al. Broadly neutralizing human monoSingle-cell RNA sequencing data have been deposited in GEO with accession clonal antibodies to the hepatitis C virus E2 glycoprotein. J Gen Virol
+number GSE269792. Other metadata, codes and patient speciﬁc information is 2008;89:653–659.
+available upon request. [23] Broering TJ, Garrity KA, Boatright NK, et al. Identiﬁcation and characterization
+of broadly neutralizing human monoclonal antibodies directed against the E2
+envelope glycoprotein of hepatitis C virus. J Virol 2009;83:12473–12482.
+Acknowledgements
+[24] Giang E, Dorner M, Prentoe JC, et al. Human broadly neutralizing antibodies
+We would like to thank the HITS-p and HITS-c investigators including Kate Dolan,
+to the envelope glycoprotein complex of hepatitis C virus. Proc Natl Acad Sci
+Paul Haber, William Rawlinson, Carla Treloar, Greg Dore, Lisa Maher, Andrew
+U S A 2012;109:6205–6210.
+Lloyd and Fabio Luciani.
+[25] Merat SJ, Bru C, van de Berg D, et al. Cross-genotype AR3-speciﬁc
+neutralizing antibodies confer long-term protection in injecting drug users
+Supplementary data
+after HCV clearance. J Hepatol 2019;71:14–24.
+Supplementary data to this article can be found online at https://doi.org/10.1016/ [26] Georgiou G, Ippolito GC, Beausang J, et al. The promise and challenge of
+j.jhep.2024.04.004. high-throughput sequencing of the antibody repertoire. Nat Biotechnol
+2014;32:158–168.
+References [27] McHeyzer-Williams LJ, Dufaud C, McHeyzer-Williams MG. Do memory B
+[1] Burton DR. Advancing an HIV vaccine; advancing vaccinology. Nat Rev cells form secondary germinal centers? Impact of antibody class and quality
+Immunol 2019;19:77–78. of memory T-cell help at recall. Cold Spring Harb Perspect Biol 2018;10.
+[2] Hashem AM. Prospects of HA-based universal inﬂuenza vaccine. Biomed [28] Pestka JM, Zeisel MB, Blaser E, et al. Rapid induction of virus-neutralizing
+Res Int 2015;2015:414637. antibodies and viral clearance in a single-source outbreak of hepatitis C.
+[3] Bailey JR, Barnes E, Cox AL. Approaches, progress, and challenges to Proc Natl Acad Sci U S A 2007;104:6025–6030.
+hepatitis C vaccine development. Gastroenterology 2019;156:418–430. [29] Keck ZY, Pierce BG, Lau P, et al. Broadly neutralizing antibodies from an
+[4] Bukh J, Engle RE, Faulk K, et al. Immunoglobulin with high-titer in vitro individual that naturally cleared multiple hepatitis C virus infections uncover
+cross-neutralizing hepatitis C virus antibodies passively protects chimpan- molecular determinants for E2 targeting and vaccine design. Plos Pathog
+zees from homologous, but not heterologous, challenge. J Virol 2015;89: 2019;15:e1007772.
+9128–9132. [30] Salas JH, Urbanowicz RA, Guest JD, et al. An antigenically diverse, repre-
+[5] Law M, Maruyama T, Lewis J, et al. Broadly neutralizing antibodies protect sentative panel of envelope glycoproteins for hepatitis C virus vaccine
+against hepatitis C virus quasispecies challenge. Nat Med 2008;14:25–27. development. Gastroenterology 2022;162:562–574.
+[6] Morin TJ, Broering TJ, Leav BA, et al. Human monoclonal antibody HCV1 [31] Brasher NA, Eltahla AA, Underwood A, et al. B cell immunodominance in
+effectively prevents and treats HCV infection in chimpanzees. Plos Pathog primary hepatitis C virus infection. J Hepatol 2019;72(4):670–679.
+2012;8:e1002895. [32] Wu BR, Eltahla AA, Keoshkerian E, et al. A method for detecting hepatitis C
+[7] Vanwolleghem T, Bukh J, Meuleman P, et al. Polyclonal immunoglobulins envelope speciﬁc memory B cells from multiple genotypes using cocktail E2
+from a chronic hepatitis C virus patient protect human liver-chimeric mice tetramers. J Immunol Methods 2019;472:65–74.
+from infection with a homologous hepatitis C virus strain. Hepatology [33] Samuelsson A, Sonnerborg A, Heuts N, et al. Progressive B cell apoptosis
+2008;47:1846–1855. and expression of Fas ligand during human immunodeﬁciency virus type 1
+[8] Desombere I, Mesalam AA, Urbanowicz RA, et al. A novel neutralizing human infection. AIDS Res Hum Retroviruses 1997;13:1031–1038.
+monoclonal antibody broadly abrogates hepatitis C virus infection in vitro [34] Titanji K, Chiodi F, Bellocco R, et al. Primary HIV-1 infection sets the stage
+and in vivo. Antivir Res 2017;148:53–64. for important B lymphocyte dysfunctions. AIDS 2005;19:1947–1955.
+Journal of Hepatology, September 2024. vol. 81 j 415–428 427
+[TABLE 1]
+A | bb | reviatio | ns | | | [9] | OsburnWO,SniderAE,WellsBL,etal.ClearanceofhepatitisCinfectionis
+| | | | | | | associated with the early appearance of broad neutralizing antibody reA | ctM | BC, acti | vated MBC; BCR, | B-cell receptor; BP, binding | potentials; DEGs, | |
+| | | | | | | –
+d | iffe | rentially | expressed genes; | DN, double-negative; EMS, | epitope mapping | | sponses.Hepatology2014;59:2140 2151.
+s | cor | e;GSEA, | geneset-enrichm | entanalysis;HCVcc,cellcultu | reHCV;HCVpp, | [10] | GrebelyJ,PhamST,MatthewsGV,etal.HepatitisCvirusreinfectionand
+H | CV | pseudo | particle; IDU, inject | ing drug user; MBC, memory | B cell; PBMCs, | | superinfectionamongtreatedanduntreatedparticipantswithrecentinfec-
+| | | | | | | –
+p | erip | heralblo | odmononuclearce | lls;SHM,somatichypermutat | ion. | | tion.Hepatology2012;55:1058 1069.
+| | | | | | [11] | Martinello M, Grebely J, Petoumenos K, et al. HCV reinfection incidence
+| | | | | | | among individuals treated for recent infection. J Viral Hepat 2017;24:
+F | ina | ncials | upport | | | | 359–370.
+R | ese | archsup | portfortheHITS-p | cohortincludedgrantsfromth | eNationalHealth | [12] | WalkerMR,LiH,TeutschS,etal.IncidenthepatitisCvirusgenotypedisa | nd | Medical | Research Council | ofAustralia (NHMRC) –Proje | ctNos.2228887, | | tribution and multiple infection in Australian prisons. J Clin Microbiol
+1 | 146 | 082,Part | nershipno.101635 | 1,andProgramNos.510488a | nd1053206.The | | 2016;54:1855–1861.
+H | ITS | -ccohor | twassupportedb | ytheUNSWHepatitisCVacc | ineInitiativeand | [13] | AlterHJ,Conry-CantilenaC,MelpolderJ,etal.HepatitisCinasymptomatic
+N | HM | RCProje | ctGrantno.63048 | 3.TheKirbyInstituteisfunded | bytheAustralian | | blooddonors.Hepatology1997;26:29S–33S.
+G | ov | ernmento | fHealthandAgein | g.A.A.E.,J.J.W.,M.P.D.,F.L., | A.R.L.andR.A.B. | [14] | GerlachJT,DiepolderHM,ZachovalR,etal.AcutehepatitisC:highrateof
+a | res | upported | byNHMRCRese | archFellowships(Numbers:11 | 30128,1090759, | | bothspontaneousandtreatment-inducedviralclearance.Gastroenterology
+1 | 128 | 416, 104 | 1897, 1084706, a | nd 1080001). A.P.U is support | ed by The Novo | | 2003;125:80–88.
+N | ord | iskFoun | dationBRIDGEres | earchfellowship. | | [15] | Maheshwari A, Ray S, Thuluvath PJ. Acute hepatitis C. Lancet
+| | | | | | | 2008;372:321–332.
+C | on | flictsof | interest | | | [16] | Osburn WO, Fisher BE, Dowd KA, et al. Spontaneous control of primary
+| | | fl | | | | hepatitis C virus infection and immunity against persistent reinfection.
+T | he | authorsd | eclarenocon icts | ofinterest. | | | Gastroenterology2010;138:315–324.
+| P | leaseref | ertotheaccompa | nyingICMJEdisclosureformsf | orfurtherdetails. | [17] | Bulteel N, Partha Sarathy P, Forrest E, et al. Factors associated with
+| | | | | | | spontaneous clearance of chronic hepatitis C virus infection. J Hepatol
+A | ut | hors’co | ntributions | | | | 2016;65:266–272.
+C | on | ceptualisa | tion,R.A.B.,A.A.E | .&A.R.L.Methodology,A.P.U | .,B.R.W.,A.A.E., | [18] | RaghuramanS,ParkH,OsburnWO,etal.Spontaneousclearanceofchronic
+I. | B., | J.J.W., D | .A., A.A., N.B. & | M.R.W. Software, A.P.U., B.R. | W., M.G., A.R. & | | hepatitis C virus infection is associated with appearance of neutralizing
+J | .J.W | .Validat | ion,A.P.U.,B.R.W. | ,I.B.,J.J.W.,D.A.,A.A.,N.B. | &M.R.W.Formal | | antibodiesandreversalofT-cellexhaustion.JInfectDis2012;205:763–771.
+A | nal | ysis,A.P. | U.,B.R.W.,M.G., | A.R.&J.J.W.Resources,R.A. | B.,A.R.L.,A.A.E., | [19] | ChenSL,MorganTR.ThenaturalhistoryofhepatitisCvirus(HCV)infection.
+H | .E. | D., M.P.D | .,T.G., J.B.&L.M | .Data Curation, A.P.U.,M.G. | &A.R. Writing- | | IntJMedSci2006;3:47–52.
+O | rigi | nalDraft, | A.P.U.Writing–R | eview&Editing,A.P.U.,R.A.B | .,A.R.L.,H.E.D., | [20] | KanwalF,Hoang T,Kramer JR,etal.IncreasingprevalenceofHCC and
+M | .P. | D., J.J.W | ., J.B. & T.G. Visu | alisation, A.P.U. B.R.W. & R. | A.B. Supervision, | | cirrhosisinpatientswithchronichepatitisCvirusinfection.Gastroenterology
+R | .A. | B.,A.A.E. | ,A.R.L.,F.L.,H.E.D | .,M.P.D.&T.G.ProjectAdmi | nistration,R.A.B., | | 2011;140:1182–1188e1181.
+A | .R. | L.&F.L. | FundingAcquisitio | n,R.A.B.&A.R.L. | | [21] | Keck ZY, XiaJ, Wang Y, et al. Human monoclonal antibodies to anovel
+| | | | | | | clusterofconformationalepitopesonHCVE2withresistancetoneutraliD | at | aavaila | bilitystatement | | | | zationescapeinagenotype2aisolate.PlosPathog2012;8:e1002653.
+| | | | | | [22] | OwsiankaAM,TarrAW,KeckZY,etal.BroadlyneutralizinghumanmonoS | ing | le-cellRN | Asequencingdat | ahavebeendepositedinGE | Owithaccession | | clonal antibodies to the hepatitis C virus E2 glycoprotein. J Gen Virol
+n | um | berGSE2 | 69792.Othermeta | data,codesandpatientspec | ificinformationis | | 2008;89:653–659.
+a | vail | ableupo | nrequest. | | | [23] | BroeringTJ,GarrityKA,BoatrightNK,etal.Identificationandcharacterization
+| | | | | | | ofbroadlyneutralizinghumanmonoclonalantibodiesdirectedagainsttheE2
+| | | | | | | envelopeglycoproteinofhepatitisCvirus.JVirol2009;83:12473–12482.
+A | ck | nowled | gements | | | [24] | GiangE,DornerM,PrentoeJC,etal.Humanbroadlyneutralizingantibodies
+W P | e aul | wouldlike Haber, | tothanktheHITS- WilliamRawlinson, | pandHITS-cinvestigatorsincl Carla Treloar,Greg Dore, Lis | udingKateDolan, a Maher, Andrew | | totheenvelopeglycoproteincomplexofhepatitisCvirus.ProcNatlAcadSci USA2012;109:6205–6210.
+L | loy | dandFa | bioLuciani. | | | [25] | Merat SJ, Bru C, van de Berg D, et al. Cross-genotype AR3-specific
+| | | | | | | neutralizing antibodiesconferlong-termprotectionin injecting drug users
+S | up | plemen | tarydata | | | | –
+| | | | | | | afterHCVclearance.JHepatol2019;71:14 24.
+S | up | plementar | ydatatothisarticl | ecanbefoundonlineathttps:/ | /doi.org/10.1016/ | [26] | GeorgiouG,IppolitoGC,BeausangJ,etal.Thepromiseandchallengeof
+j. | jhe | p.2024.04 | .004. | | | | high-throughput sequencing of the antibody repertoire. Nat Biotechnol
+| | | | | | | 2014;32:158–168.
+R | ef | erences | | | | [27] | McHeyzer-Williams LJ, Dufaud C, McHeyzer-Williams MG. Do memory B
+| [1] | Burton D | R. Advancing an | HIV vaccine; advancing vacci | nology. Nat Rev | | cellsformsecondarygerminalcenters?Impactofantibodyclassandquality
+| | Immunol | 2019;19:77–78. | | | | ofmemoryT-cellhelpatrecall.ColdSpringHarbPerspectBiol2018;10.
+| [2] | Hashem | AM. Prospects of | HA-based universal influenza | vaccine. Biomed | [28] | PestkaJM,ZeiselMB,BlaserE,etal.Rapidinductionofvirus-neutralizing
+| | ResInt2 | 015;2015:414637. | | | | antibodies and viral clearance in a single-source outbreak of hepatitis C.
+| [3] | Bailey J | R, Barnes E, Cox | AL. Approaches, progress, a | nd challenges to | | ProcNatlAcadSciUSA2007;104:6025–6030.
+| | hepatitis | Cvaccinedevelop | ment.Gastroenterology2019;1 | 56:418–430. | [29] | KeckZY,PierceBG,LauP,etal.Broadlyneutralizingantibodiesfroman
+| [4] | Bukh J, | Engle RE, Faulk K | , et al. Immunoglobulin with | high-titer in vitro | | individualthatnaturallyclearedmultiplehepatitisCvirusinfectionsuncover
+| | cross-ne | utralizinghepatitis | Cvirusantibodiespassivelyp | rotectschimpan- | | moleculardeterminantsforE2targeting andvaccinedesign.PlosPathog
+| | zees fro | m homologous, bu | t not heterologous, challenge. | J Virol 2015;89: | | 2019;15:e1007772.
+| | 9128–91 | 32. | | | [30] | SalasJH,UrbanowiczRA,GuestJD,etal.Anantigenicallydiverse,repre-
+| [5] | LawM, | MaruyamaT,Lewis | J,etal.Broadlyneutralizinga | ntibodiesprotect | | sentative panel of envelope glycoproteins for hepatitis C virus vaccine
+| | againsth | epatitisCvirusqu | asispecieschallenge.NatMed | 2008;14:25–27. | | development.Gastroenterology2022;162:562–574.
+| [6] | MorinTJ | ,BroeringTJ,Leav | BA,etal.Humanmonoclona | lantibodyHCV1 | [31] | BrasherNA,EltahlaAA,UnderwoodA,etal.Bcellimmunodominancein
+| | effectivel | ypreventsandtre | atsHCVinfectioninchimpanz | ees.PlosPathog | | primaryhepatitisCvirusinfection.JHepatol2019;72(4):670–679.
+| | 2012;8:e | 1002895. | | | [32] | WuBR,EltahlaAA,KeoshkerianE,etal.AmethodfordetectinghepatitisC
+| [7] | Vanwolle | ghemT,BukhJ, | MeulemanP,etal.Polyclonal | immunoglobulins | | envelopespecificmemoryBcellsfrommultiplegenotypesusingcocktailE2
+| | fromac | hronichepatitisC | viruspatientprotecthumanliv | er-chimericmice | | tetramers.JImmunolMethods2019;472:65–74.
+| | from infe | ction with a hom | ologous hepatitis C virus st | rain. Hepatology | [33] | SamuelssonA,SonnerborgA,HeutsN,etal.ProgressiveBcellapoptosis
+| | 2008;47: | 1846–1855. | | | | andexpressionofFasligandduringhumanimmunodeficiencyvirustype1
+| [8] | Desombe | reI,MesalamAA, | UrbanowiczRA,etal.Anoveln | eutralizinghuman | | infection.AIDSResHumRetroviruses1997;13:1031–1038.
+| | monoclo | nal antibodybroad | lyabrogates hepatitis Cvirus | infectionin vitro | [34] | TitanjiK,ChiodiF,BelloccoR,etal.PrimaryHIV-1infectionsetsthestage
+| | andinvi | vo.AntivirRes201 | 7;148:53–64. | | | forimportantBlymphocytedysfunctions.AIDS2005;19:1947–1955.
+[/TABLE]
+
+======================== PAGE 15 [text_layer] ========================
+B-cell characteristics in HCV reinfection
+[35] Sciaranghella G, Tong N, Mahan AE, et al. Decoupling activation and [43] Frumento N, Figueroa A, Wang T, et al. Repeated exposure to heterologous
+exhaustion of B cells in spontaneous controllers of HIV infection. AIDS hepatitis C viruses associates with enhanced neutralizing antibody breadth
+2013;27:175–180. and potency. J Clin Invest 2022;132.
+[36] Gupta M, Balachandran H, Louie RHY, et al. High activation levels main- [44] Shoukry NH, Grakoui A, Houghton M, et al. Memory CD8+ T cells are
+tained in receptor-binding domain-speciﬁc memory B cells in people with required for protection from persistent hepatitis C virus infection. J Exp Med
+severe coronavirus disease 2019. Immunol Cel Biol 2023;101:142–155. 2003;197:1645–1655.
+[37] Stewart A, Ng JC, Wallis G, et al. Single-cell transcriptomic analyses deﬁne [45] Bukh J, Thimme R, Meunier JC, et al. Previously infected chimpanzees are not
+distinct peripheral B cell subsets and discrete development pathways. Front consistently protected against reinfection or persistent infection after reexpoImmunol 2021;12:602539. sure to the identical hepatitis C virus strain. J Virol 2008;82:8183–8195.
+[38] Sutton HJ, Aye R, Idris AH, et al. Atypical B cells are part of an alternative [46] Walker MR, Leung P, Eltahla AA, et al. Clearance of hepatitis C virus is
+lineage of B cells that participates in responses to vaccination and infection associated with early and potent but narrowly-directed, Envelope-speciﬁc
+in humans. Cell Rep 2021;34:108684. antibodies. Sci Rep 2019;9:13300.
+[39] Horns F, Dekker CL, Quake SR. Memory B cell activation, broad anti- [47] Chen Z, Zhu Y, Ren Y, et al. Hepatitis C virus protects human B lymphocytes
+inﬂuenza antibodies, and bystander activation revealed by single-cell tran- from Fas-mediated apoptosis via E2-CD81 engagement. PLoS One 2011;6:
+scriptomics. Cel Rep 2020;30:905–913 e906. e18933.
+[40] Bhamidipati K, Silberstein JL, Chaichian Y, et al. CD52 is elevated on B cells [48] Akauliya M, Gautam A, Maharjan S, et al. CD83 expression regulates antiof SLE patients and regulates B cell function. Front Immunol 2020;11: body production in response to inﬂuenza A virus infection. Virol
+626820. J 2020;17:194.
+[41] Vatti A, Monsalve DM, Pacheco Y, et al. Original antigenic sin: a compre- [49] Underwood AP, Walker MR, Brasher NA, et al. Understanding the dehensive review. J Autoimmun 2017;83:12–21. terminants of BnAb induction in acute HCV infection. Viruses 2018;10:659.
+[42] Zompi S, Harris E. Original antigenic sin in dengue revisited. Proc Natl Acad [50] Fonville JM, Wilks SH, James SL, et al. Antibody landscapes after inﬂuenza
+Sci U S A 2013;110:8761–8762. virus infection or vaccination. Science 2014;346:996–1000.
+428 Journal of Hepatology, September 2024. vol. 81 j 415–428
+[TABLE 1]
+[35] | Sciaranghella G, Tong N, Mahan AE, et al. Decoupling activation and | [43] | FrumentoN,FigueroaA,WangT,etal.Repeatedexposuretoheterologous
+| exhaustion of B cells in spontaneous controllers of HIV infection. AIDS | | hepatitisCvirusesassociateswithenhancedneutralizingantibodybreadth
+| 2013;27:175–180. | | andpotency.JClinInvest2022;132.
+[36] | Gupta M,BalachandranH,Louie RHY,etal.Highactivationlevelsmain- | [44] | Shoukry NH, Grakoui A, Houghton M, et al. Memory CD8+ T cells are
+| tainedinreceptor-bindingdomain-specificmemoryBcellsinpeoplewith | | requiredforprotectionfrompersistenthepatitisCvirusinfection.JExpMed
+| severecoronavirusdisease2019.ImmunolCelBiol2023;101:142–155. | | 2003;197:1645–1655.
+[37] | StewartA,NgJC,WallisG,etal.Single-celltranscriptomicanalysesdefine | [45] | BukhJ,ThimmeR,MeunierJC,etal.Previouslyinfectedchimpanzeesarenot
+| distinctperipheralBcellsubsetsanddiscretedevelopmentpathways.Front | | consistentlyprotectedagainstreinfectionorpersistentinfectionafterreexpo-
+| Immunol2021;12:602539. | | suretotheidenticalhepatitisCvirusstrain.JVirol2008;82:8183–8195.
+[38] | SuttonHJ,AyeR,IdrisAH,etal.AtypicalBcellsarepartofanalternative | [46] | Walker MR, Leung P, Eltahla AA, et al. Clearance of hepatitis C virus is
+| lineageofBcellsthatparticipatesinresponsestovaccinationandinfection | | associatedwithearlyandpotentbut narrowly-directed,Envelope-specific
+| inhumans.CellRep2021;34:108684. | | antibodies.SciRep2019;9:13300.
+[39] | Horns F, Dekker CL, Quake SR. Memory B cell activation, broad anti- | [47] | ChenZ,ZhuY,RenY,etal.HepatitisCvirusprotectshumanBlymphocytes
+| influenzaantibodies,andbystanderactivationrevealedbysingle-celltran- | | fromFas-mediatedapoptosisviaE2-CD81engagement.PLoSOne2011;6:
+| scriptomics.CelRep2020;30:905–913e906. | | e18933.
+[40] | BhamidipatiK,SilbersteinJL,ChaichianY,etal.CD52iselevatedonBcells | [48] | AkauliyaM,GautamA,MaharjanS,etal.CD83expressionregulatesanti-
+| of SLE patients and regulates B cell function. Front Immunol 2020;11: | | body production in response to influenza A virus infection. Virol
+| 626820. | | J2020;17:194.
+[41] | VattiA,MonsalveDM,PachecoY,etal.Originalantigenicsin:acompre- | [49] | Underwood AP, Walker MR, Brasher NA, et al. Understanding the de-
+| hensivereview.JAutoimmun2017;83:12–21. | | terminantsofBnAbinductioninacuteHCVinfection.Viruses2018;10:659.
+[42] | ZompiS,HarrisE.Originalantigenicsinindenguerevisited.ProcNatlAcad | [50] | FonvilleJM,WilksSH,JamesSL,etal.Antibodylandscapesafterinfluenza
+| SciUSA2013;110:8761–8762. | | virusinfectionorvaccination.Science2014;346:996–1000.
+[/TABLE]

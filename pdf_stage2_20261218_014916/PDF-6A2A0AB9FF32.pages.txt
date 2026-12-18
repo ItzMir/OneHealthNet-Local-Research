@@ -1,0 +1,261 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Individuals with cardiometabolic risk factors are at higher risk
+for early-onset NAFLD
+To the Editor: with NAFLD have a signiﬁcantly higher risk of cancer compared
+Early-onset of non-alcoholic fatty liver disease (NAFLD) is to other age groups.1 One-third of chronic liver disease-related
+linked to worse outcomes, and individuals under 45 years old deaths occur in patients with NAFLD under the age of 30
+Cardiometabolic risk factors HR (95% CI) p for interaction
+Overweight <0.001
+<30 4.601 (3.715, 5.698)
+30-40 4.586 (3.907, 5.383)
+40-50 5.654 (4.732, 6.756)
+50-60 4.416 (3.569, 5.464)
+≥60 4.020 (3.282, 4.922)
+Overall 4.058 (3.728, 4.417)
+Hypertension <0.001
+<30 1.801 (1.453, 2.233)
+30-40 1.880 (1.599, 2.212)
+40-50 2.199 (1.846, 2.621)
+50-60 1.436 (1.154, 1.787)
+≥60 1.572 (1.280, 1.931)
+Overall 1.719 (1.579, 1.871)
+Hyperglycemia <0.001
+<30 1.768 (1.361, 2.297)
+30-40 1.945 (1.604, 2.359)
+40-50 2.024 (1.663, 2.464)
+50-60 1.941 (1.527, 2.469)
+≥60 1.485 (1.191, 1.851)
+Overall 1.778 (1.613, 1.959)
+High TG <0.001
+<30 3.832 (3.109, 4.723)
+30-40 4.001 (3.414, 4.688)
+40-50 3.868 (3.258, 4.594)
+50-60 3.296 (2.663, 4.079)
+≥60 3.262 (2.673, 3.981)
+Overall 3.113 (2.864, 3.383)
+Low HDL-C <0.001
+<30 2.207 (1.755, 2.777)
+30-40 1.805 (1.507, 2.162)
+40-50 1.862 (1.536, 2.259)
+50-60 1.444 (1.126, 1.853)
+≥60 1.515 (1.190, 1.928)
+Overall 1.655 (1.506, 1.819)
+HUA <0.001
+<30 1.407 (1.086, 1.822)
+30-40 1.679 (1.373, 2.054)
+40-50 1.741 (1.408, 2.152)
+50-60 1.968 (1.515, 2.557)
+≥60 1.400 (1.062, 1.845)
+Overall 1.527 (1.374, 1.696)
+1 2 4 8
+HR (95% CI)
+Fig. 1. Relationship between cardiometabolic risk factors and age at onset of NAFLD. All models above adjusted for age, sex, alanine aminotransferase,
+aspartate aminotransferase, total bilirubin, serum creatinine, blood urea nitrogen. Cox regression analysis was used to determine the association between cardiometabolic risk factors and age at onset of NAFLD. HDL-C, high density lipoprotein cholesterol; HR, hazard ratio; HUA, hyperuricemia; NAFLD, non-alcoholic fatty
+liver disease; TG, triglyceride.
+Journal of Hepatology, September 2024. vol. 81 j e99–e101
+[TABLE 1]
+Letter to | the | Editor | | | | | | | | | | | | |
+Indi | vi | duals | with car | dio | me | tab | olic | risk | fact | or | s are | at | hi | gher | risk
+| | | | for | ea | rly- | ons | et N | AFL | D | | | | |
+TotheEdit | or: | | | | | | wi | thNAFLD | havea | sign | ificantly | higherri | sk | ofcancer | compared
+Early-onset | o | f non-alco | holic fatty liver | disea | se (N | AFLD) | is to | otherag | egroup | s.1O | ne-third | ofchro | nic | liverdisea | se-related
+linked to w | ors | e outcome | s, and individuals | und | er 45 | years | old de | aths occ | ur in p | atien | ts with | NAFLD | u | nder the | age of 30
+| | Cardiometabo | lic risk factors | | HR (95 | % CI) | | | | | | p for | inte | raction |
+| | Overweight | | | | | | | | | | | | <0.001 |
+| | <30 | | 4.601 | (3.715, | 5.698) | | | | | | | | |
+| | 30-40 | | 4.586 | (3.907, | 5.383) | | | | | | | | |
+| | 40-50 | | 5.654 | (4.732, | 6.756) | | | | | | | | |
+| | 50-60 | | 4.416 | (3.569, | 5.464) | | | | | | | | |
+| | ≥60 | | 4.020 | (3.282, | 4.922) | | | | | | | | |
+| | Overall | | 4.058 | (3.728, | 4.417) | | | | | | | | |
+| | Hypertension | | | | | | | | | | | | <0.001 |
+| | <30 | | 1.801 | (1.453, | 2.233) | | | | | | | | |
+| | 30-40 | | 1.880 | (1.599, | 2.212) | | | | | | | | |
+| | 40-50 | | 2.199 | (1.846, | 2.621) | | | | | | | | |
+| | 50-60 | | 1.436 | (1.154, | 1.787) | | | | | | | | |
+| | ≥60 | | 1.572 | (1.280, | 1.931) | | | | | | | | |
+| | Overall | | 1.719 | (1.579, | 1.871) | | | | | | | | |
+| | Hyperglycemi | a | | | | | | | | | | | <0.001 |
+| | <30 | | 1.768 | (1.361, | 2.297) | | | | | | | | |
+| | 30-40 | | 1.945 | (1.604, | 2.359) | | | | | | | | |
+| | 40-50 | | 2.024 | (1.663, | 2.464) | | | | | | | | |
+| | 50-60 | | 1.941 | (1.527, | 2.469) | | | | | | | | |
+| | ≥60 | | 1.485 | (1.191, | 1.851) | | | | | | | | |
+| | Overall | | 1.778 | (1.613, | 1.959) | | | | | | | | |
+| | High TG | | | | | | | | | | | | <0.001 |
+| | <30 | | 3.832 | (3.109, | 4.723) | | | | | | | | |
+| | 30-40 | | 4.001 | (3.414, | 4.688) | | | | | | | | |
+| | 40-50 | | 3.868 | (3.258, | 4.594) | | | | | | | | |
+| | 50-60 | | 3.296 | (2.663, | 4.079) | | | | | | | | |
+| | ≥60 | | 3.262 | (2.673, | 3.981) | | | | | | | | |
+| | Overall | | 3.113 | (2.864, | 3.383) | | | | | | | | |
+| L | ow HDL-C | | | | | | | | | | | | <0.001 |
+| | <30 | | 2.207 | (1.755, | 2.777) | | | | | | | | |
+| | 30-40 | | 1.805 | (1.507, | 2.162) | | | | | | | | |
+| | 40-50 | | 1.862 | (1.536, | 2.259) | | | | | | | | |
+| | 50-60 | | 1.444 | (1.126, | 1.853) | | | | | | | | |
+| | ≥60 | | 1.515 | (1.190, | 1.928) | | | | | | | | |
+| | Overall | | 1.655 | (1.506, | 1.819) | | | | | | | | |
+| | HUA | | | | | | | | | | | | <0.001 |
+| | <30 | | 1.407 | (1.086, | 1.822) | | | | | | | | |
+| | 30-40 | | 1.679 | (1.373, | 2.054) | | | | | | | | |
+| | 40-50 | | 1.741 | (1.408, | 2.152) | | | | | | | | |
+| | 50-60 | | 1.968 | (1.515, | 2.557) | | | | | | | | |
+| | ≥60 | | 1.400 | (1.062, | 1.845) | | | | | | | | |
+| | Overall | | 1.527 | (1.374, | 1.696) | | | | | | | | |
+| | | | | | | | 1 | 2 | 4 | 8 | | | |
+| | | | | | | | | HR (95% | CI) | | | | |
+Fig. 1. Relati | ons | hip between | cardiometabolic risk | facto | rs and | age at | onset of | NAFLD. All | models | above | adjusted f | or age, s | ex, | alanine amin | otransferase,
+aspartate ami | notr | ansferase, tota | l bilirubin, serum cre | atinine | , blood | urea ni | trogen. Co | x regressio | n analysis | was | used to de | termine t | he | association | between cardiometabolicr | iskf | actorsandag | eatonsetofNAFLD. | HDL-C | ,highd | ensityli | poproteinc | holesterol; | HR,hazar | dratio | ;HUA,hyp | eruricemi | a;N | AFLD,non- | alcoholicfatty
+liverdisease; | TG, | triglyceride. | | | | | | | | | | | | |
+| | | Journ | alof | Hepato | logy,S | eptembe | r2024.vo | l.81je9 | 9–e1 | 01 | | | |
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+years.2 However, the reasons for the varying age of NAFLD and age of onset of NAFLD. Consistent with previous research
+onset remain unclear. A recent shift in terminology from NAFLD on the age of onset of coronary heart disease and diabetes
+to metabolic dysfunction-associated steatotic liver disease mellitus,6,7 our ﬁndings support the notion that the association
+(MASLD) has deﬁned ﬁve cardiometabolic risk factors strongly between most cardiometabolic risk factors and the onset of
+associated with NAFLD onset.3 Additionally, previous research NAFLD is stronger before the age of 50. However, it is imporhas shown that hyperuricemia (HUA) is another car- tant to note that our study was limited to a Chinese population
+diometabolic risk factor that increases the likelihood of devel- and did not assess changes in cardiometabolic risk factors over
+oping NAFLD.4 Therefore, this study aims to investigate the time. Therefore, future research should aim to conﬁrm these
+relationship between these six cardiometabolic risk factors and results in diverse populations and explore how dynamic
+the age of NAFLD onset. changes in these factors impact NAFLD.
+This study analyzed a cohort of 16,152 Chinese non-obese In summary, the aforementioned cardiometabolic risk facadults who underwent physical examinations and did not have tors are linked to a heightened relative risk of developing
+NAFLD at the beginning of the study.5 Exclusions were made NAFLD at a younger age, notably low HDL-C. This underscores
+for individuals with a history of excessive alcohol consumption the importance and advantages of bolstered primary preven-
+(>140 g/week for men and >70 g/week for women), viral hep- tion strategies for young adults. Moreover, being overweight
+atitis, autoimmune hepatitis, or other known causes of chronic carries a signiﬁcantly higher relative risk compared to other
+liver disease, as well as those with a BMI >−25 kg/m2, LDL cardiometabolic factors, emphasizing the need to prioritize
+cholesterol >3.12 mmol/L, or who were on medication. Liver weight management in NAFLD prevention regardless of age.
+ultrasound screenings were conducted at each physical examination over an average follow-up period of 2.8 ± 1.1 years, Linfeng He1,2,3,4
+resulting in 2,321 cases of fatty liver. Among these cases, 376 Wenbin Zheng1,2,3,4
+had an onset age of <30 years, 643 were between 30-40 years, Yunfei Liao1,2,3,4
+547 between 40-50 years, 355 between 50-60 years, and 400 Wen Kong1,2,3,4,*
+were 60 years or older. Notably, 43.9% of cases occurred in Tianshu Zeng1,2,3,4,*
+individuals under 40 years of age, representing close to half of 1Department of Endocrinology, Union Hospital, Tongji Medical College,
+total cases. Huazhong University of Science and Technology, Wuhan, Hubei, China
+All six cardiometabolic risk factors were found to have a sig- 2Diabetes and Metabolic Disease Clinical Research Center of Hubei
+niﬁcant association with the development of NAFLD at various Province, China
+ages. Across all age groups, individuals with a greater number of 3Hubei Key Laboratory of Metabolic Abnormalities and Vascular
+cardiometabolic risk factors were found to have a heightened risk Aging, China
+of developing NAFLD. Speciﬁcally, being overweight and having 4Hubei Branch of National Center for Clinical Medical Research of
+high levels of triglycerides were highlighted as the two most sig- Metabolic Diseases, China
+niﬁcant risk factors (Fig. 1 and Table S1). However, the strength of *Corresponding authors. Address: Department of Endocrinology, Union
+this association varied by age, with a notable shift occurring at 50 Hospital of Tongji Medical College, Huazhong University of Science
+years of age. After this age, the association between car- and Technology, Wuhan 430022, China.
+diometabolic risk factors and NAFLD onset tended to decrease, E-mail addresses: 2012xh0841@hust.edu.cn (W. Kong), timzeng@hust.
+edu.cn (T. Zeng)except for low HDL-C and HUA, which showed a different pattern.
+Notably, low HDL-C was particularly linked to earlier onset of Received 10 April 2024; Received in revised form 18 April 2024;
+NAFLD, with the highest hazard ratio (HR) observed in individuals Accepted 19 April 2024; Available online 3 May 2024
+under 30 years old (2.207, 95% CI 1.755-2.777) compared to https://doi.org/10.1016/j.jhep.2024.04.027
+those without NAFLD.
+© 2024 European Association for the Study of the Liver. Published by
+To the best of our knowledge, the current study is the ﬁrst to
+Elsevier B.V. All rights reserved.
+examine the relationship between cardiometabolic risk factors
+Financial support Authors’ contributions
+This study was supported by National Natural Science Foundation of China Study concept and design: Tianshu Zeng, Wenkong, and Linfeng He; Statistical
+(Grant No. 82270909, No. 81974107). analysis and interpretation: Linfeng He; Data acquisition and validation: Wenbin
+Zheng and Yunfei Liao; All authors wrote and approved ﬁnal manuscripts.
+Conﬂict of interest Data availability statement
+The authors declare no conﬂicts of interest. The data used in this study are available in the "DATADRYAD" database (www.
+Please refer to the accompanying ICMJE disclosure forms for further details. Datadryad.org).
+e100 Journal of Hepatology, September 2024. vol. 81 j e99–e101
+[TABLE 1]
+years.2 However, the reasons for the varying age of NAFLD | andageofonsetofNAFLD.Consistentwithpreviousresearch
+onsetremainunclear.ArecentshiftinterminologyfromNAFLD | on the age of onset of coronary heart disease and diabetes
+to metabolic dysfunction-associated steatotic liver disease | mellitus,6,7ourfindingssupportthenotionthattheassociation
+(MASLD)hasdefinedfivecardiometabolicriskfactorsstrongly | between most cardiometabolic risk factors and the onset of
+associatedwithNAFLDonset.3Additionally,previousresearch | NAFLD is stronger before the age of 50. However, it is imporhas shown that hyperuricemia (HUA) is another car- | tanttonotethatourstudywaslimitedtoaChinesepopulation
+diometabolic risk factor that increases the likelihood of devel- | anddidnotassesschangesincardiometabolicriskfactorsover
+oping NAFLD.4 Therefore, this study aims to investigate the | time. Therefore, future research should aim to confirm these
+relationshipbetweenthesesixcardiometabolicriskfactorsand | results in diverse populations and explore how dynamic
+theageofNAFLDonset. | changesin thesefactorsimpactNAFLD.
+Thisstudyanalyzedacohortof16,152Chinesenon-obese | In summary, the aforementioned cardiometabolic risk facadultswhounderwentphysicalexaminationsanddidnothave | tors are linked to a heightened relative risk of developing
+NAFLD at the beginning of the study.5 Exclusions were made | NAFLDatayoungerage,notablylowHDL-C.Thisunderscores
+forindividualswithahistoryofexcessivealcoholconsumption | the importance and advantages of bolstered primary preven-
+(>140 g/week for men and >70 g/week for women), viral hep- | tion strategies for young adults. Moreover, being overweight
+atitis,autoimmunehepatitis,orotherknowncausesofchronic | carries a significantly higher relative risk compared to other
+liver disease, as well as those with a BMI > −25 kg/m2, LDL | cardiometabolic factors, emphasizing the need to prioritize
+cholesterol >3.12 mmol/L, or who were on medication. Liver | weightmanagementinNAFLD preventionregardlessofage.
+ultrasound screenings were conducted at each physical ex- |
+aminationoveranaveragefollow-upperiodof2.8±1.1years, | LinfengHe1,2,3,4
+resultingin2,321casesoffattyliver.Amongthesecases,376 | WenbinZheng1,2,3,4
+hadanonsetageof<30years,643werebetween30-40years, | YunfeiLiao1,2,3,4
+547 between 40-50 years, 355 between 50-60 years, and 400 | WenKong1,2,3,4,*
+were 60 years or older. Notably, 43.9% of cases occurred in | Tianshu Zeng1,2,3,4,*
+individualsunder40yearsofage,representingclosetohalfof | 1DepartmentofEndocrinology,UnionHospital,TongjiMedicalCollege,
+totalcases. | HuazhongUniversityofScienceandTechnology,Wuhan,Hubei,China
+Allsixcardiometabolicriskfactorswerefoundtohaveasig- | 2DiabetesandMetabolicDiseaseClinicalResearchCenterofHubei
+nificant association with the development of NAFLD at various | Province,China
+ages.Acrossallagegroups,individualswithagreaternumberof | 3HubeiKeyLaboratoryofMetabolicAbnormalitiesandVascular
+cardiometabolicriskfactorswerefoundtohaveaheightenedrisk | Aging,China
+ofdevelopingNAFLD.Specifically,beingoverweightandhaving | 4HubeiBranchofNationalCenterforClinicalMedicalResearchof
+highlevelsoftriglycerideswerehighlightedasthetwomostsig- | MetabolicDiseases,China
+nificantriskfactors(Fig.1andTableS1).However,thestrengthof | *Correspondingauthors.Address:DepartmentofEndocrinology,Union
+thisassociationvariedbyage,withanotableshiftoccurringat50 | HospitalofTongjiMedicalCollege,HuazhongUniversityofScience
+years of age. After this age, the association between car- | andTechnology,Wuhan430022,China.
+diometabolicriskfactorsandNAFLDonsettendedtodecrease, | E-mailaddresses:2012xh0841@hust.edu.cn(W.Kong),timzeng@hust.
+exceptforlowHDL-CandHUA,whichshowedadifferentpattern. | edu.cn(T.Zeng)
+Notably, low HDL-C was particularly linked to earlier onset of | Received10April2024;Receivedinrevisedform18April2024;
+NAFLD,withthehighesthazardratio(HR)observedinindividuals | Accepted19April2024;Availableonline3May2024
+under 30 years old (2.207, 95% CI 1.755-2.777) compared to | https://doi.org/10.1016/j.jhep.2024.04.027
+thosewithoutNAFLD. |
+fi | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+Tothebestofourknowledge,thecurrentstudyisthe rstto | ElsevierB.V.Allrightsreserved.
+examine the relationship between cardiometabolic risk factors |
+Financialsupport | Authors’contributions
+This study was supported by National Natural Science Foundation of China | Studyconceptanddesign:TianshuZeng,Wenkong,andLinfengHe;Statistical
+(GrantNo.82270909,No.81974107). | analysisandinterpretation:LinfengHe;Dataacquisitionandvalidation:Wenbin
+| ZhengandYunfeiLiao;Allauthorswroteandapprovedfinalmanuscripts.
+Conflictofinterest | Dataavailabilitystatement
+Theauthorsdeclarenoconflictsofinterest. | Thedatausedinthisstudyareavailableinthe"DATADRYAD"database(www.
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | Datadryad.org).
+e100 JournalofHepatology,Septem | ber2024.vol.81je99–e101
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Letter to the Editor
+Declaration of Generative AI and AI-assisted technologies in the [2] Paik JM, Kabbara K, Eberly KE, et al. Global burden of NAFLD and chronic liver
+writing process disease among adolescents and young adults. Hepatology 2022;75:1204–1217.
+[3] Rinella ME, Lazarus JV, Ratziu V, et al. A multisociety Delphi consensus stateDuring the writing of this work, the authors used Chatgpt 3.5 in order to check
+ment on new fatty liver disease nomenclature. J Hepatol 2023;79(6):1542–1556.
+grammar, spelling and optimize sentences to enhance the readability of the
+[4] He L, Qiu K, Zheng W, et al. Uric acid may serve as the sixth cardiometabolic
+article. After using this tool/service, the authors reviewed and edited the content
+criterion for deﬁning MASLD. J Hepatol 2024;80:e152–e153.
+as necessary and take full responsibility for the content of the publication.
+[5] Sun DQ, Wu SJ, Liu WY, et al. Association of low-density lipoprotein
+cholesterol within the normal range and NAFLD in the non-obese Chinese
+Supplementary data population: a cross-sectional and longitudinal study. BMJ Open
+2016;6:e013781.
+Supplementary data to this article can be found online at https://doi.org/10.1016/
+[6] Dugani SB, Moorthy MV, Li C, et al. Association of lipid, inﬂammatory, and
+j.jhep.2024.04.027.
+metabolic biomarkers with age at onset for incident coronary heart disease in
+women. JAMA Cardiol 2021;6:437–447.
+References [7] Chen JX, Geng T, Zhang YB, et al. Associations of clinical risk factors and
+[1] Liu C, Liu T, Zhang Q, et al. New-onset age of nonalcoholic fatty liver disease novel biomarkers with age at onset of type 2 diabetes. J Clin Endocrinol
+and cancer risk. JAMA Netw Open 2023;6:e2335511. Metab 2023;109:e321–e329.
+Journal of Hepatology, September 2024. vol. 81 j e99–e101 e101
+[TABLE 1]
+DeclarationofGenerativeAIandAI-assistedtechnologiesinthe | [2] | PaikJM,KabbaraK,EberlyKE,etal.GlobalburdenofNAFLDandchronicliver
+writingprocess | | diseaseamongadolescentsandyoungadults.Hepatology2022;75:1204–1217.
+| [3] | RinellaME,LazarusJV,RatziuV,etal.AmultisocietyDelphiconsensusstateDuringthewritingofthiswork,theauthorsusedChatgpt3.5inordertocheck grammar, spelling and optimize sentences to enhance the readability of the | | mentonnewfattyliverdiseasenomenclature.JHepatol2023;79(6):1542–1556.
+article.Afterusingthistool/service,theauthorsreviewedandeditedthecontent | [4] | HeL,QiuK,ZhengW,etal.Uricacidmayserveasthesixthcardiometabolic criterionfordefiningMASLD.JHepatol2024;80:e152–e153.
+asnecessaryandtakefullresponsibilityforthecontentofthepublication. | [5] | Sun DQ, Wu SJ, Liu WY, et al. Association of low-density lipoprotein
+| | cholesterol within the normal range and NAFLD in the non-obese Chinese
+Supplementarydata | | population: a cross-sectional and longitudinal study. BMJ Open
+| | 2016;6:e013781.
+Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | [6] | DuganiSB,MoorthyMV,LiC,etal.Associationoflipid,inflammatory,and
+j.jhep.2024.04.027. | |
+| | metabolicbiomarkerswithageatonsetforincidentcoronaryheartdiseasein
+| | women.JAMACardiol2021;6:437–447.
+References | [7] | ChenJX,GengT,ZhangYB,etal.Associationsofclinicalriskfactorsand
+[1] LiuC,LiuT,ZhangQ,etal.New-onsetageofnonalcoholicfattyliverdisease | | novel biomarkers with age at onset of type 2 diabetes. J Clin Endocrinol
+andcancerrisk.JAMANetwOpen2023;6:e2335511. | | Metab2023;109:e321–e329.
+[/TABLE]

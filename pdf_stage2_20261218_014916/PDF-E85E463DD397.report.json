@@ -1,0 +1,51 @@
+{
+  "file_name": "Hepatic-phenotypes-of-EFL1-related-Shwachman-Diamo.pdf",
+  "file_sha256": "e85e463dd39714b4abb0f49f306374eb9a496ecdfa4966e408d7713903ffc7a5",
+  "file_size_bytes": 1241149,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2,
+    3
+  ],
+  "pages_with_embedded_images": [
+    2,
+    3
+  ],
+  "total_extracted_characters": 19040,
+  "excerpt_count": 18,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 10933,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 1258,
+      "table_count": 0,
+      "embedded_image_count": 397,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 6849,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

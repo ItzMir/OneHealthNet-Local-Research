@@ -1,0 +1,40 @@
+{
+  "file_name": "Reply-to--“Application-of-digital-pathology-in-liv.pdf",
+  "file_sha256": "dcff99b7e75ac6b4cc4614fe2d14a34874e36fb5093006971c5135779957c20c",
+  "file_size_bytes": 333790,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2
+  ],
+  "pages_with_embedded_images": [
+    2
+  ],
+  "total_extracted_characters": 16760,
+  "excerpt_count": 17,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 5790,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 10970,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

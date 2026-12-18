@@ -1,0 +1,102 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Primary hypobetalipoproteinemia as a risk factor for
+liver complications
+To the Editor: activity5 should also be considered for a more comprehensive
+Wargny et al. analysed extensive datasets from the French assessment of the stability and reliability of the results.
+CONSTANCES database and the UK Biobank and concluded Third, this article primarily explores the relationship between
+that primary hypobetalipoproteinaemia (HBL) is a risk factor HBL and liver disease complications in the general population.1
+for hard liver-related clinical outcomes.1 While recognizing Considering previous studies on type 2 diabetes and liver disthe value of this study we would like to make the ease,6 conducting subgroup analyses might enhance the
+following comments. applicability and universality of these ﬁndings. The results indiFirstly, although the Cox regression model is widely cated that low-density lipoprotein cholesterol levels increase
+acknowledged for its utility, it may inadvertently lead to risk with age, a trend particularly pronounced in women over 501. A
+overestimation in scenarios beset with potential competing detailed stratiﬁed analysis of this demographic could signiﬁ-
+risks. Consequently, for the liver disease risk assessment cantly beneﬁt clinical practice. Furthermore, recommending
+explored in this paper, especially when liver-related diseases stratiﬁed analyses for patients with hypertension and across
+(such as cirrhosis and primary liver cancer) are potentially various ethnic groups could deepen the understanding and
+interrelated, employing a competing risks model appears more evaluate the impact of these factors on research outcomes.
+ﬁtting. Traditional survival analysis techniques might not
+adequately account for the inﬂuence of secondary events on Mo-Yao Tan
+the primary study outcome, whereas the competing risks Xiang-Long Zhai*
+model affords a more holistic analytical viewpoint.2,3 Chengdu Integrated TCM and Western Medicine Hospital, Chengdu,
+Secondly, the authors’ inclusion of important information Sichuan, China
+such as demographic characteristics, clinical examination *Corresponding author. Address: Chengdu Integrated TCM and
+ﬁndings, and biochemical data to adjust for potential covariates Western Medicine Hospital, Chengdu, Sichuan, China.
+is commendable. However, we suggest a further expansion of E-mail address: ZX450945665@163.com (X.-L. Zhai)
+the scope of covariates. Considering studies have shown dif- Received 29 February 2024; Accepted 29 February 2024; Available
+ferences in the treatment of cirrhosis among different races,4 it online 27 March 2024
+can be inferred that race might be an important covariate https://doi.org/10.1016/j.jhep.2024.02.034
+affecting the relationship between HBL and cirrhosis. Additionally, factors such as educational level5 and physical © 2024 European Association for the Study of the Liver. Published by
+Elsevier B.V. All rights reserved.
+Financial support References
+The authors did not receive any ﬁnancial support to produce this manuscript. [1] Wargny M, Goronﬂot T, Rimbert A, et al. Primary hypocholesterolemia is
+associated with an increased risk of hepatic complications in the general
+population. J Hepatol 2024;80(6):846–857. https://doi.org/10.1016/j.jhep.
+Conﬂict of interest 2024.01.030.
+[2] Damen JA, Hooft L, Schuit E, et al. Prediction models for cardiovascular
+The authors of this study declare that they do not have any conﬂict of interest.
+disease risk in the general population: systematic review. Bmj 2016;353:i2416.
+Please refer to the accompanying ICMJE disclosure forms for further details.
+[3] D’Amico G, Morabito A, D’Amico M, et al. Clinical states of cirrhosis and
+competing risks. J Hepatol 2018;68(3):563–576.
+Authors’ contributions [4] Nephew LD, Knapp SM, Mohamed KA, et al. Trends in racial and ethnic
+disparities in the receipt of lifesaving procedures for hospitalized patients with
+Mo-Yao Tan: conceptualization and manuscript draft. Xiang-Long Zhai: critical decompensated cirrhosis in the US, 2009-2018. JAMA Netw Open
+revision for important intellectual content, ﬁnal approval. 2023;6(7):e2324539.
+[5] Tandon P, Montano-Loza AJ, Lai JC, et al. Sarcopenia and frailty in decompensated cirrhosis. J Hepatol 2021;75(Suppl 1):S147–S162. Suppl 1.
+Supplementary data
+[6] Wild SH, Morling JR, McAllister DA, et al. Type 2 diabetes and risk of
+Supplementary data to this article can be found online at https://doi.org/10.1016/ hospital admission or death for chronic liver diseases. J Hepatol
+j.jhep.2024.02.034. 2016;64(6):1358–1364.
+Journal of Hepatology, September 2024. vol. 81 j e124
+[TABLE 1]
+Letter to the Editor |
+Primary hypobetalipoprotei | nemia as a risk factor for
+liver comp | lications
+TotheEditor: | activity5 should also beconsidered for a more comprehensive
+Wargny et al. analysed extensive datasets from the French | assessmentofthestability andreliability oftheresults.
+CONSTANCES database and the UK Biobank and concluded | Third,thisarticleprimarilyexplores the relationship between
+that primary hypobetalipoproteinaemia (HBL) is a risk factor | HBLandliverdiseasecomplicationsinthegeneralpopulation.1
+for hard liver-related clinical outcomes.1 While recognizing | Considering previous studies on type 2 diabetes and liver disthe value of this study we would like to make the | ease,6 conducting subgroup analyses might enhance the
+following comments. | applicability and universality of these findings. The results indiFirstly, although the Cox regression model is widely | cated that low-density lipoprotein cholesterol levels increase
+acknowledged for its utility, it may inadvertently lead to risk | withage,atrendparticularlypronouncedinwomenover501.A
+overestimation in scenarios beset with potential competing | detailed stratified analysis of this demographic could signifirisks. Consequently, for the liver disease risk assessment | cantly benefit clinical practice. Furthermore, recommending
+explored in this paper, especially when liver-related diseases | stratified analyses for patients with hypertension and across
+(such as cirrhosis and primary liver cancer) are potentially | various ethnic groups could deepen the understanding and
+interrelated,employingacompetingrisksmodelappearsmore | evaluatetheimpactofthesefactorsonresearchoutcomes.
+fitting. Traditional survival analysis techniques might not |
+adequately account for the influence of secondary events on | Mo-YaoTan
+the primary study outcome, whereas the competing risks | Xiang-LongZhai*
+modelaffordsa moreholisticanalyticalviewpoint.2,3 | ChengduIntegratedTCMandWesternMedicineHospital,Chengdu,
+Secondly, the authors’ inclusion of important information | Sichuan,China
+such as demographic characteristics, clinical examination | *Correspondingauthor.Address:ChengduIntegratedTCMand
+findings,andbiochemicaldatatoadjustforpotentialcovariates | WesternMedicineHospital,Chengdu,Sichuan,China.
+iscommendable. However, wesuggest afurther expansionof | E-mailaddress:ZX450945665@163.com(X.-L.Zhai)
+the scope of covariates. Considering studies have shown dif- |
+| Received29February2024;Accepted29February2024;Available
+4 |
+ferencesinthetreatmentofcirrhosisamongdifferentraces, it | online27March2024
+can be inferred that race might be an important covariate | https://doi.org/10.1016/j.jhep.2024.02.034
+affecting the relationship between HBL and cirrhosis. Addi- |
+tionally, factors such as educational level5 and physical | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+| ElsevierB.V.Allrightsreserved.
+Financialsupport | References
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | [1] Wargny M, Goronflot T, Rimbert A, et al. Primary hypocholesterolemia is
+| associated with an increased risk of hepatic complications in the general
+| population. J Hepatol 2024;80(6):846–857. https://doi.org/10.1016/j.jhep.
+Conflictofinterest | 2024.01.030.
+Theauthorsofthisstudydeclarethattheydonothaveanyconflictofinterest. | [2] Damen JA, Hooft L, Schuit E, et al. Prediction models for cardiovascular diseaseriskinthegeneralpopulation:systematicreview.Bmj2016;353:i2416.
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | [3] D’Amico G, Morabito A, D’Amico M, et al. Clinical states of cirrhosis and
+| competingrisks.JHepatol2018;68(3):563–576.
+Authors’contributions | [4] Nephew LD, Knapp SM, Mohamed KA, et al. Trends in racial and ethnic
+| disparitiesinthereceiptoflifesavingproceduresforhospitalizedpatientswith
+Mo-YaoTan:conceptualizationandmanuscriptdraft.Xiang-LongZhai:critical | decompensated cirrhosis in the US, 2009-2018. JAMA Netw Open
+revisionforimportantintellectualcontent,finalapproval. | 2023;6(7):e2324539.
+| [5] TandonP,Montano-LozaAJ,LaiJC,etal.Sarcopeniaandfrailtyindecom-
+| pensatedcirrhosis.JHepatol2021;75(Suppl1):S147–S162.Suppl1.
+Supplementarydata |
+| [6] Wild SH, Morling JR, McAllister DA, et al. Type 2 diabetes and risk of
+Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | hospital admission or death for chronic liver diseases. J Hepatol
+j.jhep.2024.02.034. | 2016;64(6):1358–1364.
+[/TABLE]

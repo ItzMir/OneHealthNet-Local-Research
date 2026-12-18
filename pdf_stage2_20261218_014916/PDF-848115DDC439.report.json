@@ -1,0 +1,40 @@
+{
+  "file_name": "Hepatocellular-carcinoma-in-patients-with-autoimmu.pdf",
+  "file_sha256": "848115ddc439b2b151c697290b3b3c0927be90ae0f7ab9cc7557a403915e97c8",
+  "file_size_bytes": 326895,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2
+  ],
+  "pages_with_embedded_images": [
+    2
+  ],
+  "total_extracted_characters": 12942,
+  "excerpt_count": 14,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 6017,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 6925,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

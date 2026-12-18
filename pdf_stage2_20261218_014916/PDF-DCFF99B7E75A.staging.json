@@ -1,0 +1,165 @@
+{
+  "source": {
+    "source_code": "PDF-DCFF99B7E75A",
+    "title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d;",
+    "issuing_organization": "REVIEW_REQUIRED",
+    "version": "REVIEW_REQUIRED",
+    "jurisdiction": "REVIEW_REQUIRED",
+    "source_url": "",
+    "license_note": "STAGING ONLY — confirm source metadata and reuse rights before import.",
+    "reuse_permission_status": "pending_review",
+    "permission_reference": ""
+  },
+  "excerpts": [
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 1",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\nReply to: “Application of digital pathology in\nliver transplantation”\nTo the Editor: suggested by the authors (mild: <30%, moderate: 30-60%, seWe appreciated the letter from Li and colleagues1 regarding our vere: >60%).11,12 However, we observed that Banff recommenrecently published study in the Journal of Hepatology.2 The dations generally provided lower percentages of steatosis.\nauthors raised relevant points that allow us to discuss the use Kikuchi and colleagues recently conﬁrmed this trend: they\nof digital pathology in liver transplantation, especially for donor compared the Banff recommendations with another scoring\nliver steatosis assessment. With this letter, we want to clarify system (i.e., the “Average of Fields” method) in 10 donor liver\nthese points and provide insights into this evolving ﬁeld."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 2",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "With this letter, we want to clarify system (i.e., the “Average of Fields” method) in 10 donor liver\nthese points and provide insights into this evolving ﬁeld. biopsies and observed that steatosis percentages were signiﬁ-\nFirst, Li and colleagues suggested that our 292-liver-biopsy cantly lower when adopting Banff criteria.13 As a consequence,\nsample size was small, particularly if compared to the 8,836 cases that were reported as moderate (30-60% of steatosis) or\ncolorectal cancer tumor samples and 1,225+773 gastric cancer severe (>60% of steatosis) before Banff criteria implementation\npatients used to develop other deep learning tools. We may now risk being inappropriately classiﬁed as mild (<30%) if\nacknowledge the importance of representative sample size, but we maintain the same thresholds. Being aware of this caveat, we\nwe also believe that each study should be contextualized in its preferred to avoid potentially misleading classiﬁcation pending\nappropriate clinical scenario. The ﬁeld of transplantation, in the deﬁnition of more representative cut-offs.\nparticular liver transplantation, cannot match the numbers of Another concern was the analysis of clinical data and corthe oncological domain. As a reference, the overall number of relations with transplant outcomes."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 3",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "rs of Another concern was the analysis of clinical data and corthe oncological domain. As a reference, the overall number of relations with transplant outcomes. Indeed, our study focused\nliver transplants performed worldwide in 2022 was 37,436.3 In on how the assessment of donor steatosis changed with Banff\nthe same year, the new cases of colorectal cancer and gastric recommendations and artiﬁcial intelligence approaches, as we\ncancer were 1,926,118 and 968,350, thus resulting in the third additionally discussed above. We agree that a thorough corand ﬁfth most common cancers in the world.4 A brief literature relation with clinical data would be extremely meaningful, and,\nreview focused on deep learning models/artiﬁcial intelligence as we pointed out in the discussion of our study, we are\napproaches pertinent to donor steatosis assessment in liver currently exploring the effect of Banff recommendations on the\ntransplantation further reinforces this concept (Table 1). clinical outcomes of our cohorts of patients.\nRegardless, we agree that a larger sample size is always Finally, it was suggested that more information on our deeppreferable."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 4",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "omes of our cohorts of patients.\nRegardless, we agree that a larger sample size is always Finally, it was suggested that more information on our deeppreferable. To this end, we are collaborating with international learning model should be provided and its performances\ninstitutions to extend and further validate the results of our study. compared with traditional computer vision techniques and\nOur cohort of liver biopsies was also questioned due to a high other deep-learning approaches. Regarding the availability of\nprevalence of cases with low steatosis (per authors’ letter: “the information on our model, the codes of our GAN for stain\nmajority (75%) contain fat content below 30%.”). Unfortunately, normalization are open-access and publicly available (doi:\nour results may have been misunderstood. Our study reported 10.17632/32bvfw6xhj.2), as well as the intermediate results of\nthe steatosis percentage as mean ± standard deviation. We our study (steatosis segmentation, tissue segmentation, preused semi-quantitative cut-offs (minimal: <1%, mild: 1-10%, Banff approach, and Banff method;"
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 5",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ion. We our study (steatosis segmentation, tissue segmentation, preused semi-quantitative cut-offs (minimal: <1%, mild: 1-10%, Banff approach, and Banff method; https://data.mendeley.\nmoderate: 10-30%, and severe: >30%) to report the difference com/datasets/cjgd4wr2tz/1), and the dataset and manual anbetween the percentages provided by the pathologists and the notations of our previous work in this ﬁeld (https://data.\nconvolutional neural network models. Indeed, this difference in mendeley.com/datasets/4mcc9rg4k5/1).14 We fully support\nscore (but not the steatosis percentage per se) was below 30% and encourage open science, and we invite investigators to\nin most cases. We apologize for any misunderstanding this access our content and contact us with any further requests or\napproach caused, but we would also like to discuss the reason questions. The proposition to test and compare different digital\nbehind this choice. To date, most literature data reported stea- pathology tools is fascinating, and we thank the authors for the\ntosis percentage using semi-quantitative cut-offs as the ones suggestion. We agree that traditional computer vision\nTable 1."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 1 · passage 6",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "g, and we thank the authors for the\ntosis percentage using semi-quantitative cut-offs as the ones suggestion. We agree that traditional computer vision\nTable 1. Recent studies on liver donors’ steatosis assessment via artiﬁcial intelligence and related sample size.\nStudy Publication year Sample size (number of liver biopsies analyzed) Reference\nLee et al. 2013 Overall biopsies: 41; 5\nLiver transplant-only biopsies: 18\nSun et al. 2020 96 6\nCesaretti et al. 2020 117 7\nNarayan et al. 2021 90 8\nBalanza et al. 2023 Overall sample size (patients): 350; 9\nWith available liver biopsy: 123\nTang et al. 2024 109 10\nOur study 2024 292 2\nJournal of Hepatology, September 2024. vol. 81 j e114–e115\n[TABLE 1]\nLeeetal. | | 2013 | | Overallbiopsies:41; Livertransplant-onlybiopsies:18 | 5\nSunetal. | | 2020 | | 96 | 6\nCesarettietal. | | 2020 | | 117 | 7\nNarayanetal. | | 2021 | | 90 | 8\nBalanzaetal. | | 2023 | | Overallsamplesize(patients):350; Withavailableliverbiopsy:123 | 9\nTangetal. | | 2024 | | 109 | 10\nOurstudy | | 2024 | | 292 | 2\n[/TABLE]"
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 1",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\ntechniques and related simple thresholding approaches are still 1Pathology Unit, Department of Medical Sciences, University of Turin,\nrelevant in speciﬁc settings. However, they are also prone to Turin, Italy\nidentify and consider irrelevant portions of the tissue, such as 2Division of Liver and Transplant Pathology, University of Pittsburgh,\npartial fragmentation, dilated sinusoids, and other non-target Pittsburgh, Pennsylvania, USA\nstructures.14 Deep learning-based methods proved to be su- 3Department of Electronics and Telecommunications, PolitoBIOMed\nperior in histopathology image analysis and liver steatosis Lab, Politecnico di Torino, Biolab, Corso Duca degli Abruzzi 24, 10129\nsegmentation,14,15 and we agree that it would be interesting to Turin, Italy\n*Corresponding author. Address: Pathology Unit, Department ofcompare our deep-learning method with other similar apMedical Sciences, University of Turin, Turin, Italy.\nproaches. Hence, we will soon start exploring this topic further.\nE-mail address: alessandro.gambella@unito.it (A. Gambella)\nIn summary, future studies addressing artiﬁcial intelligence\nin donor steatosis assessment should focus on databases Received 1 May 2024; Accepted 6 May 2024;"
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 2",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": ")\nIn summary, future studies addressing artiﬁcial intelligence\nin donor steatosis assessment should focus on databases Received 1 May 2024; Accepted 6 May 2024; Available online 15 May\nrepresentative of the liver transplant population. We envision an 2024\nimportant effect of Banff steatosis recommendations and deep https://doi.org/10.1016/j.jhep.2024.05.015\nlearning techniques on liver transplantation and donor organ © 2024 European Association for the Study of the Liver. Published by\neligibility, and we may need to embrace new, more represen- Elsevier B.V. All rights are reserved, including those for text and data\ntative cut-offs as we move the ﬁeld forward. mining, AI training, and similar technologies.\nAlessandro Gambella1,2,*,†\nMassimo Salvi3,†\n†These Authors contributed equally to the work and shared Filippo Molinari3\nﬁrst authorship.\nFinancial support [5] Lee MJ, Bagci P, Kong J, et al. Liver steatosis assessment: correlations\namong pathology, radiology, clinical data and automated image analysis\nThe author(s) received no speciﬁc funding for this work.\nsoftware. Pathol Res Pract 2013;209:371–379.\n[6] Sun L, Marsh JN, Matlock MK, et al. Deep learning quantiﬁcation of percent\nConﬂict of interest steatosis in donor liver biopsy frozen sections."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 3",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "209:371–379.\n[6] Sun L, Marsh JN, Matlock MK, et al. Deep learning quantiﬁcation of percent\nConﬂict of interest steatosis in donor liver biopsy frozen sections. EBioMedicine\nThe authors declare that they have no known competing ﬁnancial interests or 2020;60:103029.\npersonal relationships that could have appeared to inﬂuence the work reported in [7] Cesaretti M, Brustia R, Goumard C, et al. Use of artiﬁcial intelligence as an\nthis paper. innovative method for liver graft macrosteatosis assessment. Liver Transpl\nPlease refer to the accompanying ICMJE disclosure forms for further details. 2020;26:1224–1232.\n[8] Narayan RR, Abadilla N, Yang L, et al. Artiﬁcial intelligence for prediction of\nAuthors’ contributions donor liver allograft steatosis and early post-transplantation graft failure.\nHPB (Oxford) 2022;24:764–771.\nAG and MS provided acquisition, analysis, and interpretation of data, and wrote [9] Pontes Balanza B, Castillo Tunon JM, Mateos Garcia D, et al. Development\nthe original draft; FM supervised manuscript development. All authors read and of a liver graft assessment expert machine-learning system: when the artiapproved the ﬁnal version of the manuscript. ﬁcial intelligence helps liver transplant surgeons."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 4",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "r graft assessment expert machine-learning system: when the artiapproved the ﬁnal version of the manuscript. ﬁcial intelligence helps liver transplant surgeons. Front Surg\n2023;10:1048451.\nSupplementary data [10] Tang H, Jiao J, Lin JD, et al. Detection of large-droplet macrovesicular\nSupplementary data to this article can be found online at https://doi.org/10.1016/ steatosis in donor livers based on segment-anything model. Lab Invest\nj.jhep.2024.05.015. 2024;104:100288.\n[11] Zhang QY, Zhang QF, Zhang DZ. The impact of steatosis on the outcome of\nliver transplantation: a meta-analysis. Biomed Res Int 2019;2019:3962785.\nReferences\n[12] Chu MJ, Dare AJ, Phillips AR, et al. Donor hepatic steatosis and outcome\nAuthor names in bold designate shared co-ﬁrst authorship after liver transplantation: a systematic review. J Gastrointest Surg\n2015;19:1713–1724.\n[13] Kikuchi AT, Akanuma N, Choi WT, et al. Assessment of large droplet fat in\n[1] Li Y, Yang F, Liu K. Application of digital pathology in liver transplantation. J\nfrozen sections of donor liver biopsies: utility and interobserver variability of Hepatol 2024;81:e112–e113. https://doi.org/10.1016/j.jhep.2024.03.024.\nthe newly described Banff method compared to a simpliﬁed Average of\n[2] Gambella A, Salvi M, Molinaro L, et al."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 5",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "113. https://doi.org/10.1016/j.jhep.2024.03.024.\nthe newly described Banff method compared to a simpliﬁed Average of\n[2] Gambella A, Salvi M, Molinaro L, et al. Improved assessment of donor liver\nFields method. J Clin Pathol 2024;77:151–156.\nsteatosis using Banff consensus recommendations and deep learning al-\n[14] Salvi M, Molinaro L, Metovic J, et al. Fully automated quantitative assess- gorithms. J Hepatol 2024;80:495–504.\nment of hepatic steatosis in liver transplants. Comput Biol Med\n[3] Transplantation W-OGOoDa. Organ donation and transplantation activities\n2020;123:103836.\n2022 report. Glob Observatory Donation Transplant (GODT) 2023.\n[15] Janowczyk A, Madabhushi A. Deep learning for digital pathology image\n[4] Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOanalysis: a comprehensive tutorial with selected use cases. J Pathol\nBOCAN estimates of incidence and mortality worldwide for 36 cancers in\nInform 2016;7:29. 185 countries. CA Cancer J Clin 2024;74(3):229–263.\nJournal of Hepatology, September 2024. vol. 81 j e114–e115 e115\n[TABLE 1]\n| | | Letter to the Editor\nt | ec | hniquesandrelatedsimplethresholdingapproachesarestill | 1PathologyUnit,DepartmentofMedicalSciences,UniversityofTurin,\nr | ele | vant in specific settings."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 6",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "ec | hniquesandrelatedsimplethresholdingapproachesarestill | 1PathologyUnit,DepartmentofMedicalSciences,UniversityofTurin,\nr | ele | vant in specific settings. However, they are also prone to | Turin,Italy\ni | de | ntify and consider irrelevant portions of the tissue, such as | 2DivisionofLiverandTransplantPathology,UniversityofPittsburgh,\np | art | ial fragmentation, dilated sinusoids, and other non-target | Pittsburgh,Pennsylvania,USA\ns | tru | ctures.14 Deep learning-based methods proved to be su- | 3DepartmentofElectronicsandTelecommunications,PolitoBIOMed\np | eri | or in histopathology image analysis and liver steatosis | Lab,PolitecnicodiTorino,Biolab,CorsoDucadegliAbruzzi24,10129\ns | eg | mentation,14,15andweagreethatitwouldbeinterestingto | Turin,Italy\nc | om | pare our deep-learning method with other similar ap- | *Correspondingauthor.Address:PathologyUnit,Departmentof\np | ro | aches.Hence,wewillsoonstartexploringthistopicfurther."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 7",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "-learning method with other similar ap- | *Correspondingauthor.Address:PathologyUnit,Departmentof\np | ro | aches.Hence,wewillsoonstartexploringthistopicfurther. | MedicalSciences,UniversityofTurin,Turin,Italy.\n| | fi | E-mailaddress:alessandro.gambella@unito.it(A.Gambella)\n| I | n summary, future studies addressing arti cial intelligence |\ni | n | donor steatosis assessment should focus on databases | Received1May2024;Accepted6May2024;Availableonline15May\nr | epr | esentativeofthelivertransplantpopulation.Weenvisionan | 2024\ni | mp | ortanteffectofBanffsteatosisrecommendationsanddeep | https://doi.org/10.1016/j.jhep.2024.05.015\nl | ear | ning techniques on liver transplantation and donor organ |\n| | | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby\ne | lig | ibility, and we may need to embrace new, more represen- | ElsevierB.V.Allrightsarereserved,includingthosefortextanddata\nt | ati | vecut-offsas wemove thefieldforward. | mining,AItraining,andsimilartechnologies.\n| | AlessandroGambella1,2,*,† |\n| | MassimoSalvi3,† | †\n| | Filippo Molinari3 | These Authors contributed equally to the work and shared\n| | | firstauthorship.\nF | ina | ncialsupport | [5] Lee MJ, Bagci P, Kong J, et al."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 8",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "Filippo Molinari3 | These Authors contributed equally to the work and shared\n| | | firstauthorship.\nF | ina | ncialsupport | [5] Lee MJ, Bagci P, Kong J, et al. Liver steatosis assessment: correlations\n| | fi | among pathology, radiology, clinical data and automated image analysis\nT | he | author(s)receivednospeci cfundingforthiswork. |\n| | | software.PatholResPract2013;209:371–379.\n| | | [6] SunL,MarshJN,MatlockMK,etal.Deeplearningquantificationofpercent\nC | on | flictofinterest | steatosis in donor liver biopsy frozen sections. EBioMedicine\nT | he | authors declarethat theyhave noknowncompetingfinancialinterests or | 2020;60:103029.\np | ers | onalrelationshipsthatcouldhaveappearedtoinfluencetheworkreportedin | [7] CesarettiM,BrustiaR,GoumardC,etal.Useofartificialintelligenceasan\nt | his | paper. | innovativemethodforlivergraftmacrosteatosisassessment.LiverTranspl\n| P | leaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 9",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "an\nt | his | paper. | innovativemethodforlivergraftmacrosteatosisassessment.LiverTranspl\n| P | leaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | 2020;26:1224–1232.\n| | | [8] NarayanRR,AbadillaN,YangL,etal.Artificialintelligenceforpredictionof\nA | ut | hors’contributions | donor liver allograft steatosis and early post-transplantation graft failure.\n| | | HPB(Oxford)2022;24:764–771.\nA | Ga | ndMSprovidedacquisition,analysis,andinterpretationofdata,andwrote | [9] PontesBalanzaB,CastilloTunonJM,MateosGarciaD,etal.Development\nt | heo | riginaldraft;FMsupervisedmanuscriptdevelopment.Allauthorsreadand | ofalivergraftassessmentexpertmachine-learningsystem:whentheartia | ppr | ovedthefinalversionofthemanuscript. | ficial intelligence helps liver transplant surgeons. Front Surg\n| | | 2023;10:1048451.\nS | up | plementarydata | [10] Tang H, Jiao J, Lin JD, et al. Detection of large-droplet macrovesicular\nS | up | plementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | steatosis in donor livers based on segment-anything model. Lab Invest\nj. | jhe | p.2024.05.015."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 10",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "arydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | steatosis in donor livers based on segment-anything model. Lab Invest\nj. | jhe | p.2024.05.015. | 2024;104:100288.\n| | | [11] ZhangQY,ZhangQF,ZhangDZ.Theimpactofsteatosisontheoutcomeof\n| | | livertransplantation:ameta-analysis.BiomedResInt2019;2019:3962785.\nR | ef | erences |\n| | | [12] ChuMJ,DareAJ,PhillipsAR,etal.Donorhepaticsteatosisandoutcome\nA | uth | ornamesinbolddesignatesharedco-firstauthorship | after liver transplantation: a systematic review. J Gastrointest Surg\n| | | 2015;19:1713–1724.\n| | | [13] KikuchiAT,AkanumaN,ChoiWT,etal.Assessmentoflargedropletfatin\n| [1] | LiY,YangF,LiuK.Applicationofdigitalpathologyinlivertransplantation.J |\n| | Hepatol2024;81:e112–e113.https://doi.org/10.1016/j.jhep.2024.03.024. | frozensectionsofdonorliverbiopsies:utilityandinterobservervariabilityof\n| [2] | GambellaA,SalviM,MolinaroL,etal.Improvedassessmentofdonorliver | the newly described Banff method compared to a simplified Average of\n| | | –\n| | steatosis using Banff consensus recommendations and deep learning al- | Fieldsmethod.JClinPathol2024;77:151 156.\n| | gorithms.JHepatol2024;80:495–504."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d; · PDF page 2 · passage 11",
+      "page_reference": "localpdf://Reply-to--“Application-of-digital-pathology-in-liv.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "| | –\n| | steatosis using Banff consensus recommendations and deep learning al- | Fieldsmethod.JClinPathol2024;77:151 156.\n| | gorithms.JHepatol2024;80:495–504. | [14] SalviM,MolinaroL,MetovicJ,etal.Fullyautomatedquantitativeassess-\n| [3] | TransplantationW-OGOoDa.Organdonationandtransplantationactivities | ment of hepatic steatosis in liver transplants. Comput Biol Med\n| | 2022report.GlobObservatoryDonationTransplant(GODT)2023. | 2020;123:103836.\n| [4] | BrayF,LaversanneM,SungH,etal.Globalcancerstatistics2022:GLO- | [15] Janowczyk A, Madabhushi A. Deep learning for digital pathology image\n| | BOCANestimatesofincidenceandmortalityworldwide for36cancersin | analysis: a comprehensive tutorial with selected use cases. J Pathol\n| | – | Inform2016;7:29.\n| | 185countries.CACancerJClin2024;74(3):229 263. |\n| | JournalofHepatology,Septemb | er2024.vol.81je114–e115 e115\n[/TABLE]"
+    }
+  ],
+  "recommendations": [],
+  "document_metadata": {
+    "file_name": "Reply-to--“Application-of-digital-pathology-in-liv.pdf",
+    "file_sha256": "dcff99b7e75ac6b4cc4614fe2d14a34874e36fb5093006971c5135779957c20c",
+    "file_size_bytes": 333790,
+    "page_count": 2,
+    "pages_with_extractable_text": 2,
+    "pages_ocr": [],
+    "pages_needing_visual_review": [
+      2
+    ],
+    "pages_with_embedded_images": [
+      2
+    ],
+    "total_extracted_characters": 16760,
+    "excerpt_count": 17,
+    "ocr_requested": false,
+    "status": "ok",
+    "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+    "page_details": [
+      {
+        "page_number": 1,
+        "extraction_method": "text_layer",
+        "character_count": 5790,
+        "table_count": 1,
+        "embedded_image_count": 0,
+        "needs_visual_review": false,
+        "ocr_or_render_note": ""
+      },
+      {
+        "page_number": 2,
+        "extraction_method": "text_layer",
+        "character_count": 10970,
+        "table_count": 1,
+        "embedded_image_count": 1,
+        "needs_visual_review": true,
+        "ocr_or_render_note": ""
+      }
+    ],
+    "staging_only": true
+  },
+  "workflow_status": "staging_only_not_importable",
+  "review_flags": {
+    "source_metadata_review_required": true,
+    "reuse_permission_review_required": true,
+    "clinical_excerpt_review_required": true,
+    "flowchart_and_table_visual_review_required": true
+  }
+}

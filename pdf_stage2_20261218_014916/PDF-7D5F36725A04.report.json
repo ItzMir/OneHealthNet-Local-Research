@@ -1,0 +1,31 @@
+{
+  "file_name": "Title-Page_kint.pdf",
+  "file_sha256": "7d5f36725a04601875f57474271f58b8a56d9fdcfb3e162a5ccade31b3d78f42",
+  "file_size_bytes": 53560,
+  "page_count": 1,
+  "pages_with_extractable_text": 1,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 1408,
+  "excerpt_count": 2,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 1408,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

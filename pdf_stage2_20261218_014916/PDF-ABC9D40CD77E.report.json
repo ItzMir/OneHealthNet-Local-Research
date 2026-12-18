@@ -1,0 +1,31 @@
+{
+  "file_name": "Editorial-Board_kint.pdf",
+  "file_sha256": "abc9d40cd77ef0ad0db6ce875d1935b90ecb518fa584d36ba03e2ca21714cf14",
+  "file_size_bytes": 121836,
+  "page_count": 1,
+  "pages_with_extractable_text": 1,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 11847,
+  "excerpt_count": 12,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 11847,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

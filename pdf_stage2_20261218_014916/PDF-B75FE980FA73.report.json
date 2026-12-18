@@ -1,0 +1,105 @@
+{
+  "file_name": "Transplant-benefit-based-offering-of-deceased-dono.pdf",
+  "file_sha256": "b75fe980fa730a40f2190cc46df75d13cc8983b36d194852c50a25d39750e680",
+  "file_size_bytes": 775204,
+  "page_count": 9,
+  "pages_with_extractable_text": 9,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1,
+    7
+  ],
+  "pages_with_embedded_images": [
+    1,
+    7
+  ],
+  "total_extracted_characters": 84329,
+  "excerpt_count": 85,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 4161,
+      "table_count": 3,
+      "embedded_image_count": 7,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 10129,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 12793,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "text_layer",
+      "character_count": 7701,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 5,
+      "extraction_method": "text_layer",
+      "character_count": 13312,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 6,
+      "extraction_method": "text_layer",
+      "character_count": 6199,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 7,
+      "extraction_method": "text_layer",
+      "character_count": 6036,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 8,
+      "extraction_method": "text_layer",
+      "character_count": 8278,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 9,
+      "extraction_method": "text_layer",
+      "character_count": 15720,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

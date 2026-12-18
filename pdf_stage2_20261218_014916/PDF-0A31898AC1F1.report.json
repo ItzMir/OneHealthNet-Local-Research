@@ -1,0 +1,107 @@
+{
+  "file_name": "resmetirom-therapy-for-metabolic-dysfunction-associated.pdf",
+  "file_sha256": "0a31898ac1f14dabcdc235af11c5743dcf6927a5d85446a270b129fa502be5ce",
+  "file_size_bytes": 586688,
+  "page_count": 9,
+  "pages_with_extractable_text": 9,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    3,
+    4,
+    5
+  ],
+  "pages_with_embedded_images": [
+    3,
+    4,
+    5
+  ],
+  "total_extracted_characters": 89781,
+  "excerpt_count": 96,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 10280,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 11722,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 10606,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "text_layer",
+      "character_count": 5345,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 5,
+      "extraction_method": "text_layer",
+      "character_count": 4306,
+      "table_count": 2,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 6,
+      "extraction_method": "text_layer",
+      "character_count": 11959,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 7,
+      "extraction_method": "text_layer",
+      "character_count": 9553,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 8,
+      "extraction_method": "text_layer",
+      "character_count": 11757,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 9,
+      "extraction_method": "text_layer",
+      "character_count": 14253,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

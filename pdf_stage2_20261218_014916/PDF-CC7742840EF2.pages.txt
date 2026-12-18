@@ -1,0 +1,111 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+A closer look at the innovative PAGED-B score
+To the Editor: on the same treatment regimen, inﬂuencing the PAGED-B
+I wish to express my thoughts regarding the recent publication score.3,4 Future studies may include analysis of treatment
+by Chun et al.1 wherein they developed a new hepatocellular regimen data by providing the percentage of patients with
+carcinoma (HCC) risk prediction score (PAGED-B score) in non- different alanine aminotransferase levels at treatment initiation
+cirrhotic treatment-naïve adult patients who started antiviral to optimize research.
+therapy upon entering into hepatitis B e antigen (HBeAg)-pos- Finally, as an emerging tool for predicting HCC risk, the
+itive chronic hepatitis B from chronic infection. The score was PAGED-B scoring model’s clinical application value is deterfound to have high accuracy for the prediction of 5-year risk of mined not only by its predictive accuracy but also by the
+HCC. While I appreciate the value of this rigorous study, some practical advantages that the model may provide to clinical
+constructive suggestions that might enrich the authors’ ﬁnd- decision-makers. Hence, I recommend adopting clinical deciings for the readership are offered, encouraging further explo- sion curve analysis,5 which can visually demonstrate the poration in this pivotal domain. tential beneﬁts and risks of using the PAGED-B score for
+First, the consistency of model comparisons. This work screening and treatment decision-making at various risk
+employed time-dependent AUROC and Harrell’s C-index to acceptance levels, as well as providing clinical doctors with
+assess and compare the predictive ability of the PAGED-B clearer guidance on using the model more effectively in clinscore to current HCC risk prediction scoring models (PAGE- ical practice.
+B, mPAGE-B, CAMD, and REAL-B). Nevertheless, I advocate In conclusion, Chun et al. used large-scale cohort analysis
+incorporating consistency analysis such as correlation to add the moderate HBV DNA level into the current PAGE-B
+analysis like the Pearson correlation coefﬁcient since it can model and presented the PAGED-B scoring system to better
+evaluate the strength of the association between the predict the risk of HCC in patients with HBeAg-positive chronic
+PAGED-B score and the other four scoring systems, which hepatitis B. This is a signiﬁcant achievement in the realm of
+may better validate whether the newly developed PAGED-B customized healthcare, allowing clinicians to better identify
+score offers comparable or superior risk prediction capabil- high-risk patients and adapt monitoring and treatment techities than established scores, and reveal differences in the niques appropriately. My suggestion is only to further improve
+scoring systems.2 Consistency analysis may disclose varia- an already excellent study. I look forward to more of the autions and consistency levels in prediction outcomes among thors’ insightful works in the future.
+models, and give a more thorough assessment to enhance
+research accuracy. Hanyun Tu*
+Furthermore, although exclusion criteria establish baseline School of Medicine, Jinan University, Guangzhou 510632, China
+conditions for the study, such as a minimum threshold for *Address: School of Medicine, Jinan University, No.601, Huangpu
+serum HBV DNA levels and the exclusion of patients with se- Avenue West, Tianhe District, Guangzhou 510632, China;
+vere active hepatitis, to ensure that the study participants have Tel.: +86 19938258786.
+a certain initial viral load and degree of active hepatitis, these E-mail address: angelatu666@163.com
+standards do not account for differences in antiviral treatment Received 31 March 2024; Received in revised form 15 April 2024;
+between patients. The research did not explain the consistency Accepted 16 April 2024; Available online 1 May 2024
+of treatment plans, such as treatment length and dose, treat- https://doi.org/10.1016/j.jhep.2024.04.022
+ment strategies for patients with varying treatment responses,
+© 2024 European Association for the Study of the Liver. Published bymedication resistance, adverse effects, and so on. Variances in
+Elsevier B.V. All rights reserved.
+therapy may result in variances in HCC risk across individuals
+Financial support References
+The authors did not receive any ﬁnancial support to produce this manuscript. Author names in bold designate shared co-ﬁrst authorship
+Conﬂicts of interest [1] Chun HS, Papatheodoridis GV, Lee M, et al. PAGE-B incorporating moderate HBV DNA levels predicts risk of HCC among patients entering intoThe author of this study declares that they do not have any conﬂict
+HBeAg-positive chronic hepatitis B. J Hepatol 2024;80(1):20–30. https://doi.of interest.
+org/10.1016/j.jhep.2023.09.011 (In eng). Please refer to the accompanying ICMJE disclosure form for further
+[2] Schober P, Boer C, Schwarte LA. Correlation coefﬁcients: appropriate usedetails.
+and interpretation. Anesth Analgesia 2018;126(5):1763–1768. https://doi.org/
+10.1213/ane.0000000000002864.
+Supplementary data
+[3] Lok AS, McMahon BJ, Brown Jr RS, et al. Antiviral therapy for chronic hepSupplementary data to this article can be found online at https://doi.org/10.1016/ atitis B viral infection in adults: a systematic review and meta-analysis.
+j.jhep.2024.04.022. Hepatology 2016;63(1):284–306. https://doi.org/10.1002/hep.28280 (In eng).
+Journal of Hepatology, September 2024. vol. 81 j e135–e136
+[TABLE 1]
+Letter to the Editor |
+A closer look at the inno | vative PAGED-B score
+TotheEditor: | on the same treatment regimen, influencing the PAGED-B
+Iwishtoexpressmythoughtsregardingtherecentpublication | score.3,4 Future studies may include analysis of treatment
+by Chun et al.1 wherein they developed a new hepatocellular | regimen data by providing the percentage of patients with
+carcinoma(HCC)riskpredictionscore(PAGED-Bscore)innon- | different alanine aminotransferase levels at treatment initiation
+cirrhotic treatment-naïve adult patients who started antiviral | tooptimize research.
+therapy uponentering into hepatitisB e antigen (HBeAg)-pos- | Finally, as an emerging tool for predicting HCC risk, the
+itive chronic hepatitis B from chronic infection. The score was | PAGED-B scoring model’s clinical application value is deterfoundtohavehighaccuracyforthepredictionof5-yearriskof | mined not only by its predictive accuracy but also by the
+HCC.WhileIappreciatethevalueofthisrigorousstudy,some | practical advantages that the model may provide to clinical
+constructive suggestions that might enrich the authors’ find- | decision-makers. Hence, I recommend adopting clinical deciings for the readership are offered, encouraging further explo- | sion curve analysis,5 which can visually demonstrate the porationinthispivotaldomain. | tential benefits and risks of using the PAGED-B score for
+First, the consistency of model comparisons. This work | screening and treatment decision-making at various risk
+employed time-dependent AUROC and Harrell’s C-index to | acceptance levels, as well as providing clinical doctors with
+assess and compare the predictive ability of the PAGED-B | clearer guidance on using the model more effectively in clinscore to current HCC risk prediction scoring models (PAGE- | icalpractice.
+B, mPAGE-B, CAMD, andREAL-B). Nevertheless, I advocate | In conclusion, Chun et al. used large-scale cohort analysis
+incorporating consistency analysis such as correlation | to add the moderate HBV DNA level into the current PAGE-B
+analysis like the Pearson correlation coefficient since it can | model and presented the PAGED-B scoring system to better
+evaluate the strength of the association between the | predicttheriskofHCCinpatientswithHBeAg-positivechronic
+PAGED-B score and the other four scoring systems, which | hepatitis B. This is a significant achievement in the realm of
+may better validate whether the newly developed PAGED-B | customized healthcare, allowing clinicians to better identify
+score offers comparable or superior risk prediction capabil- | high-risk patients and adapt monitoring and treatment techities than established scores, and reveal differences in the | niquesappropriately. Mysuggestion isonlytofurther improve
+scoring systems.2 Consistency analysis may disclose varia- | an already excellent study. I look forward to more of the autions and consistency levels in prediction outcomes among | thors’insightfulworks inthefuture.
+models, and give a more thorough assessment to enhance |
+research accuracy. | HanyunTu*
+Furthermore, although exclusion criteria establish baseline | SchoolofMedicine,JinanUniversity,Guangzhou510632,China
+conditions for the study, such as a minimum threshold for | *Address:SchoolofMedicine,JinanUniversity,No.601,Huangpu
+serum HBV DNA levels and the exclusion of patients with se- | AvenueWest,TianheDistrict,Guangzhou510632,China;
+vereactivehepatitis,toensurethatthestudyparticipantshave | Tel.:+8619938258786.
+a certain initial viral load and degree of active hepatitis, these | E-mailaddress:angelatu666@163.com
+standards do not account for differences in antiviral treatment | Received31March2024;Receivedinrevisedform15April2024;
+betweenpatients.Theresearchdidnotexplaintheconsistency | Accepted16April2024;Availableonline1May2024
+of treatment plans, such as treatment length and dose, treat- | https://doi.org/10.1016/j.jhep.2024.04.022
+ment strategies for patients with varying treatment responses, |
+medicationresistance,adverseeffects,andsoon.Variancesin | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+| ElsevierB.V.Allrightsreserved.
+therapy may result in variances in HCC risk across individuals |
+Financialsupport | References
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | Authornamesinbolddesignatesharedco-firstauthorship
+Conflictsofinterest | [1] ChunHS,PapatheodoridisGV,LeeM,etal.PAGE-BincorporatingmodThe author of this study declares that they do not have any conflict | erate HBV DNA levels predicts risk of HCC among patients entering into
+ofinterest. | HBeAg-positivechronichepatitisB.JHepatol2024;80(1):20–30.https://doi.
+Please refer to the accompanying ICMJE disclosure form for further | org/10.1016/j.jhep.2023.09.011(Ineng).
+details. | [2] Schober P,Boer C,Schwarte LA. Correlation coefficients: appropriate use
+| andinterpretation.AnesthAnalgesia2018;126(5):1763–1768.https://doi.org/
+| 10.1213/ane.0000000000002864.
+Supplementarydata |
+| [3] LokAS,McMahonBJ,BrownJrRS,etal.AntiviraltherapyforchronichepSupplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | atitis B viral infection in adults: a systematic review and meta-analysis.
+j.jhep.2024.04.022. | Hepatology2016;63(1):284–306.https://doi.org/10.1002/hep.28280(Ineng).
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+[4] Tang LSY, Covert E, Wilson E, et al. Chronic hepatitis B infection: a review. [5] Van Calster B, Wynants L, Verbeek JFM, et al. Reporting and interpreting
+Jama 2018;319(17):1802–1813. https://doi.org/10.1001/jama.2018.3795 decision curve analysis: a guide for investigators. Eur Urol 2018;74(6):796–
+(In eng). 804. https://doi.org/10.1016/j.eururo.2018.08.038 (In eng).
+e136 Journal of Hepatology, September 2024. vol. 81 j e135–e136
+[TABLE 1]
+TangLSY,CovertE,WilsonE,etal.ChronichepatitisBinfection:areview. [5] | VanCalsterB,WynantsL,VerbeekJFM,etal.Reportingandinterpreting
+Jama 2018;319(17):1802–1813. https://doi.org/10.1001/jama.2018.3795 | decisioncurveanalysis:aguideforinvestigators.EurUrol2018;74(6):796–
+(Ineng). | 804.https://doi.org/10.1016/j.eururo.2018.08.038(Ineng).
+[/TABLE]

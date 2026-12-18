@@ -1,0 +1,29 @@
+{
+  "file_name": "Editorial-Board_jhepat.pdf",
+  "file_sha256": "e9fce4a9a412d5a573f12a3ee925882c5d4def599a83950e1daf09474fcb495c",
+  "file_size_bytes": 87332,
+  "page_count": 1,
+  "pages_with_extractable_text": 1,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [],
+  "total_extracted_characters": 6195,
+  "excerpt_count": 7,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 6195,
+      "table_count": 0,
+      "embedded_image_count": 0,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

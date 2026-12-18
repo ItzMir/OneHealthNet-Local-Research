@@ -1,0 +1,49 @@
+{
+  "file_name": "Improving-HCC-surveillance-with-abbreviated-MRI--A.pdf",
+  "file_sha256": "3d5005b55255def072f9b53ae1e113184411eae588079d96ea5ee1ebb6b74e55",
+  "file_size_bytes": 454964,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 20714,
+  "excerpt_count": 21,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 8460,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 6998,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 5256,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

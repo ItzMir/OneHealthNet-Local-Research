@@ -1,0 +1,45 @@
+{
+  "file_name": "Contents_jhepat.pdf",
+  "file_sha256": "cd829f795f9547c2f5103937415194473d8d5f98726fdb2663a2cebb7b532d68",
+  "file_size_bytes": 102380,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [],
+  "pages_with_embedded_images": [],
+  "total_extracted_characters": 14784,
+  "excerpt_count": 15,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 3460,
+      "table_count": 0,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 7972,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 3352,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

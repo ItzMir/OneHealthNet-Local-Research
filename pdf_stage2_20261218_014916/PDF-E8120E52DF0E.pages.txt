@@ -1,0 +1,301 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Normothermic perfusion of a human tumoral liver for 17 days
+with concomitant extracorporeal blood puriﬁcation therapy:
+Case description
+To the Editor: vessels for subsequent cannulation and to reduce warm
+Normothermic machine perfusion (NMP) is currently under ischemia time. Recipient safety and oncologic radicality were
+extensive investigation for its ability to reduce graft injury and always overriding in considering technical choices. The
+increase organ utilization. Moreover, NMP has the invaluable explanted liver was immediately connected to a commercially
+potential to be transformative as a platform for prolonged iso- available NMP (Liver Assist ®XVIVO) without any cold ﬂush (WIT
+lated organ studies and manipulation including physiology in 8 min).
+deep analyses, therapeutics and gene product delivery.1 In To achieve long-term perfusion and guarantee a close-toview of this, achieving stable long-term ex vivo homeostasis physiological liver environment, the system was integrated
+represents a fundamental prerequisite. In a landmark study by with a long-term oxygenator (Eurosets, New Born, Modena,
+the Zürich group,2 human livers discarded for transplant were Italy) and with an extracorporeal blood puriﬁcation therapy
+normothermically perfused ex situ for 7 days, maintaining (EBPT) system (Fig. 1A). In this platform the temperature was
+physiological parameters, by means of an ad hoc engineered set at 37 C and maintained for the whole perfusion time that
+prototype. Recently Lau et al.3 prolonged for 13 days the started after electrolyte, hematocrit and pH recovery in the
+ex vivo NMP of human discarded partial grafts and Hautz et al.4 blood through the EBPT. Oxygen delivery was provided by an
+demonstrated that with the prolongation of perfusion the im- air/O2 mixture (800 ml air, 35-40% FiO2).
+mune cell status shifts from a pro-inﬂammatory to an exhaus- Perfusion was maintained for 17 days (424 hours) with good
+ted but also regenerative phenotype. Although these studies functional and homeostatic parameters throughout the whole
+included a rudimentary dialysis system as a dialysis ﬁlter added period except for the last 24 hours. Perfusion was terminated
+in parallel for ﬁltration of water-soluble toxins and regulation of after a progressive increase in cholestatic parameters and
+perfusate volume, or to control the hematocrit by removing or decline of liver function starting from day 15. Both portal vein
+infusing a speciﬁc solution in the circuit, to our knowledge, no (PV) and hepatic artery (HA) perfusion ﬂows and resistances
+NMP integrated with a pre- and post-dilution continuous were stable throughout the entire long-term perfusion with
+hemodiaﬁltration technique has been described to date. minimal para-physiological variations (Fig. 1B,C). Liver funcThe NMP setting presented herein has been unprecedent- tional activity was tested by lactate clearance, synthesis of
+edly integrated with an organ extracorporeal blood puriﬁcation coagulation factors and factor V, injury markers, maintenance
+system to maintain a physiological condition of organ perfusion of albumin levels, and blood urea nitrogen production
+over time, not only in terms of oxygenation and CO2 removal, (Fig. 1D,E). Bile production started at 6 h after perfusion and
+but also in waste product removal, while preserving the normal continued until the end of the experiment with an average value
+range of pH, electrolytes, and glucose. To satisfy these puriﬁ- of about 30±7 ml/day. Bile analysis showed glucose and bilication requests we developed a novel translational platform rubin clearance into bile; the electrolyte content overlapped
+integrated with blood puriﬁcation to obtain stable long-term with that measured in the perfusate. Tissue injury assessed by
+homeostasis in NMP-perfused human livers. The model takes histological analysis (H&E) at day 13, day 15, and at the end of
+advantage of commercially available elements ready to be in- perfusion demonstrated preserved architectural integrity of the
+tegrated in a multifunctional platform. In addition, to overcome liver with no evidence of substantial cell death (Fig. 1F). As far
+the issue of limited numbers of discarded livers as an experi- as cytokine analysis is concerned, a peak of IL-10 was
+mental organ source, we developed a resource strategy that measured at 2 hours from the beginning of perfusion while the
+provides for the use of diseased human livers explanted during other inﬂammation markers remained within standard values
+transplantation for long-term ex situ perfusion studies and over the whole perfusion. CEA (a molecule with a half-life in
+research. physiologic conditions of 7 days and mainly metabolized by the
+We herein report an unprecedented case of prolonged NMP liver) value was monitored throughout the whole perfusion; it
+for 424 hours (17 days) of a liver obtained at the time of remained measurable over time and at a concentration like that
+transplantation from a 56-year-old patient with unresectable measured in the patient before transplantation A broadcolorectal liver metastases. After hospital ethical committee spectrum antimicrobial agent was used prophylactically and
+approval and adequate patient informed consent, the liver of strict aseptic handling was applied. Perfusate cultures taken at
+the patient affected by colorectal metastases was explanted as day 13 and at the end of perfusion were negative.
+the ﬁrst step of liver transplantation with a technique resem- The case presented herein is a proof of concept on an
+bling that used in autotransplantation cases. The hepatectomy innovative perfusion model with the potential for maintaining
+technique was slightly adapted to avoid damage to liver inﬂow organs in prolonged normothermic machine perfusion for more
+Journal of Hepatology, September 2024. vol. 81 j e96–e98
+[TABLE 1]
+Letter to the Editor |
+Normothermic perfusion of a hu | man tumoral liver for 17 days
+with concomitant extracorpore | al blood purification therapy:
+Case des | cription
+TotheEditor: | vessels for subsequent cannulation and to reduce warm
+Normothermic machine perfusion (NMP) is currently under | ischemia time. Recipient safety and oncologic radicality were
+extensive investigation for its ability to reduce graft injury and | always overriding in considering technical choices. The
+increase organ utilization. Moreover, NMP has the invaluable | explanted liver was immediately connected to a commercially
+potential to betransformative as a platform for prolonged iso- | availableNMP(LiverAssist®XVIVO)withoutanycoldflush(WIT
+lated organ studies and manipulation including physiology in | 8min).
+deep analyses, therapeutics and gene product delivery.1 In | To achieve long-term perfusion and guarantee a close-toview of this, achieving stable long-term ex vivo homeostasis | physiological liver environment, the system was integrated
+represents a fundamentalprerequisite. In a landmark study by | with a long-term oxygenator (Eurosets, New Born, Modena,
+the Zürich group,2 human livers discarded for transplant were | Italy) and with an extracorporeal blood purification therapy
+normothermically perfused ex situ for 7 days, maintaining | (EBPT) system (Fig. 1A). In this platform the temperature was
+physiological parameters, by means of an ad hoc engineered | set at 37 (cid:1)C and maintained for the whole perfusion time that
+prototype. Recently Lau et al.3 prolonged for 13 days the | started after electrolyte, hematocrit and pH recovery in the
+exvivoNMPofhumandiscardedpartialgraftsandHautzetal.4 | blood through the EBPT. Oxygen deliverywas provided by an
+demonstrated that with the prolongation of perfusion the im- | air/O mixture (800ml air,35-40%FiO ). 2 2
+mune cell status shifts from a pro-inflammatory to an exhaus- | Perfusionwasmaintainedfor17days(424hours)withgood
+ted but also regenerative phenotype. Although these studies | functional and homeostatic parameters throughout the whole
+includedarudimentarydialysissystemasadialysisfilteradded | period except for the last 24 hours. Perfusion was terminated
+inparallelforfiltrationofwater-solubletoxinsandregulationof | after a progressive increase in cholestatic parameters and
+perfusate volume, or to control the hematocrit by removing or | decline of liver function starting from day 15. Both portal vein
+infusingaspecificsolutioninthecircuit,toourknowledge,no | (PV) and hepatic artery (HA) perfusion flows and resistances
+NMP integrated with a pre- and post-dilution continuous | were stable throughout the entire long-term perfusion with
+hemodiafiltrationtechniquehasbeendescribedto date. | minimal para-physiological variations (Fig. 1B,C). Liver funcThe NMP setting presented herein has been unprecedent- | tional activity was tested by lactate clearance, synthesis of
+edlyintegratedwithanorganextracorporealbloodpurification | coagulation factors and factor V, injury markers, maintenance
+systemtomaintainaphysiologicalconditionoforganperfusion | of albumin levels, and blood urea nitrogen production
+over time, not only in terms of oxygenation and CO removal, 2 | (Fig. 1D,E). Bile production started at 6 h after perfusion and
+butalsoinwasteproductremoval,whilepreservingthenormal | continueduntiltheendoftheexperimentwithanaveragevalue
+range of pH, electrolytes, and glucose. To satisfy these purifi- | of about 30±7 ml/day. Bile analysis showed glucose and bilication requests we developed a novel translational platform | rubin clearance into bile; the electrolyte content overlapped
+integrated with blood purification to obtain stable long-term | withthatmeasuredintheperfusate.Tissueinjuryassessedby
+homeostasis in NMP-perfused human livers. The model takes | histologicalanalysis(H&E)atday13,day15,andattheendof
+advantage of commercially available elements ready to be in- | perfusiondemonstratedpreservedarchitecturalintegrityofthe
+tegratedinamultifunctionalplatform.Inaddition,toovercome | liverwithnoevidenceofsubstantialcelldeath(Fig.1F).Asfar
+the issue of limited numbers of discarded livers as an experi- | as cytokine analysis is concerned, a peak of IL-10 was
+mental organ source, we developed a resource strategy that | measuredat2hoursfromthebeginningofperfusionwhilethe
+providesfortheuseofdiseasedhumanliversexplantedduring | other inflammation markers remained within standard values
+transplantation for long-term ex situ perfusion studies and | over the whole perfusion. CEA (a molecule with a half-life in
+research. | physiologicconditionsof7daysandmainlymetabolizedbythe
+WehereinreportanunprecedentedcaseofprolongedNMP | liver) value was monitored throughout the whole perfusion; it
+for 424 hours (17 days) of a liver obtained at the time of | remainedmeasurableovertimeandataconcentrationlikethat
+transplantation from a 56-year-old patient with unresectable | measured in the patient before transplantation A broadcolorectal liver metastases. After hospital ethical committee | spectrum antimicrobial agent was used prophylactically and
+approval and adequate patient informed consent, the liver of | strictaseptichandlingwasapplied.Perfusateculturestakenat
+thepatientaffectedbycolorectalmetastaseswasexplantedas | day13andattheendofperfusion werenegative.
+the first step of liver transplantation with a technique resem- | The case presented herein is a proof of concept on an
+blingthatusedinautotransplantationcases.Thehepatectomy | innovative perfusion model with the potential for maintaining
+techniquewasslightlyadaptedtoavoiddamagetoliverinflow | organsinprolongednormothermicmachineperfusionformore
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Letter to the Editor
+A F
+HA flow HA resistance PV flow PV resistanceB C
+190 0.65 0.90 14
+180 0.60
+0.85
+170
+0.55 12
+160 ml/min 0.50 L/min 0.80 Flow, 150 0.45 mmHg/ml/min Flow, 10 mmHg/L/min
+140 R, 0.75 R,
+130 0.40
+120 0,35 0.70 8
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+Time (days) Time (days)
+AST ALT AlbuminD 250 250 E 17
+15
+200 200
+13
+150 150
+U/L U/L g/L 11
+100 100
+9
+50 50
+7
+0 0 5
+7 8 9 10 11 12 13 14 15 16 17 7 8 9 10 11 12 13 14 15 16 17 7 8 9 10 11 12 13 14 15 16 17
+Time (days) Time (days) Time (days)
+Fig. 1. Liver extracoporeal perfusion system and function parameters. (A) Liver extracorporeal perfusion system combined with extracorporeal blood puriﬁcation
+therapy. (B) HA ﬂow and resistance. (C) PV ﬂow and resistance. (D) Perfusate analysis AST and ALT. (E) Perfusate analysis albumin. (F) H&E staining of liver at the end of
+perfusion. ALT, alanine aminotransferase; AST, aspartate aminotransferase; HA, hepatic artery; PV, portal vein.
+than 2 weeks. Such a time span is long enough to warrant nutritional support and antimicrobial therapies. The integrated
+manipulations compatible with many biological processes, blood puriﬁcation system was not merely constituted by a ﬁlter
+such as regeneration, inﬂammatory down modulation, geno- unit but by a complex monitor for continuous renal replacement
+typic and phenotypic cell changes. The system that allowed for therapy in the hemodiaﬁltration conﬁguration, with personalized
+successful liver NMP of more than 2 weeks was achieved by dialysate and replacement ﬂuids. An artiﬁcial kidney was inteadopting a long-term oxygenator, an EBPT efﬁciently inte- grated into the system to maintain a physiological environment
+grated with a commercially available machine perfusion device, and represents a key element for platform success in reaching
+Journal of Hepatology, September 2024. vol. 81 j e96–e98 e97
+[TABLE 1]
+A F
+B C
+HA flow HA resistance PV flow PV resistance
+190 0.65 0.90 14
+180
+0.60 0.85
+170 ni n
+nim 0.55 m/l 12 ni im/
+160 /l m/ m/ L/
+m 0.50 g 0.80 L g
+150 ,w Hm ,w Hm
+o o
+lF 0.45 m 10 lF m
+140 , ,
+R 0.75 R
+0.40
+130
+120 0,35 0.70 8
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+Time (days) Time (days)
+D E AST ALT Albumin
+250 250 17
+15
+200 200
+13
+150 150
+L/U L/U 11 L/g
+100 100
+9
+50 50
+7
+0 0 5
+7 8 9 10 11 12 13 14 15 16 17 7 8 9 10 11 12 13 14 15 16 17 7 8 9 10 11 12 13 14 15 16 17
+Time (days) Time (days) Time (days)
+Fig.1. Liverextracoporealperfusionsystemandfunctionparameters.(A)Liverextracorporealperfusionsystemcombinedwithextracorporealbloodpurification
+therapy.(B)HAflowandresistance.(C)PVflowandresistance.(D)PerfusateanalysisASTandALT.(E)Perfusateanalysisalbumin.(F)H&Estainingofliverattheendof
+perfusion.ALT,alanineaminotransferase;AST,aspartateaminotransferase;HA,hepaticartery;PV,portalvein.
+than 2 weeks. Such a time span is long enough to warrant nutritional support and antimicrobial therapies. The integrated
+manipulations compatible with many biological processes, bloodpurificationsystemwasnotmerelyconstitutedbyafilter
+such as regeneration, inflammatory down modulation, geno- unitbutbyacomplexmonitorforcontinuousrenalreplacement
+typicandphenotypiccellchanges.Thesystemthatallowedfor therapyinthehemodiafiltrationconfiguration,withpersonalized
+successful liver NMP of more than 2 weeks was achieved by dialysate and replacement fluids. An artificial kidney was inteadopting a long-term oxygenator, an EBPT efficiently inte- gratedintothesystemtomaintainaphysiologicalenvironment
+gratedwithacommerciallyavailablemachineperfusiondevice, andrepresentsakeyelementforplatformsuccessinreaching
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+homeostasis during very long-term perfusion. Crucially, all the those affected by colorectal metastases. The utilization of
+integrated elements are “on market” devices already approved commercially available components makes this innovative hufor clinical use and commercially available: this could allow for man model more readily translatable into clinical practice.
+easier and faster clinical translation.
+The additional innovative element that characterizes this Umberto Cillo1,†
+experiment and differentiates it from other published works on Federico Nalesso2,†
+long-term perfusion is the use of a human organ obtained from Alessandra Bertacco1,*
+the recipient’s hepatectomy during transplantation. Adopting Stefano Indraccolo3,4
+the total hepatectomy technique developed for auto- Enrico Gringeri1
+transplantation, we showed that using a diseased liver after 1General Surgery 2-Hepato-Pancreato-Biliary Surgery and Liver
+hepatectomy for NMP experimental purposes is feasible Transplantation Unit, Department of Surgery, Oncology and
+without any risk to the patient and led to perfectly preserved Gastroenterology, Padova University Hospital, Padova, Italy
+long-term liver function. Furthermore, this was a diseased or- 2Nephrology, Dialysis and Transplant Unit, Department of Medicine,
+gan affected by foci of colorectal metastases: the presence of University of Padua, Padova, Italy
+organ tumors creates a unique and relevant research model 3Basic and Translational Oncology Unit, Istituto Oncologico Veneto IOV
+and offers tremendous potential for future studies in liver pa- - IRCCS, Padova, Italy
+thology and cancer in a controlled ex vivo environment. 4Department of Surgery, Oncology and Gastroenterology, Padova
+Furthermore, this technology provides a valuable platform for University, Padova, Italy
+liver-related basic research in an ex vivo setting, facilitating *Corresponding author. Address: General Surgery 2-Hepatoinvestigations on novel therapeutic interventions and Pancreato-Biliary Surgery and Liver Transplantation Unit, Department
+drug testing. of Surgery, Oncology and Gastroenterology, Padova University
+Hospital, Padova, Italy. Herein, we report on protracted (>15 days) human liver NMP
+E-mail address: bertaccoale@gmail.com (A. Bertacco)
+made possible by an integrated platform including a blood
+puriﬁcation system. The quality of the homeostasis obtained Received 2 April 2024; Received in revised form 16 April 2024;
+throughout most of the experiment is promising and, if Accepted 17 April 2024; Available online 2 May 2024
+conﬁrmed, paves the way for future ex vivo organ manipulation https://doi.org/10.1016/j.jhep.2024.04.024
+interventions including gene therapy interventions, such as
+© 2024 European Association for the Study of the Liver. Published by
+those directed to achieve “immunologic invisibility” for organ Elsevier B.V. All rights reserved.
+transplantation and immunomodulation. The model could also
+serve as a tool for pro-regenerative studies with the aim of
+achieving parenchymal regeneration in an ex vivo setting.
+Furthermore, this model offers an unprecedented setting for †Shared ﬁrst authorship.
+investigating the pathophysiology of “diseased livers” such as
+Financial support Data availability statement
+Progetti di Ricerca Bando SID 2022 (delibera n.149/2022) “Setup of a trans- The data that support the ﬁndings of this study are available from the correlational model of ex vivo normothermic prolonged perfusion of human explanted sponding author upon reasonable request.
+organs as experimental platform for drug testing and gene therapy: a pilot study
+to assess feasibility and cell vitality”.
+Supplementary data
+Supplementary data to this article can be found online at https://doi.org/10.1016/
+j.jhep.2024.04.024.
+Conﬂict of interest
+The authors declared that they do not have anything to disclose regarding conﬂict References
+of interest with respect to this manuscript.
+[1] Heﬂer J, Marﬁl-GarzaB A, Dadheech N, et al. A.M.J. Machine perfusion of the
+Please refer to the accompanying ICMJE disclosure forms for further details.
+liver: applications beyond transplantation. Transplantation 2020;104:
+1804–1812.
+[2] Eshmuminov D, Becker D, Bautista Borrego L, et al. An integrated perfusion
+machine preserves injured human livers for 1 week. Nat Biotechnol 2020;38:
+Authors’ contributions 189–198.
+UC conceptualization, resources, supervision, writing-review and editing; FN [3] Lau NS, Ly M, Dennis C, et al. Long-term normothermic perfusion of human
+methodology, investigation, supervision, writing-review and editing; AB meth- livers for longer than 12 days. Artif Organs 2022;46:2504–2510.
+odology, validation, investigation, data curation, writing-review and editing; SI [4] Hautz T, Salcher S, Fodor M, et al. Immune cell dynamics deconvoluted by
+validation, writing-review and editing; EG methodology, investigation, supervi- single-cell RNA sequencing in normothermic machine perfusion of the liver.
+sion, writing-review and editing. Nat Commun 2023;14:2285.
+e98 Journal of Hepatology, September 2024. vol. 81 j e96–e98
+[TABLE 1]
+homeostasis during very long-term perfusion. Crucially, all the | those affected by colorectal metastases. The utilization of
+integratedelementsare“onmarket”devicesalreadyapproved | commercially available components makes this innovative huforclinicaluseandcommerciallyavailable:thiscouldallowfor | manmodelmorereadilytranslatableintoclinicalpractice.
+easierandfasterclinicaltranslation. |
+The additional innovative element that characterizes this | UmbertoCillo1,†
+experimentanddifferentiatesitfromotherpublishedworkson | FedericoNalesso2,†
+long-termperfusionistheuseofahumanorganobtainedfrom | AlessandraBertacco1,*
+the recipient’s hepatectomy during transplantation. Adopting | StefanoIndraccolo3,4
+the total hepatectomy technique developed for auto- | Enrico Gringeri1
+transplantation, we showed that using a diseased liver after | 1GeneralSurgery2-Hepato-Pancreato-BiliarySurgeryandLiver
+hepatectomy for NMP experimental purposes is feasible | TransplantationUnit,DepartmentofSurgery,Oncologyand
+without any risk to the patient and led to perfectly preserved | Gastroenterology,PadovaUniversityHospital,Padova,Italy
+long-term liver function. Furthermore, this was a diseased or- | 2Nephrology,DialysisandTransplantUnit,DepartmentofMedicine,
+ganaffectedbyfociofcolorectalmetastases:thepresenceof | UniversityofPadua,Padova,Italy
+organ tumors creates a unique and relevant research model | 3BasicandTranslationalOncologyUnit,IstitutoOncologicoVenetoIOV
+and offers tremendous potential for future studies in liver pa- | -IRCCS,Padova,Italy
+thology and cancer in a controlled ex vivo environment. | 4DepartmentofSurgery,OncologyandGastroenterology,Padova
+Furthermore, this technology provides a valuable platform for | University,Padova,Italy
+liver-related basic research in an ex vivo setting, facilitating | *Correspondingauthor.Address:GeneralSurgery2-Hepatoinvestigations on novel therapeutic interventions and | Pancreato-BiliarySurgeryandLiverTransplantationUnit,Department
+drugtesting. | ofSurgery,OncologyandGastroenterology,PadovaUniversity
+Herein,wereportonprotracted(>15days)humanliverNMP | Hospital,Padova,Italy.
+| E-mailaddress:bertaccoale@gmail.com(A.Bertacco)
+made possible by an integrated platform including a blood |
+purification system. The quality of the homeostasis obtained | Received2April2024;Receivedinrevisedform16April2024;
+throughout most of the experiment is promising and, if | Accepted17April2024;Availableonline2May2024
+confirmed,pavesthewayforfutureexvivoorganmanipulation | https://doi.org/10.1016/j.jhep.2024.04.024
+interventions including gene therapy interventions, such as |
+| ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+those directed to achieve “immunologic invisibility” for organ | ElsevierB.V.Allrightsreserved.
+transplantation and immunomodulation. The model could also |
+serve as a tool for pro-regenerative studies with the aim of |
+achieving parenchymal regeneration in an ex vivo setting. |
+Furthermore, this model offers an unprecedented setting for | †Sharedfirstauthorship.
+investigating the pathophysiology of “diseased livers” such as |
+Financialsupport | Dataavailabilitystatement
+Progetti di Ricerca Bando SID 2022 (delibera n.149/2022) “Setup of a trans- | The data that support the findings of this study are available from the correlationalmodelofexvivonormothermicprolongedperfusionofhumanexplanted | spondingauthoruponreasonablerequest.
+organsasexperimentalplatformfordrugtestingandgenetherapy:apilotstudy |
+toassessfeasibilityandcellvitality”. |
+| Supplementarydata
+| Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+| j.jhep.2024.04.024.
+Conflictofinterest |
+Theauthorsdeclaredthattheydonothaveanythingtodiscloseregardingconflict | References
+ofinterestwithrespecttothismanuscript. | [1] HeflerJ,Marfil-GarzaBA,DadheechN,etal.A.M.J.Machineperfusionofthe
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. |
+| liver: applications beyond transplantation. Transplantation 2020;104:
+| 1804–1812.
+| [2] EshmuminovD,BeckerD,BautistaBorregoL,etal.Anintegratedperfusion
+| machinepreservesinjuredhumanliversfor1week.NatBiotechnol2020;38:
+Authors’contributions | 189–198.
+UC conceptualization, resources, supervision, writing-review and editing; FN | [3] LauNS,LyM,DennisC,etal.Long-termnormothermicperfusionofhuman
+methodology, investigation, supervision, writing-review and editing; AB meth- | liversforlongerthan12days.ArtifOrgans2022;46:2504–2510.
+odology, validation, investigation, data curation, writing-review and editing; SI | [4] HautzT,SalcherS,FodorM,etal.Immunecelldynamicsdeconvolutedby
+validation, writing-review and editing; EG methodology, investigation, supervi- | single-cellRNAsequencinginnormothermicmachineperfusionoftheliver.
+sion,writing-reviewandediting. | NatCommun2023;14:2285.
+e98 JournalofHepatology,Septem | ber2024.vol.81je96–e98
+[/TABLE]

@@ -1,0 +1,40 @@
+{
+  "file_name": "Tailoring-allocation-policies-and-improving-access.pdf",
+  "file_sha256": "674a6f0287bd3e8d1e66a92b68af07a4b2d71e0b3710baeffe8e78a22fc2116a",
+  "file_size_bytes": 368785,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2
+  ],
+  "pages_with_embedded_images": [
+    2
+  ],
+  "total_extracted_characters": 14868,
+  "excerpt_count": 16,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 5242,
+      "table_count": 3,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 9626,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

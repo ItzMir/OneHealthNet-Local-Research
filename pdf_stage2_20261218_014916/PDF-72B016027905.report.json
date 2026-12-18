@@ -1,0 +1,51 @@
+{
+  "file_name": "From-the-Editor’s-Desk..._jhepat.pdf",
+  "file_sha256": "72b016027905d57cc71576e8b75220268cc068df4c1e065e0ee8aa229f6a7dae",
+  "file_size_bytes": 934809,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2,
+    3
+  ],
+  "pages_with_embedded_images": [
+    2,
+    3
+  ],
+  "total_extracted_characters": 15866,
+  "excerpt_count": 17,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 4927,
+      "table_count": 3,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 5807,
+      "table_count": 1,
+      "embedded_image_count": 542,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 5132,
+      "table_count": 2,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

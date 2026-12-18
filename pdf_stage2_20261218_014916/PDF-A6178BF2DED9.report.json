@@ -1,0 +1,40 @@
+{
+  "file_name": "Reply-to--“Post-TIPS-OHE--Are-we-really-making-a-m.pdf",
+  "file_sha256": "a6178bf2ded92538eb421e6f3eb4c5a64be839d972268597f34861a4627c098f",
+  "file_size_bytes": 395942,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2
+  ],
+  "pages_with_embedded_images": [
+    2
+  ],
+  "total_extracted_characters": 9978,
+  "excerpt_count": 11,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 4412,
+      "table_count": 0,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 5566,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

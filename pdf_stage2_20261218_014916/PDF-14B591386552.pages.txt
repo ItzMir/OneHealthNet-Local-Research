@@ -1,0 +1,578 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+September 2024
+Research Article
+MASLD and Alcohol-Related Liver Diseases
+Genetic risk accentuates dietary effects on hepatic steatosis,
+inﬂammation and ﬁbrosis in a population-based cohort
+Authors
+Vincent L. Chen, Xiaomeng Du, Antonino Oliveri, ., Brian D. Halligan, Michael A. Province, Elizabeth K. Speliotes
+Correspondence
+espeliot@med.umich.edu (E.K. Speliotes).
+Graphical abstract
+Aim: Identify associations between diet, Genetic risk amplifies effects of diet on Genetic alleles and dietary patterns
+steatosis-associated genetic variants, and liver fat content and fibrosis/inflammation associate with liver-related events
+gene-diet interactions on liver disease
+2.0
+10.1% 30 5.1%
+steatosis steatosis 5040
+10.4% Genetic variants Dietary pattern
+8.2%
+20 hepatic events hepatic 30 1.5
+with 4.2% with 20 4.5% liver-related
+10 3.7% 5.1% liver
+10 for 1.0 Percentage Percentage ratio
+Gene-environment 0 Q1 Q2−Q3 Q4 0 CC CT or TT Odds
+interactions Steatosis polygenic risk score quartile TM6SF2−rs58542926 genotype
+0.5
+Modified mediterranean diet quartile Q1 (lowest Q2−Q3 Q4 (highest
+diet quality) diet quality)
+Cohort: UK Biobank Polygenic risk score quartile intake intake quartile
+PNPLA3-rs738409-G
+- 24-hour dietary recall - Genotyping TM6SF2-rs58542926-T Gene-diet MMED Fish PRS
+interactions PNPLA3-rs738409-GTM6SF2-rs58542926-TSteatosis - Longitudinal follow-up - MRI (subset) X Fruit/veg/legume
+Mediterranean diet ↓ Risk: ↑ Risk:
+Fruit/vegetables/legumes Hepatic steatosis - Mediterranean diet - Steatosis PRS
+Outcomes: Fish - Fish intake - PNPLA3
+1. Liver fat content (PDFF): n = 21,619 Red/processed meat - Fruit, vegetable, and legume intake - TM6SF2
+2. Liver inflammation/fibrosis (cT1): n = 16,926 Patients at increased genetic risk for hepatic steatosis or fibrosis/inflammation may
+3. Liver-related events/mortality: n = 174,007 derive even greater benefit from adherence to dietary guidelines
+Highlights Impact and implications
+Poor diet quality and speciﬁc genetic alleles are associated Genetic variants and diet both inﬂuence risk of hepatic steawith steatotic liver disease. tosis, inﬂammation/ﬁbrosis, and hepatic decompensation;
+however, how gene-diet interactions inﬂuence these outcomes
+Diet has a much greater impact on hepatic steatosis in those
+has previously not been comprehensively characterized. We
+at higher genetic risk.
+investigated this topic in the community-based UK Biobank
+These effects were seen for both liver fat content and iron- and found that genetic risk and dietary quality interacted to
+controlled T1 time (a measure of ﬁbrosis and inﬂammation). inﬂuence hepatic steatosis and inﬂammation/ﬁbrosis on liver
+MRI, so that the effects of diet were greater in people at
+Hence, dietary interventions may have a greater impact in elevated genetic risk. These results are relevant for patients and
+populations at higher genetic risk. medical providers because they show that genetic risk is not
+ﬁxed (i.e. modiﬁable factors can mitigate or exacerbate this risk)
+and realistic dietary changes may result in meaningful
+improvement in liver steatosis and inﬂammation/ﬁbrosis. As
+genotyping becomes more routinely used in clinical practice,
+patients identiﬁed to be at high baseline genetic risk may
+beneﬁt even more from intensive dietary counseling than those
+at lower risk, though future prospective studies are required.
+https://doi.org/10.1016/j.jhep.2024.03.045 e83
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/bycd/4.0//). J. Hepatol. 2024, 81, 379–388
+[TABLE 1]
+Aim: Identify associations between diet, steatosis-associated genetic variants, and gene-diet interactions on liver disease | Genetic risk amplifies effects of diet on liver fat content and fibrosis/inflammation | Genetic alleles and dietary patterns associate with liver-related events
+[/TABLE]
+[TABLE 3]
+Cohort:UK Biobank - 24-hour dietary recall - Genotyping - Longitudinal follow-up - MRI (subset) |
+Outcomes: 1. Liver fat content (PDFF): n = 21,619 2. Liver inflammation/fibrosis (cT1): n = 16,926 3. Liver-related events/mortality: n = 174,007 |
+| Patients at increased genetic risk for hepatic steatosis or fibrosis/inflammation may derive even greater benefit from adherence to dietary guidelines
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+MASLD and Alcohol-Related Liver Diseases
+Targeting EFHD2 inhibits interferon-c signaling and ameliorates
+non-alcoholic steatohepatitis
+Authors
+Jiang-Tao Fu, Jian Liu, Wen-Bin Wu, ., Xiang Li, Zhi-Bin Wang, Pei Wang
+Correspondence
+pwang@smmu.edu.cn (P. Wang), methyl@smmu.edu.cn (Z.-B. Wang), xiangli@smmu.edu.cn (X. Li).
+Graphical abstract
+Normal EFHD2 deficiency/blockade
+Fatty acids IFNγ Fatty acids IFNγ Macrophage Macrophage
+IFNγR2 IFNγR2
+? IFNγR2 IFNγR1 IFNγR1 IFNγR2 IFNγR1 IFNγR1
+Recycle
+Membrane Membrane
+translocation translocation
+IFNγR2 IFN signaling IFNγR2 IFN signaling EFHD2 EFHD2
+Golgi Golgi
+Immune Immune
+inflammation inflammation
+EFHD2-
+YWHAZ EFHD2HD2 YWHAZ EFHD2 EFHD2 complex
+NASH Stapled peptide NASH
+YWHAZ dimer
+Highlights Impact and implications
+EFHD2 exhibits speciﬁc expression in hepatic macro- Non-alcoholic steatohepatitis (NASH) represents an advanced
+phages/monocytes and is induced in NASH liver. stage of non-alcoholic fatty liver disease (NAFLD); however, not
+all patients with NAFLD progress to NASH. A key challenge is
+Global or myeloid cell-speciﬁc deletion of EFHD2 improves
+identifying the factors that trigger inﬂammation, which propels
+NASH and hinders NASH-HCC progression.
+the transition from simple fatty liver to NASH. Our research
+EFHD2 regulates the replacement of resident Kupffer cells pinpointed EFHD2 as a pivotal driver of NASH, orchestrating
+by inﬁltrating monocytes during NASH. the over-activation of interferon-c signaling within the liver
+during NASH progression. A stapled peptide designed to target
+EFHD2 interacts with YWHAZ, promoting translocation of EFHD2 exhibited therapeutic promise in NASH mice. These
+IFNcR2 to the plasma membrane and, in turn, mediating ﬁndings support the potential of EFHD2 as a therapeutic target
+IFNc signaling. in NASH.
+A novel stapled peptide designed to target EFHD2 demonstrates protective effects against NASH in mice.
+https://doi.org/10.1016/j.jhep.2024.04.009 e84
+© 2024 European Association for the Study of the Liver. Published by Elsevier B.V. All rights reserved. J. Hepatol. 2024, 81, 389–403
+[TABLE 1]
+IFNγ Fatty acids Macrophage 2RγNFI 2RγNFI 2RγNFI 1RγNFI 1RγNFI 2RγNFI ? Recycle Membrane translocation 2RγNFI IFN signaling 2DHFE 2DHFE Golgi Immune inflammation EFHD2- 2DHFE 2DHFE YWHAZ complex NASH YWHAZ dimer | IFNγ Fatty acids Macrophage 1RγNFI 1RγNFI Membrane translocation 2RγNFI IFN signaling Golgi Immune inflammation YWHAZ EFHHDD22 Stapled peptide NASH
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Research Article
+Viral Hepatitis
+JNJ-73763989 and bersacapavir treatment in nucleos(t)ide
+analogue-suppressed patients with chronic hepatitis B: REEF-2
+Authors
+Kosh Agarwal, Maria Buti, Florian van Bömmel, ., Ronald Kalmeijer, Michael Biermer, Isabelle Lonjon-Domanec
+Correspondence
+kosh.agarwal@nhs.net (K. Agarwal).
+Graphical abstract
+Active treatment group: Control group:
+CHB diagnosis
+JNJ-3989 (200 mg SC Q4W) + JNJ-3989 placebo +
+NA suppressed
+JNJ-6379 (250 mg PO QD) + NA JNJ-6379 placebo + NA
+HBeAg–
+N = 85 N = 45
+Results
+• Mean HBsAg decline = -1.89 log10 U/ml Week 48 • Mean HBsAg decline = -0.06 log10 U/ml
+• 15.6% had HBV DNA <LLOQ and HBsAg (end of all • 0 had HBV DNA <LLOQ and HBsAg <100 IU/ml
+<100 IU/ml (partial cure) treatment) (partial cure)
+No functional cure (primary endpoint) Follow-up Week 24 No functional cure (primary endpoint)
+• No functional cure • No functional cure
+• 81.5% had HBsAg reductions from baseline • 12.5% had HBsAg reductions from baseline
+>1 log10 IU/ml >1 log10 IU/ml
+Follow-up Week 48
+• 46.9% had HBsAg <100 IU/ml (end of study) • 15.0% had HBsAg <100 IU/ml
+• Lower frequency of HBV DNA relapse and ALT • Higher frequency of HBV DNA relapse and ALT
+increases increases
+• 9.1% restarted NA • 26.8% restarted NA
+Highlights Impact and implications
+No functional cure achieved 24 or 48 weeks after 48 weeks Achieving a functional cure from chronic hepatitis B (CHB) with
+of JNJ-3989 + JNJ-6379 + NA. ﬁnite treatments is a major unmet medical need. The current study
+assessed the rate of functional cure and clinical outcome after
+All patients had pronounced declines in HBsAg after 48 controlled nucleos(t)ide analogue (NA) withdrawal in patients with
+weeks of JNJ-3989 + JNJ-6379 + NA. low levels of HBsAg induced by 48 weeks of treatment with the
+small-interfering RNA JNJ-3989 and the capsid assembly modu- Maintained HBsAg declines from JNJ-3989 + JNJ-6379 +
+lator JNJ-6379 plus NA vs. patients who only received NA treatNA up to 48-weeks off-treatment.
+ment. Though functional cure was not achieved by any patient in
+Pronounced HBV DNA and HBsAg suppression off- either arm, the 48-week treatment regimen of JNJ-3989, JNJ-6379,
+treatment after JNJ-3989 + JNJ-6379 + NA. and NA did result in more patients achieving pronounced reductions in HBsAg, with clinically meaningful reductions mainJNJ-3989 + JNJ-6379 treatment was safe and tained for up to 48 weeks off all treatments, as well as fewer offwell tolerated. treatment HBV DNA increases and alanine aminotransferase
+ﬂares. These ﬁndings provide valuable insights for future studies
+investigating potential ﬁnite treatment options, while the reported
+efﬁcacy and safety outcomes may be of interest to healthcare
+providers making treatment decisions for patients with NAsuppressed HBeAg-negative CHB.
+https://doi.org/10.1016/j.jhep.2024.03.046 e85
+© 2024 The Author(s). Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY license (http://
+creativecommons.org/licenses/by/4.0/). J. Hepatol. 2024, 81, 404–414
+[TABLE 1]
+• Mean HBsAg decline = -1.89 log U/ml 10 • 15.6% had HBV DNA <LLOQ and HBsAg <100 IU/ml (partial cure) | Week 48 (end of all treatment) | • Mean HBsAg decline = -0.06 log U/ml 10 • 0 had HBV DNA <LLOQ and HBsAg <100 IU/ml (partial cure)
+No functional cure (primary endpoint) | Follow-up Week 24 | No functional cure (primary endpoint)
+• No functional cure • 81.5% had HBsAg reductions from baseline >1 log IU/ml 10 • 46.9% had HBsAg <100 IU/ml • Lower frequency of HBV DNA relapse andALT increases • 9.1% restarted NA | Follow-up Week 48 (end of study) | • No functional cure • 12.5% had HBsAg reductions from baseline >1 log IU/ml 10 • 15.0% had HBsAg <100 IU/ml • Higher frequency of HBV DNA relapse andALT increases • 26.8% restarted NA
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Research Article
+Viral Hepatitis
+B-cell characteristics deﬁne HCV reinfection outcome
+Authors
+Alexander P. Underwood, Money Gupta, Bing-Ru Wu, ., Heidi E. Drummer, Andrew R. Lloyd, Rowena A. Bull
+Correspondence
+r.bull@unsw.edu.au (R.A. Bull).
+Graphical abstract
+Repeated
+clearance Viremia
+Time
+CD52+ CD95+
+Failed
+re-clearance Viremia
+Time
+Highlights Impact and implications
+Protection from persistent reinfection was associated with HCV continues to have a major health burden globally. Limiexpansion of E2-speciﬁc B cells upon reinfection. tations in the health infrastructure for diagnosis and treatment,
+as well as high rates of reinfection, indicate that a vaccine that
+E2-speciﬁc B cells have a transcriptomic proﬁle associated
+can protect against chronic HCV infection will greatly complewith activation and proliferation prior to clearance
+ment current efforts to eliminate HCV-related disease. With
+of reinfection.
+alternative approaches to testing vaccines, such as controlled
+We observed evidence of antigen imprinting in HCV human inoculation trials under consideration, we desperately
+reinfection. need to identify the correlates of immune protection. In this
+study, in a small but rare cohort of high-risk injecting drug users
+who were reinfected multiple times, breadth of neutralisation
+was not associated with ultimate clearance of the reinfection
+event. Alternatively, characteristics of the HCV-speciﬁc B-cell
+response associated with B-cell proliferation were. This study
+indicates that humoral responses are important for protection
+and suggests that for genetically very diverse viruses, such as
+HCV, it may be beneﬁcial to look beyond just antibodies as
+correlates of protection.
+https://doi.org/10.1016/j.jhep.2024.04.004 e86
+© 2024 The Author(s). Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY license (http://
+creativecommons.org/licenses/by/4.0/). J. Hepatol. 2024, 81, 415–428
+
+======================== PAGE 5 [text_layer] ========================
+Research Article
+DILI, Autoimmune, Cholestatic and Genetic Diseases
+Prominent role of gut dysbiosis in the pathogenesis of cystic
+ﬁbrosis-related liver disease in mice
+Authors
+Anna Bertolini, Mytien Nguyen, Syeda Andleeb Zehra, ., Noah Palm, Mario Strazzabosco, Romina Fiorotto
+Correspondence
+romina.ﬁorotto@yale.edu (R. Fiorotto).
+Graphical abstract
+Highlights Impact and implications
+The CF gut microbiota features reduced diversity and Severe cystic ﬁbrosis-related liver disease (CFLD) affects 10% of
+increased Enterobacteriales. patients with cystic ﬁbrosis (CF) and contributes to increased
+morbidity and mortality. Treatment options remain limited due to a
+Gut dysbiosis in CF is associated with gut inﬂammation and lack of understanding of disease pathophysiology. The cystic
+increased permeability. ﬁbrosis transmembrane conductance regulator (CFTR) mediates Cl
+−and HCO3 −secretion in the biliary epithelium and its defective Intestinal CFTR deﬁciency is key to the development of liver
+function is thought to cause cholestasis and excessive inﬂammadisease in CF mice.
+tory responses in CF. However, our study in Cftr-knockout mice
+Restoring intestinal CFTR or modulating microbiota may demonstrates that microbial dysbiosis, combined with increased
+improve liver disease in CF. intestinal permeability caused by defective CFTR in the intestinal
+mucosa, acts as a necessary co-factor for the development of
+CFLD-like liver pathology in mice. These ﬁndings uncover a major
+role for the gut microbiota in CFLD pathogenesis and call for further
+investigation and clinical validation to develop targeted therapeutic
+strategies acting on the gut-liver axis in CF.
+https://doi.org/10.1016/j.jhep.2024.03.041 e87
+© 2024 European Association for the Study of the Liver. Published by Elsevier B.V. All rights reserved. J. Hepatol. 2024, 81, 429–440
+[TABLE 1]
+| Prominent role of gut dysbiosis | in the pathogenesis of cystic
+| fibrosis-related live | r disease in mice
+Au | thors |
+Ann | aBertolini,MytienNguyen,SyedaAndleebZehra,.,NoahPalm,Mario | Strazzabosco,RominaFiorotto
+Co | rrespondence |
+rom | ina.fiorotto@yale.edu(R.Fiorotto). |
+Gr | aphical abstract |
+Hi | ghlights | Impact and implications
+(cid:1) | The CF gut microbiota features reduced diversity and | Severe cystic fibrosis-related liver disease (CFLD) affects 10% of
+| increasedEnterobacteriales. | patients with cystic fibrosis (CF) and contributes to increased
+| | morbidityandmortality.Treatmentoptionsremainlimitedduetoa
+(cid:1) | GutdysbiosisinCFisassociatedwithgutinflammationand | lack of understanding of disease pathophysiology. The cystic
+| increasedpermeability. | fibrosistransmembraneconductanceregulator(CFTR)mediatesCl
+(cid:1) | IntestinalCFTRdeficiencyiskeytothedevelopmentofliver | − and HCO − secretion in the biliary epithelium and its defective 3
+| diseaseinCFmice. | functionisthoughttocausecholestasis andexcessiveinflamma-
+| | tory responses in CF. However, our study in Cftr-knockout mice
+(cid:1) | Restoring intestinal CFTR or modulating microbiota may | demonstrates that microbial dysbiosis, combined with increased
+| improveliverdiseasein CF. | intestinal permeability caused by defective CFTR in the intestinal
+| | mucosa, acts as a necessary co-factor for the development of
+| | CFLD-likeliverpathologyinmice.Thesefindingsuncoveramajor
+| | roleforthegutmicrobiotainCFLDpathogenesisandcallforfurther
+| | investigationandclinicalvalidationtodeveloptargetedtherapeutic
+| | strategiesactingonthegut-liveraxisinCF.
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+Research Article
+Cirrhosis and Liver Failure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+Authors
+Ann Thu Ma, Cristina Solé, Adrià Juanola, ., Isabel Graupera, Elisa Pose, Pere Ginès
+Correspondence
+pgines@clinic.cat (P. Ginès).
+Graphical abstract
+Highlights Impact and implications
+In 2018, EASL published an algorithm for the diagnosis/ The occurrence of acute kidney injury (AKI) in patients with
+management of acute kidney injury in patients with cirrhosis. cirrhosis is associated with poor short-term mortality.
+Improving its rapid identiﬁcation and prompt management was
+This algorithm had not been validated in real-world practice.
+the focus of the recently proposed EASL AKI algorithm. This is
+In this prospective study, this algorithm was associated with the ﬁrst prospective study demonstrating that high AKI
+high renal response rates, both overall and in response rates are achieved with the use of this algorithm,
+different phenotypes. which includes identiﬁcation of AKI, treatment of precipitating
+factors, a 2-day albumin challenge in patients with AKI >−1B, The use of the algorithm resulted in the swift diagnosis and and supportive therapy in patients with persistent AKI not
+treatment of hepatorenal syndrome. meeting HRS-AKI criteria or terlipressin with albumin in those
+These results support the use of this algorithm in clin- with HRS-AKI. These ﬁndings support the use of this algorithm
+ical practice. in clinical practice.
+https://doi.org/10.1016/j.jhep.2024.03.006 e88
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/bycd/4.0//). J. Hepatol. 2024, 81, 441–450
+[TABLE 1]
+ResearchArticle
+CirrhosisandLiverFailure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+Authors
+AnnThuMa,CristinaSolé,AdriàJuanola,.,IsabelGraupera,ElisaPose,PereGinès
+Correspondence
+pgines@clinic.cat(P.Ginès).
+Graphical abstract
+Highlights Impact and implications
+(cid:1) In 2018, EASL published an algorithm for the diagnosis/ The occurrence of acute kidney injury (AKI) in patients with
+managementofacutekidneyinjuryinpatientswithcirrhosis. cirrhosis is associated with poor short-term mortality.
+Improvingitsrapididentificationandpromptmanagementwas
+(cid:1) Thisalgorithmhadnotbeenvalidatedinreal-worldpractice.
+thefocusoftherecentlyproposedEASLAKIalgorithm.Thisis
+(cid:1) Inthisprospectivestudy,thisalgorithmwasassociatedwith the first prospective study demonstrating that high AKI
+high renal response rates, both overall and in response rates are achieved with the use of this algorithm,
+differentphenotypes. which includes identification of AKI, treatment of precipitating
+factors, a 2-day albumin challenge in patients with AKI > −1B,
+(cid:1)
+Theuseofthealgorithmresultedintheswiftdiagnosisand and supportive therapy in patients with persistent AKI not
+treatmentofhepatorenalsyndrome. meeting HRS-AKI criteria or terlipressin with albumin in those
+(cid:1) These results support the use of this algorithm in clin- withHRS-AKI.Thesefindingssupporttheuseofthisalgorithm
+icalpractice. inclinicalpractice.
+https://doi.org/10.1016/j.jhep.2024.03.006 e88
+©2024TheAuthors.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.ThisisanopenaccessarticleundertheCCBY-NC-NDlicense
+(http://creativecommons.org/licenses/bycd/4.0//).J.Hepatol.2024,81,441–450
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+Research Article
+Cirrhosis and Liver Failure
+Recurrent splanchnic and extrasplanchnic thrombotic events in
+patients with non-cirrhotic portal vein thrombosis associated
+with local factors
+Authors
+Isabelle Ollivier-Hourmand, Louise Lebedel, Berta Bartroli Alabau, ., Juan Carlos Garcia Pagan, Rémy Morello, Aurélie Plessier
+Correspondence
+lebedel-l@chu-caen.fr (L. Lebedel).
+Graphical abstract
+Baseline
+Follow-up 140 patients
+154 patients
+Inflammation 6.5% 3% Abdominal
+neoplasm Major-risk prothrombotic factors: 50/154 (32.5%) Major-risk prothrombotic factors: 47/140 (33.6%)
+Low-risk prothrombotic factors: 33/154 (21.4%) Low-risk prothrombotic factors: 16/140 (11.4%)
+17 new thrombotic events occurred after a median
+!! 34% !!
+60% follow-up of 52 months (IQR 14-62) (min-max 3.0-69.0)
+Portal vein
+Multivariate analysis p value HR 95% CI
+thrombosis
+Abdominal surgery Infections
+Gender Female vs. male 0.197 1.985 0.701-5.618
+Local factors Prothrombotic factors High-risk PTF vs. Low-risk or No PTF 0.015 3.817 1.303-11.180
+!! Continuous exposure to anticuagulation either until date of last
+news or date of discontinuation of date of the firts new 0.016 0.976 0.956-0.995
+4.5% thrombotic event (max. 84 months)
+Abdominal trauma Recanalization Complete or partial vs. absent 0.005 0.222 0.078-0.635
+Highlight Impact and implications
+High-risk prothrombotic factors are common in cases of In non-cirrhotic portal vein thrombosis (NCPVT) associated with
+recent non-cirrhotic portal vein thrombosis associated with local factors, systematic screening for prothrombotic factors is
+local factors. recommended, but the prevalence of the latter is not clearly
+established, and the risk of recurrent intra or extrasplanchnic
+High-risk prothrombotic factors are strongly associated with
+thromboembolism is poorly described. Thus, interest in pernew thrombotic events.
+manent anticoagulation remains. NCPVT associated with local
+Stopping anticoagulation signiﬁcantly increases the risk of factors is a matter of concern for hepatologists, gastroenterrethrombosis when a high-risk prothrombotic factor ologists and digestive surgeons. Due to a lack of knowledge,
+is present. practices are heterogeneous. Our ﬁndings highlight that systematic screening for prothrombotic factors in NCPVT is
+needed even when associated with local factors, as it may
+justify long-term anticoagulation for the prevention of new intra
+or extrasplanchnic thrombotic events in at least one-third of
+cases. The interest in long-term anticoagulation should be
+investigated prospectively in the absence of high-risk prothrombotic factors.
+https://doi.org/10.1016/j.jhep.2024.04.016 e89
+© 2024 European Association for the Study of the Liver. Published by Elsevier B.V. All rights reserved. J. Hepatol. 2024, 81, 451–460
+[TABLE 1]
+Multivariate analysis p value HR 95% CI
+Gender Female vs. male 0.197 1.985 0.701-5.618
+Prothrombotic factors High-risk PTF vs. Low-risk or No PTF 0.015 3.817 1.303-11.180
+Continuous exposure to anticuagulation either untildate of last
+news or date of discontinuation of date of the firts new 0.016 0.976 0.956-0.995 thrombotic event (max. 84 months)
+Recanalization Complete or partial vs. absent 0.005 0.222 0.078-0.635
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+Research Article
+Hepatic and Biliary Cancer
+Comparison of non-contrast abbreviated MRI and ultrasound as
+surveillance modalities for HCC
+Authors
+Dong Hwan Kim, Jeong Hee Yoon, Moon Hyung Choi, ., Kyung Ah Kim, Su Lim Lee, Joon-Il Choi
+Correspondence
+dumkycji@gmail.com (J.-I. Choi).
+Graphical abstract
+Biannual US Sensitivity
+US and AMRI US and AMRI US and AMRI 45.2%
+Enroll US only US only US only 71.0%
+83.9%
+Dynamic
+Liver CT
+0 10 20 30 40 50 60 70 80 90
+6 months 12 months 18 months 24 months 30 months 36 months
+Diagnostic yield
+Annual NC-AMRI 1.43%
+4.26%
+US and AMRI US and AMRI US and AMRI 2.66%
+Enroll US only US only US only 0 0.5 1 1.5 2 2.5 3 3.5 4 4.5
+Dynamic
+Liver CT False referral rate
+3.06%
+Simulation of alternating biannual US/NC-AMRI 2.91%
+3.48%
+US and AMRI US and AMRI US and AMRI
+0 0.5 1 1.5 2 2.5 3 3.5 4 4.5
+Enroll US only US only US only
+Biannual US
+Annual NC-AMRI Dynamic
+Alternating biannual US/NC-AMRI *p <0.05 Liver CT
+Highlights Impact and implications
+Biannual US showed suboptimal performance for early- Current guidelines permit the use of magnetic resonance imstage HCC detection. aging (MRI) as a surveillance tool for hepatocellular carcinoma
+in patients in whom ultrasonography (US) is inadequate.
+Annual NC-AMRI had signiﬁcantly higher diagnostic yield
+However, the speciﬁc indications, imaging sequences, and inthan biannual US, without increasing the false referral rate.
+tervals for MRI surveillance remain unclear. In our study, we
+Alternating biannual US and NC-AMRI had signiﬁcantly found that annual non-contrast abbreviated MRI exhibited
+higher sensitivity than biannual US. marginally higher sensitivity and signiﬁcantly better diagnostic
+yield than biannual US in patients at high risk of hepatocellular
+carcinoma. Alternating US and non-contrast abbreviated MRI
+at 6-month intervals led to signiﬁcantly improved sensitivity
+compared to biannual US, making it a potentially optimal surveillance strategy for high-risk patients.
+https://doi.org/10.1016/j.jhep.2024.03.048 e90
+© 2024 European Association for the Study of the Liver. Published by Elsevier B.V. All rights reserved. J. Hepatol. 2024, 81, 461–470
+[TABLE 1]
+45.2%
+71.0% 83.9%
+[/TABLE]
+[TABLE 2]
+1.43% | | |
+4.26% | | |
+2.66% | | |
+[/TABLE]
+[TABLE 4]
+3.06%
+2.91%
+3.48%
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+Research Article
+Liver Transplantation
+Transplant beneﬁt-based offering of deceased donor livers in
+the United Kingdom
+Authors
+Elisa Allen, Rhiannon Taylor, Alexander Gimson, Douglas Thorburn
+Correspondence
+elisa.allen@nhsbt.nhs.uk (E. Allen).
+Graphical abstract
+Pre-national liver offering scheme Post-national liver offering scheme
+The donor liver is offered The donor liver is offered
+to the local centre to the patient with the
+The centre decides the highest predicted
+patient to transplant - transplant benefit (highest
+generally, by highest need need and utility)
+Less patients die on the waiting list and
+their survival post-transplantation is preserved
+post-NLOS compared with pre-NLOS
+100
+18 months post (n = 1,489)
+95 91 (89, 94)
+(%) 18 months prior (n = 1,395)
+listing 90 86 (83, 89)
+from
+85 Survival
+80
+Log-rank p value = 0.0049
+75
+Transplant centre Waiting-list patient 0 1 2 3 4 5 6 Transplant centre Waiting-list patient
+Months post-listing
+Donor after brain death liver
+Donor zone High-need waiting-list patient Survival from listing of the population is significantly Donor after brain death liver Highest-needutility waiting-listhighest-patient
+greater in the post- period compared with pre-NLOS
+Highlights Impact and implications
+In 2018 the UK introduced a beneﬁt-based scheme to offer The National Liver Offering Scheme (NLOS) was introduced in
+deceased donor livers. the UK in 2018 to increase transparency of the deceased donor
+liver offering process, maximise the overall survival of the
+Beneﬁt is predicted using a patient’s need for, and the utility
+waiting list population, and improve equity of access to liver
+of, a transplant.
+transplantation. To our knowledge, it is the ﬁrst scheme that
+The novelty of the scheme relates to the incorporation of offers organs based on statistical prediction of transplant
+predicted utility. beneﬁt: the transplant beneﬁt score. The results are important
+to the transplant community – from healthcare practitioners to
+The scheme reduces waiting-list mortality and preserves patients – and demonstrate that, in the ﬁrst two years of NLOS
+post-transplant outcomes. offering, waiting list mortality fell while post-transplant survival
+Life-year gain from transplantation is maximised for the was not negatively impacted, thus delivering on the scheme’s
+waiting list population. objectives. The scheme continues to be monitored to ensure
+that the transplant beneﬁt score remains up-to-date and that
+signals that suggest the possible disadvantage of some patients are investigated.
+https://doi.org/10.1016/j.jhep.2024.03.020 e91
+© 2024NHS Blood and Transplant. PublishedbyElsevier B.V. onbehalfofEuropeanAssociation for the Studyof the Liver. Thisisanopenaccessarticle underthe CCBY-NCND license (http://creativecommons.org/licenses/bycd/4.0//). J. Hepatol. 2024, 81, 471–478
+[TABLE 1]
+Pre-national liver offering scheme Post-national liver offering scheme The donor liver is offered The donor liver is offered to the local centre to the patient with the The centre decides the highest predicted patient to transplant - transplant benefit (highest generally, by highest need need and utility) Less patients die on the waiting list and their survival post-transplantation is preserved post-NLOS compared with pre-NLOS 100 18 months post (n = 1,489) 95 91 (89, 94) 18 months prior (n = 1,395) )%( 90 gnitsil 86 (83, 89) morf lavivruS 85 80 Log-rank p value = 0.0049 75 Transplant centre Waiting-list patient 0 1 2 3 4 5 6 Transplant centre Waiting-list patient Months post-listing Donor after brain death liver High-need waiting-list patient Survival from listing of the population is significantly Donor after brain death liver Highest-need highest- Donor zone greater in the post- period compared with pre-NLOS utility waiting-list patient |
+| Transplant centre Waiting-list patient Donor after brain death liver High-need waiting-list patient Donor zone
+[/TABLE]
+[TABLE 2]
+Transplant centre Waiting-list patient Donor after brain death liver Highest-need highest- utility waiting-list patient
+[/TABLE]
+[TABLE 3]
+aiting-list patient
+ghest-need highest- lity waiting-list patient
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+Research Article
+Experimental and Translational Hepatology
+EMC10 modulates hepatic ER stress and steatosis in an isoformspeciﬁc manner
+Authors
+Kuangyang Chen, Yahao Wang, Jia Yang, ., Arne Dietrich, Matthias Blüher, Xuanchun Wang
+Correspondence
+wangxch@fudan.edu.cn (X. Wang).
+Graphical abstract
+3 1 2
+AAV8-scEMC10 HepG2 cells
+HFD/MCD
+scEMC10
+Emc 10 KO scEMC10
+ER stressmEMC10 scEMC10 Exacerbated steatosis
+neutralizing antibody ER stress EMC1
+EMC7
+EMC5 ER membrane P PERK EMC6 EMC4
+EMC2
+EMC3 HFD/MCD
+Physiological Non-physiological mEMC10 lentivirus P
+Mild ER stress Severe ER stress eIF2α Mitigated steatosis
+(HFD) (MCD/Tunicamycin)
+AAV8-mEMC10
+ATF4
+TM
+Mitigated steatosis Exacerbated steatosis
+CHOP
+Mitigated steatosis
+Human cohort
+4
+p mEMC10/18S * <0.05 Serum scEMC10
+*** * ** *** ** *** *** *** *** rRNA SerumscEMC10
+p ** <0.01
+scEMC10 p = 0.0006 * *** p <0.0001 10 8 p *** <0.001 p = 0.0130 mEMC10 ** *** *** ** ** ** p <0.0001
+CHOP p = 0.0011 *** *** *** ** * 8 (ng/ml) ** Cor 1.0 p = 0.0008 6
+0.5 ATF4 ** *** ** * expression
+0.0 6 Histopathology CD36 ** ***
+-0.5 Caucasian 4
+Liver fat Analysis -1.0 *** *** *** * *** *** *** *** 4
+ALT mRNA *** ** ** *** *** *** *** scEMC10
+2
+AST *** ** * *** *** *** *** 2 Serum MRI-PDFF Biopsy
+GGT *** ** ** *** *** *** ***
+0 Control MASLD qPCR Serum 0 <5 5-10 10-25 >25 Relative <5 5-10 10-25 >25 scEMC10scEMC10mEMC10CHOPATF4CD36Liverfat ALT AST GGT
+Liver fat (%) Liver fat (%) Serum
+GLP-1RA GLP-1RA treatment treatment 30 r = 0.328, p = 0.0337
+p = 0.0251 20 40
+p <0.0001
+30 15 (%) 20 (ng/ml) fat 10
+10 Chinese GLP-1RAs treatment Analysis (%)fat 20
+3 months 0 ΔLiver
+5 Serum MRI-PDFF Liver 10 MASLD scEMC10 -10
+0 -0.6 -0.3 0.0 0.3 0.6 0.9 1.2
+Baseline 3 months later Δlg -scEMC10 (ng/ml)
+Highlights Impact and implications
+scEMC10 promotes, while mEMC10 suppresses, hepatic We have shown the role of EMC10 in the regulation of energy
+ER stress and steatosis in mice. homeostasis and obesity. In this study, we determine the distinct
+roles of the two isoforms of EMC10 in the regulation of hepatic
+scEMC10-neutralizing antibody ameliorates hependoplasmic reticulum stress and steatosis in mice, and report on
+atosteatosis in mice with fatty liver.
+the associations of the different EMC10 isoforms with metabolic
+Serum scEMC10 positively, while hepatic mEMC10 nega- dysfunction-associated steatotic liver disease in humans. Our
+tively, correlates with MASLD in humans. ﬁndings delineate a novel regulatory axis for hepatosteatosis and
+identify EMC10 as a modulator of the PERK-eIF2a-ATF4 signaling
+GLP-1RAs decrease both serum scEMC10 and liver fat cascade that may be of broad physiological signiﬁcance. Morecontent in participants with MASLD. over, our pre-clinical and clinical studies provide evidence of the
+therapeutic potential of targeting scEMC10 in MASLD.
+https://doi.org/10.1016/j.jhep.2024.03.047 e92
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/bycd/4.0//). J. Hepatol. 2024, 81, 479–491
+[TABLE 1]
+** ********* | ***
+******* ****** ****** ***** | ** **
+[/TABLE]

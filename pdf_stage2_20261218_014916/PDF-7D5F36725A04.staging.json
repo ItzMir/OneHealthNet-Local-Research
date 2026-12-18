@@ -1,0 +1,66 @@
+{
+  "source": {
+    "source_code": "PDF-7D5F36725A04",
+    "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "issuing_organization": "REVIEW_REQUIRED",
+    "version": "REVIEW_REQUIRED",
+    "jurisdiction": "REVIEW_REQUIRED",
+    "source_url": "",
+    "license_note": "STAGING ONLY — confirm source metadata and reuse rights before import.",
+    "reuse_permission_status": "pending_review",
+    "permission_reference": ""
+  },
+  "excerpts": [
+    {
+      "section_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease · PDF page 1 · passage 1",
+      "page_reference": "localpdf://Title-Page_kint.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "KDIGO 2024 Clinical Practice Guideline for\nthe Evaluation and Management\nof Chronic Kidney Disease\nPublication of the supplement was sponsored by\nKidney Disease: Improving Global Outcomes (KDIGO).\nThis article is published as part of a supplement sponsored by Kidney Disease: Improving Global Outcomes\n(KDIGO). The opinions or views expressed in this supplement are those of the authors and do not necessarily\nreﬂect the opinions or recommendations of the International Society of Nephrology or Elsevier.\nPractitioners and researchers must always rely on their own experience and knowledge in evaluating and\nusing any information, methods, compounds, or experiments described herein."
+    },
+    {
+      "section_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease · PDF page 1 · passage 2",
+      "page_reference": "localpdf://Title-Page_kint.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "researchers must always rely on their own experience and knowledge in evaluating and\nusing any information, methods, compounds, or experiments described herein. Because of rapid advances in\nthe medical sciences, in particular, independent veriﬁcation of diagnoses and drug dosages should be made.\nTo the fullest extent of the law, no responsibility is assumed by the publisher, Kidney Disease: Improving\nGlobal Outcomes (KDIGO), nor the International Society of Nephrology for any injury and/or damage to\npersons or property as a matter of products liability, negligence or otherwise, or from any use or operation of\nany methods, products, instructions or ideas contained in the material herein.\nOfﬁcial Journal of the\nInternational Society of Nephrology\nElsevier\n[TABLE 1]\n| KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease |\n[/TABLE]"
+    }
+  ],
+  "recommendations": [],
+  "document_metadata": {
+    "file_name": "Title-Page_kint.pdf",
+    "file_sha256": "7d5f36725a04601875f57474271f58b8a56d9fdcfb3e162a5ccade31b3d78f42",
+    "file_size_bytes": 53560,
+    "page_count": 1,
+    "pages_with_extractable_text": 1,
+    "pages_ocr": [],
+    "pages_needing_visual_review": [
+      1
+    ],
+    "pages_with_embedded_images": [
+      1
+    ],
+    "total_extracted_characters": 1408,
+    "excerpt_count": 2,
+    "ocr_requested": false,
+    "status": "ok",
+    "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+    "page_details": [
+      {
+        "page_number": 1,
+        "extraction_method": "text_layer",
+        "character_count": 1408,
+        "table_count": 1,
+        "embedded_image_count": 1,
+        "needs_visual_review": true,
+        "ocr_or_render_note": ""
+      }
+    ],
+    "staging_only": true
+  },
+  "workflow_status": "staging_only_not_importable",
+  "review_flags": {
+    "source_metadata_review_required": true,
+    "reuse_permission_review_required": true,
+    "clinical_excerpt_review_required": true,
+    "flowchart_and_table_visual_review_required": true
+  }
+}

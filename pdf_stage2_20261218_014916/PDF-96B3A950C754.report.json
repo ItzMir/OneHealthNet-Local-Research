@@ -1,0 +1,40 @@
+{
+  "file_name": "Correspondence-on-“Incidence-and-predictors-of-hep.pdf",
+  "file_sha256": "96b3a950c75453cfaac364a607acc8a0727519295fcb2975738bae127a46224f",
+  "file_size_bytes": 310187,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 11246,
+  "excerpt_count": 12,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 9480,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 1766,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

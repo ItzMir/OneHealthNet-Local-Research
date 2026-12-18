@@ -1,0 +1,212 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Hepatic phenotypes of EFL1-related Shwachman-Diamond
+syndrome in a biopsy-validated study
+To the Editor: signiﬁcant degree of liver ﬁbrosis. Other possible causes of
+Shwachman Diamond syndrome (SDS), an inherited bone liver-related phenotypes were excluded through clinical exmarrow failure syndrome, is characterized by exocrine aminations (Table S2).
+pancreatic deﬁciency, predisposition to myeloid malig- Bone marrow puncture revealed increased production of
+nancies, and skeletal dysplasia. Other symptoms also include granulocyte and erythrocyte series and a signiﬁcantly
+hepatic and renal involvement. Hepatomegaly and amino- elevated megakaryocyte count and thrombocytopenia. Hetransaminase elevation can be observed at an early age in patic venous pressure gradient (30.4 cmH2O) was calculated
+patients with SDS, typically with an overall good prognosis. A from a transjugular liver biopsy. Histopathological examinafollow-up with mild cholestasis may reﬂect primary alter- tion showed hepatic parenchymal separation by ﬁbrosis
+ations in liver metabolism in SDS. During longer follow-up, no septa and disordered hepatocyte plate arrangement (Fig. 1E).
+major liver abnormalities are expected.1 Biallelic pathogenic Immunohistochemical analysis was consistent with G1S3
+variants in the SBDS gene account for the majority of SDS (inﬂammation level 1, and liver ﬁbrosis level 3), suggesting
+cases.2,3 Recently, biallelic mutations in the DNAJC21 gene atypical liver ﬁbrosis.
+and EFL1 gene and de novo dominant mutations of the Two heterozygous novel variants in the EFL1 gene
+SRP54 gene have been linked to SDS or SDS-like pheno- (NM_024580.6), the c.1581_1587delCAAATAC (p.K528Vfs*11)
+types.4,5 The EFL1 gene, located on chromosome 15q25.2, and c.74T>C (p.L25S) mutations, were identiﬁed. Sanger
+encodes the elongation factor-like GTPase 1 protein.6 sequencing conﬁrmed that two mutations came from her
+Currently, only 13 mutations have been reported in 18 pa- healthy mother and father, respectively (Fig. 1B,D). These two
+tients worldwide (Table S1, Fig. S1). In China, no SDS cases variants were predicted to be deleterious by multiple in silico
+with EFL1 gene mutations have been recorded. Here we tools and classiﬁed as pathogenic and likely pathogenic,
+report a Chinese female patient with two novel EFL1 muta- respectively (Table S3).
+tions, who exhibited cirrhosis and thrombocytopenia and was The frameshift mutation p.K528Vfs*11 is located in the
+diagnosed with SDS. crucial functional dynamic domain II, introducing a premature
+A 44-year-old Chinese woman was admitted to our hospital termination codon and resulting in the loss of part of domain
+in June 2020. She had a 1-month history of abdominal II, as well as the domains III, IV, and V (Fig. S1). The III/IV
+distension and lower-limb edema, as well as a 14-year history domains of EFL1 bind to its cofactor SBDS II/III domains
+of mild thrombocytopenia. She had a lengthy history of mod- resulting in the establishment of a low-afﬁnity binding mode
+erate diarrhea, but no history of liver disease, alcohol or to- on the ribosome. They facilitate the dissociation of eIF6 by
+bacco use. She exhibited malnourishment (BMI 16.5) and further rotational displacement of SBDS and an SBDSpectus carinatum and splenomegaly on physical examination. dependent conformational change of EFL1.7 Loss of these
+Following clinical examinations, whole-exome sequencing domains may impede the allosteric activation of EFL1 and
+(WES) was used to identify the genetic results (Fig. 1A). hinder the eviction of eIF6 from the nascent 60S. Domain V
+Leukopenia and thrombocytopenia were observed in her acts in mediating SBDS’s repositioning around helix 69.8
+initial hematologic examination (white blood cell [WBC]: 2.6 Protein structure change analysis of mutation p.L25S in-
+×109/L; platelet [PLT]: 37×109/L), and subsequently progressed dicates that the mutation results in a clash (Fig. S2A,B) that
+into severe pancytopenia (hemoglobin: 89 g/L; WBC: 0.94×109/ may compromise the stability of the protein structure. In
+L; PLT: 29×109/L). Additionally, she showed elevated liver en- addition, this mutation impacts the amino acids that are
+zymes (alanine aminotransferase: 44 U/L; aspartate amino- highly conserved across species (Fig. S2C). Thus, we
+transferase: 42 U/L) and decreased albumin (30 g/L), concluded that the p.K528Vfs*11 and p.L25S mutations
+cholinesterase (3,424 U/L), and prothrombin time activity hinder the function of EFL1 protein and validate the diagnosis
+(48.7%). Pancreatic function tests revealed low serum amylase of SDS resulting from EFL1 gene mutations.
+(8 U/L) and low stool fecal elastase. While liver symptoms are typically mild in most patients with
+The abdominal MRI showed diffuse liver damage, SDS, we report on a Chinese patient with severe cirrhosis
+cirrhosis, splenomegaly, mild ascites, splenic vein tortuosity, symptoms related to SDS for the ﬁrst time. After treatment, the
+splenic vein thrombosis, and abnormal perfusion signals in patient’s condition remained stable until follow-up in October
+the liver during the arterial phase. Cholecystitis and an 2021. This case suggests that we should reconsider the
+indistinct pancreatic margin were also detected (Fig. 1C). The severity of the liver phenotype related to SDS. Genetic testing is
+liver stiffness measurement was 14.7 kPa, indicating a crucial for the diagnosis of SDS.
+Journal of Hepatology, September 2024. vol. 81 j e102–e104
+[TABLE 1]
+Letter to the Editor |
+Hepatic phenotypes of EFL1-r | elated Shwachman-Diamond
+syndrome in a biop | sy-validated study
+TotheEditor: | significant degree of liver fibrosis. Other possible causes of
+Shwachman Diamond syndrome (SDS), an inherited bone | liver-related phenotypes were excluded through clinical exmarrow failure syndrome, is characterized by exocrine | aminations (Table S2).
+pancreatic deficiency, predisposition to myeloid malig- | Bone marrow puncture revealed increased production of
+nancies,andskeletaldysplasia.Othersymptomsalsoinclude | granulocyte and erythrocyte series and a significantly
+hepatic and renal involvement. Hepatomegaly and amino- | elevated megakaryocyte count and thrombocytopenia. Hetransaminase elevation can be observed at an early age in | patic venous pressure gradient (30.4 cmH O) was calculated 2
+patientswithSDS,typicallywithanoverallgoodprognosis.A | from a transjugular liver biopsy. Histopathological examinafollow-up with mild cholestasis may reflect primary alter- | tion showed hepatic parenchymal separation by fibrosis
+ationsinlivermetabolisminSDS.Duringlongerfollow-up,no | septaanddisorderedhepatocyteplatearrangement(Fig.1E).
+major liver abnormalities are expected.1 Biallelic pathogenic | Immunohistochemical analysis was consistent with G1S3
+variants in the SBDS gene account for the majority of SDS | (inflammation level 1, and liver fibrosis level 3), suggesting
+cases.2,3 Recently, biallelic mutations in the DNAJC21 gene | atypical liver fibrosis.
+and EFL1 gene and de novo dominant mutations of the | Two heterozygous novel variants in the EFL1 gene
+SRP54 gene have been linked to SDS or SDS-like pheno- | (NM_024580.6), the c.1581_1587delCAAATAC (p.K528Vfs*11)
+types.4,5 The EFL1 gene, located on chromosome 15q25.2, | and c.74T>C (p.L25S) mutations, were identified. Sanger
+encodes the elongation factor-like GTPase 1 protein.6 | sequencing confirmed that two mutations came from her
+Currently, only 13 mutations have been reported in 18 pa- | healthy mother and father, respectively (Fig. 1B,D). These two
+tients worldwide (Table S1, Fig. S1). In China, no SDS cases | variants were predicted to be deleterious by multiple in silico
+with EFL1 gene mutations have been recorded. Here we | tools and classified as pathogenic and likely pathogenic,
+report a Chinese female patient with two novel EFL1 muta- | respectively(TableS3).
+tions,whoexhibitedcirrhosisandthrombocytopeniaandwas | The frameshift mutation p.K528Vfs*11 is located in the
+diagnosed with SDS. | crucialfunctionaldynamicdomainII,introducingapremature
+A44-year-oldChinesewomanwasadmittedtoourhospital | termination codon and resulting in the loss of part of domain
+in June 2020. She had a 1-month history of abdominal | II, as well as the domains III, IV, and V (Fig. S1). The III/IV
+distension and lower-limb edema, as wellas a 14-year history | domains of EFL1 bind to its cofactor SBDS II/III domains
+of mild thrombocytopenia. She had a lengthy history of mod- | resulting in the establishment of a low-affinity binding mode
+erate diarrhea, but no history of liver disease, alcohol or to- | on the ribosome. They facilitate the dissociation of eIF6 by
+bacco use. She exhibited malnourishment (BMI 16.5) and | further rotational displacement of SBDS and an SBDSpectus carinatum and splenomegaly on physical examination. | dependent conformational change of EFL1.7 Loss of these
+Following clinical examinations, whole-exome sequencing | domains may impede the allosteric activation of EFL1 and
+(WES)wasusedtoidentifythegeneticresults(Fig.1A). | hinder the eviction of eIF6 from the nascent 60S. Domain V
+Leukopenia and thrombocytopenia were observed in her | acts in mediating SBDS’s repositioning around helix 69.8
+initial hematologic examination (white blood cell [WBC]: 2.6 | Protein structure change analysis of mutation p.L25S in-
+×109/L;platelet[PLT]:37×109/L),andsubsequentlyprogressed | dicates that the mutation results in a clash (Fig. S2A,B) that
+intoseverepancytopenia(hemoglobin:89g/L;WBC:0.94×109/ | may compromise the stability of the protein structure. In
+L; PLT: 29×109/L). Additionally, she showed elevated liver en- | addition, this mutation impacts the amino acids that are
+zymes (alanine aminotransferase: 44 U/L; aspartate amino- | highly conserved across species (Fig. S2C). Thus, we
+transferase: 42 U/L) and decreased albumin (30 g/L), | concluded that the p.K528Vfs*11 and p.L25S mutations
+cholinesterase (3,424 U/L), and prothrombin time activity | hinderthefunctionofEFL1proteinandvalidatethediagnosis
+(48.7%).Pancreaticfunctiontestsrevealedlowserumamylase | of SDS resulting from EFL1 gene mutations.
+(8U/L)andlowstool fecalelastase. | Whileliversymptomsaretypicallymildinmostpatientswith
+The abdominal MRI showed diffuse liver damage, | SDS, we report on a Chinese patient with severe cirrhosis
+cirrhosis, splenomegaly, mild ascites, splenic vein tortuosity, | symptomsrelatedtoSDSforthefirsttime.Aftertreatment,the
+splenic vein thrombosis, and abnormal perfusion signals in | patient’s condition remained stable until follow-up in October
+the liver during the arterial phase. Cholecystitis and an | 2021. This case suggests that we should reconsider the
+indistinctpancreaticmarginwerealsodetected(Fig.1C).The | severityoftheliverphenotyperelatedtoSDS.Genetictestingis
+liver stiffness measurement was 14.7 kPa, indicating a | crucialforthediagnosisofSDS.
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Letter to the Editor
+A
+B D
+c.1581_1587delCAAATAC c.74T>C
+I
+c.74T>C c.1581_1587delCAAATAC
+Proband
+II
+c.1581_1587
+delCAAATAC Father
+III c.74T>C
+c.74T>C
+MotherC
+Son
+E
+Fig. 1. Genotypic and phenotypic characteristics of the EFL1 patient. (A) Affected organs of the patient and disease diagnosis process. (B) Pedigree chart of the
+family in three generations. Arrow indicated the proband. Her parents and son are healthy carriers. (C) MRI image of the abdomen (portal phase; axial view). Arrow
+points to the pancreas of a normal person (upper image), with intact architecture; and the patient (lower image), with indistinct border and peripancreatic fatty inﬁltration. (D) Sanger sequencing of the two EFL1 mutations. The EFL1 c.1581_1587delCAAATAC mutation at position chr15:82512017 and c.74T>C mutation at position
+chr15:82554046 from her mother and father, respectively. Shown with antisense sequence. (E) The pathological ﬁndings of liver tissues via H&E staining (x100).
+Histopathological analysis shows the enlargement of portal area, hyperplasia of ﬁbrous tissue and formation of ﬁbrous septa. Mild inﬂammatory cell inﬁltration was
+present, with no inﬂammatory cells at the interface region.
+Journal of Hepatology, September 2024. vol. 81 j e102–e104 e103
+
+======================== PAGE 3 [text_layer] ========================
+Bing Zhu1 *Corresponding author. Address: 100 West Fourth Ring Middle Road,
+Yibing Guo2 Fengtai District, Beijing, China, 13651189002.
+Sa Lv1 E-mail address: youshaoli1972@163.com (S. You)
+Xiuxin Ling3 Received 25 December 2023; Received in revised form 19 April 2024;
+Shaoli You1,* Accepted 19 April 2024; Available online 3 May 2024
+1Department of Liver Diseases, Fifth Medical Center of Chinese PLA https://doi.org/10.1016/j.jhep.2024.04.030
+General Hospital, Beijing, 100039, China
+2Bioengineering, Beijing, China © 2024 European Association for the Study of the Liver. Published by
+3Running Gene Inc., Beijing, China Elsevier B.V. All rights reserved.
+Financial support Supplementary data
+This work was supported by grants from the Capital Clinical Characteristic Supplementary data to this article can be found online at https://doi.org/10.1016/
+Application Research on Funded Projects (No: Z151100004015019), and Inno- j.jhep.2024.04.030.
+vation Team and Talents Cultivation Program of National Administration of
+Traditional Chinese Medicine (No: ZYYCXTD-C-202005). References
+Author names in bold designate shared co-ﬁrst authorship
+Conﬂict of interest
+[1] Toiviainen-Salo S, Durie PR, Numminen K, et al. The natural history of
+All authors declare that there is no potential conﬂict of interest.
+Shwachman-Diamond syndrome-associated liver disease from childhood to
+Please refer to the accompanying ICMJE disclosure forms for further details.
+adulthood. J Pediatr 2009;155(6):807–811.e2.
+[2] Reilly CR, Shimamura A. Predisposition to myeloid malignancies in
+Shwachman-Diamond syndrome: biological insights and clinical advances.
+Authors’ contributions Blood 2023;141(13):1513–1523.
+BZ designed and performed the study. YG performed data analysis. SL collected [3] Shwachman H, Diamond LK, Oski FA, et al. The syndrome of pancreatic
+and interpreted the clinical data. BZ, YG, and XL wrote the manuscript. SY insufﬁciency and bone marrow dysfunction. J Pediatr 1964;65:645–663.
+conceived and supervised the research. All authors reviewed the manuscript. [4] Thompson AS, Giri N, Gianferante DM, et al. Shwachman Diamond syndrome: narrow genotypic spectrum and variable clinical features. Pediatr
+Res 2022;92(6):1671–1680.
+[5] Morini J, Nacci L, Babini G, et al. Whole exome sequencing discloses hetEthics approval statement
+erozygous variants in the DNAJC21 and EFL1 genes but not in SRP54 in 6 out
+This study was conducted in accordance with the principles of the Declaration of of 16 patients with Shwachman-Diamond Syndrome carrying biallelic SBDS
+Helsinki and approved by the Institutional Review Board of the Fifth Medical mutations. Br J Haematol 2019;185(3):627–630.
+Center of Chinese PLA General Hospital. [6] Basu U, Si K, Warner JR, et al. The Saccharomyces cerevisiae TIF6 gene
+encoding translation initiation factor 6 is required for 60S ribosomal subunit
+biogenesis. Mol Cel Biol 2001;21(5):1453–1462.
+Patient consent statement [7] Weis F, Giudice E, Churcher M, et al. Mechanism of eIF6 release from the
+nascent 60S ribosomal subunit. Nat Struct Mol Biol 2015;22(11):914–919.
+Written informed consent was obtained from the patient for gene sequencing and
+[8] Tan S, Kermasson L, Hoslin A, et al. EFL1 mutations impair eIF6 release to
+the publication of the case report.
+cause Shwachman-Diamond syndrome. Blood 2019;134(3):277–290.
+e104 Journal of Hepatology, September 2024. vol. 81 j e102–e104
+[TABLE 1]
+| Bing | Zhu1 | *Correspondingauthor.Address:100WestFourthRingMiddleRoad,
+| Yibing | Guo2 | FengtaiDistrict,Beijing,China,13651189002.
+| S | aLv1 | E-mailaddress:youshaoli1972@163.com(S.You)
+| | 3 |
+| Xiuxin | Ling | Received25December2023;Receivedinrevisedform19April2024;
+| ShaoliY | ou1,* | Accepted19April2024;Availableonline3May2024
+1DepartmentofLiverDiseases,FifthMedicalCenterof | Chines | ePLA | https://doi.org/10.1016/j.jhep.2024.04.030
+GeneralHospital,Beijing,1 | 00039, | China |
+2Bioengineering, | Beijing, | China | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+3 | | | ElsevierB.V.Allrightsreserved.
+RunningGeneInc., | Beijing, | China |
+Financialsupport | | | Supplementarydata
+This work was supported by grants from the Capital Clinica | l Charac | teristic | Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+ApplicationResearchonFundedProjects(No:Z151100004015 | 019),and | Inno- | j.jhep.2024.04.030.
+vation Team and Talents Cultivation Program of National A | dministrat | ion of |
+TraditionalChineseMedicine(No:ZYYCXTD-C-202005). | | | References
+| | | Authornamesinbolddesignatesharedco-firstauthorship
+Conflictofinterest | | |
+Allauthorsdeclarethatthereisnopotentialconflictofinterest. | | | [1] Toiviainen-Salo S, Durie PR, Numminen K, et al. The natural history of
+PleaserefertotheaccompanyingICMJEdisclosureformsfo | rfurther | details. | Shwachman-Diamondsyndrome-associatedliverdiseasefromchildhoodto –
+| | | adulthood.JPediatr2009;155(6):807 811.e2.
+| | | [2] Reilly CR, Shimamura A. Predisposition to myeloid malignancies in
+| | | Shwachman-Diamond syndrome: biological insights and clinical advances.
+Authors’contributions | | | Blood2023;141(13):1513–1523.
+BZdesignedandperformedthestudy.YGperformeddataanalys | is.SLco | llected | [3] Shwachman H, Diamond LK, Oski FA, et al. The syndrome of pancreatic
+and interpreted the clinical data. BZ, YG, and XL wrote the | manuscri | pt. SY | insufficiencyandbonemarrowdysfunction.JPediatr1964;65:645–663.
+conceivedandsupervisedtheresearch.Allauthorsreviewedthe | manusc | ript. | [4] Thompson AS, Giri N, Gianferante DM, et al. Shwachman Diamond syn-
+| | | drome: narrow genotypic spectrum and variable clinical features. Pediatr
+| | | Res2022;92(6):1671–1680.
+Ethicsapprovalstatement | | | [5] MoriniJ,NacciL,BabiniG,etal.Wholeexomesequencingdiscloseshet-
+| | | erozygousvariantsintheDNAJC21andEFL1genesbutnotinSRP54in6out
+Thisstudywasconductedinaccordancewiththeprinciplesofth | eDeclara | tionof | of16patientswithShwachman-DiamondSyndromecarryingbiallelicSBDS
+Helsinki and approved by the Institutional Review Board of th | e Fifth M | edical | mutations.BrJHaematol2019;185(3):627–630.
+CenterofChinesePLAGeneralHospital. | | | [6] Basu U, Si K, Warner JR, et al. The Saccharomyces cerevisiae TIF6 gene
+| | | encodingtranslationinitiationfactor6isrequiredfor60Sribosomalsubunit
+| | | biogenesis.MolCelBiol2001;21(5):1453–1462.
+Patientconsentstatement | | | [7] WeisF,GiudiceE,ChurcherM,etal.MechanismofeIF6releasefromthe
+| | | nascent60Sribosomalsubunit.NatStructMolBiol2015;22(11):914–919.
+Writteninformedconsentwasobtainedfromthepatientforgene | sequenci | ngand | [8] TanS,KermassonL,HoslinA,etal.EFL1mutationsimpaireIF6releaseto
+thepublicationofthecasereport. | | | –
+| | | causeShwachman-Diamondsyndrome.Blood2019;134(3):277 290.
+e104 JournalofHepa | tology, | Septemb | er2024.vol.81je102–e104
+[/TABLE]

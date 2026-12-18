@@ -1,0 +1,49 @@
+{
+  "file_name": "Individuals-with-cardiometabolic-risk-factors-are-.pdf",
+  "file_sha256": "6a2a0ab9ff32a133472c2592aedb9d8137a419be38ad0ed14d775a926992cef1",
+  "file_size_bytes": 366600,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    2
+  ],
+  "pages_with_embedded_images": [
+    2
+  ],
+  "total_extracted_characters": 19698,
+  "excerpt_count": 21,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 5998,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 10279,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 3421,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

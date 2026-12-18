@@ -1,0 +1,126 @@
+{
+  "file_name": "JNJ-73763989-and-bersacapavir-treatment-in-nucleos.pdf",
+  "file_sha256": "cda793ae6941eb3b15e418cb809e3a0976fc48117d6c4b80eb2ffa2275529cc9",
+  "file_size_bytes": 881200,
+  "page_count": 12,
+  "pages_with_extractable_text": 12,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [],
+  "pages_with_embedded_images": [],
+  "total_extracted_characters": 90786,
+  "excerpt_count": 92,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 3955,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 9213,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 12601,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "text_layer",
+      "character_count": 8636,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 5,
+      "extraction_method": "text_layer",
+      "character_count": 5024,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 6,
+      "extraction_method": "text_layer",
+      "character_count": 1765,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 7,
+      "extraction_method": "text_layer",
+      "character_count": 6055,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 8,
+      "extraction_method": "text_layer",
+      "character_count": 2228,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 9,
+      "extraction_method": "text_layer",
+      "character_count": 7061,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 10,
+      "extraction_method": "text_layer",
+      "character_count": 13771,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 11,
+      "extraction_method": "text_layer",
+      "character_count": 14961,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 12,
+      "extraction_method": "text_layer",
+      "character_count": 5516,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

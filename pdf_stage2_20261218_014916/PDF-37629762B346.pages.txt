@@ -1,0 +1,156 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Association between antiviral treatments and fracture in
+elderly patients with HBV needs further evaluation
+To the Editor: survival analysis.7 Moreover, the process of calculating the
+We read with great interest the article titled ‘Long-term use of difference in two restricted mean survival times is always valid
+tenofovir disoproxil fumarate increases fracture risk in elderly without any model assumptions.8 We suggest that if the aupatients with chronic hepatitis B’ published in a recent issue of thors added more comprehensive statistical methods into their
+the Journal of Hepatology.1 The topic is particularly intriguing subgroup analysis, it may solve this problem.
+as it explores the impact of entecavir (ETV) and tenofovir dis- Thirdly, the study did not investigate the impact of switching
+oproxil (TDF) on the risk of bone fracture in patients with therapies. It would be helpful to gain insight into the managechronic hepatitis B based on a real-world territory-wide cohort. ment of patients during the transition of antiviral therapy. For
+Their ﬁndings revealed that long-term TDF treatment for 2 years instance, evaluating whether there is a decline in the frequency
+or more is associated with a higher incidence of bone fracture of fractures in patients who initially were prescribed TDF but
+in older patients. Although the study was elegantly designed later switched to ETV or tenofovir alafenamide.
+and inspiring, we believe that certain aspects warrant Fourthly, previous studies have demonstrated that calcium
+further discussion. intake and selenium levels can impact bone mineral density at
+Firstly, the inclusion criteria of this study did not clearly speciﬁc skeletal sites and are associated with bone metabolism
+specify whether the enrolled patients exhibited traits related to and remodeling.9 Moreover, physical activity is an important
+osteoporosis or sarcopenia. It is crucial to note that osteo- modiﬁable risk factor for osteoporosis and has the potential to
+sarcopenia is a common complication among patients with mitigate the risk of hip fractures in older women, although the
+chronic liver disease, exhibiting a signiﬁcantly higher preva- speciﬁc type and duration of activity necessary have yet to be
+lence among those with cirrhosis compared to those without.2,3 established.10 In order to further validate whether long-term use
+Additionally, individuals with osteosarcopenia are signiﬁcantly of TDF increases the risk of fractures in elderly patients with
+more likely to experience falls, fractures, and mortality than in chronic hepatitis B, it is advisable to ensure consistency in
+non-osteosarcopenic groups. Therefore, this information is terms of physical activity intensity and diet composition beimperative for the readers’ knowledge, and baseline variables tween the two groups.
+which should include bone mineral density and sarcopenia in- In conclusion, while acknowledging the aforementioned
+dex prior to the antiviral treatments are needed to draw a points that merit careful consideration, we are genuinely
+robust conclusion. grateful for the contribution of Yip et al. in their work, and their
+Secondly, we noted that TDF-treated patients with a match ﬁndings support the current treatment guidelines, advocating
+were older and more likely to be female, as per the propensity for the customization of antiviral therapy based on age
+score-matching. The authors discovered that patients receiving and comorbidities.
+TDF had a higher risk of developing incident fractures
+compared to those treated with ETV after 24 months (weighted Jia-Lin Wu
+subdistribution hazard ratio 2.33, 95% CI 1.20–4.55, p = 0.014 Jun-Yang Luo
+for age >65 years; weighted subdistribution hazard ratio 2.12, Zai-Bo Jiang*
+95% CI 1.01–4.46, p = 0.047 for age >70 years).1 Similarly, age Department of Interventional Radiology, The Third Afﬁliated Hospital of
+and sex could both be risk factors for osteoporosis and Sun Yat-sen University, Guangzhou 510630, China
+fracture, which occur as part of the natural aging process, *Corresponding author. Address: Department of Interventional
+particularly in relation to menopause and the alterations in sex Radiology, The Third Afﬁliated Hospital, Sun Yat-sen University, 600
+hormones that accompany advancing age.4,5 Additionally, the Tianhe Road, Guangzhou 510630, China.
+intersection of the cumulative risk curves between the two E-mail address: jiangzbo@mail.sysu.edu.cn (Z.-B. Jiang)
+groups in Fig. 3B should not be ignored. Importantly, the Received 9 February 2024; Received in revised form 8 March 2024;
+conventional method of using the competing risk model and Accepted 11 March 2024; Available online 26 March 2024
+hazard ratio for assessing the long-term treatment outcome https://doi.org/10.1016/j.jhep.2024.03.028
+can be suboptimal in terms of interpretation and power in this
+study.6 Restricted mean survival time is suggested to quantify © 2024 European Association for the Study of the Liver. Published by
+Elsevier B.V. All rights reserved.the treatment effect and has been discussed extensively in
+Financial support Conﬂict of interest
+The authors received no ﬁnancial support to produce this manuscript. The authors declare that they have no competing interests.
+Please refer to the accompanying ICMJE disclosure forms for further details.
+Journal of Hepatology, September 2024. vol. 81 j e108–e109
+[TABLE 1]
+Letter to the Editor |
+Association between antivira | l treatments and fracture in
+elderly patients with HBV | needs further evaluation
+TotheEditor: | survival analysis.7 Moreover, the process of calculating the
+We read with great interest the article titled ‘Long-term use of | differenceintworestrictedmeansurvivaltimesisalwaysvalid
+tenofovir disoproxil fumarate increases fracture risk in elderly | without any model assumptions.8 We suggest that if the aupatientswithchronichepatitisB’publishedinarecentissueof | thorsaddedmorecomprehensivestatisticalmethodsintotheir
+the Journal of Hepatology.1 The topic is particularly intriguing | subgroup analysis,itmaysolvethisproblem.
+as it explores the impact of entecavir (ETV) and tenofovir dis- | Thirdly,thestudydidnotinvestigatetheimpactofswitching
+oproxil (TDF) on the risk of bone fracture in patients with | therapies. It would be helpful to gain insight into the managechronichepatitisBbasedonareal-worldterritory-widecohort. | ment of patients during the transition of antiviral therapy. For
+Theirfindingsrevealedthatlong-termTDFtreatmentfor2years | instance,evaluatingwhetherthereisadeclineinthefrequency
+ormoreisassociatedwithahigherincidenceofbonefracture | of fractures in patients who initially were prescribed TDF but
+in older patients. Although the study was elegantly designed | laterswitched toETVortenofoviralafenamide.
+and inspiring, we believe that certain aspects warrant | Fourthly, previous studies have demonstrated that calcium
+furtherdiscussion. | intakeandseleniumlevelscanimpactbonemineraldensityat
+Firstly, the inclusion criteria of this study did not clearly | specificskeletalsitesandareassociatedwithbonemetabolism
+specifywhethertheenrolledpatientsexhibitedtraitsrelatedto | and remodeling.9 Moreover, physical activity is an important
+osteoporosis or sarcopenia. It is crucial to note that osteo- | modifiableriskfactorforosteoporosisandhasthepotentialto
+sarcopenia is a common complication among patients with | mitigate the risk of hip fractures in older women, although the
+chronic liver disease, exhibiting a significantly higher preva- | specifictypeanddurationofactivitynecessaryhaveyettobe
+lenceamongthosewithcirrhosiscomparedtothosewithout.2,3 | established.10Inordertofurthervalidatewhetherlong-termuse
+Additionally, individuals with osteosarcopenia are significantly | of TDF increases the risk of fractures in elderly patients with
+more likely to experience falls, fractures, and mortality than in | chronic hepatitis B, it is advisable to ensure consistency in
+non-osteosarcopenic groups. Therefore, this information is | terms of physical activity intensity and diet composition beimperative for the readers’ knowledge, and baseline variables | tweenthetwogroups.
+which should include bone mineral density and sarcopenia in- | In conclusion, while acknowledging the aforementioned
+dex prior to the antiviral treatments are needed to draw a | points that merit careful consideration, we are genuinely
+robustconclusion. | gratefulforthecontributionofYipetal.intheirwork,andtheir
+Secondly,wenotedthatTDF-treatedpatientswithamatch | findings support the current treatment guidelines, advocating
+wereolderandmorelikelytobefemale,asperthepropensity | for the customization of antiviral therapy based on age
+score-matching.Theauthorsdiscoveredthatpatientsreceiving | andcomorbidities.
+TDF had a higher risk of developing incident fractures |
+comparedtothosetreatedwithETVafter24months(weighted | Jia-LinWu
+subdistributionhazardratio2.33,95%CI1.20–4.55,p=0.014 | Jun-Yang Luo
+for age >65 years; weighted subdistribution hazard ratio 2.12, | Zai-BoJiang*
+95%CI1.01–4.46,p=0.047forage>70years).1Similarly,age | DepartmentofInterventionalRadiology,TheThirdAffiliatedHospitalof
+and sex could both be risk factors for osteoporosis and | SunYat-senUniversity,Guangzhou510630,China
+fracture, which occur as part of the natural aging process, | *Correspondingauthor.Address:DepartmentofInterventional
+particularlyinrelationtomenopauseandthealterationsinsex | Radiology,TheThirdAffiliatedHospital,SunYat-senUniversity,600
+hormones that accompany advancing age.4,5 Additionally, the | TianheRoad,Guangzhou510630,China.
+intersection of the cumulative risk curves between the two | E-mailaddress:jiangzbo@mail.sysu.edu.cn(Z.-B.Jiang)
+groups in Fig. 3B should not be ignored. Importantly, the |
+| Received9February2024;Receivedinrevisedform8March2024;
+conventional method of using the competing risk model and | Accepted11March2024;Availableonline26March2024
+hazard ratio for assessing the long-term treatment outcome | https://doi.org/10.1016/j.jhep.2024.03.028
+can besuboptimal in terms of interpretation and power in this |
+study.6Restricted meansurvivaltimeissuggested to quantify | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+the treatment effect and has been discussed extensively in | ElsevierB.V.Allrightsreserved.
+Financialsupport | Conflictofinterest
+Theauthorsreceivednofinancialsupporttoproducethismanuscript. | Theauthorsdeclarethattheyhavenocompetinginterests.
+| PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails.
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Letter to the Editor
+Authors’ contributions [4] Kanis JA, Cooper C, Rizzoli R, et al. European guidance for the diagnosis
+and management of osteoporosis in postmenopausal women. Osteoporos
+All authors made signiﬁcant contributions to the intellectual content of the
+Int 2019;30.
+manuscript and approved its ﬁnal version.
+[5] Osteoporosis Prevention. Screening, and diagnosis: ACOG clinical practice
+guideline No. 1. Obstet Gynecol 2021;138:494–506.
+Supplementary data [6] Trinquart L, Jacot J, Conner SC, et al. Comparison of treatment effects
+measured by the hazard ratio and by the ratio of restricted mean survival
+Supplementary data to this article can be found online at https://doi.org/10.1016/
+times in oncology randomized controlled trials. J Clin Oncol
+j.jhep.2024.03.028.
+2016;34:1813–1819.
+[7] Horiguchi M, Tian L, Uno H, et al. Quantiﬁcation of long-term survival
+References beneﬁt in a comparative oncology clinical study. JAMA Oncol
+2018;4:881–882.
+Author names in bold designate shared co-ﬁrst authorship [8] Pak K, Uno H, Kim DH, et al. Interpretability of cancer clinical trial results
+using restricted mean survival time as an alternative to the hazard ratio.
+[1] Yip TC-F, Lai JC-T, Yam T-F, et al. Long-term use of tenofovir disoproxil JAMA Oncol 2017;3:1692–1696.
+fumarate increases fracture risk in elderly patients with chronic hepatitis B. J [9] Qu Z, Yang F, Yan Y, et al. Relationship between serum nutritional factors
+Hepatol 2024;80:553–563. and bone mineral density: a mendelian randomization study. J Clin Endo-
+[2] Ebadi M, Bhanji RA, Mazurak VC, et al. Sarcopenia in cirrhosis: from path- crinol Metab 2021;106:e2434–e2443.
+ogenesis to interventions. J Gastroenterol 2019;54:845–859. [10] Gregg EW, Cauley JA, Seeley DG, et al. Physical activity and osteoporotic
+[3] Guañabens N, Parés A. Osteoporosis in chronic liver disease. Liver Int fracture risk in older women. Study of Osteoporotic Fractures Research
+2018;38:776–785. Group. Ann Intern Med 1998;129:81–88.
+Journal of Hepatology, September 2024. vol. 81 j e108–e109 e109
+[TABLE 1]
+A | ut | hors’contributions | [4] | KanisJA,CooperC,RizzoliR,etal.Europeanguidanceforthediagnosis
+A | ll a | uthors made significant contributions to the intellectual content of the | | andmanagementofosteoporosisinpostmenopausalwomen.Osteoporos
+m | an | uscriptandapproveditsfinalversion. | | Int2019;30.
+| | | [5] | OsteoporosisPrevention.Screening,anddiagnosis:ACOGclinicalpractice
+| | | | guidelineNo.1.ObstetGynecol2021;138:494–506.
+S | up | plementarydata | [6] | Trinquart L, Jacot J, Conner SC, et al. Comparison of treatment effects
+| | | | measuredbythehazardratioandbytheratioofrestrictedmeansurvival
+S | up | plementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | | times in oncology randomized controlled trials. J Clin Oncol
+j. | jhe | p.2024.03.028. | | –
+| | | | 2016;34:1813 1819.
+| | | [7] | Horiguchi M, Tian L, Uno H, et al. Quantification of long-term survival
+R | ef | erences | | benefit in a comparative oncology clinical study. JAMA Oncol
+| | | | 2018;4:881–882.
+A | uth | ornamesinbolddesignatesharedco-firstauthorship | [8] | PakK,UnoH,KimDH,etal.Interpretabilityofcancerclinicaltrialresults
+| | | | using restricted mean survival time as an alternative to the hazard ratio.
+| [1] | YipTC-F,LaiJC-T,YamT-F,etal.Long-termuseoftenofovirdisoproxil | | JAMAOncol2017;3:1692–1696.
+| | fumarateincreasesfractureriskinelderlypatientswithchronichepatitisB.J | [9] | QuZ,YangF,YanY,etal.Relationshipbetweenserumnutritionalfactors
+| | Hepatol2024;80:553–563. | | andbonemineraldensity:amendelianrandomizationstudy.JClinEndo-
+| [2] | EbadiM,BhanjiRA,MazurakVC,etal.Sarcopeniaincirrhosis:frompath- | | crinolMetab2021;106:e2434–e2443.
+| | ogenesistointerventions.JGastroenterol2019;54:845–859. | [10] | GreggEW,CauleyJA,SeeleyDG,etal.Physicalactivityandosteoporotic
+| [3] | Guañabens N, Parés A. Osteoporosis in chronic liver disease. Liver Int | | fracture risk in older women. Study of Osteoporotic Fractures Research
+| | 2018;38:776–785. | | Group.AnnInternMed1998;129:81–88.
+[/TABLE]

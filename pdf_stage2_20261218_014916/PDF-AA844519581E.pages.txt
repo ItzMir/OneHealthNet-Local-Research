@@ -1,0 +1,144 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Changes of hepatic myeloid cells in chronic viral hepatitis and
+after cure and their clinical signiﬁcance
+To the Editor: Finally, hepatic myeloid cells may play an important role in
+Using single-cell RNA sequencing, the article by Cui et al. the development and regression of chronic viral hepatitis, and
+provides an in-depth phenotypic and functional analysis of thus may serve as potential therapeutic targets or prognostic
+hepatic myeloid cells from patients with chronic hepatitis C indicators. The authors’ study showed that hepatic myeloid
+before and after treatment with direct-acting antiviral drugs, cells showed signiﬁcant phenotypic and functional changes
+which reveals the changes and regulatory mechanisms of he- after chronic infection and cure, including downregulation of
+patic myeloid cells after chronic infection and cure, and pro- interferon-stimulated genes, upregulation of MHC-II, expresvides valuable information for the understanding of hepatic sion of PD-L1/L2, and expression of IDO1, which may reﬂect
+immunity and for the development of new immune therapies.1 the role of hepatic myeloid cells in antiviral, immunomodulatory,
+We appreciate the authors’ work but have some questions and tissue repair.1 Indeed, several clinical studies have found
+and suggestions. that the number and activity of hepatic myeloid cells are
+First, why did the authors choose only patients with hepatitis associated with the severity and prognosis of chronic viral
+C for their study and not patients with hepatitis B or other hepatitis. For example, neutrophils and macrophages in the
+chronic viral hepatitis. Hepatitis B is the most common chronic liver can release pro-inﬂammatory factors and reactive oxygen
+hepatitis worldwide and one of the major risk factors for liver species, leading to liver inﬂammation and ﬁbrosis. Myelosupcancer.2 Whether similar heterogeneity and dynamic changes pressive cells in the liver, including neutrophils, monocytes, and
+in hepatic myeloid cells exist in patients with hepatitis B, macrophages, can inhibit T-cell activation and proliferation
+whether they have different phenotypic and functional char- through the expression of molecules such as PD-L1/L2, IDO1,
+acteristics from those of patients with hepatitis C, and whether and other molecules, thereby affecting viral clearance and
+they respond to and are affected by antiviral therapy differently autoimmunity. Dendritic cells in the liver can enhance antiviral
+are all questions worth exploring. The authors should compare immunity by expressing molecules such as MHC-II, which
+the characteristics and differences of hepatic myeloid cells in promotes T-cell differentiation and memory. Thus, hepatic
+patients with different types of chronic viral hepatitis in future myeloid cells are important players and regulators of chronic
+studies to improve the generalizability and clinical signiﬁcance viral hepatitis, and can be used as biomarkers for assessing the
+of the study. disease and prognosis, as well as potential targets for
+Second, the authors may have overlooked some important improving therapeutic outcomes and preventing complications.
+cellular markers and functional factors when analyzing sub- In summary, we commend Cui et al. for their study and hope
+populations of hepatic myeloid cells. For example, the authors that they will further reﬁne it.
+used only conventional macrophage markers such as CD68
+and CD163 when identifying liver macrophages, without tak- Congyun Liu1,†
+ing into account the diversity and plasticity of liver macro- Cheng Guo2,†
+phages, as well as the functional differences of different Kai Liu2,*
+subpopulations.3 Indeed, hepatic macrophages can be 1Pediatric, Baoshan People’s Hospital, 94 West Bao Xiu Road, Baoshan
+divided into two main types: resident Kupffer cells and 678099, Yunnan Province, China
+monocyte-derived macrophages from the peripheral blood. 2Comprehensive Pediatrics & Pulmonary and Critical Care Medicine,
+These two types of macrophages are distinctly different in Kunming Children’s Hospital, No.28, Shulin Street, Kunming 650103,
+phenotype and function; for example, Kupffer cells mainly Yunnan Province, China
+express CD68, CD206, and F4/80, whereas monocyte-derived *Corresponding author. Address: Comprehensive pediatrics &
+macrophages mainly express CD68, CD163, and CD11b. In Pulmonary and Critical Care Medicine, Kunming Children’s Hospital,
+addition, liver macrophages can be divided into M1 and M2 Shulin Street 28, Kunming, 650103, China.
+types, which are involved in inﬂammatory responses and tis- E-mail address: ynkmlk@foxmail.com (K. Liu)
+sue repair, respectively. M1-type macrophages predominantly Received 31 January 2024; Accepted 4 February 2024; Available online
+express CD86, CD80, and TNF-a, whereas M2-type macro- 7 February 2024
+phages predominantly express CD206, CD163, and IL-10. We https://doi.org/10.1016/j.jhep.2024.02.004
+suggest that the authors include these cellular markers and
+© 2024 European Association for the Study of the Liver. Published by
+functional factors in subsequent analyses to more accurately
+Elsevier B.V. All rights reserved.
+portray the subpopulation and functional status of liver macrophages, as well as their changes in response to chronic
+infection and after healing.
+†Joint ﬁrst author
+Journal of Hepatology, September 2024. vol. 81 j e127–e128
+[TABLE 1]
+Letter to the Editor |
+Changes of hepatic myeloid cell | s in chronic viral hepatitis and
+after cure and their | clinical significance
+TotheEditor: | Finally, hepatic myeloid cells may play an important role in
+Using single-cell RNA sequencing, the article by Cui et al. | the development and regression of chronic viral hepatitis, and
+provides an in-depth phenotypic and functional analysis of | thus may serve as potential therapeutic targets or prognostic
+hepatic myeloid cells from patients with chronic hepatitis C | indicators. The authors’ study showed that hepatic myeloid
+before and after treatment with direct-acting antiviral drugs, | cells showed significant phenotypic and functional changes
+which reveals the changes and regulatory mechanisms of he- | after chronic infection and cure, including downregulation of
+patic myeloid cells after chronic infection and cure, and pro- | interferon-stimulated genes, upregulation of MHC-II, expresvides valuable information for the understanding of hepatic | sion of PD-L1/L2, and expression of IDO1, which may reflect
+immunity and for the development of new immune therapies.1 | theroleofhepaticmyeloidcellsinantiviral,immunomodulatory,
+We appreciate the authors’ work but have some questions | and tissue repair.1 Indeed, several clinical studies have found
+andsuggestions. | that the number and activity of hepatic myeloid cells are
+First,whydidtheauthorschooseonlypatientswithhepatitis | associated with the severity and prognosis of chronic viral
+C for their study and not patients with hepatitis B or other | hepatitis. For example, neutrophils and macrophages in the
+chronicviralhepatitis.HepatitisBisthemostcommonchronic | livercanreleasepro-inflammatoryfactorsandreactiveoxygen
+hepatitis worldwide and one of the major risk factors for liver | species, leading to liver inflammation and fibrosis. Myelosupcancer.2 Whether similar heterogeneity and dynamic changes | pressivecellsintheliver,includingneutrophils,monocytes,and
+in hepatic myeloid cells exist in patients with hepatitis B, | macrophages, can inhibit T-cell activation and proliferation
+whether they have different phenotypic and functional char- | throughtheexpressionofmoleculessuchasPD-L1/L2,IDO1,
+acteristicsfromthoseofpatientswithhepatitisC,andwhether | and other molecules, thereby affecting viral clearance and
+theyrespondtoandareaffectedbyantiviraltherapydifferently | autoimmunity. Dendritic cells in the liver can enhance antiviral
+areallquestionsworthexploring.Theauthorsshouldcompare | immunity by expressing molecules such as MHC-II, which
+the characteristics and differences of hepatic myeloid cells in | promotes T-cell differentiation and memory. Thus, hepatic
+patients with different types of chronic viral hepatitis in future | myeloid cells are important players and regulators of chronic
+studiestoimprovethegeneralizabilityandclinicalsignificance | viralhepatitis,andcanbeusedasbiomarkersforassessingthe
+ofthestudy. | disease and prognosis, as well as potential targets for
+Second,theauthorsmayhaveoverlookedsomeimportant | improvingtherapeuticoutcomesandpreventingcomplications.
+cellular markers and functional factors when analyzing sub- | Insummary,wecommendCuietal.fortheirstudyandhope
+populationsofhepaticmyeloidcells.Forexample,theauthors | thattheywill furtherrefineit.
+used only conventional macrophage markers such as CD68 |
+and CD163 when identifying liver macrophages, without tak- | CongyunLiu1,†
+ing into account the diversity and plasticity of liver macro- | ChengGuo2,†
+phages, as well as the functional differences of different | KaiLiu2,*
+subpopulations.3 Indeed, hepatic macrophages can be | 1Pediatric,BaoshanPeople’sHospital,94WestBaoXiuRoad,Baoshan
+divided into two main types: resident Kupffer cells and | 678099,YunnanProvince,China
+monocyte-derived macrophages from the peripheral blood. | 2ComprehensivePediatrics&PulmonaryandCriticalCareMedicine,
+These two types of macrophages are distinctly different in | KunmingChildren’sHospital,No.28,ShulinStreet,Kunming650103,
+phenotype and function; for example, Kupffer cells mainly | YunnanProvince,China
+expressCD68,CD206,andF4/80,whereasmonocyte-derived | *Correspondingauthor.Address:Comprehensivepediatrics&
+macrophages mainly express CD68, CD163, and CD11b. In | PulmonaryandCriticalCareMedicine,KunmingChildren’sHospital,
+addition, liver macrophages can be divided into M1 and M2 | ShulinStreet28,Kunming,650103,China.
+types, which are involved in inflammatory responses and tis- | E-mailaddress:ynkmlk@foxmail.com(K.Liu)
+suerepair,respectively.M1-typemacrophagespredominantly | Received31January2024;Accepted4February2024;Availableonline
+express CD86, CD80, and TNF-a, whereas M2-type macro- | 7February2024
+phagespredominantlyexpressCD206,CD163,andIL-10.We | https://doi.org/10.1016/j.jhep.2024.02.004
+suggest that the authors include these cellular markers and |
+functional factors in subsequent analyses to more accurately | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+| ElsevierB.V.Allrightsreserved.
+portray the subpopulation and functional status of liver mac- |
+rophages, as well as their changes in response to chronic |
+infection and after healing. |
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Financial support References
+The authors did not receive any ﬁnancial support to produce this manuscript. [1] Cui A, Li B, Wallace MS, et al. Single-cell atlas of the liver myeloid
+compartment before and after cure of chronic viral hepatitis. J Hepatol
+2024;80(1):251–267. https://doi.org/10.1016/j.jhep.2023.02.040.
+Conﬂicts of interest
+[2] Schweitzer A, Horn J, Mikolajczyk RT, et al. Estimations of worldwide
+The authors declare no conﬂicts of interest. prevalence of chronic hepatitis B virus infection: a systematic review of data
+Please refer to the accompanying ICMJE disclosure forms for further details. published between 1965 and 2013. Lancet 2015;386(10003):1546–1555.
+https://doi.org/10.1016/S0140-6736(15)61412-X.
+Authors’ contributions [3] Crispe IN. The liver as a lymphoid organ. Annu Rev Immunol 2009;27:147–
+163. https://doi.org/10.1146/annurev.immunol.021908.132629.
+All authors read and approved the ﬁnal version of the manuscript.
+Supplementary data
+Supplementary data to this article can be found online at https://doi.org/10.1016/
+j.jhep.2024.02.004.
+e128 Journal of Hepatology, September 2024. vol. 81 j e127–e128
+[TABLE 1]
+Financialsupport | Re | ferences
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | [1] | Cui A, Li B, Wallace MS, et al. Single-cell atlas of the liver myeloid
+| | compartment before and after cure of chronic viral hepatitis. J Hepatol
+Conflictsofinterest | | 2024;80(1):251–267.https://doi.org/10.1016/j.jhep.2023.02.040.
+| [2] | Schweitzer A, Horn J, Mikolajczyk RT, et al. Estimations of worldwide
+Theauthorsdeclarenoconflictsofinterest. | | prevalenceofchronichepatitisBvirusinfection:asystematicreviewofdata
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | | published between 1965 and 2013. Lancet 2015;386(10003):1546–1555.
+| | https://doi.org/10.1016/S0140-6736(15)61412-X.
+Authors’contributions | [3] | CrispeIN.Theliverasalymphoidorgan.AnnuRevImmunol2009;27:147–
+fi | | 163.https://doi.org/10.1146/annurev.immunol.021908.132629.
+Allauthorsreadandapprovedthe nalversionofthemanuscript. | |
+Supplementarydata | |
+Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | |
+j.jhep.2024.02.004. | |
+e128 JournalofHepatology,Septemb | er | 2024.vol.81je127–e128
+[/TABLE]

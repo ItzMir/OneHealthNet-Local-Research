@@ -1,0 +1,121 @@
+{
+  "file_name": "Genetic-risk-accentuates-dietary-effects-on-hepati.pdf",
+  "file_sha256": "960e522f3caf688c671f93562b9ea788c03d9096bde6407245285a8125f1b439",
+  "file_size_bytes": 787550,
+  "page_count": 11,
+  "pages_with_extractable_text": 11,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 100682,
+  "excerpt_count": 104,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 4366,
+      "table_count": 2,
+      "embedded_image_count": 4,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 9866,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 12927,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "text_layer",
+      "character_count": 11526,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 5,
+      "extraction_method": "text_layer",
+      "character_count": 5895,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 6,
+      "extraction_method": "text_layer",
+      "character_count": 8786,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 7,
+      "extraction_method": "text_layer",
+      "character_count": 8425,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 8,
+      "extraction_method": "text_layer",
+      "character_count": 5278,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 9,
+      "extraction_method": "text_layer",
+      "character_count": 4973,
+      "table_count": 2,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 10,
+      "extraction_method": "text_layer",
+      "character_count": 15809,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 11,
+      "extraction_method": "text_layer",
+      "character_count": 12831,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

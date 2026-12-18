@@ -1,0 +1,249 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Sex-speciﬁc associations of steatotic liver disease with
+vascular health
+To the Editor: overall, and particularly for CAP (Fig. 1). Notably, with a diagGiven the importance of steatotic liver disease (SLD) in relation nostic cut-off point of 288 dB/m, there was a signiﬁcantly
+to cardiovascular disease (CVD) risks, we have followed with steeper association between increases in CAP and increases in
+great interest the recent advances in the ﬁeld including SLD SBP in females prior to the cut-off and no signiﬁcant difference
+nomenclature modiﬁcations to replace non-alcoholic fatty liver between females and males after the cut-off (beta [SE] before
+disease (NAFLD) with metabolic dysfunction-associated stea- cut-off: female 0.096 [0.011], male 0.033 [0.010], p-difference
+totic liver disease (MASLD).1 In particular, we appreciate the <0.001; after cut-off: female 0.049 [0.026], male 0.067 [0.020],
+inclusion of “metabolic” in the terminology and addition of p-difference = 0.045). These pre-cut-off sex differences were
+cardiometabolic diagnoses within the diagnostic criteria given driven by ﬁndings in the younger half of the population (age <−50
+the need to improve our understanding of the disease and its years) showing signiﬁcant differences in slope between females
+sequelae. Awareness of NAFLD as a highly prevalent and and males (female 0.073 [0.009], male 0.036 [0.010], p-differpotent cardiometabolic risk factor was only beginning to ence = 0.006), and the older half (age >50) having no signiﬁcant
+emerge within the cardiovascular ﬁeld prior to publication of sex difference (female -0.001 [0.017], male -0.022 [0.017], pnomenclature changes by the Journal of Hepatology.2 We difference = 0.38). For LSM, slopes appeared similar between
+anticipate this recognition will continue to grow for several females and males, both within the natural splines and the
+reasons. First, a subsequent report in the Journal has demon- piecewise linear models, with the most signiﬁcant increases
+strated strong consistency between MASLD and NAFLD clin- seen before the ﬁrst cut-off (<8 kPa: females 2.29 [0.32], males
+ical proﬁles and outcomes.3 Second, the FDA recently 2.03 [0.29], p-difference = 0.55; 8 to <12 kPa: females 1.00
+approved resmetirom for metabolic dysfunction-associated [0.86], males 0.40 [0.69], p-difference = 0.56; >−12 kPa: females
+steatohepatitis (MASH),4 and this agent appears to confer 0.11 [0.72], males -0.13 [0.54], p-difference = 0.12), and no
+signiﬁcant positive effects on atherogenic lipid proﬁles in differences seen in any of the segmental slopes after age
+addition to MASH.5 Third, obesity-related medications stratiﬁcation (p-difference >0.05 for all).
+including GLP-1 receptor agonists have been shown to Epidemiologic data from population-based studies have
+improve both hepatic and cardiovascular risk resulting in a consistently demonstrated differences between females and
+broadening CVD prevention framework within therapies for males in vascular aging trajectories,8 and more recent studies
+traditionally “metabolic-related” conditions.6 Given these rapid have indicated that the vascular response to similar doses of
+advances in the ﬁeld, we expect an increasing need for chronic metabolic stress may be more pronounced in females
+collaboration between hepatologists and cardiologists to than males over the life course.9,10 Thus, interactions between
+address SLD and its epidemiological sequelae. In this context, sex, SLD, and vascular aging trajectories warrant further
+we wish to raise considerations related to the cardiovascular attention, especially given their potential impact on the efﬁcacy
+impact of SLD that may be less immediately apparent. Our of treatments being developed across the cardiometabolic
+observations arise from having examined the effects of stan- space. Notwithstanding the diversity of approaches to diagdardized diagnostic thresholds for SLD and hepatic ﬁbrosis on nosing both SLD and hepatic ﬁbrosis, subgroup-speciﬁc risks,
+vascular health in males and females. and possible non-linear associations between CAP and true
+We studied 5,119 adult participants aged 18 years and older hepatic steatosis, our observations to date can serve to highof the National Health and Nutrition Examination Survey light three key points: (1) the vascular effects of hepatic stea-
+(NHANES) 2017-2018 visit, who completed vibration-controlled tosis (even more so than hepatic ﬁbrosis) differ by sex with an
+transient elastography measurements of controlled attenuation apparently earlier onset and steeper trajectory of vascular risk
+parameter (CAP) and liver stiffness measurements (LSM) accumulation in females than males; (2) these differences are
+serving as surrogates for steatosis and ﬁbrosis, respectively driven by ﬁndings that are especially pronounced in younger-
+(age 50±18, 50% female, CAP 264±63 dB/m, LSM 6.0±5.4 aged adults, including persons who have yet to carry an
+kPa). We plotted CAP and LSM in relation to systolic blood overtly recognized diagnosis but who may well be within a
+pressure (SBP) with 4-knot natural splines and used American phase of transition from metabolic health to metabolic disease;
+Association for the Study of Liver Disease (AASLD) guideline and, (3) the ﬁnding of sex differences in sensitivity to metabolic
+thresholds7 to generate continuous piecewise linear re- exposures implies there may well be sex differences in
+gressions, comparing the segmental slopes between sexes response to metabolic risk modulating therapies, such that
+using interaction terms. Signiﬁcant sex differences were seen ongoing efforts to develop interventions for SLD should
+Journal of Hepatology, September 2024. vol. 81 j e105–e107
+[TABLE 1]
+Letter to the Editor |
+Sex-specific associations of | steatotic liver disease with
+vascular | health
+TotheEditor: | overall, and particularly for CAP (Fig. 1). Notably, with a diagGiventheimportanceofsteatoticliverdisease(SLD)inrelation | nostic cut-off point of 288 dB/m, there was a significantly
+to cardiovascular disease (CVD) risks, we have followed with | steeperassociationbetweenincreasesinCAPandincreasesin
+great interest the recent advances in the field including SLD | SBPinfemalespriortothecut-offandnosignificantdifference
+nomenclaturemodificationstoreplacenon-alcoholicfattyliver | between females and males after the cut-off (beta [SE] before
+disease (NAFLD) with metabolic dysfunction-associated stea- | cut-off: female 0.096 [0.011], male 0.033 [0.010], p-difference
+totic liver disease (MASLD).1 In particular, we appreciate the | <0.001; after cut-off: female 0.049 [0.026], male 0.067 [0.020],
+inclusion of “metabolic” in the terminology and addition of | p-difference = 0.045). These pre-cut-off sex differences were
+cardiometabolic diagnoses within the diagnostic criteria given | drivenbyfindingsintheyoungerhalfofthepopulation(age< −50
+the need to improve our understanding of the disease and its | years)showingsignificantdifferencesinslopebetweenfemales
+sequelae. Awareness of NAFLD as a highly prevalent and | and males (female 0.073 [0.009], male 0.036 [0.010], p-differpotent cardiometabolic risk factor was only beginning to | ence=0.006),andtheolderhalf(age>50)havingnosignificant
+emerge within the cardiovascular field prior to publication of | sex difference (female -0.001 [0.017], male -0.022 [0.017], pnomenclature changes by the Journal of Hepatology.2 We | difference = 0.38). For LSM, slopes appeared similar between
+anticipate this recognition will continue to grow for several | females and males, both within the natural splines and the
+reasons. First, a subsequent report in the Journal hasdemon- | piecewise linear models, with the most significant increases
+strated strong consistency between MASLD and NAFLD clin- | seenbeforethefirstcut-off(<8kPa:females2.29[0.32],males
+ical profiles and outcomes.3 Second, the FDA recently | 2.03 [0.29], p-difference = 0.55; 8 to <12 kPa: females 1.00
+approved resmetirom for metabolic dysfunction-associated | [0.86],males0.40[0.69],p-difference=0.56;> −12kPa:females
+steatohepatitis (MASH),4 and this agent appears to confer | 0.11 [0.72], males -0.13 [0.54], p-difference = 0.12), and no
+significant positive effects on atherogenic lipid profiles in | differences seen in any of the segmental slopes after age
+addition to MASH.5 Third, obesity-related medications | stratification(p-difference >0.05forall).
+including GLP-1 receptor agonists have been shown to | Epidemiologic data from population-based studies have
+improve both hepatic and cardiovascular risk resulting in a | consistently demonstrated differences between females and
+broadening CVD prevention framework within therapies for | males in vascular aging trajectories,8 and more recent studies
+traditionally“metabolic-related”conditions.6Giventheserapid | have indicated that the vascular response to similar doses of
+advances in the field, we expect an increasing need for | chronic metabolic stress maybe more pronounced in females
+collaboration between hepatologists and cardiologists to | thanmalesoverthelifecourse.9,10Thus,interactionsbetween
+addressSLDanditsepidemiologicalsequelae.Inthiscontext, | sex, SLD, and vascular aging trajectories warrant further
+we wish to raise considerations related to the cardiovascular | attention,especiallygiventheirpotentialimpactontheefficacy
+impact of SLD that may be less immediately apparent. Our | of treatments being developed across the cardiometabolic
+observations arise from having examined the effects of stan- | space. Notwithstanding the diversity of approaches to diagdardizeddiagnosticthresholdsforSLDandhepaticfibrosison | nosingbothSLDandhepaticfibrosis,subgroup-specificrisks,
+vascularhealthinmalesandfemales. | and possible non-linear associations between CAP and true
+Westudied5,119adultparticipantsaged18yearsandolder | hepatic steatosis, our observations to date can serve to highof the National Health and Nutrition Examination Survey | light three key points: (1) the vascular effects of hepatic stea-
+(NHANES)2017-2018visit,whocompletedvibration-controlled | tosis(evenmoresothanhepaticfibrosis)differbysexwithan
+transientelastographymeasurementsofcontrolledattenuation | apparently earlier onset and steeper trajectory of vascular risk
+parameter (CAP) and liver stiffness measurements (LSM) | accumulation in females than males; (2) these differences are
+serving as surrogates for steatosis and fibrosis, respectively | driven by findings that are especially pronounced in younger-
+(age 50±18, 50% female, CAP 264±63 dB/m, LSM 6.0±5.4 | aged adults, including persons who have yet to carry an
+kPa). We plotted CAP and LSM in relation to systolic blood | overtly recognized diagnosis but who may well be within a
+pressure(SBP)with 4-knot naturalsplinesandusedAmerican | phaseoftransitionfrommetabolichealthtometabolicdisease;
+Association for the Study of Liver Disease (AASLD) guideline | and,(3)thefindingofsexdifferencesinsensitivitytometabolic
+thresholds7 to generate continuous piecewise linear re- | exposures implies there may well be sex differences in
+gressions, comparing the segmental slopes between sexes | response to metabolic risk modulating therapies, such that
+using interaction terms. Significant sex differences were seen | ongoing efforts to develop interventions for SLD should
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+A Sex difference overall: p <0.001 B p <0.001 Female
+40 Sex difference in slope: p <0.001 p = 0.45 40 p = 0.55 p = 0.56 p = 0.12
+Male
+30 30 (mmHg) (mmHg)
+shift shift
+SBP 20 SBP 20
+10 10 Sex−specific Sex−specific
+0 Steatosis grade: S1 S2 S3 0 Fibrosis grade: F1 F2 F3 F4
+170 200 230 260 290 320 350 380 3 4 5 6 7 8 9 10 11 12 13 14 15
+Controlled attenuation parameter (dB/m) Liver stiffness measurement (kPa)
+Fig. 1. Hepatic steatosis and hepatic ﬁbrosis in relation to vascular health, by sex. Controlled attenuation parameter (A) and liver stiffness measurement (B) serve
+as surrogates of hepatic steatosis and hepatic ﬁbrosis, respectively. p values are shown for the sex difference in overall trend and in the segmented slope by piecewise
+linear regression of rise in SBP, serving as a measure of vascular health, across categorical liver measures. In these analyses, we observe that females demonstrate
+greater vascular sensitivity to accumulation of either hepatic steatosis (left panel, A) or hepatic ﬁbrosis (right panel, B) overall. Moreover, females also demonstrate
+earlier-onset vascular sensitivity to accumulation of hepatic steatosis, in particular, as reﬂected by a signiﬁcantly steeper initial rise in SBP (i.e. difference in slope) from
+the sex-speciﬁc normal healthy (i.e. physiologic) thresholds (110 mmHg for females, 120 mmHg for males) previously established from multi-cohort epidemiologic
+reference data.8 SBP, systolic blood pressure.
+consider sex-differential risk patterns as part of efforts to 3Tsinghua Medicine, Tsinghua University, Beijing, China
+optimize treatment outcomes for all. *Corresponding author. Address: Department of Cardiology, Smidt
+Heart Institute, Cedars-Sinai Medical Center, Los Angeles, CA, USA.
+Alan C. Kwan1,* E-mail address: alan.kwan@cshs.org (A.C. Kwan)
+Minhao Wang1 Received 29 April 2024; Accepted 1 May 2024;
+Hirsh D. Trivedi2 Available online 9 May 2024
+Hongwei Ji3 https://doi.org/10.1016/j.jhep.2024.05.003
+Susan Cheng1
+© 2024 European Association for the Study of the Liver. Published by
+1Department of Cardiology, Smidt Heart Institute, Cedars-Sinai Medical
+Elsevier B.V. All rights are reserved, including those for text and data
+Center, Los Angeles, CA, USA
+mining, AI training, and similar technologies.
+2Karsh Division of Gastroenterology and Hepatology, Department of
+Medicine, Cedars-Sinai Medical Center, Los Angeles, CA, USA
+Financial support writing- original draft, writing-review & editing, and visualization. Hirsh Trivedi is
+involved in conceptualization, investigation, and writing-review & editing. HonThis study was funded in part by National Natural Science Foundation of China
+gwei Ji is involved in conceptualization, writing-review & editing, and supervision.
+(82103908), the Shandong Provincial Natural Science Foundation
+Susan Cheng is involved in conceptualization, methodology, formal analysis,
+(ZR2021QH014), Shuimu Scholar Program of Tsinghua University, National
+investigation, writing- original draft, writing-review & editing, visualization, suPostdoctoral Innovative Talent Support Program (BX20230189), and NIH grants
+pervision, and funding acquisition. Alan Kwan and Susan Cheng had direct acU54-AG065141 and UL1TR001881. The funding sources had no role in the
+cess to the data and verify the underlying data reported.
+design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and
+decision to submit the manuscript for publication. Data availability statement
+The NHANES data were acquired from and are available to the scientiﬁc comConﬂict of interest munity through https://www.cdc.gov/nchs/nhanes/index.htm. Data was
+Alan Kwan reports NIH grant funding (NIH-UL1TR001881). Minhao Wang has no accessed on 4/1/2024 through R Package nhanesA.
+conﬂicts to report. Hirsh Trivedi reports consulting fees from Novo Nordisk and
+Cedars-Sinai support for meeting attendance. Hongwei Ji has no conﬂicts to Ethical approval of studies and informed consent
+report. Susan Cheng reports NIH grant funding (NIH- U54-AG065141).
+Please refer to the accompanying ICMJE disclosure forms for further details. The NHANES protocol for 2017-2018 was approved under Protocol #2018-01
+and Continuation of Protocol #2011-17.
+Authors’ contributions
+Alan Kwan was involved in conceptualization, methodology, formal analysis, Supplementary data
+investigation, writing- original draft, writing-review & editing, visualization, and Supplementary data to this article can be found online at https://doi.org/10.1016/
+funding acquisition. Minhao Wang is involved in methodology, formal analysis, j.jhep.2024.05.003.
+e106 Journal of Hepatology, September 2024. vol. 81 j e105–e107
+[TABLE 1]
+A B Sex difference overall: p <0.001 p <0.001
+Female
+40 40 Sex difference in slope: p <0.001 p = 0.45 p = 0.55 p = 0.56 p = 0.12
+Male
+)gH )gH
+30 mm 30 mm
+( (
+tfihs tfihs
+20 PB 20 PB
+S S
+cifice cifice
+10 ps 10 ps
+−xeS −xeS
+0 0
+Steatosis grade: S1 S2 S3 Fibrosis grade: F1 F2 F3 F4
+170 200 230 260 290 320 350 380 3 4 5 6 7 8 9 10 11 12 13 14 15
+Controlled attenuation parameter (dB/m) Liver stiffness measurement (kPa)
+Fig.1. Hepaticsteatosisandhepaticfibrosisinrelationtovascularhealth,bysex.Controlledattenuationparameter(A)andliverstiffnessmeasurement(B)serve
+assurrogatesofhepaticsteatosisandhepaticfibrosis,respectively.pvaluesareshownforthesexdifferenceinoveralltrendandinthesegmentedslopebypiecewise
+linearregressionofriseinSBP,servingasameasureofvascularhealth,acrosscategoricallivermeasures.Intheseanalyses,weobservethatfemalesdemonstrate
+greatervascularsensitivitytoaccumulationofeitherhepaticsteatosis(leftpanel,A)orhepaticfibrosis(rightpanel,B)overall.Moreover,femalesalsodemonstrate
+earlier-onsetvascularsensitivitytoaccumulationofhepaticsteatosis,inparticular,asreflectedbyasignificantlysteeperinitialriseinSBP(i.e.differenceinslope)from
+thesex-specificnormalhealthy(i.e.physiologic)thresholds(110mmHgforfemales,120mmHgformales)previouslyestablishedfrommulti-cohortepidemiologic
+referencedata.8SBP,systolicbloodpressure.
+consider sex-differential risk patterns as part of efforts to 3TsinghuaMedicine,TsinghuaUniversity,Beijing,China
+optimize treatmentoutcomes forall. *Correspondingauthor.Address:DepartmentofCardiology,Smidt
+HeartInstitute,Cedars-SinaiMedicalCenter,LosAngeles,CA,USA.
+AlanC.Kwan1,* E-mailaddress:alan.kwan@cshs.org(A.C.Kwan)
+1
+MinhaoWang Received29April2024;Accepted1May2024;
+HirshD.Trivedi2 Availableonline9May2024
+HongweiJi3 https://doi.org/10.1016/j.jhep.2024.05.003
+SusanCheng1
+©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+1
+DepartmentofCardiology,SmidtHeartInstitute,Cedars-SinaiMedical ElsevierB.V.Allrightsarereserved,includingthosefortextanddata
+Center,LosAngeles,CA,USA mining,AItraining,andsimilartechnologies.
+2
+KarshDivisionofGastroenterologyandHepatology,Departmentof
+Medicine,Cedars-SinaiMedicalCenter,LosAngeles,CA,USA
+Financialsupport writing-originaldraft,writing-review&editing,andvisualization.HirshTrivediis
+involved inconceptualization,investigation, andwriting-review&editing.HonThisstudywasfundedinpartbyNationalNaturalScienceFoundationofChina
+gweiJiisinvolvedinconceptualization,writing-review&editing,andsupervision. (82103908), the Shandong Provincial Natural Science Foundation
+Susan Cheng is involved in conceptualization, methodology, formal analysis, (ZR2021QH014), Shuimu Scholar Program of Tsinghua University, National
+investigation, writing- original draft, writing-review & editing, visualization, su- PostdoctoralInnovativeTalentSupportProgram(BX20230189),andNIHgrants pervision,andfundingacquisition.AlanKwanandSusanChenghaddirectacU54-AG065141 and UL1TR001881. The funding sources had no role in the cesstothedataandverifytheunderlyingdatareported. designandconductofthestudy;collection,management,analysis,andinterpretation of the data; preparation, review, or approval of the manuscript; and
+decisiontosubmitthemanuscriptforpublication. Dataavailabilitystatement
+TheNHANESdatawereacquiredfromandareavailabletothescientificcomConflictofinterest munity through https://www.cdc.gov/nchs/nhanes/index.htm. Data was
+AlanKwanreportsNIHgrantfunding(NIH-UL1TR001881).MinhaoWanghasno accessedon4/1/2024throughRPackagenhanesA.
+conflictstoreport.HirshTrivedireportsconsultingfeesfromNovoNordiskand
+Cedars-Sinai support for meeting attendance. Hongwei Ji has no conflicts to Ethicalapprovalofstudiesandinformedconsent
+report.SusanChengreportsNIHgrantfunding(NIH-U54-AG065141).
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. TheNHANES protocolfor2017-2018was approvedunderProtocol#2018-01
+andContinuationofProtocol#2011-17.
+Authors’contributions
+Supplementarydata Alan Kwan was involved in conceptualization, methodology, formal analysis,
+investigation, writing- original draft, writing-review & editing, visualization, and Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+fundingacquisition.MinhaoWangisinvolvedinmethodology,formalanalysis, j.jhep.2024.05.003.
+e106 JournalofHepatology,September2024.vol.81je105–e107
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Letter to the Editor
+References [5] Harrison SA, Bedossa P, Guy CD, et al. A phase 3, randomized, controlled trial
+[1] Rinella ME, Lazarus JV, Ratziu V, et al. A multisociety Delphi consensus of resmetirom in NASH with liver ﬁbrosis. New Engl J Med 2024;390:497–509.
+statement on new fatty liver disease nomenclature. J Hepatol [6] U.S. Food and Drug Administration. FDA approves ﬁrst treatment to reduce
+2023;79:1542–1556. risk of serious heart problems speciﬁcally in adults with obesity or over-
+[2] Duell PB, Welty FK, Miller M, et al. Nonalcoholic fatty liver disease and weight. March 8, 2024.
+cardiovascular risk: a scientiﬁc statement from the American Heart Associ- [7] Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, et al. AASLD Practice
+ation. Arteriosclerosis, Thromb Vasc Biol 2022;42:e168–e185. Guidance on the clinical assessment and management of nonalcoholic fatty
+[3] Younossi ZM, Paik JM, Stepanova M, et al. Clinical proﬁles and mortality liver disease. Hepatology 2023;77:1797–1835.
+rates are similar for metabolic dysfunction-associated steatotic liver disease [8] Ji H, Kim A, Ebinger JE, et al. Sex differences in blood pressure trajectories
+and non-alcoholic fatty liver disease. J Hepatol 2024;80:694–701. over the life course. JAMA Cardiol 2020;5:255–262.
+[4] U.S. Food and Drug Administration. FDA approves ﬁrst treatment for pa- [9] Ji H, Kim A, Ebinger JE, et al. Cardiometabolic risk-related blood pressure
+tients with liver scarring due to fatty liver disease [Press Release], March trajectories differ by sex. Hypertension 2020;75:e6–e9.
+14, 2024. https://www.fda.gov/news-events/press-announcements/fda- [10] Ramezankhani A, Azizi F, Momenan AA, et al. Sex differences in cumulative
+approves-ﬁrst-treatment-patients-liver-scarring-due-fatty-liver-disease; exposure to metabolic risk factors before hypertension onset: the cohort of
+March 14, 2024. the tehran lipid and glucose study. J Am Heart Assoc 2021;10:e021922.
+Journal of Hepatology, September 2024. vol. 81 j e105–e107 e107
+[TABLE 1]
+ef | erences | [5] | HarrisonSA,BedossaP,GuyCD,etal.Aphase3,randomized,controlledtrial
+[1] | Rinella ME, Lazarus JV, Ratziu V, et al. A multisociety Delphi consensus | | ofresmetirominNASHwithliverfibrosis.NewEnglJMed2024;390:497–509.
+| statement on new fatty liver disease nomenclature. J Hepatol | [6] | U.S.FoodandDrugAdministration.FDAapprovesfirsttreatmenttoreduce
+| 2023;79:1542–1556. | | risk of serious heart problems specifically in adults with obesity or over-
+[2] | Duell PB, Welty FK, Miller M, et al. Nonalcoholic fatty liver disease and | | weight.March8,2024.
+| cardiovascularrisk:ascientificstatementfromtheAmericanHeartAssoci- | [7] | Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, et al. AASLD Practice
+| ation.Arteriosclerosis,ThrombVascBiol2022;42:e168–e185. | | Guidanceontheclinicalassessmentandmanagementofnonalcoholicfatty
+[3] | YounossiZM,PaikJM,StepanovaM,etal.Clinicalprofilesandmortality | | liverdisease.Hepatology2023;77:1797–1835.
+| ratesaresimilarformetabolicdysfunction-associatedsteatoticliverdisease | [8] | JiH,KimA,EbingerJE,etal.Sexdifferencesinbloodpressuretrajectories
+| andnon-alcoholicfattyliverdisease.JHepatol2024;80:694–701. | | overthelifecourse.JAMACardiol2020;5:255–262.
+[4] | U.S.FoodandDrugAdministration.FDAapprovesfirsttreatmentforpa- | [9] | JiH,KimA,EbingerJE,etal.Cardiometabolicrisk-relatedbloodpressure
+| tientswithliverscarringduetofattyliverdisease[PressRelease],March | | trajectoriesdifferbysex.Hypertension2020;75:e6–e9.
+| 14, 2024. https://www.fda.gov/news-events/press-announcements/fda- | [10] | RamezankhaniA,AziziF,MomenanAA,etal.Sexdifferencesincumulative
+| approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease; | | exposuretometabolicriskfactorsbeforehypertensiononset:thecohortof
+| March14,2024. | | thetehranlipidandglucosestudy.JAmHeartAssoc2021;10:e021922.
+[/TABLE]

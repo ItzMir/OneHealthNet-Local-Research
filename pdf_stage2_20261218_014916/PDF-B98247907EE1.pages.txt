@@ -1,0 +1,1463 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Received: 31 October 2025 | Accepted: 31 October 2025
+DOI: 10.1097/HEP.0000000000001608
+Practice Guidance
+Semaglutide therapy for metabolic dysfunction–associated steatohepatitis: November 2025
+updates to AASLD Practice Guidance
+Abstract
+This practice recommendation serves as an update to the 2023 AASLD Meena B. Bansal1 aa
+Practice Guidance on the clinical assessment and management of Heather Patton2,3 aa
+nonalcoholic fatty liver disease (NAFLD), now known as metabolic Timothy R. Morgan4,5 aa
+dysfunction–associated steatotic liver disease (MASLD), and provides Rotonya M. Carr6 aa
+Jonathan A. Dranoff7,8 aa implementable guidance on patient selection for treatment, consideration of
+Alina M. Allen9 aa
+comorbidities, and monitoring of treatment safety and efficacy of semaglu
+tide. FDA-indication and Practice Recommendation: The Wegovy formu 1Division of Liver Diseases, Icahn School
+lation, whose main ingredient is semaglutide, received accelerated FDA of Medicine at Mount Sinai, New York, New York, USA
+approval in August 2025 for treating MASH with moderate-to-advanced 2Gastroenterology Section, VA San
+Diego Healthcare System, San Diego,
+fibrosis (consistent with stages F2–F3 fibrosis), based on interim results of California, USA
+3Division of Gastroenterology and
+the phase 3 ESSENCE trial where 72 weeks of 2.4 mg/week subcutaneous Hepatology, University of California San
+injection resulted in achievement of both primary histologic endpoints: (1) Diego, San Diego, California, USA
+4Gastroenterology Section, Medical
+resolution of MASH without worsening of fibrosis (62.9% vs. 34.3% Service, VA Long Beach Healthcare
+placebo, p < 0.001) and (2) ≥ 1 stage reduction in liver fibrosis without System,5Division Longof Gastroenterology,Beach, California, USA
+worsening of MASH (36.8% vs. 22.4% placebo, p < 0.001); final approval Department of Medicine, University of
+California, Irvine, California, USA
+awaits long-term outcomes. Patient Selection: Candidates should have 6Division of Gastroenterology, University
+MASH with stage 2–3 fibrosis, identified using non-invasive tests (NITs) of Washington School of Medicine, Seattle, Washington, USA
+such as VCTE (8–15 kPa), MRE (3.1–4.4 kPa), or ELF (9.2–10.5), rather 7Department of Internal Medicine,
+Section of Digestive Diseases, Yale
+than liver biopsy, which is impractical and unnecessary for most patients. In University, New Haven, Connecticut,
+those with VCTE (15–20 kPa), MRE (4.4–5 kPa), or ELF (10.5–11.3), an USA 8Medicine Service, Section of Digestive
+individualized decision to treat should be based on exclusion of cirrhosis Diseases, VA Connecticut Healthcare
+System, West Haven, Connecticut, USA
+with another confirmatory NIT, or cross-sectional imaging excluding 9Division of Gastroenterology and
+nodular-appearing liver contour and signs of portal hypertension, or a Hepatology, Department of Medicine, Mayo Clinic, Rochester, Minnesota, USA
+Abbreviations: AASLD, American Association for the Study of Liver Diseases; ADA, American Diabetes Association; AgRP, agouti-related peptide; ALT, alanine
+aminotransferase; AMD, age-related macular degeneration; AST, aspartate transaminase; AUD, alcohol use disorder; AUDIT-C, Alcohol Use Disorders Identification
+Test–Consumption; CAP, controlled attenuation parameter; CCK, cholecystokinin; CV, cardiovascular; CVD, cardiovascular disease; cT1, iron-corrected T1
+mapping; DEXA, dual-energy x-ray absorptiometry; DPP-4, dipeptidyl peptidase-4; ELF, enhanced liver fibrosis test; FDA, U.S. Food and Drug Administration; FIB-4,
+fibrosis-4 index; FLOW, Evaluate Renal Function with Semaglutide Once Weekly; GI, gastrointestinal; GIP, glucose-dependent insulinotropic polypeptide; GLP-1R,
+glucagon-like peptide-1 receptor; GLP-1 RAs, glucagon-like peptide-1 receptor agonists; kPa, kilopascals; LSM, liver stiffness measurement; MASH, metabolic
+dysfunction–associated steatohepatitis; MASLD, metabolic dysfunction–associated steatotic liver disease; MEN2, multiple endocrine neoplasia type 2; MetALD,
+metabolic dysfunction–associated alcohol-related liver disease; MRI, magnetic resonance imaging; MRE, magnetic resonance elastography; MTC, medullary thyroid
+carcinoma; NAFLD, non-alcoholic fatty liver disease; NAION, non-arteritic anterior ischemic optic neuropathy; NASH, non-alcoholic steatohepatitis; NILDA, noninvasive liver disease assessments; NITs, non-invasive tests; OSA, obstructive sleep apnea; PCP, primary care provider; PDFF, proton density fat fraction; PEth,
+phosphatidylethanol; PP, pancreatic polypeptide; PYY, peptide YY; RCT, randomized controlled trial; SELECT, Semaglutide Effects on Cardiovascular Outcomes in
+People with Overweight or Obesity; SGLT2, sodium-glucose co-transporter-2; STEP, Semaglutide Treatment Effect in People with Obesity; SUSTAIN-6, Trial to
+Evaluate Cardiovascular and Other Long-term Outcomes with Semaglutide in Subjects with Type 2 Diabetes; SWE, shear wave elastography; T2DM, type 2 diabetes
+mellitus; VCTE, vibration-controlled transient elastography; VLDL, very-low-density lipoprotein.
+Supplemental Digital Content is available for this article. Direct URL citations are provided in the HTML and PDF versions of this article on the journal’s website, www.
+hepjournal.com.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Copyright © 2025 American Association for the Study of Liver Diseases.
+1326 | www.hepjournal.com Hepatology. 2026;83:1326–1340
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+Received: 31 October 2025 | Acce | pted: 3 | 1 October 2025 | | | | | | | | |
+DOI: 10.1097/HEP.000000000000160 | 8 | | | | | | | | | |
+| | Prac | tic | e G | uida | n | | ce | | |
+Semaglutide therap | y fo | r metaboli | c dys | functi | on–assoc | ia | t | ed s | teatohepat | itis: Novem | ber
+updates to AASLD | Pra | ctice Guida | nce | | | | | | | |
+Abstract | | | | | | | | | | |
+This practice recommenda | tion | serves as a | n updat | e to the | 2023 AA | SLD | | | Meena B. B | ansal1aa |
+Practice Guidance on th | e c | linical asses | sment | and m | anagement | o | f | | Heather Pat | ton2,3aa |
+nonalcoholic fatty liver d | isea | se (NAFLD) | , now | known | as metab | oli | c | | Timothy R. | Morgan4,5aa |
+dysfunction–associated st | eato | tic liver dise | ase (M | ASLD), | and provi | de | s | | Rotonya M. | Carr6aa |
+| | | | | | | | | | 7,8 |
+implementable guidance on | pat | ient selection | for trea | tment, c | onsideratio | n o | f | | Jonathan A | . Dranoff aa |
+| | | | | | | | | Alina M. All | en9aa |
+comorbidities, and monitor | ing o | f treatment s | afety an | d effica | cy of sema | glu | - | | | |
+tide. FDA-indication and P | racti | ce Recomme | ndation | : The | Wegovy for | mu | - | | 1Division of Liver Di | seases, Icahn School |
+lation, whose main ingred | ient | is semaglutid | e, rece | ived ac | celerated F | DA | | | of Medicine at Mou | nt Sinai, New York, |
+| | | | | | | | | New York, USA | |
+approval in August 2025 | for t | reating MAS | H with | modera | te-to-advan | ce | d | | 2Gastroenterology | Section, VA San |
+| | | | | | | | | Diego Healthcare S | ystem, San Diego, |
+fibrosis (consistent with sta | ges | F2–F3 fibrosi | s), bas | ed on in | terim result | s o | f | | California, USA | |
+| | | | | | | | | 3Division of Gastroe | nterology and |
+the phase 3 ESSENCE tria | l wh | ere 72 weeks | of 2.4 m | g/week | subcutane | ou | s | | Hepatology, Univer | sity of California San |
+injection resulted in achiev | eme | nt of both pri | mary hi | stologic | endpoints: | (1 | ) | | Diego, San Diego, | California, USA |
+| | | | | | | | | 4Gastroenterology | Section, Medical |
+resolution of MASH with | out | worsening of | fibros | is (62.9 | % vs. 34 | .3% | | | Service, VA Long B | each Healthcare |
+placebo, p < 0.001) and (2 | ) | 1 stage redu | ction i | n liver f | ibrosis with | ou | t | | System, Long Beac | h, California, USA |
+| ≥ | | | | | | | | 5Division of Gastroe | nterology, |
+worsening of MASH (36.8 | % vs | . 22.4% plac | ebo, p | < 0.001) | ; final appr | ova | l | | Department of Med | icine, University of |
+| | | | | | | | | California, Irvine, C | alifornia, USA |
+awaits long-term outcome | s. P | atient Selecti | on: Ca | ndidate | s should h | av | e | | 6Division of Gastroe | nterology, University |
+MASH with stage 2–3 fibr | osis, | identified us | ing no | n-invasi | ve tests (N | ITs | ) | | of Washington Sch | ool of Medicine, |
+| | | | | | | | | Seattle, Washington | , USA |
+such as VCTE (8–15 kPa) | , MR | E (3.1–4.4 k | Pa), or | ELF (9. | 2–10.5), ra | the | r | | 7Department of Inte | rnal Medicine, |
+| | | | | | | | | Section of Digestive | Diseases, Yale |
+than liver biopsy, which is i | mpra | ctical and unn | ecessa | ry for m | ost patients | . I | n | | University, New Ha | ven, Connecticut, |
+those with VCTE (15–20 k | Pa), | MRE (4.4–5 | kPa), o | r ELF ( | 10.5–11.3), | a | n | | USA | |
+| | | | | | | | | 8Medicine Service, | Section of Digestive |
+individualized decision to t | reat | should be ba | sed on | exclus | ion of cirrh | osi | s | | Diseases, VA Conn | ecticut Healthcare |
+| | | | | | | | | System, West Have | n, Connecticut, USA |
+with another confirmator | y NI | T, or cross- | section | al ima | ging exclu | din | g | | 9Division of Gastroe | nterology and |
+nodular-appearing liver co | ntou | r and signs | of por | tal hype | rtension, o | r | a | | Hepatology, Depart | ment of Medicine, |
+| | | | | | | | | Mayo Clinic, Roche | ster, Minnesota, USA |
+Abbreviations: AASLD, American As | sociati | on for the Study of | Liver Dise | ases; ADA | , American Diab | etes | A | ssocia | tion; AgRP, agouti-r | elated peptide; ALT, | alanine
+aminotransferase; AMD, age-related m | acular | degeneration; AST | , aspartate | transamin | ase; AUD, alcoh | ol us | e | disord | er; AUDIT-C, Alcoho | l Use Disorders Identif | ication
+Test–Consumption; CAP, controlled a | ttenuat | ion parameter; CC | K, cholecy | stokinin; C | V, cardiovascula | r; C | V | D, card | iovascular disease; | cT1, iron-corrected T1 |
+mapping; DEXA, dual-energy x-ray abs | orptio | metry; DPP-4, dipe | ptidyl pepti | dase-4; EL | F, enhanced live | r fibr | o | sis test | ; FDA, U.S. Food an | d Drug Administration; | FIB-4,
+fibrosis-4 index; FLOW, Evaluate Ren | al Fun | ction with Semaglut | ide Once | Weekly; GI, | gastrointestinal | ; GIP | , | glucos | e-dependent insulin | otropic polypeptide; G | LP-1R,
+glucagon-like peptide-1 receptor; GLP | -1 RA | s, glucagon-like pep | tide-1 rec | eptor agoni | sts; kPa, kilopa | scals | ; | LSM, li | ver stiffness measu | rement; MASH, metab | olic
+dysfunction–associated steatohepatitis | ; MAS | LD, metabolic dysf | unction–as | sociated st | eatotic liver dise | ase | ; | MEN2, | multiple endocrine | neoplasia type 2; Met | ALD,
+metabolic dysfunction–associated alco | hol-rel | ated liver disease; | MRI, magn | etic resona | nce imaging; MR | E, | ma | gnetic | resonance elastogr | aphy; MTC, medullary | thyroid
+carcinoma; NAFLD, non-alcoholic fatty | liver | disease; NAION, n | on-arteritic | anterior is | chemic optic neu | rop | at | hy; NA | SH, non-alcoholic st | eatohepatitis; NILDA, | noninvasive liver disease assessments; N | ITs, n | on-invasive tests; O | SA, obstr | uctive sleep | apnea; PCP, p | rima | ry | care p | rovider; PDFF, prot | on density fat fraction | ; PEth,
+phosphatidylethanol; PP, pancreatic p | olypept | ide; PYY, peptide Y | Y; RCT, r | andomized | controlled trial; | SEL | E | CT, Se | maglutide Effects on | Cardiovascular Outco | mes in
+People with Overweight or Obesity; S | GLT2, | sodium-glucose co | -transport | er-2; STEP, | Semaglutide Tr | eat | me | nt Effe | ct in People with O | besity; SUSTAIN-6, Tr | ial to
+Evaluate Cardiovascular and Other Lo | ng-term | Outcomes with Se | maglutide | in Subjects | with Type 2 Dia | bete | s; | SWE, | shear wave elastogr | aphy; T2DM, type 2 di | abetes
+mellitus; VCTE, vibration-controlled tra | nsient | elastography; VLD | L, very-lo | w-density li | poprotein. | | | | | |
+Supplemental Digital Content is availab | le for t | his article. Direct U | RL citation | s are provid | ed in the HTML | and | P | DF ver | sions of this article o | n the journal’s website | , www.
+hepjournal.com. | | | | | | | | | | |
+- - - - - - - - - - - - - - - - - - - - - - - - | - - - - | - - - - - - - - - - - - | - - - - - - | - - - - - - - | - - - - - - - - - - | - - - | - | - - - - | - - - - - - - - - - - - - | - - - - - - - - - - - - - | - - - -
+Copyright © 2025 American Associati | on for | the Study of Liver | Diseases. | | | | | | | |
+| 1326 www.hepjournal.com | | | | | | | | | Hep | atology. 2026;83:1326 | –1340
+2025 American Association for the | Study | of Liver Diseases | . Publishe | d by Wolt | ers Kluwer Hea | lth, | In | c. Una | uthorized reprodu | ction of this article pr | ohibite
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1327
+platelet count of < 150,000/mm3. While semaglutide is not approved to treat
+patients with MASH cirrhosis (VCTE > 20 kPa, MRE > 5.0 kPa, ELF > 11.3, Correspondence Meena B. Bansal, Division of Liver Diseases, Icahn
+and/or evidence of portal hypertension), those with compensated cirrhosis School of Medicine at Mount Sinai, 1425 Madison
+Avenue, Box 1123, New York, NY 10029, USA.
+who are receiving semaglutide for another FDA-approved indication should Email: meena.bansal@mssm.edu
+be monitored carefully. Monitoring and Safety: Semaglutide showed a
+favorable hepatic safety profile in the ESSENCE trial, with no discontinua
+tions due to liver enzyme elevations. Routine hepatic panels are
+recommended only as clinically indicated. The most common adverse
+events were gastrointestinal (nausea, diarrhea, constipation, vomiting),
+generally mild and transient; patient education and dose titration help
+improve tolerance. Clinicians should monitor for rare but serious risks,
+including acute kidney injury (from dehydration), symptomatic
+gallbladder disease, pancreatitis, thyroid C-cell tumors, retinopathy
+progression, and lean mass loss. Treatment Response and Concomitant
+Therapy: Lifestyle modification remains the cornerstone of MASLD/MASH
+management alongside semaglutide. Combination use of resmetirom with
+semaglutide 2.4mg/week has not been studied. While no NITs reliably
+predict histologic response at the individual patient level, reductions from
+baseline to 72 weeks of treatment suggest significant improvement in
+MASH resolution (ALT Z17 U/L or ≥ 20%) and fibrosis improvement
+(VCTE LSM ≥ 30%; MRE LSM ≥ 20%; ELF ≥ 0.5). Non-response may be
+suspected if ALT or NITs worsen. The benefit is uncertain if a suboptimal
+response occurs, and may require an individualized approach and further
+follow-up.
+Keywords: fatty liver disease, MASH, MASLD, NAFLD, NASH,
+semaglutide, Wegovy
+BACKGROUND 2022 to include pediatric patients aged 12 years and
+older. In March 2024, semaglutide (Wegovy) was
+This practice recommendation serves as an update to approved to reduce the risk of major adverse cardio
+the 2023 AASLD Practice Guidance on the clinical vascular (CV) events (CV death, nonfatal myocardial
+assessment and management of nonalcoholic fatty liver infarction, or nonfatal stroke) in adults with established
+disease, now known as metabolic dysfunction– CV disease and either obesity or overweight. The
+associated steatotic liver disease (MASLD),[1] and approval to treat MASH in adults with moderate-toprovides implementable guidance on patient selection advanced fibrosis (consistent with stages F2–F3) was
+for treatment, consideration of comorbidities, and based on the findings from the first 800 participants
+monitoring of treatment safety and efficacy of semaglu enrolled in the Phase 3 ESSENCE trial (clinicaltrials.
+tide. The Wegovy formulation, whose main ingredient is gov/study/NCT04822181) in which 72 weeks of sem
+semaglutide, received accelerated approval from the aglutide 2.4 mg/week subcutaneous injection achieved
+United States Food and Drug Administration (FDA) on both primary histologic endpoints: (1) resolution of
+August 15, 2025, to treat metabolic dysfunction– MASH without worsening of fibrosis (62.9% vs. 34.3%
+associated steatohepatitis (MASH), formerly known as placebo, p < 0.001) and (2) ≥ 1 stage reduction in liver
+nonalcoholic steatohepatitis (NASH), in adults with fibrosis without worsening of MASH (36.8% vs. 22.4%
+moderate-to-advanced fibrosis (FDA label[2]). Semaglu placebo, p < 0.001).[3] Final approval to treat MASH with
+tide (Wegovy) was initially approved in 2021 for chronic moderate-to-advanced fibrosis is contingent upon the
+weight management in adults with obesity or over verification and description of clinical benefit in the
+weight accompanied by at least 1 weight-related ongoing phase 3 ESSENCE clinical trial, results of
+comorbidity; this indication was extended in December which are anticipated in 2028 or thereafter.
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+MASLD GUIDANCE UPDATE | | | | | | | | | | 1327
+platelet count of < 150,000 | /mm3. While s | emaglutide is | not ap | proved to treat | | | | | |
+patients with MASH cirrho | sis (VCTE > 2 | 0 kPa, MRE > | 5.0 k | Pa, ELF > 11.3, | | Corres | po | ndence | |
+| | | | | | Meena | B. | Bansal, | Division | of Liver Diseases,
+and/or evidence of portal | hypertension), | those with co | mpen | sated cirrhosis | | School | of | Medicine | at Moun | t Sinai, 1425 Mad
+| | | | | | Avenue | , B | ox 1123, | New Yo | rk, NY 10029, US
+who are receiving semagl | utide for anothe | r FDA-approv | ed in | dication should | | Email: | me | ena.bans | al@mss | m.edu
+be monitored carefully. | Monitoring and | Safety: Sem | aglu | tide showed a | | | | | |
+favorable hepatic safety p | rofile in the ES | SENCE trial, | with | no discontinua- | | | | | |
+tions due to liver enz | yme elevation | s. Routine h | epati | c panels are | | | | | |
+recommended only as c | linically indicat | ed. The mos | t co | mmon adverse | | | | | |
+events were gastrointest | inal (nausea, | diarrhea, con | stipat | ion, vomiting), | | | | | |
+generally mild and trans | ient; patient e | ducation and | dos | e titration help | | | | | |
+improve tolerance. Clinic | ians should m | onitor for rar | e but | serious risks, | | | | | |
+including acute kidne | y injury (fro | m dehydrat | ion), | symptomatic | | | | | |
+gallbladder disease, pa | ncreatitis, thy | roid C-cell t | umor | s, retinopathy | | | | | |
+progression, and lean ma | ss loss. Treat | ment Respon | se an | d Concomitant | | | | | |
+Therapy: Lifestyle modific | ation remains t | he cornerston | e of | MASLD/MASH | | | | | |
+management alongside s | emaglutide. Co | mbination us | e of r | esmetirom with | | | | | |
+semaglutide 2.4mg/week | has not been | studied. Wh | ile n | o NITs reliably | | | | | |
+predict histologic respons | e at the individ | ual patient le | vel, r | eductions from | | | | | |
+baseline to 72 weeks of | treatment su | ggest signific | ant i | mprovement in | | | | | |
+MASH resolution (ALT | Z17 U/L or ≥ | 20%) and fi | brosi | s improvement | | | | | |
+(VCTE LSM ≥ 30%; MRE | LSM ≥ 20%; E | LF ≥ 0.5). N | on-re | sponse may be | | | | | |
+suspected if ALT or NITs | worsen. The b | enefit is unce | rtain | if a suboptimal | | | | | |
+response occurs, and ma | y require an in | dividualized a | ppro | ach and further | | | | | |
+follow-up. | | | | | | | | | |
+Keywords: fatty liver | disease, MA | SH, MASLD | , N | AFLD, NASH, | | | | | |
+semaglutide, Wegovy | | | | | | | | | |
+BACKGROUND | | | | 2022 to include | pedia | tric p | at | ients a | ged 1 | 2 years and
+| | | | older. In March | 202 | 4, se | m | aglutid | e (W | egovy) was
+This practice recommend | ation serves as | an update to | | approved to redu | ce th | e ris | k | of maj | or ad | verse cardiothe 2023 AASLD Practic | e Guidance o | n the clinica | l v | ascular (CV) ev | ents | (CV | d | eath, n | onfata | l myocardial
+assessment and manage | ment of nonalco | holic fatty live | r i | nfarction, or non | fatal | stroke | ) | in adul | ts wit | h established
+disease, now known | as metabolic | dysfunction– | | CV disease and | eith | er o | be | sity o | r ove | rweight. The
+associated steatotic live | r disease (M | ASLD),[1] and | | approval to trea | t MA | SH in | | adults | with | moderate-toprovides implementable g | uidance on pa | tient selection | | advanced fibrosi | s (con | siste | nt | with s | tages | F2–F3) was
+for treatment, considera | tion of como | rbidities, and | | based on the fin | dings | from | | the fir | st 800 | participants
+monitoring of treatment sa | fety and effica | cy of semaglu | - | enrolled in the P | hase | 3 E | SS | ENCE | trial | (clinicaltrials.
+tide. The Wegovy formulat | ion, whose ma | in ingredient is | | gov/study/NCT04 | 8221 | 81) in | | which | 72 we | eks of semsemaglutide, received ac | celerated appr | oval from the | | aglutide 2.4 mg/w | eek | subcu | t | aneous | inject | ion achieved
+United States Food and D | rug Administra | tion (FDA) on | | both primary his | tolog | ic en | d | points: | (1) | resolution of
+August 15, 2025, to tr | eat metabolic | dysfunction– | | MASH without w | orsen | ing o | f f | ibrosis | (62.9 | % vs. 34.3%
+associated steatohepatitis | (MASH), form | erly known as | | placebo, p < 0.00 | 1) an | d (2) | ≥ | 1 stag | e red | uction in liver
+nonalcoholic steatohepat | itis (NASH), i | n adults with | f | ibrosis without w | orse | ning o | f | MASH | (36.8 | % vs. 22.4%
+moderate-to-advanced fib | rosis (FDA labe | l[2]). Semaglu | - | placebo, p < 0.00 | 1).[3]F | inal a | p | proval | to tre | at MASH with
+tide (Wegovy) was initially | approved in 20 | 21 for chronic | | moderate-to-adva | nced | fibro | s | is is co | nting | ent upon the
+weight management in | adults with ob | esity or over | - v | erification and | descr | iption | | of clin | ical b | enefit in the
+weight accompanied by | at least 1 | weight-related | | ongoing phase | 3 ES | SEN | C | E clinic | al tri | al, results of
+comorbidity; this indicatio | n was extended | in Decembe | r | which are anticip | ated i | n 20 | 28 | or the | reafte | r.
+2025 American Association for the | Study of Liver Dise | ases. Published b | y Wolt | ers Kluwer Health, Inc | . Unaut | horized | r | eproducti | on of th | is article prohibite
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+1328 | HEPATOLOGY
+The writing group, commissioned by the AASLD blood-based tests and one focusing on imaging-based
+(American Association for the Study of Liver Diseases) tests; thus, a detailed review of types and performance
+governing board, examined data from the ESSENCE features of NITs is beyond the scope of this
+trial on invasive (liver biopsy) and non-invasive tests guidance.[4,5] The initial step to rule out advanced
+(NITs) for liver fibrosis concerning both patient selection fibrotic MASH when evaluating patients with MASLD in
+and treatment response. We also reviewed published primary care and non-hepatology referral settings is the
+data on semaglutide for MASH and other FDA- fibrosis-4 (FIB-4) test. A FIB-4 score below 1.3
+approved indications, along with publicly available excludes advanced fibrosis (F3 or greater) in 99% of
+FDA documents and selected unpublished data pro all patients and 95% of patients with multiple cardio
+vided by Novo Nordisk (2025). While the FDA metabolic risks in the primary care setting.[6,7] In
+prescribing information is the official regulatory docu contrast, a FIB-4 ≥ 1.3 has a weaker positive predictive
+ment for use in the United States, this guidance serves value for significant (F2 or greater) or advanced
+as a practical supplement for clinicians to help guide fibrosis. To be clear, FIB-4 should not be used as a
+the management of patients with MASH who are single rule-in or rule-out test for semaglutide eligibility
+eligible for semaglutide (Wegovy). for patients with MASLD/MASH. Consequently, AASLD
+promotes a sequential testing strategy with elastogra
+phy or blood-based NITs after calculating FIB-4, to
+WHOM TO TREAT evaluate liver disease stage and semaglutide treatment
+candidacy.[1]
+The ESSENCE trial enrolled patients with biopsy- In ESSENCE, liver stiffness measurement (LSM) by
+confirmed MASH and Metavir stages 2–3 fibrosis vibration-controlled transient elastography (VCTE) was
+(F2–F3). There was no prerequisite number of meta the only imaging-based NIT evaluated. VCTE can be
+bolic comorbidities or specific NIT cutoffs for trial performed as a point-of-care test and is widely
+screening, and mild alcohol use was allowed (up to available and accessible. Limitations include less
+20/30 g/d in women/men, consistent with most MASH reliable estimation of LSM in patients with severe
+trials criteria). Because liver biopsy will not be feasible obesity, especially BMI > 40 kg/m2, severe steatosis,
+or practical as a basis for patient selection in most and those with narrow rib spaces.[8] Most studies
+patients who may be candidates for semaglutide, this support a cutoff of 8 kPa for detecting stage ≥ 2
+guidance incorporates NIT-based criteria to identify fibrosis in MASH, a threshold also recommended as
+appropriate candidates with MASH and stages 2–3 second-line screening in patients with FIB-4 > 1.3[1] and
+fibrosis in clinical practice (Figure 1). for candidate selection in resmetirom therapy under
+It is important to note that all the elements that define AASLD guidance.[9] At trial randomization, ESSENCE
+fibrotic MASH, as specified in clinical trials—steatosis, participants had a mean (SD) LSM of 12 ( ± 6) kPa
+ballooning, inflammation, and fibrosis—cannot be (range 3.9–69.8). The median and interquartile range
+determined definitively without a liver biopsy. However, (IQR) of LSM by VCTE were 10.8 (8.5, 15.1) kPa in
+steatosis can be predicted with varying degrees of those assigned to semaglutide, and 11.1 (8.6,
+accuracy using imaging-based NITs, whereas fibrosis 16.1) kPa in those assigned to placebo (see Table 1
+(with or without steatohepatitis) can be estimated using for distribution of LSM measurements at baseline and
+imagingand/or blood-based NITs with a reasonable-to- week 72 by treatment group).
+high accuracy, and are already widely used in clinical This guidance supports the thresholds of LSM
+practice. Furthermore, the FDA approval of semaglu 8–15 kPa by VCTE for the selection of treatment
+tide does not include a requirement for a liver biopsy to candidates with semaglutide, as this is in line with the
+define fibrotic MASH. Thus, using NIT data available IQR of LSM by VCTE in ESSENCE and aligns with prior
+from ESSENCE and extrapolating from other studies AASLD guidance on selecting individuals who meet the
+for those NITs not evaluated in the semaglutide MASH resmetirom treatment indications based on fibrosis
+trial, several NIT types and cutoff values can be stage. The recommended range of 8–15 kPa included
+recommended to select treatment candidates in clinical ~50% of the study population, while up to 19% of
+practice. For patients who have undergone a liver participants had LSM < 8 kPa, and up to 32.5% of
+biopsy in the prior 6–12 months, the liver disease stage participants had LSM ≥ 15 kPa. Thus, to determine
+can be determined based on those histology findings, treatment eligibility of individuals with MASLD outside
+provided that no substantial weight change has of 8–15 kPa, clinicians may use concordant values of
+occurred in the interim; however, obtaining a baseline additional available NITs. For those with LSM by VCTE
+NIT before initiating semaglutide would be beneficial to of 15–20 kPa (present in up to 19% of ESSENCE
+enable longitudinal non-invasive assessment of treat participants), individualized decision to treat should be
+ment response. based on exclusion of cirrhosis with another confirma
+AASLD has published 2 relevant guidelines for the tory NIT, or cross-sectional imaging excluding nodularuse of NITs to assess liver disease: one focusing on appearing liver contour and signs of portal
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+| 1328 | | | | | | HEPATOLOGY
+The writing | group, commis | sioned | by the AASLD | blood-based tests and | one focusing on | imaging-based
+(American Ass | ociation for the S | tudy of | Liver Diseases) | tests; thus, a detailed r | eview of types an | d performance
+governing boa | rd, examined da | ta from | the ESSENCE | features of NITs is | beyond the s | cope of this
+trial on invasi | ve (liver biopsy) | and no | n-invasive tests | guidance.[4,5] The initi | al step to rule | out advanced
+(NITs) for liver | fibrosis concernin | g both | patient selection | fibrotic MASH when ev | aluating patients | with MASLD in
+and treatment | response. We a | lso rev | iewed published | primary care and non-h | epatology referra | l settings is the
+data on sem | aglutide for M | ASH a | nd other FDA- | fibrosis-4 (FIB-4) tes | t. A FIB-4 sco | re below 1.3
+approved indi | cations, along | with p | ublicly available | excludes advanced fib | rosis (F3 or grea | ter) in 99% of
+FDA documen | ts and selected | unpub | lished data pro- | all patients and 95% | of patients with | multiple cardiovided by No | vo Nordisk (20 | 25). | While the FDA | metabolic risks in th | e primary care | setting.[6,7] In
+prescribing inf | ormation is the | official | regulatory docu- | contrast, a FIB-4 ≥ 1.3 | has a weaker pos | itive predictive
+ment for use in | the United State | s, this | guidance serves | value for significant | (F2 or greater) | or advanced
+as a practical | supplement for | clinicia | ns to help guide | fibrosis. To be clear, | FIB-4 should not | be used as a
+the managem | ent of patients | with | MASH who are | single rule-in or rule-o | ut test for semag | lutide eligibility
+eligible for se | maglutide (Wegov | y). | | for patients with MASL | D/MASH. Conseq | uently, AASLD
+| | | | promotes a sequential | testing strategy | with elastogra-
+| | | | phy or blood-based N | ITs after calcula | ting FIB-4, to
+WHOM TO | TREAT | | | evaluate liver disease s | tage and semagl | utide treatment
+| | | | candidacy.[1] | |
+The ESSENC | E trial enrolled | patien | ts with biopsy- | In ESSENCE, liver s | tiffness measure | ment (LSM) by
+confirmed MA | SH and Metav | ir stag | es 2–3 fibrosis | vibration-controlled tra | nsient elastograp | hy (VCTE) was
+(F2–F3). Ther | e was no prereq | uisite n | umber of meta- | the only imaging-base | d NIT evaluated. | VCTE can be
+bolic comorbi | dities or specifi | c NIT | cutoffs for trial | performed as a poi | nt-of-care test | and is widely
+screening, an | d mild alcohol u | se was | allowed (up to | available and access | ible. Limitations | include less
+20/30 g/d in w | omen/men, cons | istent | with most MASH | reliable estimation of | LSM in patient | s with severe
+trials criteria). | Because liver bio | psy wi | ll not be feasible | obesity, especially BM | I > 40 kg/m2, se | vere steatosis,
+or practical a | s a basis for pa | tient s | election in most | and those with narro | w rib spaces.[8] | Most studies
+patients who | may be candidat | es for s | emaglutide, this | support a cutoff of 8 | kPa for detect | ing stage ≥ 2
+guidance inco | rporates NIT-ba | sed cr | iteria to identify | fibrosis in MASH, a th | reshold also rec | ommended as
+appropriate c | andidates with M | ASH | and stages 2–3 | second-line screening i | n patients with FI | B-4 > 1.3[1]and
+fibrosis in clini | cal practice (Figu | re 1). | | for candidate selectio | n in resmetirom | therapy under
+It is importa | nt to note that all t | he ele | ments that define | AASLD guidance.[9] At | trial randomizati | on, ESSENCE
+fibrotic MASH, | as specified in c | linical | trials—steatosis, | participants had a me | an (SD) LSM of | 12 ( ± 6) kPa
+ballooning, in | flammation, an | d fibro | sis—cannot be | (range 3.9–69.8). The | median and inte | rquartile range
+determined de | finitively without | a liver b | iopsy. However, | (IQR) of LSM by VCT | E were 10.8 (8.5 | , 15.1) kPa in
+steatosis can | be predicted w | ith var | ying degrees of | those assigned to | semaglutide, an | d 11.1 (8.6,
+accuracy usin | g imaging-based | NITs, | whereas fibrosis | 16.1) kPa in those as | signed to placeb | o (see Table 1
+(with or withou | t steatohepatitis) | can be | estimated using | for distribution of LSM | measurements a | t baseline and
+imagingand/or | blood-based NIT | s with | a reasonable-to- | week 72 by treatment | group). |
+high accuracy | , and are already | widely | used in clinical | This guidance sup | ports the thres | holds of LSM
+practice. Furth | ermore, the FDA | appro | val of semaglu- | 8–15 kPa by VCTE | for the selection | of treatment
+tide does not i | nclude a requirem | ent for | a liver biopsy to | candidates with semag | lutide, as this is | in line with the
+define fibrotic | MASH. Thus, us | ing NI | T data available | IQR of LSM by VCTE in | ESSENCE and a | ligns with prior
+from ESSENC | E and extrapola | ting fro | m other studies | AASLD guidance on se | lecting individual | s who meet the
+for those NITs | not evaluated in | the se | maglutide MASH | resmetirom treatment | indications bas | ed on fibrosis
+trial, several | NIT types and | cutoff | values can be | stage. The recommend | ed range of 8–1 | 5 kPa included
+recommended | to select treatme | nt can | didates in clinical | ~50% of the study p | opulation, while | up to 19% of
+practice. For | patients who h | ave un | dergone a liver | participants had LSM | < 8 kPa, and u | p to 32.5% of
+biopsy in the p | rior 6–12 months | , the liv | er disease stage | participants had LSM | ≥ 15 kPa. Thus | , to determine
+can be determ | ined based on t | hose hi | stology findings, | treatment eligibility of i | ndividuals with M | ASLD outside
+provided that | no substantial | weig | ht change has | of 8–15 kPa, clinicians | may use concor | dant values of
+occurred in th | e interim; howev | er, obta | ining a baseline | additional available NIT | s. For those with | LSM by VCTE
+NIT before init | iating semaglutid | e would | be beneficial to | of 15–20 kPa (presen | t in up to 19% | of ESSENCE
+enable longitu | dinal non-invasiv | e asse | ssment of treat- | participants), individual | ized decision to t | reat should be
+ment response | . | | | based on exclusion of | cirrhosis with an | other confirmaAASLD has | published 2 rele | vant g | uidelines for the | tory NIT, or cross-secti | onal imaging exc | luding nodularuse of NITs to | assess liver dis | ease: | one focusing on | appearing liver con | tour and sign | s of portal
+2025 American Ass | ociation for the Study | of Liver D | iseases. Published by Wol | ters Kluwer Health, Inc. Unaut | horized reproduction of | this article prohibite
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1329
+Use of NITs for determining eligibility for semaglutide (Wegovy®) for the treatment of MASH
+with moderate-to-advanced fibrosis (F2-F3)
+VCTE: LSM 8 - 15 kPaa Imaging-based NIT
+MRE: LSM 3.1 - 4.4 kPaa
+Metabolic dysfunction- Recommended Blood-based NIT ELF 9.2 - 10.5
+associated
+steatohepatitis (MASH) Liver histology MASH with F2-F3b
+with moderate-to- May
+advanced fibrosis (F2-F3) beu
+sed
+Notr • LSM values outside the recommended rangesc
+ec • VCTE: LSM 15-20 kPa om
+me • MRE: LSM 4.4-5 kPa
+nd • ELF: 10.5-11.3 ed
+• Other NIT data consistent with F2-F3
+• Cirrhosis, including LSM via VCTE >20 kPa, MRE >5 kPa,
+or ELF score >11.3
+• Concomitant active liver disease
+• Pregnancy, personal or family history of medullary thyroid
+carcinoma (MTC), or patients with multiple endocrine
+neoplasia syndrome type 2 (MEN2)
+a Modified from the AASLD NILDA guidelines.5
+b Liver biopsy is not routinely recommended for the diagnosis and staging of MASH with F2-3
+c Refer to “Whom to treat” for details
+FIGURE 1 Use of NITs for determining eligibility for semaglutide (Wegovy) for the treatment of MASH with moderate-to-advanced
+fibrosis (F2–F3). Abbreviations: AASLD, American Association for the Study of Liver Diseases; ELF, enhanced liver fibrosis testing; LSM,
+liver stiffness measurement; MASH, metabolic dysfunction–associated steatohepatitis; MRE, magnetic resonance elastography; NILDA,
+non-invasive liver disease assessments; NITs, non-invasive tests; VCTE, vibration-controlled transient elastography.
+hypertension, or a platelet count of < 150,000/mm3.[10] range of 3.1–4.4 kPa to identify patients with moderateSemaglutide (Wegovy) has not been approved for the to-advanced fibrosis consistent with stages 2–3 fibro
+treatment of MASH cirrhosis and, thus, should not be sis. For those with LSM 4.5–5.0 kPa, exclusion of
+prescribed solely for this indication. For those who cirrhosis and portal hypertension should be considered,
+qualify for semaglutide for other approved indications, as described in the VCTE section.
+data from a single phase 2 trial of semaglutide in Blood-based biomarkers such as the Enhanced
+patients with compensated cirrhosis did not identify Liver Fibrosis (ELF) score can also be used for the
+liver-related safety concerns.[8] identification of candidates for semaglutide
+The most accurate assessment of liver fibrosis and treatment.[12] In ESSENCE, the mean (SD) ELF score
+steatosis is achieved with MRI-based techniques, was 9.95 ( ± 0.98), ranging from 7.4 to 13.2, similar to
+which provide liver stiffness [magnetic resonance results from the MAESTRO-NASH trial of resmetirom.
+elastography (MRE)] and fat quantification [magnetic The median (IQR) ELF value was 9.9 (9.2, 10.5) in both
+resonance imaging–proton density fat fraction (MRI- semaglutide and placebo participants. Based on prior
+PDFF)]. Although MRE is less widely available than studies, a cutoff of 9.2 provides optimal sensitivity and
+VCTE and requires a radiology suite, which is more specificity for detecting stage ≥ 2 fibrosis.[13] In align
+costly, there are now ~1400 available in the United ment with the IQR of ELF in ESSENCE, this guidance
+States. The short, non-contrast MRE provides the LSM, supports the range of 9.2–10.5 to guide the selection of
+and the MRI-PDFF may be requested as part of it, and candidates for semaglutide therapy. This range identi
+often avoids the cost and resources of a full MRI. MRE fied approximately 50% of participants in the ESSENCE
+offers higher accuracy overall, especially in patients trial with histological F2–3. Of note, among those with
+with central adiposity (BMI > 35 kg/m2), when VCTE histological F2–3, 21% had ELF values < 9.2, 15% had
+results conflict with clinical impression, or when VCTE values 10.5–11.3, and 9% had > 11.3. Therefore, these
+cannot be performed due to a narrow intercostal space. ranges serve as guidance. For those with ELF values
+While MRE was not used in ESSENCE, MRE-based 10.5–11.3, exclusion of cirrhosis and portal hyper
+criteria may be extrapolated from prior studies and tension should be considered as described in the VCTE
+previous AASLD guidance[5,11] with a recommended section.
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+Blood-based NIT | ELF 9.2 - 10.5
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+1330 | HEPATOLOGY
+TABLE 1 Aggregate results of selected non-invasive tests (NITs) according to treatment arm and, where available, histological
+response from the ESSENCE trial
+NIT Semaglutide 2.4mg Placebo
+(n=534) (n=266)
+ALT Week 72 relative change from –52.10 –22.20
+(U/L) baseline (%)
+Median change MASH –30.00 –10.00
+(IQR) from baseline resolution (–56.75; –12.25) (–1.00; 40.00)
+to week 72 No MASH –23.00 –4.00
+resolution (–48.50; –8.50) (–20.00; 9.00)
+CAP Week 72 absolute reduction from –43.40 –13.10
+(dB/m) baseline
+Median change MASH –53.00 –16.00
+(IQR) from baseline resolution (–88.25; – 10.25) (–42.00; 21.00)
+to week 72
+No MASH –27.00 –16.00
+resolution (–65.25; 3.25) (–43.50; 14.75)
+LSM Week 72 relative change from 52.00% 30.30%
+(kPa) baseline (%)
+Median change Improvement –3.20 –2.40
+(IQR) from baseline in liver fibrosis (–6.20; –1.05) (–4.90; –0.60)
+to week 72
+No improvement –3.60 –1.30
+in fibrosis (–6.70; –1.20) (–3.60; 2.25)
+ELF Score Week 72 absolute change from –0.60 0.00
+baseline
+Median change Improvement –0.70 –0.24
+(IQR) from baseline in liver fibrosis (–1.11; –0.12) (–0.67; 0.30)
+to week 72 No improvement –0.68 0.10
+in fibrosis (–1.10; –0.10) (–0.40; 0.50)
+Proportion achieving ≥30% decrease in LSM at 52.00% 30.30%
+week 72
+Proportion achieving ≥0.5 decrease in ELF score 55.80% 25.50%
+at week 72
+Note: Improvement in liver fibrosis = improvement in liver fibrosis and no worsening of steatohepatitis; MASH resolution = resolution of steatohepatitis without
+worsening of fibrosis.
+Abbreviations: ALT, alanine transaminase; CAP, controlled attenuation parameter; ELF, enhanced liver fibrosis; IQR, Interquartile range; LSM, Liver stiffness
+measurement; MASH, metabolic-associated steatohepatitis.
+As the NIT research expands, additional biomarkers on the role of glucagon-like peptide-1 receptor agonists
+with demonstrated and validated high performance in (GLP-1 RAs) in decreasing alcohol cravings and as a
+detecting F2–3 should be considered for treatment potential treatment of alcohol use disorder (AUD),[15,16]
+selection and monitoring, adapted to local and regional decisions to initiate semaglutide for the treatment of
+availability. While a number of other NITs have shown non-cirrhotic MASH in those with moderate alcohol
+promise in research settings, a comprehensive review consumption must be individualized. Where possible,
+of these additional tools is beyond the scope of this patients should be enrolled in clinical trials.[14] Impor
+document and has been addressed in the AASLD tantly, NIT cut points may also differ in this population
+NILDA (non-invasive liver disease assessment) and thus must be considered in any decision to initiate
+guidance.[4,5] treatment until additional data are available.
+While patients with minimal alcohol use (up to 20/
+30 g/d in women/men) were enrolled in the ESSENCE
+trial, those with higher alcohol consumption [ie, in the MONITORING DURING TREATMENT
+MetALD (metabolic dysfunction and alcohol-associated
+liver disease) range] were excluded. Alcohol consump Because the adverse events observed in the
+tion should be assessed with both AUDIT-C (alcohol ESSENCE trial are consistent with those seen in trials
+use disorders identification test-consumption) and PEth for other approved Wegovy indications, the FDA
+(phosphatidylethanol) testing.[14] Given emerging data recommends similar monitoring parameters.[2] Since
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+TABLE 1 Aggregate results of selected non-invasive tests (NITs) according to treatment arm and, where available, histological response from the ESSENCE trial NIT Semaglutide 2.4mg Placebo (n=534) (n=266) ALT Week 72 relative change from –52.10 –22.20 (U/L) baseline (%) Median change MASH –30.00 –10.00 (IQR) from baseline resolution (–56.75; –12.25) (–1.00; 40.00) to week 72 No MASH –23.00 –4.00 resolution (–48.50; –8.50) (–20.00; 9.00) CAP Week 72 absolute reduction from –43.40 –13.10 (dB/m) baseline Median change MASH –53.00 –16.00 (IQR) from baseline resolution (–88.25; – 10.25) (–42.00; 21.00) to week 72 No MASH –27.00 –16.00 resolution (–65.25; 3.25) (–43.50; 14.75) LSM Week 72 relative change from 52.00% 30.30% (kPa) baseline (%) Median change Improvement –3.20 –2.40 (IQR) from baseline in liver fibrosis (–6.20; –1.05) (–4.90; –0.60) to week 72 No improvement –3.60 –1.30 in fibrosis (–6.70; –1.20) (–3.60; 2.25) ELF Score Week 72 absolute change from –0.60 0.00 baseline Median change Improvement –0.70 –0.24 (IQR) from baseline in liver fibrosis (–1.11; –0.12) (–0.67; 0.30) to week 72 No improvement –0.68 0.10 in fibrosis (–1.10; –0.10) (–0.40; 0.50) Proportion achieving ≥30% decrease in LSM at 52.00% 30.30% week 72 Proportion achieving ≥0.5 decrease in ELF score 55.80% 25.50% at week 72 Note: Improvement in liver fibrosis = improvement in liver fibrosis and no worsening of steatohepatitis; MASH resolution = resolution of steatohepatitis without worsening of fibrosis. Abbreviations: ALT, alanine transaminase; CAP, controlled attenuation parameter; ELF, enhanced liver fibrosis; IQR, Interquartile range; LSM, Liver stiffness measurement; MASH, metabolic-associated steatohepatitis.
+[/TABLE]
+[TABLE 2]
+NIT | | | Semaglutide 2.4mg (n=534) | Placebo (n=266)
+ALT (U/L) | Week 72 relative change from baseline (%) | | –52.10 | –22.20
+| Median change (IQR) from baseline to week 72 | MASH resolution | –30.00 (–56.75; –12.25) | –10.00 (–1.00; 40.00)
+| | No MASH resolution | –23.00 (–48.50; –8.50) | –4.00 (–20.00; 9.00)
+CAP (dB/m) | Week 72 absolute reduction from baseline | | –43.40 | –13.10
+| Median change (IQR) from baseline to week 72 | MASH resolution | –53.00 (–88.25; – 10.25) | –16.00 (–42.00; 21.00)
+| | No MASH resolution | –27.00 (–65.25; 3.25) | –16.00 (–43.50; 14.75)
+LSM (kPa) | Week 72 relative change from baseline (%) | | 52.00% | 30.30%
+| Median change (IQR) from baseline to week 72 | Improvement in liver fibrosis | –3.20 (–6.20; –1.05) | –2.40 (–4.90; –0.60)
+| | No improvement in fibrosis | –3.60 (–6.70; –1.20) | –1.30 (–3.60; 2.25)
+ELF Score | Week 72 absolute change from baseline | | –0.60 | 0.00
+| Median change (IQR) from baseline to week 72 | Improvement in liver fibrosis | –0.70 (–1.11; –0.12) | –0.24 (–0.67; 0.30)
+| | No improvement in fibrosis | –0.68 (–1.10; –0.10) | 0.10 (–0.40; 0.50)
+Proportion achieving ≥30% decrease in LSM at week 72 | | | 52.00% | 30.30%
+Proportion achieving ≥0.5 decrease in ELF score at week 72 | | | 55.80% | 25.50%
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1331
+ESSENCE was designed to evaluate semaglutide in Adverse events and safety monitoring
+participants with underlying liver disease, hepatic
+function tests were measured every 12 weeks, and Overall, 86.2% of patients treated with semaglutide
+criteria were established for discontinuation in partic experienced at least 1 adverse event compared with
+ipants with an increase in pre-specified changes in 79.7% in the placebo group in the ESSENCE trial.
+ALT, AST, total bilirubin, or INR (Supplemental Table Despite the higher overall incidence of adverse events,
+S1, http://links.lww.com/HEP/K318). Among the 538 discontinuation rates due to adverse events were
+participants receiving semaglutide, none stopped it similar between the semaglutide and placebo groups
+because of elevated ALT or AST. While ESSENCE (2.6% vs. 3.3%). In patients with MASH, semaglutide
+monitored hepatic function tests every 12 weeks, was well tolerated, with no increase in serious adverse
+semaglutide has demonstrated a favorable hepatic events or treatment discontinuations compared with
+safety profile in this and prior studies. Based on these placebo, and similar mortality rates, supporting its
+data, we recommend a hepatic function panel as favorable safety profile.[3,17,18]
+clinically indicated rather than as a strict monitoring In the ESSENCE trial, the most common treatmentplan among patients receiving semaglutide for treat emergent adverse events were gastrointestinal (GI)
+ment of MASH. disorders (Supplemental Table S2, http://links.lww.
+Patients should be monitored for adverse events com/HEP/K319). Compared with placebo, semaglutide
+commonly associated with semaglutide use (Table 2). significantly increased incidences of nausea (36.2% vs.
+For those with active suicidal ideation, semaglutide 13.2%), diarrhea (26.9% vs. 12.2%), constipation
+should not be initiated until the patient is stable and (22.2% vs. 8.4%), and vomiting (18.6% vs. 5.6%), as
+under the care of a mental health professional. The well as decreased appetite (14.0% vs. 2.8%). Most GI
+adverse events that were most common among side effects were transient and tended to resolve over
+participants receiving semaglutide in the ESSENCE time, with most cases being mild or moderate in
+trial were nausea, diarrhea, constipation, and vomiting severity. However, on occasion, severe GI adverse
+(see “Adverse events and safety monitoring” section; reactions have occurred, leading to permanent
+Supplemental Table S2, http://links.lww.com/HEP/ discontinuation[3] (Wegovy Prescribing Information[2]).
+K319), all of which were reported in prior trials of Comprehensive patient education is vital to ensure
+semaglutide. adherence and reduce GI adverse effects. Patients
+TABLE 2 Safety and efficacy assessments at baseline and on treatment with semaglutide
+Timeframe Safety assessments Efficacy assessments
+Symptoms Diagnostic Hepatic Non-invasive Non-invasive
+tests function panel measurement measurement
+of fibrosis of steatosis
+Before Active suicidal • Evaluation for
+treatment thoughts thyroid nodules
+initiation • Consider retinal
+exam prior to
+GLP-1 RA X X X
+therapy in
+patients with
+T2DM if not
+performed in
+past 12 months
+On Nausea, As clinically
+treatment vomiting, indicated:
+monitoring diarrhea, • Pregnancy test
+constipation, • Hepatic
+abdominal pain, function panel
+depression or • RUQUS for
+suicidal symptomatic
+thoughts gallstone disease
+72 Weeks Retinal exam as
+per society X X X
+guidelines
+Abbreviations: GLP-1 RA, glucagon-like peptide-1 receptor agonists; RUQUS, right upper quadrant ultrasound; T2DM, type 2 diabetes mellitus.
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+TABLE 2 Safety and efficacy assessments at baseline and on treatment with semaglutide Timeframe Safety assessments Efficacy assessments Symptoms Diagnostic Hepatic Non-invasive Non-invasive tests function panel measurement measurement of fibrosis of steatosis Before Active suicidal • Evaluation for treatment thoughts thyroid nodules initiation • Consider retinal exam prior to GLP-1 RA X X X therapy in patients with T2DM if not performed in past 12 months On Nausea, As clinically treatment vomiting, indicated: monitoring diarrhea, • Pregnancy test constipation, • Hepatic abdominal pain, function panel depression or • RUQUS for suicidal symptomatic thoughts gallstone disease 72 Weeks Retinal exam as per society X X X guidelines Abbreviations: GLP-1 RA, glucagon-like peptide-1 receptor agonists; RUQUS, right upper quadrant ultrasound; T2DM, type 2 diabetes mellitus.
+[/TABLE]
+[TABLE 2]
+Timeframe | Safety assessments | | Efficacy assessments | |
+| Symptoms | Diagnostic tests | Hepatic function panel | Non-invasive measurement of fibrosis | Non-invasive measurement of steatosis
+Before treatment initiation | Active suicidal thoughts | • Evaluation for thyroid nodules • Consider retinal exam prior to GLP-1 RA therapy in patients with T2DM if not performed in past 12 months | X | X | X
+On treatment monitoring | Nausea, vomiting, diarrhea, constipation, abdominal pain, depression or suicidal thoughts | As clinically indicated: • Pregnancy test • Hepatic function panel • RUQUS for symptomatic gallstone disease | | |
+72 Weeks | | Retinal exam as per society guidelines | X | X | X
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+1332 | HEPATOLOGY
+should be informed that semaglutide increases early warranted, and patients should be educated on
+satiety, leading to lower caloric intake, and should stop symptoms concerning for biliary complications[19]
+eating when feeling full to avoid nausea, bloating, or (Wegovy Prescribing Information[2]).
+vomiting. Management strategies include gradual dose Semaglutide, like other GLP-1 RAs, carries a black
+titration, smaller, lower-fat meals, adequate hydration, box warning for the risk of thyroid C-cell tumors,
+increased physical activity, and dietary fiber to ease including medullary thyroid carcinoma (MTC). Sema
+constipation. Persistent or severe GI symptoms may glutide is contraindicated in individuals with a personal
+require temporary dose reduction, slower titration, or or family history of MTC or multiple endocrine neoplasia
+supportive medications such as antiemetics, proki syndrome type 2 (MEN2). In rodent studies, exposure
+netics, or antidiarrheals ([19], Wegovy Prescribing to clinically relevant doses of semaglutide resulted in an
+Information[2]). increase in C-cell tumors. However, the relevance of
+There are a number of additional safety considera these findings to humans remains uncertain. Rodents
+tions for patients treated with semaglutide, which are have a higher density of thyroid C cells and greater
+detailed in the package insert (Wegovy Prescribing glucagon-like peptide-1 receptor (GLP-1R) expression,
+Information[2]). Here, we briefly highlight aspects for leading to increased calcitonin secretion and C-cell
+clinicians to be aware of when prescribing semaglutide hyperplasia. In contrast, non-human primates and
+(Wegovy) and outline a monitoring strategy in Table 3. humans have fewer C cells and less GLP-1R expres
+Acute kidney injury due to volume depletion can be sion, resulting in negligible stimulation of calcitonin
+seen secondary to GI adverse events. These GI effects release, even at supratherapeutic doses. Semaglutide
+are most prevalent when first starting the medication or does not have a meaningful effect on serum calcitonin
+when increasing the dosage. In patients with persistent levels in humans. At present, there is no conclusive
+nausea, vomiting, or diarrhea on GLP-1 RAs, periodic evidence that semaglutide causes MTC in humans[22]
+measurement of serum creatinine and estimated (Wegovy Prescribing Information[2]). Pharmacovigi
+glomerular filtration rate helps detect early volume lance data from the European Medicines Agency found
+depletion and related renal impairment (Wegovy no conclusive link between GLP-1 RAs and other types
+Prescribing Information[2]). of thyroid cancer.[23]
+Cases of acute pancreatitis, including rare cases of Hypoglycemia risk is generally low with semaglutide
+necrotizing pancreatitis, have been reported in monotherapy due to its glucose-dependent mechanism
+patients treated with semaglutide and other GLP-1 of action. However, the risk of hypoglycemia increases
+RAs, with several large meta-analyses showing when used concomitantly with insulin or sulfonylureas.
+conflicting results regarding the association, and In the ESSENCE trial, hypoglycemia was reported in
+recent large meta-analyses generally show no 7.4% of patients with type 2 diabetes mellitus (T2DM)
+increased risk.[20] However, case reports describe receiving semaglutide versus 5.4% receiving placebo.
+pancreatitis occurring within 30 days to 5 weeks of Hypoglycemia has also been reported in patients
+GLP-1 RA initiation. Current prescribing guidelines without diabetes using GLP-1 RAs for weight manage
+recommend discontinuing semaglutide promptly if ment, particularly those with a history of bariatric
+pancreatitis is suspected and avoiding re-initiation surgery[3] (Wegovy Prescribing Information[2]).
+after a confirmed episode, regardless of cause. Semaglutide has direct chronotropic effects on the
+Current FDA prescribing information and clinical heart through GLP-1R located in pacemaker cells of the
+guidelines state that semaglutide should not be sinoatrial node and is associated with increases in
+prescribed to patients with a history of pancreatitis[19] resting heart rate. Patients should be instructed to
+(Wegovy Prescribing Information[2]). report palpitations or feelings of a racing heartbeat
+GLP-1 RAs are associated with a significantly while at rest.[24]
+increased risk of gallbladder disease. Cholelithiasis Semaglutide induces a reversible delay in gastric
+was reported by 1.6% of semaglutide-treated patients emptying and, in rare cases, can precipitate gastro
+and 0.7% of placebo-treated patients. Cholecystitis was paresis with symptoms of nausea, vomiting, early
+reported by 0.6% of semaglutide-treated patients and satiety, and retained gastric contents. A 2025 retro
+0.2% of placebo-treated patients (Wegovy Prescribing spective analysis reported an incidence of 6.5 events
+Information[2]). A comprehensive meta-analysis of 76 per 1000 person-years among semaglutide users.[25]
+randomized controlled trials involving 103,371 patients Accordingly, the use of semaglutide in severe gastro
+demonstrated a 37% increased risk of gallbladder or paresis is contraindicated, and expert panels advise
+biliary diseases, with increases in cholelithiasis, chole baseline gastric motility assessment in patients with
+cystitis, and cholecystectomy rates. The risk was dose- pre-existing motility disorders (Wegovy Prescribing
+dependent and duration-dependent, and higher in Information[2]).
+weight loss trials compared with diabetes treatment Delayed gastric emptying with GLP-1 RAs poses
+trials.[21] A history of gallbladder disease is not an procedural hazards, and there is a theoretical concern
+absolute contraindication; however, caution is for increased risk of aspiration in anesthetized patients,
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+| 1332 | | | | | | | | HEPATOLOGY
+should be info | rmed t | hat semaglutide i | ncreases early | warranted, an | d | patients sh | ould be | educated on
+satiety, leading | to low | er caloric intake, a | nd should stop | symptoms co | nc | erning for | biliary | complications[19]
+eating when fe | eling f | ull to avoid nause | a, bloating, or | (Wegovy Presc | ri | bing Informatio | n[2]). |
+vomiting. Mana | gemen | t strategies includ | e gradual dose | Semaglutide | , l | ike other GLP | -1 RAs | , carries a black
+titration, smalle | r, lowe | r-fat meals, adequ | ate hydration, | box warning f | or | the risk of | thyroid | C-cell tumors,
+increased phy | sical a | ctivity, and dietary | fiber to ease | including medu | ll | ary thyroid ca | rcinoma | (MTC). Semaconstipation. P | ersiste | nt or severe GI s | ymptoms may | glutide is contr | ain | dicated in ind | ividuals | with a personal
+require tempor | ary do | se reduction, slow | er titration, or | or family history | o | f MTC or multi | ple end | ocrine neoplasia
+supportive me | dicatio | ns such as antie | metics, proki- | syndrome type | 2 | (MEN2). In r | odent st | udies, exposure
+netics, or an | tidiarrh | eals ([19], Wegov | y Prescribing | to clinically rele | va | nt doses of se | magluti | de resulted in an
+Information[2]). | | | | increase in C- | ce | ll tumors. Ho | wever, t | he relevance of
+There are a | numb | er of additional saf | ety considera- | these findings | to | humans rem | ains un | certain. Rodents
+tions for patie | nts trea | ted with semaglut | ide, which are | have a higher | d | ensity of thyr | oid C c | ells and greater
+detailed in the | pack | age insert (Wego | vy Prescribing | glucagon-like p | ep | tide-1 recepto | r (GLP | -1R) expression,
+Information[2]). | Here, | we briefly highlig | ht aspects for | leading to incr | e | ased calcitoni | n secre | tion and C-cell
+clinicians to be | aware | of when prescribin | g semaglutide | hyperplasia. In | | contrast, non | -human | primates and
+(Wegovy) and | outline | a monitoring strat | egy in Table 3. | humans have f | e | wer C cells an | d less | GLP-1R expresAcute kidne | y injury | due to volume de | pletion can be | sion, resulting | in | negligible s | timulati | on of calcitonin
+seen secondar | y to GI | adverse events. T | hese GI effects | release, even | at | supratherape | utic dos | es. Semaglutide
+are most preva | lent wh | en first starting the | medication or | does not have | a | meaningful ef | fect on | serum calcitonin
+when increasin | g the d | osage. In patients | with persistent | levels in huma | ns | . At present, | there i | s no conclusive
+nausea, vomiti | ng, or | diarrhea on GLP-1 | RAs, periodic | evidence that | se | maglutide cau | ses MT | C in humans[22]
+measurement | of se | rum creatinine a | nd estimated | (Wegovy Pres | cr | ibing Inform | ation[2]). | Pharmacovigiglomerular filtr | ation r | ate helps detect | early volume | lance data from | t | he European | Medicin | es Agency found
+depletion and | relate | d renal impairm | ent (Wegovy | no conclusive li | nk | between GL | P-1 RAs | and other types
+Prescribing Inf | ormatio | n[2]). | | of thyroid canc | er | .[23] | |
+Cases of ac | ute pan | creatitis, including | rare cases of | Hypoglycem | ia | risk is genera | lly low | with semaglutide
+necrotizing p | ancreat | itis, have been | reported in | monotherapy d | ue | to its glucose | -depen | dent mechanism
+patients treate | d with | semaglutide and | other GLP-1 | of action. Howe | v | er, the risk of | hypogly | cemia increases
+RAs, with s | everal | large meta-analy | ses showing | when used con | co | mitantly with | insulin | or sulfonylureas.
+conflicting res | ults r | egarding the ass | ociation, and | In the ESSEN | CE | trial, hypogl | ycemia | was reported in
+recent large | meta- | analyses genera | lly show no | 7.4% of patien | ts | with type 2 di | abetes | mellitus (T2DM)
+increased risk | .[20] H | owever, case rep | orts describe | receiving sema | gl | utide versus 5 | .4% re | ceiving placebo.
+pancreatitis oc | curring | within 30 days t | o 5 weeks of | Hypoglycemia | h | as also bee | n repor | ted in patients
+GLP-1 RA ini | tiation. | Current prescrib | ing guidelines | without diabete | s | using GLP-1 | RAs for | weight managerecommend d | isconti | nuing semaglutid | e promptly if | ment, particul | arl | y those with | a hist | ory of bariatric
+pancreatitis is | suspe | cted and avoidin | g re-initiation | surgery[3] (Weg | o | vy Prescribing | Inform | ation[2]).
+after a confir | med | episode, regardle | ss of cause. | Semaglutide | h | as direct chro | notropi | c effects on the
+Current FDA | prescr | ibing information | and clinical | heart through G | L | P-1R located i | n pacem | aker cells of the
+guidelines sta | te tha | t semaglutide s | hould not be | sinoatrial node | | and is associ | ated w | ith increases in
+prescribed to | patients | with a history of | pancreatitis[19] | resting heart r | at | e. Patients s | hould | be instructed to
+(Wegovy Pres | cribing | Information[2]). | | report palpitati | on | s or feelings | of a r | acing heartbeat
+GLP-1 RAs | are | associated with | a significantly | while at rest.[24 | ] | | |
+increased risk | of ga | llbladder disease. | Cholelithiasis | Semaglutide | i | nduces a rev | ersible | delay in gastric
+was reported b | y 1.6% | of semaglutide-tr | eated patients | emptying and, | in | rare cases, | can pr | ecipitate gastroand 0.7% of pl | acebo-t | reated patients. Ch | olecystitis was | paresis with s | y | mptoms of n | ausea, | vomiting, early
+reported by 0. | 6% of | semaglutide-treate | d patients and | satiety, and re | ta | ined gastric c | ontents | . A 2025 retro-
+0.2% of placeb | o-treat | ed patients (Wego | vy Prescribing | spective analy | sis | reported an | inciden | ce of 6.5 events
+Information[2]). | A com | prehensive meta- | analysis of 76 | per 1000 pers | on | -years among | sema | glutide users.[25]
+randomized co | ntrolled | trials involving 10 | 3,371 patients | Accordingly, th | e | use of semag | lutide i | n severe gastrodemonstrated | a 37% | increased risk of | gallbladder or | paresis is con | tra | indicated, an | d exper | t panels advise
+biliary disease | s, with i | ncreases in cholel | ithiasis, chole- | baseline gastri | c | motility asses | sment | in patients with
+cystitis, and ch | olecyst | ectomy rates. The | risk was dose- | pre-existing m | ot | ility disorders | (Weg | ovy Prescribing
+dependent an | d dura | tion-dependent, a | nd higher in | Information[2]). | | | |
+weight loss tri | als co | mpared with diab | etes treatment | Delayed ga | str | ic emptying | with GL | P-1 RAs poses
+trials.[21] A his | tory of | gallbladder dise | ase is not an | procedural haz | ar | ds, and there | is a the | oretical concern
+absolute con | traindic | ation; however, | caution is | for increased ri | sk | of aspiration i | n anest | hetized patients,
+2025 American Ass | ociation f | or the Study of Liver Dis | eases. Published by Wol | ters Kluwer Health, I | nc | . Unauthorized rep | roduction | of this article prohibite
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1333
+TABLE 3 Key safety considerations and monitoring for semaglutide (Wegovy)
+Safety concern Monitoring/risk Supporting data Clinical actions/
+factors (ref#) recommendations
+Acute kidney injury Check serum Volume depletion Ensure adequate
+(AKI) creatinine and from GI effects hydration. Hold or
+eGFR at baseline, noted in trials and reduce dose during
+during initiation postmarketing significant GI
+and titration. cases intolerance. Reassess
+Higher risk if [Wegovy PI(2)]. renal function until
+vomiting, diarrhea, recovery.
+or dehydration.
+Acute pancreatitis Monitor for severe, Case reports: onset Discontinue
+persistent within 30 days-5 immediately if
+abdominal pain (± weeks of initiation suspected. Avoid
+vomiting). Check Meta-analyses rechallenge after
+amylase/lipase if show no consistent confirmed episode.
+symptomatic. increased risk(19,20).
+Gallbladder disease Monitor for right Incidence: 1.60% Educate patients on
+(cholelithiasis/ upper quadrant (semaglutide) vs biliary symptoms. Use
+cholecystitis) pain or biliary colic. 0.70% (placebo). caution in patients
+Ultrasound if Meta-analysis (76 with history of
+symptomatic. RCTs, n=103,371) gallbladder disease.
+showed 37%
+increased risk(19,21).
+Thyroid C-cell Review history of Rodent studies Contraindicated in
+tumors MTC or MEN2. show C-cell tumors. MTC/MEN2. Educate
+(MTC risk) Monitor for neck No human on symptoms. Routine
+mass, hoarseness, evidence; EMA data calcitonin testing not
+or dysphagia. show no link to required.
+other thyroid
+cancers(22,23).
+Hypoglycemia Monitor glucose in ESSENCE trial: Adjust
+(with insulin/ patients on insulin 7.40% vs 5.40% insulin/sulfonylurea
+secretagogues) or sulfonylureas. placebo. Risk dose. Educate on
+higher post- hypoglycemia
+bariatric or with recognition and
+T2D(3). management.
+Heart rate increase Check pulse GLP-1R activation Caution in
+(chronotropic periodically. Ask in SA node arrhythmia-prone
+effect) about palpitations increases HR(24). patients. Reassess if
+or tachycardia. persistent
+tachycardia.
+Gastroparesis/ Evaluate baseline Retrospective Avoid in severe
+delayed gastric motility in at-risk incidence: gastroparesis.
+emptying patients. Monitor 6.50/1000 person- Consider gastric
+for early satiety, years(25). emptying evaluation if
+vomiting, or Contraindicated in symptoms persist.
+retained food. severe
+gastroparesis.
+Procedural risks Document GLP1-RA No increased risk of Customize peri-
+(aspiration/ use pre-procedure. aspiration or procedural fasting per
+retained gastric Coordinate with respiratory failure local guidance.
+contents) local anesthesia for found(26,29). Communicate with
+fasting interval. anesthesia/endoscopy
+teams.
+Diabetic retinopathy Baseline if not SUSTAIN-6 Avoid rapid glucose
+and ocular recently done and retinopathy 3.00% lowering. Refer for any
+complications periodic vs 1.80% placebo. new visual symptoms.
+ophthalmology Increased NAION
+evaluation in those and wet AMD
+with T2DM. risk(30,32).
+Monitor for blurred
+vision or sudden
+changes.
+Lean mass loss/ Assess muscle 13% lean mass loss Maintain protein 1.20-
+sarcopenia strength/mass (~39% of total 1.50 g/kg/day.
+(DEXA, grip test). weight reduction). Encourage resistance
+Ensure protein 9-10% appendicular training. Monitor
+intake and loss over 2 closely in older/
+resistance training. years(3,33,34). sarcopenic adults
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+TABLE 3 Key safety considerations and monitoring for semaglutide (Wegovy) Safety concern Monitoring/risk Supporting data Clinical actions/ factors (ref#) recommendations Acute kidney injury Check serum Volume depletion Ensure adequate (AKI) creatinine and from GI effects hydration. Hold or eGFR at baseline, noted in trials and reduce dose during during initiation postmarketing significant GI and titration. cases intolerance. Reassess Higher risk if [Wegovy PI(2)]. renal function until vomiting, diarrhea, recovery. or dehydration. Acute pancreatitis Monitor for severe, Case reports: onset Discontinue persistent within 30 days-5 immediately if abdominal pain (± weeks of initiation suspected. Avoid vomiting). Check Meta-analyses rechallenge after amylase/lipase if show no consistent confirmed episode. symptomatic. increased risk(19,20). Gallbladder disease Monitor for right Incidence: 1.60% Educate patients on (cholelithiasis/ upper quadrant (semaglutide) vs biliary symptoms. Use cholecystitis) pain or biliary colic. 0.70% (placebo). caution in patients Ultrasound if Meta-analysis (76 with history of symptomatic. RCTs, n=103,371) gallbladder disease. showed 37% increased risk(19,21). Thyroid C-cell Review history of Rodent studies Contraindicated in tumors MTC or MEN2. show C-cell tumors. MTC/MEN2. Educate (MTC risk) Monitor for neck No human on symptoms. Routine mass, hoarseness, evidence; EMA data calcitonin testing not or dysphagia. show no link to required. other thyroid cancers(22,23). Hypoglycemia Monitor glucose in ESSENCE trial: Adjust (with insulin/ patients on insulin 7.40% vs 5.40% insulin/sulfonylurea secretagogues) or sulfonylureas. placebo. Risk dose. Educate on higher post- hypoglycemia bariatric or with recognition and T2D(3). management. Heart rate increase Check pulse GLP-1R activation Caution in (chronotropic periodically. Ask in SA node arrhythmia-prone effect) about palpitations increases HR(24). patients. Reassess if or tachycardia. persistent tachycardia. Gastroparesis/ Evaluate baseline Retrospective Avoid in severe delayed gastric motility in at-risk incidence: gastroparesis. emptying patients. Monitor 6.50/1000 person- Consider gastric for early satiety, years(25). emptying evaluation if vomiting, or Contraindicated in symptoms persist. retained food. severe gastroparesis. Procedural risks Document GLP1-RA No increased risk of Customize peri- (aspiration/ use pre-procedure. aspiration or procedural fasting per retained gastric Coordinate with respiratory failure local guidance. contents) local anesthesia for found(26,29). Communicate with fasting interval. anesthesia/endoscopy teams. Diabetic retinopathy Baseline if not SUSTAIN-6 Avoid rapid glucose and ocular recently done and retinopathy 3.00% lowering. Refer for any complications periodic vs 1.80% placebo. new visual symptoms. ophthalmology Increased NAION evaluation in those and wet AMD with T2DM. risk(30,32). Monitor for blurred vision or sudden changes. Lean mass loss/ Assess muscle 13% lean mass loss Maintain protein 1.20- sarcopenia strength/mass (~39% of total 1.50 g/kg/day. (DEXA, grip test). weight reduction). Encourage resistance Ensure protein 9-10% appendicular training. Monitor intake and loss over 2 closely in older/ resistance training. years(3,33,34). sarcopenic adults
+[/TABLE]
+[TABLE 2]
+Safety concern | Monitoring/risk factors | Supporting data (ref#) | Clinical actions/ recommendations
+Acute kidney injury (AKI) | Check serum creatinine and eGFR at baseline, during initiation and titration. Higher risk if vomiting, diarrhea, or dehydration. | Volume depletion from GI effects noted in trials and postmarketing cases [Wegovy PI(2)]. | Ensure adequate hydration. Hold or reduce dose during significant GI intolerance. Reassess renal function until recovery.
+Acute pancreatitis | Monitor for severe, persistent abdominal pain (± vomiting). Check amylase/lipase if symptomatic. | Case reports: onset within 30 days-5 weeks of initiation Meta-analyses show no consistent increased risk(19,20). | Discontinue immediately if suspected. Avoid rechallenge after confirmed episode.
+Gallbladder disease (cholelithiasis/ cholecystitis) | Monitor for right upper quadrant pain or biliary colic. Ultrasound if symptomatic. | Incidence: 1.60% (semaglutide) vs 0.70% (placebo). Meta-analysis (76 RCTs, n=103,371) showed 37% increased risk(19,21). | Educate patients on biliary symptoms. Use caution in patients with history of gallbladder disease.
+Thyroid C-cell tumors (MTC risk) | Review history of MTC or MEN2. Monitor for neck mass, hoarseness, or dysphagia. | Rodent studies show C-cell tumors. No human evidence; EMA data show no link to other thyroid cancers(22,23). | Contraindicated in MTC/MEN2. Educate on symptoms. Routine calcitonin testing not required.
+Hypoglycemia (with insulin/ secretagogues) | Monitor glucose in patients on insulin or sulfonylureas. | ESSENCE trial: 7.40% vs 5.40% placebo. Risk higher post- bariatric or with T2D(3). | Adjust insulin/sulfonylurea dose. Educate on hypoglycemia recognition and management.
+Heart rate increase (chronotropic effect) | Check pulse periodically. Ask about palpitations or tachycardia. | GLP-1R activation in SA node increases HR(24). | Caution in arrhythmia-prone patients. Reassess if persistent tachycardia.
+Gastroparesis/ delayed gastric emptying | Evaluate baseline motility in at-risk patients. Monitor for early satiety, vomiting, or retained food. | Retrospective incidence: 6.50/1000 person- years(25). Contraindicated in severe gastroparesis. | Avoid in severe gastroparesis. Consider gastric emptying evaluation if symptoms persist.
+Procedural risks (aspiration/ retained gastric contents) | Document GLP1-RA use pre-procedure. Coordinate with local anesthesia for fasting interval. | No increased risk of aspiration or respiratory failure found(26,29). | Customize peri- procedural fasting per local guidance. Communicate with anesthesia/endoscopy teams.
+Diabetic retinopathy and ocular complications | Baseline if not recently done and periodic ophthalmology evaluation in those with T2DM. Monitor for blurred vision or sudden changes. | SUSTAIN-6 retinopathy 3.00% vs 1.80% placebo. Increased NAION and wet AMD risk(30,32). | Avoid rapid glucose lowering. Refer for any new visual symptoms.
+Lean mass loss/ sarcopenia | Assess muscle strength/mass (DEXA, grip test). Ensure protein intake and resistance training. | 13% lean mass loss (~39% of total weight reduction). 9-10% appendicular loss over 2 years(3,33,34). | Maintain protein 1.20- 1.50 g/kg/day. Encourage resistance training. Monitor closely in older/ sarcopenic adults
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+1334 | HEPATOLOGY
+Abbreviations: AKI, acute kidney injury; AMD, age-related macular degeneration; DEXA, dual-energy x-ray absorptiometry; eGFR, estimated glomerular
+filtration rate; GI, gastrointestinal; MEN2, multiple endocrine neoplasia type 2; MTC, medullary thyroid carcinoma; NAION, nonarteritic anterior ischemic optic
+neuropathy; PI, prescribing information; T2DM, type 2 diabetes mellitus.
+although there are no data to support an increased intake (1.2–1.5 g/kg/day) is recommended to mitigate
+aspiration risk in patients on GLP-1 RA therapy. The these risks.[33,34]
+potential for incomplete endoscopic visualization sec
+ondary to retained gastric contents also bears consid
+eration. A large retrospective analysis found that GLP-1 Concomitant therapy
+RA use was not associated with increased risk of
+aspiration pneumonia, respiratory failure, mechanical Regardless of semaglutide treatment status, best
+ventilation, or hospitalization following screening colo practices in MASLD management should include
+noscopy in adults with obesity.[26] Current evidence is comprehensive lifestyle modification (nutrition, exer
+inadequate to establish whether extended fasting or cise, and behavior modification) and optimal control of
+peri-procedural drug interruption mitigates these risks. comorbid metabolic conditions.[1,35,36]
+Nevertheless, documentation of GLP-1 RA treatment at There is minimal information about the combined
+pre-procedure evaluation allows coordination of fasting use of semaglutide and resmetirom. Resmetirom
+intervals and anesthesia planning to enhance proce received accelerated approval from the FDA in March
+dural safety, and clinicians should customize recom 2024 for the treatment of MASH with moderate-tomendations based on local institutional guidance.[27–29] advanced liver fibrosis consistent with stages F2–F3
+Semaglutide may increase diabetes-related retinop fibrosis.[9,37] The MAESTRO-NASH trial excluded indi
+athy complications, particularly in patients with pre- viduals who initiated or dose-modified drugs with GLP-1
+existing diabetic retinopathy. The SUSTAIN-6 trial RA activity within 6 months of randomization, and 14%
+showed significantly higher diabetic retinopathy com of study participants were taking one of these medica
+plications in semaglutide-treated patients (3.0% vs. tions at the maximum dose of 1 mg/week for more than
+1.8% placebo). Patients with diabetic retinopathy 6 months at the time of baseline inclusion biopsy.[38]
+history require careful monitoring, especially during GLP-1 RA treated patients showed similar rates of
+rapid glycemic improvement periods.[30] A matched MASH resolution and fibrosis improvement in combi
+cohort study of 16,827 patients found that semaglutide nation with resmetirom as patients not on these
+was associated with a 4.28-fold increased risk of therapies and no notable differences in safety and
+nonarteritic anterior ischemic optic neuropathy (NAION) tolerability were observed.[39] However, semaglutide
+in T2DM patients and a 7.64-fold increased risk in and resmetirom have not been studied as a combina
+patients with obesity.[31] A population-based cohort tion therapy for MASH, nor have they been compared
+study of patients with diabetes found that those for relative efficacy. Exclusion criteria for participation in
+prescribed GLP-1 RAs for 6 months or longer had the ESSENCE clinical trial included treatment with
+approximately twice the risk of developing neovascular vitamin E (at doses = 800 IU/day) or pioglitazone,
+age-related macular degeneration (wet AMD) com which had not been at a stable dose in the opinion of
+pared with unexposed patients with diabetes. While the the investigator in the period from 90 days before the
+absolute risk remains low, the risk increases with longer baseline liver biopsy until the screening visit. In
+use and in older adults.[32] addition, treatment with weight loss medications that
+In a subgroup analysis of 140 subjects who underwent were not taken in stable doses within 28 days of liver
+dual-energy x-ray absorptiometry (DEXA) scans, those biopsy was not permitted.
+receiving semaglutide lost 6.92 kg of lean mass compared
+with 1.48 kg in the placebo arm, representing an ~13%
+reduction in lean mass relative to baseline measures in Assessing response to treatment
+the total semaglutide population.[3] Overall, semaglutide
+therapy results in lean mass loss that constitutes about Data from the ESSENCE trial are limited regarding
+39% of total weight reduction, with appendicular skeletal changes in specific NITs associated with histological
+muscle volume declining by 9–10% over 2 years, effects response (Table 1).[3] As detailed in the AASLD MASLD
+that are particularly pronounced in older adults and those guidance update for resmetirom,[9] some data are
+with baseline sarcopenia.[33,34] Because sarcopenia is available to guide clinically meaningful response to
+associated with poor outcomes in chronic liver disease, therapeutic intervention based upon NITs (though little
+ongoing surveillance for muscle loss through physical is known about how changes in NITs correspond to
+examination, resistance exercise, and adequate protein changes in liver histology in clinical trials for treatment
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+Abbreviations: AKI, acute kidney injury; AMD, age-related macular degeneration; DEXA, dual-energy x-ray absorptiometry; eGFR, estimated glomerular filtration rate; GI, gastrointestinal; MEN2, multiple endocrine neoplasia type 2; MTC, medullary thyroid carcinoma; NAION, nonarteritic anterior ischemic optic neuropathy; PI, prescribing information; T2DM, type 2 diabetes mellitus.
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1335
+of MASH). Recently published data[40] reviewed MRI- including lack of decline in ALT or liver stiffness on
+derived NITs, iron-corrected T1 mapping (cT1), and VCTE, or worsening NIT parameters (Figure 2).
+liver fat content from proton density fat fraction (PDFF)
+to predict histological improvement in 150 patients who
+had participated in 1 of 3 clinical trials for MASH. Data SEMAGLUTIDE AND
+from NASH CRN suggest that a change in VCTE- CARDIOMETABOLIC RISK FACTORS
+derived LSM over time is independently and bi-direc
+tionally associated with risk of liver-related events and, Patients with MASH have a higher risk not only of liverthus, may be used as a surrogate for clinical outcomes related morbidity and mortality, but also of adverse
+in patients with MASLD.[41] Similar findings have been cardiometabolic outcomes. Indeed, cardiovascular dis
+reported using the Agile 3+ score, which combines ease (CVD) is the most common cause of death in
+VCTE LSM with ALT, AST, platelet count, age, sex, and patients with MASH.[43] While the causal relationship
+diabetes status.[42] Supplemental Table S3, http://links. between MASH and cardiovascular disease continues
+lww.com/HEP/K320, summarizes candidate surrogates to be studied, clinical guidelines have established
+for assessing histological response to MASH cardiovascular risk reduction as one of the pillars of
+pharmacotherapy. comprehensive MASLD management.[1,17] Manage
+Publicly available data from the ESSENCE trial do ment of CVD has largely focused on management of
+not allow an assessment of blood tests and other NITs dyslipidemia, hypertension, diabetes (T2DM), and
+that predict response to treatment (and this is obesity, with the latter two being indications for
+generally an unmet need in clinical trials of MASH semaglutide usage in patients with MASLD that
+pharmacotherapy). Several clinically relevant blood predated FDA approval of semaglutide for MASH.
+tests (eg, ALT, AST, GGT, HbA1c, lipids) were While it is likely that semaglutide for MASH would
+significantly reduced among patients in the semaglu confer similar CV risk-reduction benefits observed in
+tide arm compared with placebo. The most robust other populations, this remains presumptive as no
+decreases in these parameters occurred during the dedicated outcome trials have yet demonstrated CV
+initial 36 weeks of treatment. Other NIT results from benefit specifically in patients receiving semaglutide
+baseline and week 72 are reported according to for MASH.
+treatment arm and histological endpoint (summarized
+in Table 1). Review of these aggregate data suggests
+that a decrease in ALT and controlled attenuation Semaglutide and obesity
+parameter (CAP) from baseline to week 72 was
+greater in those treated with semaglutide who Current MASLD guidance recommends a minimum of
+achieved MASH resolution without worsening of 5% weight loss to reduce steatosis, 7%–10% to target
+fibrosis compared with those who did not achieve this inflammation, and at least 10% to reverse fibrosis[44,45]
+endpoint. Relative changes in LSM and ELF score In addition to diet and exercise, surgical and endo
+from baseline to week 72 were greater for semaglutide scopic strategies as well as pharmacotherapy with
+compared with placebo. Based on a collective incretin agonists [which include GLP-1 RA and dual
+assessment of available data, a reduction from glucose-dependent insulinotropic polypeptide (GIP)/
+baseline to 72 weeks of VCTE LSM ≥ 30%, MRE GLP-1 RA] are approaches that can be used to
+LSM ≥ 20%, ALT ≥ 17 U/L or ≥ 20%, likely reflects a address obesity.[7] The key research on semaglutide
+beneficial response. Response below these thresh 2.4 mg for obesity is encapsulated in the Semaglutide
+olds but without evidence of worsening or progression Treatment Effect in People with Obesity (STEP)
+to cirrhosis requires individual patient evaluation trials[46–49] (Supplemental Table S4, http://links.lww.
+(Figure 2). com/HEP/K321). These phase 3 global RCTs, which
+included patients with and without T2DM, form the
+foundation for both the initiation and maintenance of
+Assessing futility (non-response) semaglutide in these individuals, regardless of a
+MASLD diagnosis. Although these studies were not
+In the ESSENCE trial, 37.1% of participants treated specifically designed to investigate the benefits of
+with semaglutide did not resolve MASH, and 63.2% did weight loss in a MASLD population, MASLD
+not have a reduction in fibrosis without worsening of accounted for 5.7%–21% of the comorbidities among
+steatohepatitis by week 72. At the current time, we do the participants.
+not have data from the ESSENCE trial to reliably The STEP trials (STEP 1–4) collectively demon
+identify patients who are unlikely to resolve MASH or strate that semaglutide 2.4 mg weekly is highly effective
+regress liver fibrosis with 72 weeks of semaglutide for weight loss in adults with obesity or overweight,
+treatment. In the absence of data, we recommend including those with MASLD. Across these trials,
+consideration of previously recommended criteria,[9] semaglutide consistently led to significant reductions
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+MASLD GUIDANCE UPDATE | | | | | | 1335
+of MASH). Recently p | ublis | hed data[40] re | viewed MRI- | including lack of decline in ALT | or liv | er stiffness on
+derived NITs, iron-cor | rect | ed T1 mappin | g (cT1), and | VCTE, or worsening NIT paramete | rs (F | igure 2).
+liver fat content from p | roto | n density fat fra | ction (PDFF) | | |
+to predict histological i | mpro | vement in 150 | patients who | | |
+had participated in 1 o | f 3 c | linical trials for | MASH. Data | SEMAGLUTIDE AND | |
+from NASH CRN sug | ges | t that a chan | ge in VCTE- | CARDIOMETABOLIC RI | SK | FACTORS
+derived LSM over tim | e is | independently | and bi-direc- | | |
+tionally associated with | risk | of liver-relate | d events and, | Patients with MASH have a higher | risk | not only of liverthus, may be used as | a sur | rogate for clini | cal outcomes | related morbidity and mortality, b | ut a | lso of adverse
+in patients with MASL | D.[41] | Similar finding | s have been | cardiometabolic outcomes. Indeed | , car | diovascular disreported using the A | gile | 3+ score, whi | ch combines | ease (CVD) is the most common | cau | se of death in
+VCTE LSM with ALT, A | ST, | platelet count, | age, sex, and | patients with MASH.[43] While the | cau | sal relationship
+diabetes status.[42] Sup | ple | mental Table S | 3, http://links. | between MASH and cardiovascula | r dis | ease continues
+lww.com/HEP/K320, s | umm | arizes candida | te surrogates | to be studied, clinical guideline | s ha | ve established
+for assessing histo | logic | al response | to MASH | cardiovascular risk reduction as o | ne | of the pillars of
+pharmacotherapy. | | | | comprehensive MASLD manage | ment | .[1,17] ManagePublicly available d | ata f | rom the ESSE | NCE trial do | ment of CVD has largely focused | on | management of
+not allow an assessme | nt o | f blood tests a | nd other NITs | dyslipidemia, hypertension, diab | etes | (T2DM), and
+that predict respons | e t | o treatment | (and this is | obesity, with the latter two be | ing | indications for
+generally an unmet n | eed | in clinical tri | als of MASH | semaglutide usage in patients | with | MASLD that
+pharmacotherapy). S | ever | al clinically re | levant blood | predated FDA approval of sem | agluti | de for MASH.
+tests (eg, ALT, AST | , G | GT, HbA1c, | lipids) were | While it is likely that semaglutid | e fo | r MASH would
+significantly reduced a | mon | g patients in | the semaglu- | confer similar CV risk-reduction b | enef | its observed in
+tide arm compared w | ith | placebo. The | most robust | other populations, this remains | pres | umptive as no
+decreases in these p | aram | eters occurre | d during the | dedicated outcome trials have ye | t de | monstrated CV
+initial 36 weeks of tre | atm | ent. Other NIT | results from | benefit specifically in patients re | ceivi | ng semaglutide
+baseline and week | 72 | are reported | according to | for MASH. | |
+treatment arm and his | tolo | gical endpoint | (summarized | | |
+in Table 1). Review of | thes | e aggregate d | ata suggests | | |
+that a decrease in A | LT | and controlled | attenuation | Semaglutide and obesity | |
+parameter (CAP) fro | m b | aseline to w | eek 72 was | | |
+greater in those tr | eate | d with sema | glutide who | Current MASLD guidance recomm | end | s a minimum of
+achieved MASH res | oluti | on without w | orsening of | 5% weight loss to reduce steatosi | s, 7% | –10% to target
+fibrosis compared with | tho | se who did not | achieve this | inflammation, and at least 10% to | rever | se fibrosis[44,45]
+endpoint. Relative ch | ange | s in LSM an | d ELF score | In addition to diet and exercise, | surg | ical and endofrom baseline to week | 72 w | ere greater for | semaglutide | scopic strategies as well as ph | arma | cotherapy with
+compared with plac | ebo. | Based on | a collective | incretin agonists [which include | GLP- | 1 RA and dual
+assessment of avail | able | data, a re | duction from | glucose-dependent insulinotropic | poly | peptide (GIP)/
+baseline to 72 week | s of | VCTE LSM | ≥ 30%, MRE | GLP-1 RA] are approaches tha | t ca | n be used to
+LSM ≥ 20%, ALT ≥ 1 | 7 U/ | L or ≥ 20%, lik | ely reflects a | address obesity.[7] The key resea | rch | on semaglutide
+beneficial response. | Resp | onse below t | hese thresh- | 2.4 mg for obesity is encapsulated | in t | he Semaglutide
+olds but without evide | nce | of worsening o | r progression | Treatment Effect in People wit | h O | besity (STEP)
+to cirrhosis requires | ind | ividual patien | t evaluation | trials[46–49] (Supplemental Table | S4, | http://links.lww.
+(Figure 2). | | | | com/HEP/K321). These phase 3 | glob | al RCTs, which
+| | | | included patients with and witho | ut T | 2DM, form the
+| | | | foundation for both the initiation | and | maintenance of
+Assessing futility | (no | n-response | ) | semaglutide in these individual | s, re | gardless of a
+| | | | MASLD diagnosis. Although thes | e st | udies were not
+In the ESSENCE trial | , 37 | .1% of partici | pants treated | specifically designed to investig | ate t | he benefits of
+with semaglutide did n | ot re | solve MASH, a | nd 63.2% did | weight loss in a MASLD p | opul | ation, MASLD
+not have a reduction | in fi | brosis without | worsening of | accounted for 5.7%–21% of the c | omo | rbidities among
+steatohepatitis by wee | k 72 | . At the curren | t time, we do | the participants. | |
+not have data from | the | ESSENCE tri | al to reliably | The STEP trials (STEP 1–4) | colle | ctively demonidentify patients who a | re u | nlikely to reso | lve MASH or | strate that semaglutide 2.4 mg wee | kly is | highly effective
+regress liver fibrosis | with | 72 weeks of | semaglutide | for weight loss in adults with ob | esity | or overweight,
+treatment. In the abs | enc | e of data, we | recommend | including those with MASLD. A | cros | s these trials,
+consideration of prev | iousl | y recommend | ed criteria,[9] | semaglutide consistently led to s | ignifi | cant reductions
+2025 American Association fo | r the | Study of Liver Disea | ses. Published by Wol | ters Kluwer Health, Inc. Unauthorized reprodu | ction o | f this article prohibite
+[/TABLE]
+
+======================== PAGE 11 [text_layer] ========================
+1336 | HEPATOLOGY
+Assessment of safety and response to semaglutide (Wegovy®) for the treatment of MASH with moderate-to-advanced fibrosis (F2-F3)
+Response assessment
+at 72 weeksa
+• Decrease of VCTE LSM ≥ 30%
+• Decrease of MRE LSM ≥ 20%
+Continue
+• Decrease in MRI-PDFF ≥ 30%
+Beneficial response semaglutide March April May • Decrease in ALT ≥ 17 or ≥ 20%
+February June • Decrease in ELF ≥ 0.5
+January July
+Monitor for safety and
+Semaglutide (Wegovy®)
+treatment related • Sub-threshold improvement in NITs Re-evaluate treatment initiation
+adverse events • No evidence of progression to cirrhosis Benefit uncertain strategyb
+(Tables 2 and 3)
+• NITs suggesting worsening or progression
+to cirrhosis No response Stop
+semaglutide
+a Assess based on the same imaging-based or blood-based markers used to determine treatment eligibility.
+b Options may include re-optimizing lifestyle interventions and considering other therapy, with or without stopping semaglutide.
+FIGURE 2 Assessment for treatment outcomes in patients receiving semaglutide. Abbreviations: ALT, alanine aminotransferase; ELF,
+enhanced liver fibrosis testing; LSM, liver stiffness measurement; MRE, magnetic resonance elastography; MRI-PDFF, magnetic resonance
+imaging–proton density fat fraction; NIT, non-invasive test; VCTE, vibration-controlled transient elastography.
+in body weight, averaging 14.9% in STEP 1, 9.6% in reduction in adults with obesity or overweight and
+STEP 2 (patients with type 2 diabetes), and 16% in established cardiovascular disease.[51] SELECT enrolled
+STEP 3 (with intensive behavioral therapy). Impor over 17,000 non-diabetic individuals and demonstrated a
+tantly, a substantial proportion [from 45.6% (STEP 2) to 1.5% absolute risk reduction in the composite cardiovas
+75.3% (STEP 3)] of participants achieved ≥ 10% cular endpoint after nearly 40 months.
+weight loss, the threshold associated with fibrosis Among patients with MASLD, these CV-related
+reversal in MASLD guidance. In addition, both the benefits have important implications. MASLD is closely
+STEP 4 trial and STEP 1 extension trials demonstrated linked to metabolic syndrome and elevated CV risk,
+that discontinuation of semaglutide led to a reversal of making semaglutide’s dual benefit of weight loss and CV
+the improvements in cardiometabolic endpoints[50] protection particularly valuable for both diabetic and nonindicating that ongoing treatment is necessary to diabetic patients with a history of CV disease. That these
+sustain these therapeutic benefits. benefits were seen irrespective of starting weight or total
+amount of weight lost in the SELECT trial suggests that
+there may be weight-independent benefits of semaglu
+Semaglutide and cardiovascular risk tide in this population. In aggregate, these findings
+reduction support the broader use of semaglutide in MASLD
+patients not only to meet liver-related weight loss targets
+In 2020, the Ozempic formulation of semaglutide (0.5 mg but also to mitigate cardiovascular complications, which
+or 1.0 mg weekly) was approved to reduce the risk of are a leading cause of mortality in this group.
+major adverse cardiovascular events (ie, CV death,
+nonfatal myocardial infarction, and nonfatal stroke) in
+patients with T2DM and established CVD (Supplemental Semaglutide and chronic kidney disease
+Table S5, http://links.lww.com/HEP/K322). This approval
+was based on the Trial to Evaluate Cardiovascular and In 2025, the FDA expanded semaglutide’s indications
+Other Long-term Outcomes with Semaglutide in Subjects to include the reduction of CV death risk in patients with
+with Type 2 Diabetes (SUSTAIN-6) trial, which showed a T2DM and chronic kidney disease (CKD), as well as the
+2.3% absolute risk reduction in these events compared mitigation of kidney disease progression. This decision
+with placebo, with most of the benefit obtained by was based on the Evaluate Renal Function with
+reducing nonfatal stroke.[30] In 2024, the Wegovy formu Semaglutide Once Weekly (FLOW) trial, a phase 3
+lation received FDA approval based on the Semaglutide randomized controlled study involving 3533 adults with
+Effects on Cardiovascular Outcomes in People with T2DM and CKD.[52] Participants receiving 1.0 mg
+Overweight or Obesity (SELECT) trial for similar CV risk semaglutide weekly experienced a 24% relative risk
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+Response assessment
+at 72 weeksa
+[/TABLE]
+[TABLE 4]
+• NITs suggesting worsening or progression to cirrhosis | |
+[/TABLE]
+
+======================== PAGE 12 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1337
+reduction in kidney failure, CV death, and other renal expressed widely in the central nervous system, including
+events compared with placebo. The trial was stopped the hypothalamus, hindbrain, and brainstem, where they
+early due to meeting its efficacy endpoints. affect neuronal pathways that control satiety and reduce
+These findings are relevant for patients with MASLD, food intake. Activation of these receptors leads to
+which often coexists with metabolic syndrome, diabe reductions in hunger and caloric consumption. Efficient
+tes, and increased CV and CKD risk.[1] Semaglutide’s energy homeostasis relies on bidirectional gut–brain
+benefits in reducing both cardiovascular and kidney crosstalk through appetite-suppressing enteroendocrine
+complications suggest it may offer broader protection satiety hormones, including GLP-1, glucose-dependent
+for MASLD patients, especially those with overlapping insulinotropic polypeptide (GIP), cholecystokinin (CCK),
+comorbidities. peptide YY (PYY), and secretin, while pancreatic poly
+peptide (PP) is secreted by pancreatic islet cells. These
+satiety signals coordinate with the orexigenic hormone
+ENDOCRINOLOGIC ghrelin, which stimulates hypothalamic agouti-related
+CONSIDERATIONS peptide (AgRP) neurons to drive appetite. Semaglutide
+modulates gut–brain crosstalk by enhancing glucoseGLP-1 is an incretin hormone secreted by enteroendo dependent insulin secretion, slowing gastric emptying,
+crine L-cells in the distal ileum and colon in response to and activating hypothalamic satiety centers.[57–59]
+nutrient intake. GLP-1 RAs are long-acting analogues of Through improved glycemic control and promoting
+human GLP-1 that incorporate structural modifications to sustained weight loss, GLP-1 RAs enhance insulin
+slow dipeptidyl peptidase-4 (DPP-4) cleavage, prolong sensitivity in adipose tissue and muscle, accompanied
+receptor activation, and provide sustained glycemic and by reductions in pro-inflammatory cytokines (TNF, IL-1,
+appetite control. Semaglutide shares 94% sequence IL-6) and elevations in adiponectin. GLP-1 RAs also
+homology with human GLP-1. While native GLP-1 has a have beneficial effects on lipid metabolism and hepatic
+half-life of only about 1–2 minutes, semaglutide has a fat content through multiple mechanisms. They inhibit
+half-life of ~5–7 days, allowing for once-weekly dosing chylomicron synthesis and secretion, decrease de novo
+(Wegovy Prescribing Information[2]). lipogenesis, and reduce hepatic production of very-lowThe GLP-1 receptor (GLP-1R) is expressed across density lipoproteins (VLDL). In addition, the weight loss
+pancreatic β-cells, δ-cells, and α-cells, with widespread induced by GLP-1 RAs helps lower circulating levels of
+distribution on β-cells, moderate expression on δ-cells, free fatty acids and ceramides.[17,18,57,58]
+and limited expression on α-cells. GLP-1R activation
+leads to glucose-dependent insulin release from β-cells,
+stimulates somatostatin secretion from δ-cells, and SUMMARY
+suppresses glucagon release from α-cells via direct
+and paracrine mechanisms.[53] The “incretin effect” FDA-indication and practice recommendation:
+refers to the phenomenon in which oral glucose triggers
+a greater insulin response than intravenous glucose. Semaglutide (Wegovy formulation) received acceler
+This occurs because incretin hormones are released in ated FDA approval in August 2025 for treating MASH
+response to nutrients in the gut, leading to increased with moderate-to-advanced fibrosis (consistent with
+insulin secretion by the pancreas.[53–55] GLP-1 RAs stages F2–F3 fibrosis), based on phase 3 ESSENCE
+stimulate insulin secretion primarily when blood glucose interim trial results where 72 weeks of 2.4 mg/week
+is high, which helps minimize the risk of hypoglycemia subcutaneous injection resulted in achievement of
+(Wegovy Prescribing Information[2]). both primary histologic endpoints: (1) resolution of
+GLP-1Rs are minimally present in cardiac and MASH without worsening of fibrosis (62.9% vs.
+vascular tissues and are nearly absent on enterocytes. 34.3% placebo, p < 0.001) and (2) ≥ 1 stage reduc
+In the liver, GLP-1R expression is negligible on tion in liver fibrosis without worsening of MASH
+hepatocytes, Kupffer cells, stellate cells, sinusoidal (36.8% vs. 22.4% placebo, p < 0.001); final approval
+endothelial cells, and most resident immune cells. awaits long-term outcomes.
+While it has been suggested that infiltrating γδ T-cell This AASLD update provides practical recommen
+subsets may express GLP-1R, further studies are dations for identifying, selecting, and monitoring
+needed.[55,56] Consequently, the hepatoprotective ben patients with MASH eligible for semaglutide
+efits of GLP-1 RAs are thought to be mediated (Wegovy), integrating data from ESSENCE and prior
+indirectly via sustained weight reduction, improved clinical studies to complement FDA labeling.
+glycemic and lipid profiles, and reduction of hepatic
+and systemic inflammation, rather than direct effects on Patient selection:
+resident liver cells.[53,57,58]
+GLP-1 RAs lead to sustained weight loss largely due to Semaglutide (Wegovy) candidates should have
+CNS-mediated appetite suppression. GLP-1Rs are MASH with stages 2–3 fibrosis, identified using
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+MASLD GUIDANCE UPDATE | | | | | 1337
+reduction in kidney failure, C | V death, a | nd other renal | expressed widely in | the central nervou | s system, including
+events compared with place | bo. The tria | l was stopped | the hypothalamus, | hindbrain, and bra | instem, where they
+early due to meeting its effic | acy endpoin | ts. | affect neuronal pat | hways that control | satiety and reduce
+These findings are relevan | t for patient | s with MASLD, | food intake. Activ | ation of these r | eceptors leads to
+which often coexists with m | etabolic syn | drome, diabe- | reductions in hung | er and caloric con | sumption. Efficient
+tes, and increased CV and | CKD risk.[1] | Semaglutide’s | energy homeostas | is relies on bidi | rectional gut–brain
+benefits in reducing both c | ardiovascul | ar and kidney | crosstalk through a | ppetite-suppressin | g enteroendocrine
+complications suggest it ma | y offer broa | der protection | satiety hormones, | including GLP-1, | glucose-dependent
+for MASLD patients, especia | lly those wi | th overlapping | insulinotropic polyp | eptide (GIP), chol | ecystokinin (CCK),
+comorbidities. | | | peptide YY (PYY), | and secretin, whi | le pancreatic poly-
+| | | peptide (PP) is sec | reted by pancreat | ic islet cells. These
+| | | satiety signals coo | rdinate with the o | rexigenic hormone
+ENDOCRINOLOGIC | | | ghrelin, which sti | mulates hypothala | mic agouti-related
+CONSIDERATIONS | | | peptide (AgRP) ne | urons to drive ap | petite. Semaglutide
+| | | modulates gut–bra | in crosstalk by e | nhancing glucoseGLP-1 is an incretin hormon | e secreted b | y enteroendo- | dependent insulin | secretion, slowing | gastric emptying,
+crine L-cells in the distal ileum | and colon | in response to | and activating hypo | thalamic satiety ce | nters.[57–59]
+nutrient intake. GLP-1 RAs ar | e long-actin | g analogues of | Through improv | ed glycemic cont | rol and promoting
+human GLP-1 that incorporate | structural m | odifications to | sustained weight | loss, GLP-1 RA | s enhance insulin
+slow dipeptidyl peptidase-4 ( | DPP-4) clea | vage, prolong | sensitivity in adipo | se tissue and mu | scle, accompanied
+receptor activation, and provi | de sustained | glycemic and | by reductions in pr | o-inflammatory cy | tokines (TNF, IL-1,
+appetite control. Semaglutid | e shares 9 | 4% sequence | IL-6) and elevatio | ns in adiponectin | . GLP-1 RAs also
+homology with human GLP-1. | While nativ | e GLP-1 has a | have beneficial eff | ects on lipid meta | bolism and hepatic
+half-life of only about 1–2 m | inutes, sem | aglutide has a | fat content throug | h multiple mechan | isms. They inhibit
+half-life of ~5–7 days, allowin | g for once- | weekly dosing | chylomicron synthe | sis and secretion, | decrease de novo
+(Wegovy Prescribing Informa | tion[2]). | | lipogenesis, and re | duce hepatic prod | uction of very-lowThe GLP-1 receptor (GLP | -1R) is exp | ressed across | density lipoprotein | s (VLDL). In additi | on, the weight loss
+pancreatic β-cells, δ-cells, an | d α-cells, wi | th widespread | induced by GLP-1 | RAs helps lower | circulating levels of
+distribution on β-cells, moder | ate express | ion on δ-cells, | free fatty acids an | d ceramides.[17,18, | 57,58]
+and limited expression on α | -cells. GLP | -1R activation | | |
+leads to glucose-dependent i | nsulin releas | e from β-cells, | | |
+stimulates somatostatin sec | retion from | δ-cells, and | SUMMARY | |
+suppresses glucagon releas | e from α-c | ells via direct | | |
+and paracrine mechanisms | .[53] The “i | ncretin effect” | FDA-indication a | nd practice reco | mmendation:
+refers to the phenomenon in | which oral gl | ucose triggers | | |
+a greater insulin response t | han intrave | nous glucose. | � Semaglutide (W | egovy formulation | ) received accelerThis occurs because incretin | hormones a | re released in | ated FDA appro | val in August 2025 | for treating MASH
+response to nutrients in the | gut, leading | to increased | with moderate-t | o-advanced fibros | is (consistent with
+insulin secretion by the pa | ncreas.[53–55 | ] GLP-1 RAs | stages F2–F3 fib | rosis), based on p | hase 3 ESSENCE
+stimulate insulin secretion pri | marily when | blood glucose | interim trial resu | lts where 72 wee | ks of 2.4 mg/week
+is high, which helps minimize | the risk of | hypoglycemia | subcutaneous i | njection resulted | in achievement of
+(Wegovy Prescribing Informa | tion[2]). | | both primary hi | stologic endpoints | : (1) resolution of
+GLP-1Rs are minimally | present in | cardiac and | MASH without | worsening of fi | brosis (62.9% vs.
+vascular tissues and are nea | rly absent o | n enterocytes. | 34.3% placebo, | p < 0.001) and (2 | ) ≥ 1 stage reducIn the liver, GLP-1R exp | ression is | negligible on | tion in liver fib | rosis without wo | rsening of MASH
+hepatocytes, Kupffer cells, | stellate ce | lls, sinusoidal | (36.8% vs. 22.4 | % placebo, p < 0.0 | 01); final approval
+endothelial cells, and most | resident i | mmune cells. | awaits long-term | outcomes. |
+While it has been suggeste | d that infiltr | ating γδ T-cell | � This AASLD up | date provides pr | actical recommensubsets may express GLP | -1R, furthe | r studies are | dations for ide | ntifying, selecting | , and monitoring
+needed.[55,56] Consequently, | the hepatop | rotective ben- | patients with | MASH eligible | for semaglutide
+efits of GLP-1 RAs are t | hought to | be mediated | (Wegovy), integ | rating data from E | SSENCE and prior
+indirectly via sustained we | ight reducti | on, improved | clinical studies t | o complement FD | A labeling.
+glycemic and lipid profiles, | and reducti | on of hepatic | | |
+and systemic inflammation, r | ather than di | rect effects on | Patient selectio | n: |
+resident liver cells.[53,57,58] | | | | |
+GLP-1 RAs lead to sustaine | d weight los | s largely due to | � Semaglutide ( | Wegovy) candida | tes should have
+CNS-mediated appetite su | ppression. | GLP-1Rs are | MASH with sta | ges 2–3 fibrosis | , identified using
+2025 American Association for the Stu | dy of Liver Dise | ases. Published by Wol | ters Kluwer Health, Inc. | Unauthorized reproducti | on of this article prohibite
+[/TABLE]
+
+======================== PAGE 13 [text_layer] ========================
+1338 | HEPATOLOGY
+non-invasive tests (NITs) such as VCTE (8–15 kPa), CONFLICTS OF INTEREST
+MRE (3.1–4.4 kPa), or ELF (9.2–10.5), rather than Rotonya M. Carr consults for Novo Nordisk, Intercept,
+liver biopsy, which is impractical and unnecessary for and Madrigal. The remaining authors have no conflicts
+most patients. In those with VCTE (15–20 kPa), MRE to report.
+(4.4–5 kPa), or ELF (10.5–11.3), an individualized
+decision to treat should be based on exclusion of ORCID
+cirrhosis with another confirmatory NIT, or cross- Meena B. Bansal aahttps://orcid.org/0000–0002–7501–
+sectional imaging excluding nodular-appearing liver 2191
+contour and signs of portal hypertension, or a platelet Heather Patton aahttps://orcid.org/0000–0003–3581–
+count of < 150,000/mm3. 5237
+Semaglutide is not approved as an indication for Timothy R. Morgan aahttps://orcid.org/0000–0003–
+patients with MASH cirrhosis (VCTE > 20 kPa, MRE 1328–0307
+> 5.0 kPa, ELF > 11.3, and/or evidence of portal Rotonya M. Carr aahttps://orcid.org/0000–0003–0235–
+hypertension). Those with compensated cirrhosis on 6994
+semaglutide for another FDA-approved indication Jonathan Dranoff aahttps://orcid.org/0000–0003–3130–
+should be monitored carefully. 1909
+Alina M. Allenaahttps://orcid.org/0000–0002–8393–
+Monitoring and safety: 8410
+Semaglutide showed a favorable hepatic safety REFERENCES
+profile in the ESSENCE trial, with no discontinua 1. Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, Abdelmalek
+tions due to liver enzyme elevations. Routine MF, Caldwell S, Barb D, et al. AASLD Practice Guidance on the
+hepatic panels are recommended only as clinically clinical assessment and management of nonalcoholic fatty liver
+disease. Hepatology. 2023;77:1797–835.
+indicated. The most common adverse events were 2. https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/
+GI (nausea, diarrhea, constipation, vomiting), gen 215256s024lbl.pdf.
+erally mild and transient; patient education and 3. Sanyal AJ, Newsome PN, Kliers I, Ostergaard LH, Long MT,
+dose titration help improve tolerance. Clinicians Kjaer MS, et al. Phase 3 trial of semaglutide in metabolic
+should monitor for rare but serious risks, including dysfunction–associated steatohepatitis. N Engl J Med. 2025;
+392:2089–99.
+acute kidney injury (from dehydration), symptomatic 4. Sterling RK, Patel K, Duarte-Rojo A, Asrani SK, Alsawas M,
+gallbladder disease, pancreatitis, thyroid C-cell Dranoff JA, et al. AASLD Practice Guideline on blood-based
+tumors, retinopathy progression, and lean mass noninvasive liver disease assessment of hepatic fibrosis and
+loss. steatosis. Hepatology. 2025;81:321–57.
+5. Sterling RK, Duarte-Rojo A, Patel K, Asrani SK, Alsawas M,
+Dranoff JA, et al. AASLD Practice Guideline on imaging-based
+Treatment response and concomitant therapy: noninvasive liver disease assessment of hepatic fibrosis and
+steatosis. Hepatology. 2025;81:672–724.
+Lifestyle modification remains the cornerstone of 6. Graupera I, Thiele M, Serra-Burriel M, Caballeria L, Roulot D,
+MASLD/MASH management alongside semaglutide. Wong GL, et al. Low accuracy of FIB-4 and NAFLD fibrosis
+Combination use with resmetirom at the dose of scores for screening for liver fibrosis in the population. Clin
+Gastroenterol Hepatol. 2022;20:2567–576.e6.
+2.4 mg/week has not been studied. While no NITs 7. Cusi K, Isaacs S, Barb D, Basu R, Caprio S, Garvey WT, et al.
+are known to reliably predict histologic response at American Association of Clinical Endocrinology Clinical Practice
+the individual patient level, reductions from baseline Guideline for the diagnosis and management of nonalcoholic
+to 72 weeks of treatment suggest significant fatty liver disease in primary care and endocrinology clinical
+improvement in MASH resolution (ALT ≥ 17 U/l or settings: Co-sponsored by the American Association for the
+Study of Liver Diseases (AASLD). Endocr Pract. 2022;28:
+≥ 20%) and fibrosis improvement (VCTE LSM 528–62.
+≥ 30%; MRE LSM ≥ 20%; ELF ≥ 0.5). Non-response 8. Loomba R, Abdelmalek MF, Armstrong MJ, Jara M, Kjaer MS,
+may be suspected if ALT or NITs worsen. The benefit Krarup N, et al. Semaglutide 2.4 mg once weekly in patients with
+is uncertain if the suboptimal response. non-alcoholic steatohepatitis-related cirrhosis: A randomised,
+placebo-controlled phase 2 trial. Lancet Gastroenterol Hepatol.
+2023;8:511–22.
+ACKNOWLEDGMENTS 9. Chen VL, Morgan TR, Rotman Y, Patton HM, Cusi K, Kanwal F,
+The writing group acknowledges the contribution of et al. Resmetirom therapy for metabolic dysfunction-associated
+Dr Scott Isaacs, who reviewed and provided advice on steatotic liver disease: October 2024 updates to AASLD
+the “Endocrinologic considerations” and “Adverse Practice Guidance. Hepatology. 2025;81:312–20.
+events and safety monitoring” sections of this manu 10. Kaplan DE, Ripoll C, Thiele M, Fortune BE, Simonetto DA,
+Garcia-Tsao G, et al. AASLD Practice Guidance on risk
+script. stratification and management of portal hypertension and
+varices in cirrhosis. Hepatology. 2024;79:1180–211.
+AUTHOR CONTRIBUTIONS 11. Noureddin M, Charlton MR, Harrison SA, Bansal MB, Alkhouri
+All authors contributed equally to this work. N, Loomba R, et al. Expert Panel Recommendations: Practical
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+| | no | n-invasive tes | ts ( | NITs) such as VCT | E (8–15 kPa), | | CO | NFLICTS OF INTEREST |
+| | MR | E (3.1–4.4 k | Pa), | or ELF (9.2–10.5 | ), rather than | | Rot | onya M. Carr consults for Novo Nordisk, Interce | pt,
+| | liv | er biopsy, whi | ch is | impractical and u | nnecessary for | | and | Madrigal. The remaining authors have no conflic | ts
+| | mo | st patients. In | tho | se with VCTE (15– | 20 kPa), MRE | | to re | port. |
+| | (4. | 4–5 kPa), or | EL | F (10.5–11.3), an | individualized | | | |
+| | de | cision to trea | t sh | ould be based o | n exclusion of | | OR | CID |
+| | cir | rhosis with a | noth | er confirmatory | NIT, or cross- | | Mee | na B. Bansalaahttps://orcid.org/0000–0002–750 | 1–
+| | se | ctional imagin | g e | xcluding nodular-a | ppearing liver | | 219 | 1 |
+| | co | ntour and sign | s of | portal hypertensio | n, or a platelet | | Hea | ther Pattonaahttps://orcid.org/0000–0003–3581– |
+| | co | unt of < 150, | 000/ | mm3. | | | 523 | 7 |
+� | | Se | maglutide is | not | approved as an | indication for | | Tim | othy R. Morganaahttps://orcid.org/0000–0003– |
+| | pa | tients with MA | SH | cirrhosis (VCTE > | 20 kPa, MRE | | 132 | 8–0307 |
+| | > 5 | .0 kPa, ELF | > 1 | 1.3, and/or evide | nce of portal | | Rot | onya M. Carraahttps://orcid.org/0000–0003–0235 | –
+| | hy | pertension). T | hos | e with compensate | d cirrhosis on | | 699 | 4 |
+| | se | maglutide for | an | other FDA-appro | ved indication | | Jon | athan Dranoffaahttps://orcid.org/0000–0003–313 | 0–
+| | sh | ould be monit | ored | carefully. | | | 190 | 9 |
+| | | | | | | | Alin | a M. Allenaahttps://orcid.org/0000–0002–8393– |
+| | M | onitoring an | d saf | ety: | | | 841 | 0 |
+� | | Se | maglutide s | howe | d a favorable h | epatic safety | | RE | FERENCES |
+| | pro | file in the E | SSE | NCE trial, with n | o discontinua- | | 1. | Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, Abdelmal | ek
+| | tio | ns due to | liver | enzyme elevati | ons. Routine | | | MF, Caldwell S, Barb D, et al. AASLD Practice Guidance on t | he
+| | he | patic panels | are | recommended on | ly as clinically | | | clinical assessment and management of nonalcoholic fatty liv | er
+| | | | | | | | | disease. Hepatology. 2023;77:1797–835. |
+| | ind | icated. The | most | common advers | e events were | | 2. | https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/ |
+| | GI | (nausea, dia | rrhe | a, constipation, v | omiting), gen- | | | 215256s024lbl.pdf. |
+| | era | lly mild and | tra | nsient; patient e | ducation and | | 3. | Sanyal AJ, Newsome PN, Kliers I, Ostergaard LH, Long M | T,
+| | do | se titration | help | improve toleran | ce. Clinicians | | | Kjaer MS, et al. Phase 3 trial of semaglutide in metabo | lic
+| | sh | ould monitor | for r | are but serious ri | sks, including | | | dysfunction–associated steatohepatitis. N Engl J Med. 202 | 5;
+| | | | | | | | | 392:2089–99. |
+| | ac | ute kidney inj | ury ( | from dehydration) | , symptomatic | | 4. | Sterling RK, Patel K, Duarte-Rojo A, Asrani SK, Alsawas | M,
+| | ga | llbladder dis | eas | e, pancreatitis, t | hyroid C-cell | | | Dranoff JA, et al. AASLD Practice Guideline on blood-bas | ed
+| | tu | mors, retinop | athy | progression, an | d lean mass | | | noninvasive liver disease assessment of hepatic fibrosis a | nd
+| | los | s. | | | | | | steatosis. Hepatology. 2025;81:321–57. |
+| | | | | | | | 5. | Sterling RK, Duarte-Rojo A, Patel K, Asrani SK, Alsawas | M,
+| | | | | | | | | Dranoff JA, et al. AASLD Practice Guideline on imaging-bas | ed
+T | r | ea | tment respo | nse | and concomitan | t therapy: | | | noninvasive liver disease assessment of hepatic fibrosis a | nd
+| | | | | | | | | steatosis. Hepatology. 2025;81:672–724. |
+� | | Lif | estyle modifi | catio | n remains the c | ornerstone of | | 6. | Graupera I, Thiele M, Serra-Burriel M, Caballeria L, Roulot | D,
+| | MA | SLD/MASH | man | agement alongsid | e semaglutide. | | | Wong GL, et al. Low accuracy of FIB-4 and NAFLD fibro | sis
+| | Co | mbination us | e w | ith resmetirom a | t the dose of | | | scores for screening for liver fibrosis in the population. C | lin
+| | | | | | | | | Gastroenterol Hepatol. 2022;20:2567–576.e6. |
+| | 2.4 | mg/week h | as n | ot been studied. | While no NITs | | 7. | Cusi K, Isaacs S, Barb D, Basu R, Caprio S, Garvey WT, et | al.
+| | are | known to re | liabl | y predict histologi | c response at | | | American Association of Clinical Endocrinology Clinical Practi | ce
+| | the | individual p | atien | t level, reductions | from baseline | | | Guideline for the diagnosis and management of nonalcoho | lic
+| | to | 72 weeks | of | treatment sugge | st significant | | | fatty liver disease in primary care and endocrinology clini | cal
+| | im | provement in | MA | SH resolution (AL | T ≥ 17 U/l or | | | settings: Co-sponsored by the American Association for t | he
+| | | | | | | | | Study of Liver Diseases (AASLD). Endocr Pract. 2022;2 | 8:
+| | ≥ 2 | 0%) and fi | bros | is improvement | (VCTE LSM | | | 528–62. |
+| | ≥ 3 | 0%; MRE LS | M ≥ | 20%; ELF ≥ 0.5). | Non-response | | 8. | Loomba R, Abdelmalek MF, Armstrong MJ, Jara M, Kjaer M | S,
+| | ma | y be suspect | ed if | ALT or NITs worse | n. The benefit | | | Krarup N, et al. Semaglutide 2.4 mg once weekly in patients w | ith
+| | is | uncertain if th | e su | boptimal respons | e. | | | non-alcoholic steatohepatitis-related cirrhosis: A randomis | ed,
+| | | | | | | | | placebo-controlled phase 2 trial. Lancet Gastroenterol Hepat | ol.
+| | | | | | | | | 2023;8:511–22. |
+| A | CK | NOWLEDG | ME | NTS | | | 9. | Chen VL, Morgan TR, Rotman Y, Patton HM, Cusi K, Kanwal | F,
+| Th | e | writing group | ac | knowledges the c | ontribution of | | | et al. Resmetirom therapy for metabolic dysfunction-associat | ed
+| Dr | Sc | ott Isaacs, w | ho r | eviewed and provi | ded advice on | | | steatotic liver disease: October 2024 updates to AAS | LD
+t | h | e | “Endocrinolo | gic | considerations” a | nd “Adverse | | | Practice Guidance. Hepatology. 2025;81:312–20. |
+e | v | en | ts and safety | mo | nitoring” sections | of this manu- | | 10. | Kaplan DE, Ripoll C, Thiele M, Fortune BE, Simonetto D | A,
+| | | | | | | | | Garcia-Tsao G, et al. AASLD Practice Guidance on ri | sk
+s | c | ript | . | | | | | | stratification and management of portal hypertension a | nd
+| | | | | | | | | varices in cirrhosis. Hepatology. 2024;79:1180–211. |
+| A | UT | HOR CONTR | IBU | TIONS | | | 11. | Noureddin M, Charlton MR, Harrison SA, Bansal MB, Alkho | uri
+| Al | l a | uthors contrib | uted | equally to this w | ork. | | | N, Loomba R, et al. Expert Panel Recommendations: Practi | cal
+2 | 02 | 5 A | merican Associat | ion fo | r the Study of Liver Dise | ases. Published by | Wol | ters K | luwer Health, Inc. Unauthorized reproduction of this article prohi | bite
+[/TABLE]
+
+======================== PAGE 14 [text_layer] ========================
+MASLD GUIDANCE UPDATE | 1339
+clinical applications for initiating and monitoring resmetirom in management of patients taking glucagon-like peptide 1 receptor
+patients with MASH/NASH and moderate to noncirrhotic agonists: Society for Perioperative Assessment and Quality
+advanced fibrosis. Clin Gastroenterol Hepatol. 2024;22: Improvement (SPAQI) multidisciplinary consensus statement.
+2367–77. Br J Anaesth. 2025;135:48–78.
+12. Vali Y, Lee J, Boursier J, Spijker R, Loffler J, Verheij J, et al. 28. Gu GH, Pauplis C, Seacor T, Devuni D, Krishnarao A.
+Enhanced liver fibrosis test for the non-invasive diagnosis of Association of semaglutide with retained gastric contents on
+fibrosis in patients with NAFLD: A systematic review and meta- endoscopy: Retrospective analysis. Endosc Int Open. 2025;13:
+analysis. J Hepatol. 2020;73:252–62. a25501468.
+13. Sanyal AJ, Shankar SS, Yates KP, Bolognese J, Daly E, Dehn 29. Hashash JG, Thompson CC, Wang AY. AGA rapid clinical
+CA, et al. Diagnostic performance of circulating biomarkers for practice update on the management of patients taking GLP-1
+non-alcoholic steatohepatitis. Nat Med. 2023;29:2656–64. receptor agonists prior to endoscopy: Communication. Clin
+14. Diaz LA, Thiele M, Louvet A, Lee BP, Ajmera V, Tavaglione F, Gastroenterol Hepatol. 2024;22:705–7.
+et al. Clinical trial design, biomarkers and end points in 30. Marso SP, Bain SC, Consoli A, Eliaschewitz FG, Jodar E, Leiter
+metabolic and alcohol-related liver disease. Nat Rev Gastro LA, et al. Semaglutide and cardiovascular outcomes in patients
+enterol Hepatol. 2025;22:866–84. with type 2 diabetes. N Engl J Med. 2016;375:1834–44.
+15. Jerlhag E. GLP-1 receptor agonists: Promising therapeutic 31. Hathaway JT, Shah MP, Hathaway DB, Zekavat SM, Krasniqi D,
+targets for alcohol use disorder. Endocrinology. 2025;166:166. Gittinger JW Jr, et al. Risk of nonarteritic anterior ischemic optic
+16. Hendershot CS, Bremmer MP, Paladino MB, Kostantinis G, neuropathy in patients prescribed semaglutide. JAMA Ophthal
+Gilmore TA, Sullivan NR, et al. Once-weekly semaglutide in mol. 2024;142:732–9.
+adults with alcohol use disorder: A randomized clinical trial. 32. Shor R, Mihalache A, Noori A, Shor R, Kohly RP, Popovic MM,
+JAMA Psychiatry. 2025;82:395–405. et al. Glucagon-like peptide-1 receptor agonists and risk of
+17. Cusi K, Abdelmalek MF, Apovian CM, Balapattabi K, Bannuru neovascular age-related macular degeneration. JAMA Ophthal
+RR, Barb D, et al. Metabolic dysfunction–associated steatotic mol. 2025;143:587–94.
+liver disease (MASLD) in people with diabetes: The need for 33. Bloomgarden ZT. Monitoring sarcopenia with incretin receptor
+screening and early intervention. A consensus report of the activator treatment. J Diabetes. 2025;17:e70117.
+American Diabetes Association. Diabetes Care. 2025;48: 34. Ren Q, Zhi L, Liu H. Semaglutide therapy and accelerated
+1057–82. sarcopenia in older adults with type 2 diabetes: A 24-month
+18. Younossi ZM, Zelber-Sagi S, Lazarus JV, Wong VW, Yilmaz Y, retrospective cohort study. Drug Des Devel Ther. 2025;19:
+Duseja A, et al. Global consensus recommendations for 5645–52.
+metabolic dysfunction–associated steatotic liver disease and 35. https://www.cdc.gov/physical-activity-basics/benefits/index.
+steatohepatitis. Gastroenterology. 2025;169:1017–32.e2. html.
+19. Gorgojo-Martínez JJ, Mezquita-Raya P, Carretero-Gómez J, 36. https://odphp.health.gov/healthypeople/objectives-and-data/
+Castro A, Cebrián-Cuenca A, De torres-Sánchez A, et al. browse-objectives/physical-activity.
+Clinical recommendations to manage gastrointestinal adverse 37. https://www.madrigalpharma.com/wp-content/uploads/2024/06/
+events in patients treated with Glp-1 receptor agonists: A NDA-217785_REZDIFFRA-PI_14Mar2024_final-revised-cleanmultidisciplinary expert consensus. J Clin Med. 2022;12:145. SPLPPI.pdf.
+20. Chiang CH, Jaroenlapnopparat A, Colak SC, Yu CC, Xantha 38. Harrison SA, Bedossa P, Guy CD, Schattenberg JM, Loomba R,
+vanij N, Wang TH, et al. Glucagon-like peptide-1 receptor Taub R, et al. A phase 3, randomized, controlled trial of
+agonists and gastrointestinal adverse events: A systematic resmetirom in NASH with liver fibrosis. N Engl J Med. 2024;390:
+review and meta-analysis. Gastroenterology. 2025;169: 497–509.
+1268–81. 39. Noureddin M, Rinella M, Taub R, Labriola D, Camacho RC,
+21. He L, Wang J, Ping F, Yang N, Huang J, Li Y, et al. Association Alkhouri N, et al. Effects of resmetirom on metabolic–
+of glucagon-like peptide-1 receptor agonist use with risk of dysfunction associated steatohepatitis in patients with weight
+gallbladder and biliary diseases: A systematic review and meta- loss and/or diabetes taking glucagon-like peptide-1 receptor
+analysis of randomized clinical trials. JAMA Intern Med. 2022; agonists and other diabetes therapies: A secondary analysis of
+182:513–9. the MAESTRO-NASH Trial. Aliment Pharmacol Ther. 2025;62:
+22. Kelly CA, Sipos JA. Approach to the patient with thyroid 1089–99.
+nodules: Considering GLP-1 receptor agonists. J Clin Endo 40. Alkhouri N, Beyer C, Shumbayawonda E, Andersson A, Yale K,
+crinol Metab. 2025;110:e2080–7. Rolph T, et al. Decreases in cT1 and liver fat content reflect
+23. Lisco G, De Tullio A, Disoteo O, Piazzolla G, Guastamacchia E, treatment-induced histological improvements in MASH. J
+Sabbà C, et al. Glucagon-like peptide 1 receptor agonists and Hepatol. 2025;82:438–45.
+thyroid cancer: Is it the time to be concerned? Endocr Connect. 41. Gawrieh S, Vilar-Gomez E, Wilson LA, Pike F, Kleiner DE,
+2023;12:e230257. Neuschwander-Tetri BA, et al. Increases and decreases in
+24. Lubberding AF, Veedfald S, Achter JS, Nissen SD, Soattin L, liver stiffness measurement are independently associated with
+Sorrentino A, et al. Glucagon-like peptide-1 increases heart rate the risk of liver-related events in NAFLD. J Hepatol. 2024;81:
+by a direct action on the sinus node. Cardiovasc Res. 2024;120: 600–8.
+1427–41. 42. Lin H, Lee HW, Yip TC, Tsochatzis E, Petta S, Bugianesi E,
+25. Aneke-Nash C, Hung KS, Wall-Wieler E, Zheng F, Sharaiha RZ. et al. Vibration-controlled transient elastography scores to
+Comparing the risk of gastroparesis following different modal predict liver-related events in steatotic liver disease. JAMA.
+ities for treating obesity: Semaglutide versus bupropion-naltrex 2024;331:1287–97.
+one versus sleeve gastrectomy—A retrospective cohort study. 43. Sanyal AJ, Husain M, Diab C, Mangla KK, Shoeb A, Lingvay I,
+BMJ Open Gastroenterol. 2025;12:e001704. et al. Cardiovascular disease in patients with metabolic
+26. Chhabra P, Bhandari R, Singh R. Unmasking aspiration dysfunction-associated steatohepatitis compared with metabolic
+risks: A propensity-matched odyssey of GLP-1 receptor dysfunction-associated steatotic liver disease and other liver
+agonists and colonoscopy. J Gastroenterol Hepatol. 2025; diseases: A systematic review. Am Heart J Plus. 2024;41:
+40:2732–7. 100386.
+27. Oprea AD, Ostapenko LJ, Sweitzer B, Selzer A, Irizarry- 44. Vilar-Gomez E, Martinez-Perez Y, Calzadilla-Bertot L, TorresAlvarado JM, Hurtado Andrade MD, et al. Perioperative Gonzalez A, Gra-Oramas B, Gonzalez-Fabian L, et al. Weight
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+| clinical application | s for initiating and monito | ring resmetirom in | | management of patients taking glucagon-like peptide 1 recepto
+| patients with MA | SH/NASH and moderat | e to noncirrhotic | | agonists: Society for Perioperative Assessment and Quality
+| advanced fibrosi | s. Clin Gastroenterol H | epatol. 2024;22: | | Improvement (SPAQI) multidisciplinary consensus statement
+| 2367–77. | | | | Br J Anaesth. 2025;135:48–78.
+12. | Vali Y, Lee J, Bou | rsier J, Spijker R, Loffler | J, Verheij J, et al. | 28. | Gu GH, Pauplis C, Seacor T, Devuni D, Krishnarao A
+| Enhanced liver fib | rosis test for the non-inv | asive diagnosis of | | Association of semaglutide with retained gastric contents on
+| fibrosis in patients | with NAFLD: A systematic | review and meta- | | endoscopy: Retrospective analysis. Endosc Int Open. 2025;13
+| analysis. J Hepato | l. 2020;73:252–62. | | | a25501468.
+13. | Sanyal AJ, Shank | ar SS, Yates KP, Bolognes | e J, Daly E, Dehn | 29. | Hashash JG, Thompson CC, Wang AY. AGA rapid clinica
+| CA, et al. Diagnos | tic performance of circulat | ing biomarkers for | | practice update on the management of patients taking GLP-1
+| non-alcoholic stea | tohepatitis. Nat Med. 2023 | ;29:2656–64. | | receptor agonists prior to endoscopy: Communication. Clin
+14. | Diaz LA, Thiele M, | Louvet A, Lee BP, Ajmer | a V, Tavaglione F, | | Gastroenterol Hepatol. 2024;22:705–7.
+| et al. Clinical tri | al design, biomarkers a | nd end points in | 30. | Marso SP, Bain SC, Consoli A, Eliaschewitz FG, Jodar E, Leite
+| metabolic and alc | ohol-related liver disease. | Nat Rev Gastro- | | LA, et al. Semaglutide and cardiovascular outcomes in patients
+| enterol Hepatol. 2 | 025;22:866–84. | | | with type 2 diabetes. N Engl J Med. 2016;375:1834–44.
+15. | Jerlhag E. GLP-1 | receptor agonists: Pro | mising therapeutic | 31. | Hathaway JT, Shah MP, Hathaway DB, Zekavat SM, Krasniqi D
+| targets for alcohol | use disorder. Endocrinolo | gy. 2025;166:166. | | Gittinger JW Jr, et al. Risk of nonarteritic anterior ischemic optic
+16. | Hendershot CS, | Bremmer MP, Paladino M | B, Kostantinis G, | | neuropathy in patients prescribed semaglutide. JAMA Ophthal
+| Gilmore TA, Sulliv | an NR, et al. Once-week | ly semaglutide in | | mol. 2024;142:732–9.
+| adults with alcoho | l use disorder: A random | ized clinical trial. | 32. | Shor R, Mihalache A, Noori A, Shor R, Kohly RP, Popovic MM
+| JAMA Psychiatry. | 2025;82:395–405. | | | et al. Glucagon-like peptide-1 receptor agonists and risk o
+17. | Cusi K, Abdelmale | k MF, Apovian CM, Balap | attabi K, Bannuru | | neovascular age-related macular degeneration. JAMA Ophthal
+| RR, Barb D, et al | . Metabolic dysfunction–as | sociated steatotic | | mol. 2025;143:587–94.
+| liver disease (MA | SLD) in people with diabe | tes: The need for | 33. | Bloomgarden ZT. Monitoring sarcopenia with incretin recepto
+| screening and ea | rly intervention. A consen | sus report of the | | activator treatment. J Diabetes. 2025;17:e70117.
+| American Diabet | es Association. Diabetes | Care. 2025;48: | 34. | Ren Q, Zhi L, Liu H. Semaglutide therapy and accelerated
+| 1057–82. | | | | sarcopenia in older adults with type 2 diabetes: A 24-month
+18. | Younossi ZM, Zelb | er-Sagi S, Lazarus JV, Wo | ng VW, Yilmaz Y, | | retrospective cohort study. Drug Des Devel Ther. 2025;19
+| Duseja A, et al. | Global consensus reco | mmendations for | | 5645–52.
+| metabolic dysfunc | tion–associated steatotic | liver disease and | 35. | https://www.cdc.gov/physical-activity-basics/benefits/index.
+| steatohepatitis. Ga | stroenterology. 2025;169: | 1017–32.e2. | | html.
+19. | Gorgojo-Martínez | JJ, Mezquita-Raya P, Ca | rretero-Gómez J, | 36. | https://odphp.health.gov/healthypeople/objectives-and-data/
+| Castro A, Cebriá | n-Cuenca A, De torres-S | ánchez A, et al. | | browse-objectives/physical-activity.
+| Clinical recommen | dations to manage gastro | intestinal adverse | 37. | https://www.madrigalpharma.com/wp-content/uploads/2024/06/
+| events in patient | s treated with Glp-1 rec | eptor agonists: A | | NDA-217785_REZDIFFRA-PI_14Mar2024_final-revised-clean-
+| multidisciplinary ex | pert consensus. J Clin Me | d. 2022;12:145. | | SPLPPI.pdf.
+20. | Chiang CH, Jaroe | nlapnopparat A, Colak SC | , Yu CC, Xantha- | 38. | Harrison SA, Bedossa P, Guy CD, Schattenberg JM, Loomba R
+| vanij N, Wang T | H, et al. Glucagon-like p | eptide-1 receptor | | Taub R, et al. A phase 3, randomized, controlled trial o
+| agonists and gas | trointestinal adverse eve | nts: A systematic | | resmetirom in NASH with liver fibrosis. N Engl J Med. 2024;390
+| review and me | ta-analysis. Gastroenter | ology. 2025;169: | | 497–509.
+| 1268–81. | | | 39. | Noureddin M, Rinella M, Taub R, Labriola D, Camacho RC
+21. | He L, Wang J, Pin | g F, Yang N, Huang J, Li Y | , et al. Association | | Alkhouri N, et al. Effects of resmetirom on metabolic–
+| of glucagon-like p | eptide-1 receptor agonist | use with risk of | | dysfunction associated steatohepatitis in patients with weigh
+| gallbladder and bil | iary diseases: A systematic | review and meta- | | loss and/or diabetes taking glucagon-like peptide-1 recepto
+| analysis of random | ized clinical trials. JAMA | Intern Med. 2022; | | agonists and other diabetes therapies: A secondary analysis o
+| 182:513–9. | | | | the MAESTRO-NASH Trial. Aliment Pharmacol Ther. 2025;62
+22. | Kelly CA, Sipos | JA. Approach to the pa | tient with thyroid | | 1089–99.
+| nodules: Consider | ing GLP-1 receptor agon | ists. J Clin Endo- | 40. | Alkhouri N, Beyer C, Shumbayawonda E, Andersson A, Yale K
+| crinol Metab. 2025 | ;110:e2080–7. | | | Rolph T, et al. Decreases in cT1 and liver fat content reflec
+23. | Lisco G, De Tullio | A, Disoteo O, Piazzolla G, | Guastamacchia E, | | treatment-induced histological improvements in MASH. J
+| Sabbà C, et al. Gl | ucagon-like peptide 1 rece | ptor agonists and | | Hepatol. 2025;82:438–45.
+| thyroid cancer: Is i | t the time to be concerned | ? Endocr Connect. | 41. | Gawrieh S, Vilar-Gomez E, Wilson LA, Pike F, Kleiner DE
+| 2023;12:e230257. | | | | Neuschwander-Tetri BA, et al. Increases and decreases in
+24. | Lubberding AF, V | eedfald S, Achter JS, Niss | en SD, Soattin L, | | liver stiffness measurement are independently associated with
+| Sorrentino A, et al. | Glucagon-like peptide-1 in | creases heart rate | | the risk of liver-related events in NAFLD. J Hepatol. 2024;81
+| by a direct action o | n the sinus node. Cardiova | sc Res. 2024;120: | | 600–8.
+| 1427–41. | | | 42. | Lin H, Lee HW, Yip TC, Tsochatzis E, Petta S, Bugianesi E
+25. | Aneke-Nash C, Hu | ng KS, Wall-Wieler E, Zhe | ng F, Sharaiha RZ. | | et al. Vibration-controlled transient elastography scores to
+| Comparing the ris | k of gastroparesis followin | g different modal- | | predict liver-related events in steatotic liver disease. JAMA
+| ities for treating ob | esity: Semaglutide versus | bupropion-naltrex- | | 2024;331:1287–97.
+| one versus sleeve | gastrectomy—A retrospe | ctive cohort study. | 43. | Sanyal AJ, Husain M, Diab C, Mangla KK, Shoeb A, Lingvay I
+| BMJ Open Gastro | enterol. 2025;12:e001704. | | | et al. Cardiovascular disease in patients with metabolic
+26. | Chhabra P, Bha | ndari R, Singh R. Unm | asking aspiration | | dysfunction-associated steatohepatitis compared with metabolic
+| risks: A propens | ity-matched odyssey of | GLP-1 receptor | | dysfunction-associated steatotic liver disease and other live
+| agonists and col | onoscopy. J Gastroenter | ol Hepatol. 2025; | | diseases: A systematic review. Am Heart J Plus. 2024;41
+| 40:2732–7. | | | | 100386.
+27. | Oprea AD, Ostap | enko LJ, Sweitzer B, S | elzer A, Irizarry- | 44. | Vilar-Gomez E, Martinez-Perez Y, Calzadilla-Bertot L, Torres
+| Alvarado JM, Hu | rtado Andrade MD, et | al. Perioperative | | Gonzalez A, Gra-Oramas B, Gonzalez-Fabian L, et al. Weigh
+2025 | American Associati | on for the Study of Liver Dis | eases. Published by | Wolters K | luwer Health, Inc. Unauthorized reproduction of this article prohibit
+[/TABLE]
+
+======================== PAGE 15 [text_layer] ========================
+1340 | HEPATOLOGY
+loss through lifestyle modification significantly reduces features in patients with type 2 diabetes. N Engl J Med. 2024;391:
+of nonalcoholic steatohepatitis. Gastroenterology. 2015;149: 109–21.
+367–378.e5; quiz e14–15. 53. Zheng Z, Zong Y, Ma Y, Tian Y, Pang Y, Zhang C, et al.
+45. Chalasani N, Younossi Z, Lavine JE, Charlton M, Cusi K, Glucagon-like peptide-1 receptor: Mechanisms and advances in
+Rinella M, et al. The diagnosis and management of non therapy. Signal Transduct Target Ther. 2024;9:234.
+alcoholic fatty liver disease: Practice guidance from the 54. Nauck M, Stockmann F, Ebert R, Creutzfeldt W. Reduced
+American Association for the Study of Liver Diseases. incretin effect in type 2 (non-insulin-dependent) diabetes.
+Hepatology. 2018;67:328–57. Diabetologia. 1986;29:46–52.
+46. Wilding JPH, Batterham RL, Calanna S, Davies M, 55. Morrow NM, Morissette A, Mulvihill EE. Immunomodulation and
+Van Gaal LF, Lingvay I, et al. Once-weekly semaglutide in adults inflammation: Role of GLP-1R and GIPR expressing cells within
+with overweight or obesity. N Engl J Med. 2021;384:989–1002. the gut. Peptides. 2024;176:171200.
+47. Davies M, Faerch L, Jeppesen OK, Pakseresht A, Pedersen 56. Torres-Hernandez A, Wang W, Nikiforov Y, Tejada K, Torres L,
+SD, Perreault L, et al. Semaglutide 2.4 mg once a week in adults Kalabin A, et al. gammadelta T cells promote steatohepatitis by
+with overweight or obesity, and type 2 diabetes (STEP 2): A orchestrating innate and adaptive immune programming.
+randomised, double-blind, double-dummy, placebo-controlled, Hepatology. 2020;71:477–94.
+phase 3 trial. Lancet. 2021;397:971–84. 57. Drucker DJ. GLP-1-based therapies for diabetes, obesity and
+48. Wadden TA, Bailey TS, Billings LK, Davies M, Frias JP, beyond. Nat Rev Drug Discov. 2025;24:631–50.
+Koroleva A, et al. Effect of subcutaneous semaglutide vs 58. Tilg H, Targher G. Lessons from incretin-based therapy in
+placebo as an adjunct to intensive behavioral therapy on body MASH and obesity. Nat Rev Gastroenterol Hepatol. 2025;22:
+weight in adults with overweight or obesity: The STEP 3 531–3.
+randomized clinical trial. JAMA. 2021;325:1403–13. 59. Johansen VBI, Petersen J, Lund J, Mathiesen CV, Fenselau H,
+49. Rubino D, Abrahamsson N, Davies M, Hesse D, Greenway FL, Clemmensen C. Brain control of energy homeostasis: Implica
+Jensen C, et al. Effect of continued weekly subcutaneous tions for anti-obesity pharmacotherapy. Cell. 2025;188:
+semaglutide vs placebo on weight loss maintenance in adults 4178–212.
+with overweight or obesity: The STEP 4 randomized clinical trial.
+JAMA. 2021;325:1414–25.
+50. Wilding JPH, Batterham RL, Davies M, Van Gaal LF, Kandler K, How to cite this article: Bansal MB, Patton H,
+Konakli K, et al. Weight regain and cardiometabolic effects after Morgan TR, Carr RM, Dranoff J, Allen AM.
+withdrawal of semaglutide: The STEP 1 trial extension. Diabetes
+Semaglutide therapy for metabolic dysfunction– Obes Metab. 2022;24:1553–64.
+51. Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, associated steatohepatitis: November 2025
+Emerson SS, Esbjerg S, et al. Semaglutide and cardiovascular updates to AASLD Practice Guidance. Hepatol
+outcomes in obesity without diabetes. N Engl J Med. 2023;389: ogy. 2026;83:1326–1340. https://doi.org/10.1097/
+2221–32. HEP.0000000000001608
+52. Perkovic V, Tuttle KR, Rossing P, Mahaffey KW, Mann JFE,
+Bakris G, et al. Effects of semaglutide on chronic kidney disease
+© 2025 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+1340 | | | | | | | | | | | | | HEPATOLOGY
+| loss through | lifestyle | modification sign | ificant | ly reduces features | | | in patients with type 2 | diabetes. | N Eng | l J M | ed. 2024;391:
+| of nonalcoho | lic stea | tohepatitis. Gas | troent | erology. 2015;149: | | | 109–21. | | | |
+| 367–378.e5; | quiz e14 | –15. | | | 53. | | Zheng Z, Zong Y, Ma Y | , Tian Y | , Pang | Y, Zh | ang C, et al.
+45. | Chalasani N | , Youno | ssi Z, Lavine J | E, Ch | arlton M, Cusi K, | | | Glucagon-like peptide-1 r | eceptor: M | echani | sms an | d advances in
+| Rinella M, e | t al. Th | e diagnosis an | d ma | nagement of non- | | | therapy. Signal Transduc | t Target T | her. 20 | 24;9:23 | 4.
+| alcoholic fat | ty liver | disease: Prac | tice g | uidance from the | 54. | | Nauck M, Stockmann F | , Ebert R | , Creu | tzfeldt | W. Reduced
+| American A | ssociatio | n for the St | udy of | Liver Diseases. | | | incretin effect in type | 2 (non-in | sulin-d | epende | nt) diabetes.
+| Hepatology. | 2018;67 | :328–57. | | | | | Diabetologia. 1986;29:46 | –52. | | |
+46. | Wilding JPH | , Batt | erham RL, C | alanna | S, Davies M, | 55. | | Morrow NM, Morissette A | , Mulvihill | EE. Im | munom | odulation and
+| Van Gaal LF, | Lingvay | I, et al. Once-we | ekly se | maglutide in adults | | | inflammation: Role of GLP | -1R and | GIPR e | xpressi | ng cells within
+| with overweig | ht or ob | esity. N Engl J M | ed. 20 | 21;384:989–1002. | | | the gut. Peptides. 2024;1 | 76:171200 | . | |
+47. | Davies M, F | aerch L, | Jeppesen OK, | Pakse | resht A, Pedersen | 56. | | Torres-Hernandez A, Wa | ng W, Niki | forov Y | , Tejad | a K, Torres L,
+| SD, Perreault | L, et al. | Semaglutide 2.4 | mg on | ce a week in adults | | | Kalabin A, et al. gammad | elta T cell | s prom | ote stea | tohepatitis by
+| with overwei | ght or o | besity, and type | 2 dia | betes (STEP 2): A | | | orchestrating innate an | d adapti | ve im | mune | programming.
+| randomised, | double-b | lind, double-du | mmy, | placebo-controlled, | | | Hepatology. 2020;71:477 | –94. | | |
+| phase 3 trial. | Lancet. | 2021;397:971– | 84. | | 57. | | Drucker DJ. GLP-1-base | d therapie | s for d | iabetes | , obesity and
+48. | Wadden TA, | Bailey | TS, Billings L | K, Da | vies M, Frias JP, | | | beyond. Nat Rev Drug Di | scov. 202 | 5;24:63 | 1–50. |
+| Koroleva A, | et al. | Effect of subcu | taneou | s semaglutide vs | 58. | | Tilg H, Targher G. Les | sons from | incret | in-bas | ed therapy in
+| placebo as a | n adjunc | t to intensive be | havior | al therapy on body | | | MASH and obesity. Nat | Rev Gast | roenter | ol Hep | atol. 2025;22:
+| weight in ad | ults wit | h overweight o | r obe | sity: The STEP 3 | | | 531–3. | | | |
+| randomized c | linical tri | al. JAMA. 2021 | ;325:14 | 03–13. | 59. | | Johansen VBI, Petersen | J, Lund J, | Mathie | sen CV | , Fenselau H,
+49. | Rubino D, Ab | rahamss | on N, Davies M | , Hess | e D, Greenway FL, | | | Clemmensen C. Brain co | ntrol of e | nergy h | omeos | tasis: Implica-
+| Jensen C, e | t al. Ef | fect of continu | ed we | ekly subcutaneous | | | tions for anti-obesity | pharmaco | therap | y. Ce | ll. 2025;188:
+| semaglutide | vs place | bo on weight lo | ss mai | ntenance in adults | | | 4178–212. | | | |
+| with overweig | ht or obe | sity: The STEP | 4 rand | omized clinical trial. | | | | | | |
+| JAMA. 2021; | 325:141 | 4–25. | | | | | | | | |
+50. | Wilding JPH, | Batterha | m RL, Davies M | , Van | Gaal LF, Kandler K, | | H | ow to cite this arti | cle: Ban | sal M | B, Pa | tton H,
+| Konakli K, et | al. Weig | ht regain and ca | rdiome | tabolic effects after | | M | organ TR, Carr RM, | Dranof | f J, Al | len A | M.
+| withdrawal of | semaglu | tide: The STEP | 1 trial e | xtension. Diabetes | | | | | | |
+| Obes Metab. | 2022;24 | :1553–64. | | | | S | emaglutide therapy | for meta | bolic | dysfu | nction–
+51. | Lincoff AM, | Brown-F | randsen K, Co | lhoun | HM, Deanfield J, | | a | ssociated steatohep | atitis: N | ovemb | er 20 | 25
+| Emerson SS, | Esbjerg | S, et al. Semag | lutide | and cardiovascular | | u | pdates to AASLD Pr | actice G | uidan | ce. H | epatol-
+| outcomes in | obesity w | ithout diabetes. | N Eng | l J Med. 2023;389: | | o | gy. 2026;83:1326–13 | 40. http | s://do | i.org/ | 10.1097/
+| 2221–32. | | | | | | H | EP.0000000000001 | 608 | | |
+52. | Perkovic V, | Tuttle K | R, Rossing P, M | ahaffe | y KW, Mann JFE, | | | | | | |
+| Bakris G, et a | l. Effects | of semaglutide | on chr | onic kidney disease | | | | | | |
+2025 | American Ass | ociation f | or the Study of L | iver Dis | eases. Published by | Wolters | K | luwer Health, Inc. Unautho | rized repro | duction | of this | article prohibite
+[/TABLE]

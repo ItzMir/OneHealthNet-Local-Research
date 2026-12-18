@@ -1,0 +1,1046 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Research Article
+Cirrhosis and Liver Failure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+Authors
+Ann Thu Ma, Cristina Solé, Adrià Juanola, ., Isabel Graupera, Elisa Pose, Pere Ginès
+Correspondence
+pgines@clinic.cat (P. Ginès).
+Graphical abstract
+Highlights Impact and implications
+In 2018, EASL published an algorithm for the diagnosis/ The occurrence of acute kidney injury (AKI) in patients with
+management of acute kidney injury in patients with cirrhosis. cirrhosis is associated with poor short-term mortality.
+Improving its rapid identiﬁcation and prompt management was
+This algorithm had not been validated in real-world practice.
+the focus of the recently proposed EASL AKI algorithm. This is
+In this prospective study, this algorithm was associated with the ﬁrst prospective study demonstrating that high AKI
+high renal response rates, both overall and in response rates are achieved with the use of this algorithm,
+different phenotypes. which includes identiﬁcation of AKI, treatment of precipitating
+factors, a 2-day albumin challenge in patients with AKI >−1B, The use of the algorithm resulted in the swift diagnosis and and supportive therapy in patients with persistent AKI not
+treatment of hepatorenal syndrome. meeting HRS-AKI criteria or terlipressin with albumin in those
+These results support the use of this algorithm in clin- with HRS-AKI. These ﬁndings support the use of this algorithm
+ical practice. in clinical practice.
+https://doi.org/10.1016/j.jhep.2024.03.006
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY-NC-ND
+license (http://creativecommons.org/licenses/by-nc-nd/4.0/). J. Hepatol. 2024, 81, 441–450
+[TABLE 1]
+Research Article
+CirrhosisandLiverFailure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+Authors
+AnnThuMa,CristinaSolé,AdriàJuanola,.,IsabelGraupera,ElisaPose,PereGinès
+Correspondence
+pgines@clinic.cat(P.Ginès).
+Graphical abstract
+Highlights Impact and implications
+(cid:1) In 2018, EASL published an algorithm for the diagnosis/ The occurrence of acute kidney injury (AKI) in patients with
+managementofacutekidneyinjuryinpatientswithcirrhosis. cirrhosis is associated with poor short-term mortality.
+Improvingitsrapididentificationandpromptmanagementwas (cid:1)
+Thisalgorithmhadnotbeenvalidatedinreal-worldpractice. thefocusoftherecentlyproposedEASLAKIalgorithm.Thisis
+(cid:1) Inthisprospectivestudy,thisalgorithmwasassociatedwith the first prospective study demonstrating that high AKI
+high renal response rates, both overall and in response rates are achieved with the use of this algorithm,
+differentphenotypes. which includes identification of AKI, treatment of precipitating
+factors, a 2-day albumin challenge in patients with AKI > −1B,
+(cid:1)
+Theuseofthealgorithmresultedintheswiftdiagnosisand and supportive therapy in patients with persistent AKI not
+treatmentofhepatorenalsyndrome. meeting HRS-AKI criteria or terlipressin with albumin in those
+(cid:1) These results support the use of this algorithm in clin- withHRS-AKI.Thesefindingssupporttheuseofthisalgorithm
+icalpractice. inclinicalpractice.
+https://doi.org/10.1016/j.jhep.2024.03.006
+©2024TheAuthors.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.ThisisanopenaccessarticleundertheCCBY-NC-ND
+license(http://creativecommons.org/licenses/by-nc-nd/4.0/).J.Hepatol.2024,81,441–450
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+Cirrhosis and Liver Failure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+Ann Thu Ma1,2,3,4,5, Cristina Solé6, Adrià Juanola1,2,3, Laia Escudé1,2,3, Laura Napoleone1,2,3, Emma Avitabile1,2,3,
+Martina Pérez-Guasch1,2,3,4, Marta Carol1,2,3,4, Enrico Pompili1,2,3, Jordi Gratacós-Ginés1,2,3, Anna Soria1,2,3, Ana Belén Rubio1,2,3,4,
+Marta Cervera1,2,3,4, Maria José Moreta1,2,3, Manuel Morales-Ruiz4,7, Elsa Solà8, Esteban Poch4,9, Núria Fabrellas2,3,4,
+Isabel Graupera1,2,3,4, Elisa Pose1,2,3,4, Pere Ginès1,2,3,4,*
+Journal of Hepatology 2024. vol. 81 j 441–450
+Background & Aims: The management of acute kidney injury (AKI) in cirrhosis is challenging. The EASL guidelines proposed an
+algorithm for the management of AKI, but this has never been validated. We aimed to prospectively evaluate this algorithm in
+clinical practice.
+Methods: We performed a prospective cohort study in consecutive hospitalized patients with cirrhosis and AKI. The EASL
+management algorithm includes identiﬁcation/treatment of precipitating factors, 2-day albumin infusion in patients with AKI
+>−stage 1B, and treatment with terlipressin in patients with hepatorenal syndrome (HRS-AKI). The primary outcome was treatment
+response, which included both full and partial response. Secondary outcomes were survival and adverse events associated with
+terlipressin therapy.
+Results: A total of 202 AKI episodes in 139 patients were included. Overall treatment response was 80%, while renal replacement
+therapy was required in only 8%. Response to albumin infusion was achieved in one-third of episodes. Of patients not responding
+to albumin, most (74%) did not meet the diagnostic criteria of HRS-AKI, with acute tubular necrosis (ATN) being the most common
+phenotype. The response rate in patients not meeting the criteria for HRS-AKI was 70%. Only 30 patients met the diagnostic
+criteria for HRS-AKI, and their response rate to terlipressin was 61%. Median time from AKI diagnosis to terlipressin initiation was
+only 2.5 days. While uNGAL (urinary neutrophil gelatinase-associated lipocalin) could differentiate ATN from other phenotypes
+(AUROC 0.78), it did not predict response to therapy in HRS-AKI. Ninety-day transplant-free survival was negatively associated
+with MELD-Na, ATN and HRS-AKI as well as uNGAL. Three patients treated with terlipressin developed pulmonary edema.
+Conclusions: The application of the EASL AKI algorithm is associated with very good response rates and does not signiﬁcantly
+delay initiation of terlipressin therapy.
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under
+the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction In 2018, the European Association for the Study of the Liver
+(EASL) proposed an algorithm for the diagnosis and manageAcute kidney injury (AKI) occurs in 20 to 50% of patients
+ment of AKI in cirrhosis9 that is based on a former algorithm of
+admitted to hospital for acute decompensation of cirrhosis and
+the International Club of Ascites (ICA).8 The EASL-AKI algo-is associated with poor short-term prognosis.1–7 Prompt idenrithm consists of the following steps: i) classiﬁcation of patients
+tiﬁcation of AKI and intervention are key to achieve rapid reaccording to severity of AKI into two groups, AKI stage 1A and
+covery of kidney function and to improve patient survival. In
+AKI stage 1B or greater; ii) identiﬁcation and treatment of popatients with cirrhosis, the management of AKI is more chaltential triggering factors, which include bacterial infections
+lenging than in patients without liver disease because of the
+(common in patients with cirrhosis), hypovolemia (particularly
+existence of hepatorenal syndrome (HRS-AKI), which only ocrelated to gastrointestinal bleeding or renal ﬂuid losses due to
+curs in the setting of cirrhosis. HRS-AKI is characterized by
+overdiuresis), nephrotoxic drugs (particularly non-steroidal antihigh mortality rates but has a speciﬁc pharmacological treatinﬂammatory drugs), and management of shock, if present; iii) ament, which consists of vasoconstrictors and albumin.1,8–10
+2-day albumin infusion test in patients with AKI stage 1B or
+Therefore, any management strategy for AKI in cirrhosis
+greater without gastrointestinal or renal ﬂuid losses – this step
+should aim at early identiﬁcation and management of all types
+is based on the current diagnostic criteria of HRS-AKI and is
+of AKI, particularly of HRS-AKI.
+Keywords: Renal failure; biomarker; mortality.
+Received 14 September 2023; received in revised form 27 February 2024; accepted 8 March 2024; available online 11 March 2024
+* Corresponding author. Address: Liver Unit, Hospital Clinic de Barcelona, Barcelona, Spain.
+E-mail address: pgines@clinic.cat (P. Ginès).
+https://doi.org/10.1016/j.jhep.2024.03.006
+Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+Research Article
+CirrhosisandLiverFailure
+Prospective validation of the EASL management algorithm for
+acute kidney injury in cirrhosis
+AnnThuMa1,2,3,4,5,CristinaSolé6,AdriàJuanola1,2,3,LaiaEscudé1,2,3,LauraNapoleone1,2,3,EmmaAvitabile1,2,3,
+MartinaPérez-Guasch1,2,3,4,MartaCarol1,2,3,4,EnricoPompili1,2,3,JordiGratacós-Ginés1,2,3,AnnaSoria1,2,3,AnaBelénRubio1,2,3,4,
+MartaCervera1,2,3,4,MariaJoséMoreta1,2,3,ManuelMorales-Ruiz4,7,ElsaSolà8,EstebanPoch4,9,NúriaFabrellas2,3,4,
+IsabelGraupera1,2,3,4,ElisaPose1,2,3,4,PereGinès1,2,3,4,*
+JournalofHepatology 2024.vol.81j441–450
+Background&Aims:Themanagementofacutekidneyinjury(AKI)incirrhosisischallenging.TheEASLguidelinesproposedan
+algorithm for the management of AKI, but this has never been validated. We aimed to prospectively evaluate this algorithm in
+clinicalpractice.
+Methods: We performed a prospective cohort study in consecutive hospitalized patients with cirrhosis and AKI. The EASL
+management algorithm includes identification/treatment of precipitating factors, 2-day albumin infusion in patients with AKI
+> −stage1B,andtreatmentwithterlipressininpatientswithhepatorenalsyndrome(HRS-AKI).Theprimaryoutcomewastreatment
+response,whichincludedbothfullandpartialresponse.Secondaryoutcomesweresurvivalandadverseeventsassociatedwith
+terlipressintherapy.
+Results:Atotalof202AKIepisodesin139patientswereincluded.Overalltreatmentresponsewas80%,whilerenalreplacement
+therapywasrequiredinonly8%.Responsetoalbumininfusionwasachievedinone-thirdofepisodes.Ofpatientsnotresponding
+toalbumin,most(74%)didnotmeetthediagnosticcriteriaofHRS-AKI,withacutetubularnecrosis(ATN)beingthemostcommon
+phenotype. The response rate in patients not meeting the criteria for HRS-AKI was 70%. Only 30 patients met the diagnostic
+criteriaforHRS-AKI,andtheirresponseratetoterlipressinwas61%.MediantimefromAKIdiagnosistoterlipressininitiationwas
+only 2.5 days. While uNGAL (urinary neutrophil gelatinase-associated lipocalin) could differentiate ATN from other phenotypes
+(AUROC0.78),itdidnotpredictresponsetotherapyinHRS-AKI.Ninety-daytransplant-freesurvivalwasnegativelyassociated
+withMELD-Na, ATNandHRS-AKIaswellasuNGAL.Three patientstreatedwithterlipressindeveloped pulmonaryedema.
+Conclusions:TheapplicationoftheEASLAKIalgorithmisassociatedwithverygoodresponseratesanddoesnotsignificantly
+delayinitiation ofterlipressintherapy.
+©2024TheAuthors.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.Thisisanopenaccessarticleunder
+theCCBY-NC-NDlicense(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction In2018,theEuropeanAssociationfortheStudyoftheLiver
+(EASL) proposed an algorithm for the diagnosis and manageAcute kidney injury (AKI) occurs in 20 to 50% of patients 9
+mentofAKIincirrhosis thatisbasedonaformeralgorithmof admittedtohospitalforacutedecompensationofcirrhosisand
+1–7 the International Club of Ascites (ICA).8 The EASL-AKI algoisassociated withpoor short-term prognosis. Prompt iden- fi
+rithmconsistsofthefollowingsteps:i)classi cationofpatients tification of AKI and intervention are key to achieve rapid reaccordingtoseverityofAKIintotwogroups,AKIstage1Aand covery of kidney function and to improve patient survival. In
+AKI stage 1B or greater; ii) identification and treatment of po- patients with cirrhosis, the management of AKI is more chaltential triggering factors, which include bacterial infections lenging than in patients without liver disease because of the
+(common in patients with cirrhosis), hypovolemia (particularly existence of hepatorenal syndrome (HRS-AKI), which only ocrelated to gastrointestinal bleeding or renal fluid losses due to curs in the setting of cirrhosis. HRS-AKI is characterized by
+overdiuresis),nephrotoxicdrugs(particularlynon-steroidalanti- fi
+high mortality rates but has a speci c pharmacological treat- fl
+ment, which consists of vasoconstrictors and albumin.1,8–10 in ammatorydrugs),andmanagementofshock,ifpresent;iii)a
+2-day albumin infusion test in patients with AKI stage 1B or
+Therefore, any management strategy for AKI in cirrhosis fl –
+greaterwithoutgastrointestinalorrenal uidlosses thisstep shouldaimatearlyidentificationandmanagementofalltypes
+is based on the current diagnostic criteria of HRS-AKI and is
+ofAKI,particularlyofHRS-AKI.
+Keywords:Renalfailure;biomarker;mortality.
+Received14September2023;receivedinrevisedform27February2024;accepted8March2024;availableonline11March2024
+* Correspondingauthor.Address:LiverUnit,HospitalClinicdeBarcelona,Barcelona,Spain.
+E-mailaddress:pgines@clinic.cat(P.Ginès).
+https://doi.org/10.1016/j.jhep.2024.03.006
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Validating EASL algorithm for AKI in cirrhosis
+intended to treat any subtle hypovolemia that could have been >−1B are managed similarly to patients with an initial AKI stage
+missed from a clinical standpoint; and iv) application of diag- >−1B. Patients with an initial AKI stage >−1B are additionally
+nostic criteria of HRS-AKI to patients with persistent AKI after provided with volume expanders. Patients with clear dehydrathe administration of albumin, to categorize patients into those tion or gastrointestinal bleeding are treated with crystalloid
+with HRS-AKI and those without. The goal of this algorithm is to ﬂuids or blood products, respectively, as speciﬁed in the 2018
+perform a rapid and stepwise assessment of patients so that EASL guidelines.9 Patients with typical features of ﬂuid overthe different types of AKI that occur in cirrhosis, including load, including elevated jugular venous pressure, presence of
+hypovolemia-induced, acute tubular necrosis (ATN) and HRS- crackles on examination or signs of pulmonary edema on chest
+AKI, can be identiﬁed and treated accordingly. This algorithm X-ray, are not provided any further ﬂuid. In all other patients,
+was built on current diagnostic criteria of HRS-AKI and expert albumin 1 g/kg for 2 days is administered. Patients with AKI
+opinion, and to our knowledge has not been validated in clin- stage >−1B who receive albumin and who improve to an AKI
+ical practice. stage 1A or who have a full response of AKI after 2 days are
+On this background, the current study was aimed at pro- considered albumin-responders. The remaining patients,
+spectively validating the EASL-AKI management algorithm in a considered albumin non-responders, are assessed for whether
+large consecutive series of patients with cirrhosis and AKI. The they meet HRS-AKI criteria or not. In those who meet criteria,
+main objectives were to evaluate the outcomes of kidney treatment with terlipressin and albumin is initiated. In our
+function and patient survival overall and at the different steps of centre, terlipressin is administered as a continuous infusion at a
+the management algorithm. starting dose of 2 mg daily and increased by 2 mg daily every
+72 h if there is no response indicated by a decrease in serum
+creatinine (see Deﬁnitions below for response). For patients not
+Patients and methods
+meeting HRS-AKI criteria, tailored treatment based on AKI
+Patient population phenotype is performed, which may include the use of RRT. In
+the current protocol, in addition to routine blood and urineThis was a prospective cohort study that included consecutive
+analysis, urinary neutrophil gelatinase-associated lipocalinpatients admitted to the Liver Unit (both intensive care unit
+(uNGAL) was measured after the administration of albumin or[ICU] and conventional hepatology ward) at the Hospital Clinic,
+other ﬂuids in those with persistent AKI >−1B, as previouslyBarcelona, from June 2019 to June 2021. Patients aged >−18 described.11 Data on AKI management, including albumin andyears with a diagnosis of cirrhosis (based on liver histology or
+terlipressin timing and dosage, were also collected. Patientscombination of clinical, biochemical and imaging criteria) who
+were followed until 90 days following discharge, liver transplantwere admitted for complications of their cirrhosis and were
+or death, whichever occurred ﬁrst.diagnosed with AKI either at admission or during hospitalization
+were included. Patients could be included more than once if the
+AKI fully responded between episodes. Exclusion criteria were: Study outcomes
+hepatocellular carcinoma outside the Milan criteria, extra- The primary outcome of this study was AKI response to treathepatic cancer, signiﬁcant extra-hepatic disease (chronic ment (see Deﬁnitions below). Secondary outcomes included:
+obstructive pulmonary disease with a Global Initiative for 90-day transplant-free survival and adverse events associated
+Chronic Obstructive Disease >−3, congestive heart failure with a with albumin and terlipressin use.
+New York Heart Association classiﬁcation >−3), terminal disease
+being palliated, chronic kidney disease (CKD) already on renal
+Deﬁnitions
+replacement therapy (RRT), HIV infection, prior kidney or liver
+transplant, elective admission or lack of informed consent. AKI was deﬁned as per ICA criteria, which do not include uriSigned informed consent was obtained from the patient or their nary sodium nor urinary osmolarity,8 and AKI staging was
+legal representative. This study was approved by the research deﬁned as per EASL criteria, which includes the subdivision of
+and ethics board of the Hospital Clinic de Barcelona (HCB/ AKI 1 into stages 1A and 1B, as mentioned above.9 AKI was
+2018/0863), in concordance with the 1975 Declaration considered community-acquired if AKI was present at admisof Helsinki. sion, and hospital-acquired if AKI developed during hospitalization. For community-acquired AKI, baseline serum creatinine
+was deﬁned as the value closest to admission within 3 months,
+Study protocol and patient assessment and if not available, within 12 months. For hospital-acquired
+AKI management was performed according to the EASL AKI AKI, the baseline creatinine was deﬁned as creatinine at
+algorithm (Fig. S19). In brief, in this algorithm, patients with AKI admission or during admission. Hypovolemia-induced AKI was
+are classiﬁed according to four stages by order of severity: 1A, diagnosed when patients presented with hypovolemia with ﬂuid
+1B, 2 and 3 (see Deﬁnitions below). The subdivision of AKI 1 loss from gastrointestinal bleeding, diarrhea or treatment with
+into AKI 1A and 1B depends on whether serum creatinine is diuretics.12 HRS-AKI was deﬁned as per ICA criteria.8 In pa-
+<1.5 mg/dl or >−1.5 mg/dl, respectively, at the time of AKI tients who did not meet the criteria of HRS-AKI, ATN was
+diagnosis. Indeed, a recent study demonstrated that patients diagnosed when at least two out of four of the following criteria
+with AKI 1B had signiﬁcantly worse prognosis than those with were met: fractional excretion of sodium (FeNa) >2%, urinary
+AKI 1A, arguing for differential management.2 In the EASL al- osmolality <400 mOsm/L, urinary sodium >40 mEq/L and
+gorithm, patients with an initial AKI stage 1A are treated by presence of shock or use of nephrotoxic drugs.13,14 Miscellaremoval of risk factors including diuretics, non-selective beta- neous AKI included AKI that was not classiﬁable by the above
+blockers (NSBBs) and nephrotoxic drugs, as well as treatment criteria or was considered multifactorial. Only the miscellaof infection, if present. Patients with progression of AKI to stage neous AKI phenotypes were reviewed by an independent
+442 Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+Validating EASL algorithm for AKI in cirrhosis |
+intendedtotreatanysubtlehypovolemiathatcouldhavebeen | > −1Baremanaged similarlyto patientswith aninitialAKI stage
+missed from a clinical standpoint; and iv) application of diag- | > −1B. Patients with an initial AKI stage > −1B are additionally
+nostic criteria of HRS-AKI to patients with persistent AKI after | provided with volume expanders. Patients with clear dehydratheadministrationofalbumin,tocategorizepatientsintothose | tion or gastrointestinal bleeding are treated with crystalloid
+withHRS-AKIandthosewithout.Thegoalofthisalgorithmisto | fluidsorbloodproducts,respectively,asspecifiedinthe2018
+perform a rapid and stepwise assessment of patients so that | EASL guidelines.9 Patients with typical features of fluid overthe different types of AKI that occur in cirrhosis, including | load, including elevated jugular venous pressure, presence of
+hypovolemia-induced, acute tubular necrosis (ATN) and HRS- | cracklesonexaminationorsignsofpulmonaryedemaonchest
+AKI, can be identified and treated accordingly. This algorithm | X-ray, are not provided any further fluid. In all other patients,
+was built on current diagnostic criteria ofHRS-AKI and expert | albumin 1 g/kg for 2 days is administered. Patients with AKI
+opinion, and to our knowledge has not been validated in clin- | stage > −1B who receive albumin and who improve to an AKI
+icalpractice. | stage 1A or who have a full response of AKI after 2 days are
+On this background, the current study was aimed at pro- | considered albumin-responders. The remaining patients,
+spectivelyvalidatingtheEASL-AKImanagementalgorithmina | consideredalbuminnon-responders,areassessedforwhether
+largeconsecutiveseriesofpatientswithcirrhosisandAKI.The | they meet HRS-AKI criteria or not. In those who meet criteria,
+main objectives were to evaluate the outcomes of kidney | treatment with terlipressin and albumin is initiated. In our
+functionandpatientsurvivaloverallandatthedifferentstepsof | centre,terlipressinisadministeredasacontinuousinfusionata
+themanagement algorithm. | starting doseof2mgdailyandincreasedby2mgdailyevery
+| 72 h if there is no response indicated by a decrease in serum
+| fi
+Patients and methods | creatinine(seeDe nitionsbelowforresponse).Forpatientsnot
+| meeting HRS-AKI criteria, tailored treatment based on AKI
+Patientpopulation | phenotypeisperformed,whichmayincludetheuseofRRT.In
+Thiswasaprospectivecohortstudythatincludedconsecutive | the current protocol, in addition to routine blood and urine
+patients admitted to the Liver Unit (both intensive care unit | analysis, urinary neutrophil gelatinase-associated lipocalin
+[ICU]andconventionalhepatologyward)attheHospitalClinic, | (uNGAL) was measured after the administration of albumin or
+Barcelona, from June 2019 to June 2021. Patients aged > −18 | other fluids in those with persistent AKI > −1B, as previously
+| 11
+years with a diagnosis of cirrhosis (based on liver histology or | described. Data on AKI management, including albumin and
+combination of clinical, biochemical and imaging criteria) who | terlipressin timing and dosage, were also collected. Patients
+were admitted for complications of their cirrhosis and were | werefolloweduntil90daysfollowingdischarge,livertransplant
+| fi
+diagnosedwithAKIeitheratadmissionorduringhospitalization | ordeath,whicheveroccurred rst.
+wereincluded.Patientscouldbeincludedmorethanonceifthe |
+AKIfullyrespondedbetweenepisodes.Exclusioncriteriawere: | Studyoutcomes
+hepatocellular carcinoma outside the Milan criteria, extra- | Theprimary outcome ofthisstudywasAKI response totreathepatic cancer, significant extra-hepatic disease (chronic | ment (see Definitions below). Secondary outcomes included:
+obstructive pulmonary disease with a Global Initiative for | 90-daytransplant-free survival andadverseeventsassociated
+ChronicObstructiveDisease> −3,congestiveheartfailurewitha | withalbuminandterlipressin use.
+NewYorkHeartAssociationclassification> −3),terminaldisease |
+being palliated, chronic kidney disease (CKD) already on renal | Definitions
+replacement therapy (RRT), HIV infection, prior kidney or liver |
+transplant, elective admission or lack of informed consent. | AKI was defined as per ICA criteria, which do not include uriSignedinformedconsentwasobtainedfromthepatientortheir | nary sodium nor urinary osmolarity,8 and AKI staging was
+legalrepresentative.Thisstudywasapprovedbytheresearch | definedasperEASLcriteria,whichincludesthesubdivisionof
+and ethics board of the Hospital Clinic de Barcelona (HCB/ | AKI 1 into stages 1A and 1B, as mentioned above.9 AKI was
+2018/0863), in concordance with the 1975 Declaration | considered community-acquired if AKI was present at admisofHelsinki. | sion, and hospital-acquired if AKI developed during hospitali-
+| zation.Forcommunity-acquiredAKI,baselineserumcreatinine
+| wasdefinedasthevalueclosesttoadmissionwithin3months,
+Studyprotocolandpatient assessment | and if not available, within 12 months. For hospital-acquired
+AKI management was performed according to the EASL AKI | AKI, the baseline creatinine was defined as creatinine at
+algorithm(Fig.S19).Inbrief,inthisalgorithm,patientswithAKI | admissionorduringadmission.Hypovolemia-inducedAKIwas
+areclassifiedaccordingtofourstagesbyorderofseverity:1A, | diagnosedwhenpatientspresentedwithhypovolemiawithfluid
+1B, 2 and 3 (see Definitions below). The subdivision of AKI 1 | loss from gastrointestinal bleeding, diarrhea or treatment with
+into AKI 1A and 1B depends on whether serum creatinine is | diuretics.12 HRS-AKI was defined as per ICA criteria.8 In pa-
+<1.5 mg/dl or > −1.5 mg/dl, respectively, at the time of AKI | tients who did not meet the criteria of HRS-AKI, ATN was
+diagnosis. Indeed, a recent study demonstrated that patients | diagnosedwhenatleasttwooutoffourofthefollowingcriteria
+withAKI 1Bhadsignificantlyworse prognosis thanthosewith | were met: fractional excretion of sodium (FeNa) >2%, urinary
+AKI 1A, arguing for differential management.2 In the EASL al- | osmolality <400 mOsm/L, urinary sodium >40 mEq/L and
+gorithm, patients with an initial AKI stage 1A are treated by | presence of shock or use of nephrotoxic drugs.13,14 Miscellaremoval of risk factors including diuretics, non-selective beta- | neousAKIincludedAKIthatwasnotclassifiablebytheabove
+blockers(NSBBs)andnephrotoxicdrugs,aswellastreatment | criteria or was considered multifactorial. Only the miscellaofinfection,ifpresent.PatientswithprogressionofAKItostage | neous AKI phenotypes were reviewed by an independent
+442 JournalofHepatology,Septem | ber2024.vol.81j441–450
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Research Article
+nephrologist (EP) for adjudication of etiology. Full response of
+298 episodes of AKI
+AKI was deﬁned as serum creatinine decreasing back to within
+screened
+0.3 mg/dl of the baseline value.8 Partial response was deﬁned
+as a decrease in at least one AKI stage without reaching
+<0.3 mg/dl of baseline serum creatinine,8 except for albumin- 96 episodes of AKI excluded
+treated AKI, where partial response was deﬁned as returning • 37 no informed consent
+to AKI stage 1A.9 We deﬁned treatment response as either full • 18 COVID-related (either infected or could
+or partial response occurring during hospitalization. Patients not enter study due to hospital restrictions)
+were followed through hospitalization to assess for AKI • 19 cancer (14 HCC beyond Milan, 1 CCA,
+response. 3 pancreatic, 1 disseminated)
+• 12 palliation
+• 5 HIV
+Comparison with a control group of patients with cirrhosis
+• 5 RRT started before admission
+and AKI not managed with the EASL management
+algorithm
+202 episodes of AKI
+To gain further insight into the efﬁcacy of the EASL algorithm on 139 patients included
+kidney outcomes and survival, we compared the results obtained in the current cohort with those of a historical cohort
+Fig. 1. Flowchart of included AKI episodes. AKI, acute kidney injuru; CCA,from our Unit.12 The main similarities between the two cohorts
+cholangiocarcinoma; HCC, hepatocellular carcinoma; HIV, human immunodeﬁ-
+are: i) patients were evaluated prospectively; ii) patients were ciency virus; RRT, renal replacement therapy.
+hospitalized with decompensated cirrhosis and AKI and were
+admitted to either the regular ward or the liver ICU; iii) the acute
+impairment of kidney function was deﬁned using AKI criteria; iv) etiology was alcohol-related cirrhosis. CKD was present in 19%
+the study methodology was very similar; and v) terlipressin was of cases. As expected for a cohort of patients with AKI, patients
+already available. Differences are mainly related to the fact that had advanced cirrhosis with high model for end-stage liver
+in the historical cohort, patients with HRS were treated disease (MELD) scores. More than half of the AKI episodes had
+following the recommendations of the 2007 ICA algorithm for infection as a potential precipitant factor, while gastrointestinal
+type 1 HRS,15 while the current EASL-AKI algorithm allows for bleeding was much less common. At diagnosis, most patients
+an earlier identiﬁcation of AKI phenotypes and earlier use of had AKI stage 1B or greater (160/202, 79%), while a smaller
+speciﬁc therapies, particularly albumin in AKI stage 1B and number had AKI stage 1A (42/202, 21%).
+terlipressin for patients meeting HRS-AKI criteria, compared to
+previous AKI algorithms.
+Kidney-related outcomes
+Statistical analyses Of the 202 AKI episodes, overall response was achieved in 162
+(80%), composed of 140 full and 22 partial responses. In theCategorical variables were reported as proportions and
+whole population, RRT was required in only 17/202 episodescompared with the Fisher’s exact test, and continuous vari-
+(8%). Patients with CKD had similar rates of AKI responseables were reported as median and interquartile range (IQR)
+compared to those without CKD, regardless of AKI phenotypeand compared with Mann-Whitney U test or Kruskal Wallis test,
+(74% vs. 82%, respectively, p = 0.27). The ﬂow of patientsas appropriate. Signiﬁcance was set at two-tailed 0.05 for all
+through the EASL AKI algorithm and the respective responseanalyses. The 90-day survival was estimated by the Kaplanrates of the different patient categories are shown in Fig. 2 andMeier method and compared by means of the log-rank test.
+Table 1. Of the 42 AKI episodes diagnosed at stage 1A, 20 hadFor survival analysis, patients who underwent a liver transplant
+full response (48%), 6 persisted (14%), while 16 progressedwere censored at the time of transplant. Cox proportional
+(38%) to a stage greater than AKI 1A. The presence of shockhazard regression analysis, with backward stepwise approach,
+was more frequent in AKI 1A episodes that progressed towas used to identify predictors of 90-day mortality, which
+higher stages compared to those that did not (31% vs. 4%,were then expressed as hazard ratios (HRs). Statistical anarespectively, p = 0.02), and the median baseline MELD-Na waslyses were performed using SPSS version 23.0 (SPSS Inc.,
+higher (27 vs. 22, p = 0.02, respectively). There were no dif-Chicago, IL).
+ferences in the use of diuretics or NSBBs, nor in the rate of
+nosocomial AKI.
+Results
+Study population
+Patients with AKI stage >−1B
+The ﬂow diagram of patient inclusion is presented in Fig. 1. A A total of 176 AKI episodes had AKI >−1B, including 160 diagtotal of 202 episodes of AKI in 139 patients were studied: 94 nosed at stage >−1B and 16 more diagnosed at stage 1A but
+patients had one episode, 33 had two episodes, and 12 had that progressed. One-hundred and thirty-nine of the 176 (78%)
+three episodes or more. In 21 of 45 patients with recurrent AKI were treated with albumin within the ﬁrst 48 h after AKI diag-
+(47%), the subsequent episode of AKI occurred during the nosis, and the remaining 37 patients were treated with other
+same hospitalization after full response of an initial episode. intravenous ﬂuids as per the EASL algorithm or had signs of
+The baseline characteristics of patients at the time of diagnosis ﬂuid overload that prevented the use of albumin. After albumin
+of AKI in the 202 episodes are shown in Table S1. Median age therapy, a third of AKI episodes (47 of 139, 34%) showed either
+was 62 years, most patients were male, and the most common full response of AKI or downstaging to stage 1A (36 and 11,
+Journal of Hepatology, September 2024. vol. 81 j 441–450 443
+[TABLE 1]
+nephrologist (EP) for adjudication of etiology. Full response of | | | |
+fi | 298 | episodes of AKI | |
+AKIwasde nedasserumcreatininedecreasingbacktowithin | | screened | |
+0.3mg/dl of the baselinevalue.8 Partial response wasdefined | | | |
+as a decrease in at least one AKI stage without reaching | | | |
+<0.3 mg/dl of baseline serum creatinine,8 except for albumin- | | | 96 | episodes of AKI excluded
+fi | | | |
+treated AKI, where partial response was de ned as returning | | | • 3 | 7 no informed consent
+9 fi | | | |
+toAKIstage1A. Wede nedtreatmentresponseaseitherfull | | | • 1 | 8 COVID-related (either infected or could
+or partial response occurring during hospitalization. Patients | | | n | ot enter study due to hospital restrictions)
+were followed through hospitalization to assess for AKI | | | • 1 | 9 cancer (14 HCC beyond Milan, 1 CCA,
+| | | 3 | pancreatic, 1 disseminated)
+response. | | | |
+| | | • 1 | 2 palliation
+| | | • 5 | HIV
+Comparisonwithacontrolgroupofpatientswithcirrhosis | | | • 5 | RRT started before admission
+andAKInotmanagedwiththeEASLmanagement | | | |
+algorithm | | | |
+TogainfurtherinsightintotheefficacyoftheEASLalgorithmon | 202 139 | episodes of AKI | |
+kidney outcomes and survival, we compared the results ob- | | patients included | |
+tained in the current cohort with those of a historical cohort | | | |
+12 | Fig. 1. Fl | owchart of included | AK | I episodes. AKI, acute kidney injuru; CCA,
+fromourUnit. Themainsimilaritiesbetweenthetwocohorts | cholangio | carcinoma;HCC,hep | ato | cellularcarcinoma;HIV,humanimmunodefiare: i) patients were evaluated prospectively; ii) patients were | ciencyvir | us;RRT,renalreplace | me | nttherapy.
+hospitalized with decompensated cirrhosis and AKI and were | | | |
+admittedtoeithertheregularwardortheliverICU;iii)theacute | | | |
+fi | | | |
+impairmentofkidneyfunctionwasde nedusingAKIcriteria;iv) | etiology | wasalcohol-rela | ted | cirrhosis.CKDwaspresentin19%
+thestudymethodologywasverysimilar;andv)terlipressinwas | ofcase | s.Asexpectedfo | ra | cohortofpatientswithAKI,patients
+alreadyavailable.Differencesaremainlyrelatedtothefactthat | had ad | vanced cirrhosis | wi | th high model for end-stage liver
+in the historical cohort, patients with HRS were treated | disease | (MELD)scores. | Mor | ethanhalfoftheAKIepisodeshad
+following the recommendations of the 2007 ICA algorithm for | infectio | nasapotentialp | rec | ipitantfactor,whilegastrointestinal
+15 | | | |
+type1HRS, whilethecurrentEASL-AKIalgorithmallowsfor | bleedin | gwasmuchless | co | mmon.Atdiagnosis,mostpatients
+an earlier identification of AKI phenotypes and earlier use of | had AK | I stage 1B or gr | eat | er (160/202, 79%), while a smaller
+specific therapies, particularly albumin in AKI stage 1B and | number | hadAKI stage1 | A( | 42/202,21%).
+terlipressinforpatientsmeetingHRS-AKIcriteria,comparedto | | | |
+previousAKIalgorithms. | | | |
+| Kidney | -related outcom | es |
+Statistical analyses | Ofthe2 | 02AKIepisodes, | ov | erallresponsewasachievedin162
+Categorical variables were reported as proportions and | (80%), | composed of 14 | 0 fu | ll and 22 partial responses. In the
+compared with the Fisher’s exact test, and continuous vari- | whole p | opulation, RRT | was | required in only 17/202 episodes
+ables were reported as median and interquartile range (IQR) | (8%). P | atients with CK | D h | ad similar rates of AKI response
+andcomparedwithMann-WhitneyUtestorKruskalWallistest, | compar | edtothosewitho | ut | CKD,regardlessofAKIphenotype
+as appropriate. Significance was set at two-tailed 0.05 for all | (74% v | s. 82%, respecti | vel | y, p = 0.27). The flow of patients
+analyses. The 90-day survival was estimated by the Kaplan- | through | the EASL AKI a | lgo | rithm and the respective response
+Meier method and compared by means of the log-rank test. | ratesof | thedifferentpati | ent | categoriesareshowninFig.2and
+Forsurvivalanalysis,patientswhounderwentalivertransplant | Table1 | .Ofthe42AKIep | iso | desdiagnosedatstage1A,20had
+were censored at the time of transplant. Cox proportional | full res | ponse (48%), 6 p | er | sisted (14%), while 16 progressed
+hazardregressionanalysis,withbackwardstepwiseapproach, | (38%) t | o a stage greater | th | an AKI 1A. The presence of shock
+was used to identify predictors of 90-day mortality, which | was m | ore frequent in | AKI | 1A episodes that progressed to
+were then expressed as hazard ratios (HRs). Statistical ana- | higher | stages compared | to | those that did not (31% vs. 4%,
+lyses were performed using SPSS version 23.0 (SPSS Inc., | respect | ively,p=0.02),a | nd | themedianbaselineMELD-Nawas
+Chicago, IL). | higher ( | 27 vs. 22, p = 0 | .02 | , respectively). There were no dif-
+| ference | s in the use of d | iur | etics or NSBBs, nor in the rate of
+| nosoco | mial AKI. | |
+Results | | | |
+Studypopulation | Patients | withAKIstage | >1B |
+| | | − |
+The flow diagram of patient inclusion is presented in Fig. 1. A | A total | of 176 AKI episo | des | had AKI > −1B, including 160 diagtotal of 202 episodes of AKI in 139 patients were studied: 94 | nosed | at stage > −1B and | 1 | 6 more diagnosed at stage 1A but
+patients had one episode, 33 had two episodes, and 12 had | thatpro | gressed.One-hu | ndr | edandthirty-nineofthe176(78%)
+threeepisodesormore.In21of45patientswithrecurrentAKI | were tr | eated with album | in | within the first 48 h after AKI diag-
+(47%), the subsequent episode of AKI occurred during the | nosis, a | nd the remainin | g 3 | 7 patients were treated with other
+same hospitalization after full response of an initial episode. | intraven | ous fluids as pe | r th | e EASL algorithm or had signs of
+Thebaselinecharacteristicsofpatientsatthetimeofdiagnosis | fluidov | erloadthatpreve | nte | dtheuseofalbumin.Afteralbumin
+ofAKIinthe202episodesareshowninTableS1.Medianage | therapy | ,athirdofAKIep | iso | des(47of139,34%)showedeither
+was62years,mostpatientsweremale,andthemostcommon | full resp | onse of AKI or | do | wnstaging to stage 1A (36 and 11,
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+Validating EASL algorithm for AKI in cirrhosis
+Initial AKI stage 1A Initial AKI stage ≥1B
+n = 42 n = 176 (of which 16 had AKI 1A that progressed)
+Resolution Stable Progression Albumin x 48 h No albumin
+n = 20 n = 6 n = 16 n = 139 n = 37
+48% resolution
+Response No response Response No response
+n = 47 n = 92 n = 15 n = 22
+34% response
+n = 114
+Does AKI meet criteria of HRS?
+No Yes
+n = 84 n = 30
+7/30 patients did
+Specific Terlipressin and not receive terlipressin
+treatment for AKI albumin and albumin
+59/84 14/23
+70% response 61% response
+Fig. 2. Flow diagram of included AKI episodes, adapted from the EASL AKI algorithm. Patients with HRS-AKI who are responders have a 58% transplant-free
+survival at 90 days, which is higher than that reported in Table 1B (38%), since patients who underwent liver transplantation (n = 4) were censored at time of liver
+transplantation in this KM analysis rather than excluded. AKI, acute kidney injury; HRS, hepatorenal syndrome; KM, Kaplan-Meier.
+respectively). In comparison to non-responders, albumin-re- Of the 176 AKI >−1B episodes, diuretics, NSBBs and NSAIDS
+sponders had less severe AKI and lower serum creatinine were in use in 51, 31 and 12 cases, respectively, on the day of
+levels, MELD-Na score, and C-reactive protein levels (Table 2). AKI diagnosis. These medications were discontinued in most
+The total amount of albumin received in the ﬁrst 48 h was patients, with only 17%, 15% and 0% of all AKI cases still on
+higher in non-responders compared to that of responders (0.8 diuretics, NSBBs and NSAIDS, respectively, by day 3 of AKI.
+[0.5-1.2] g/kg/day vs. 0.6 [0.4-0.8] g/kg/day respectively, p = Most patients who were still on diuretics or NSBBs had AKI
+0.01). Albumin treatment was discontinued due to respiratory stage 1B rather than higher stages. Interestingly, AKI response
+failure caused by pulmonary edema in two patients. The ﬁrst of by day 3 was not signiﬁcantly different based on whether dithese patients had a single kidney due to remote history of uretics or NSBBs were discontinued (data not shown).
+nephrectomy due to cancer, CKD with an eGFR of 43 mL/min/
+1.73 m2, as well as arterial hypertension, and had received al- Patients with AKI stage >−1B not meeting criteria for HRS-AKI
+bumin 20 g for two consecutive days in addition to a single pool Of the 114 AKI episodes not responding to albumin (or other
+of platelets. The second patient had arterial hypertension at ﬂuids), most (84, 74%) did not meet the diagnostic criteria for
+baseline and presented with pneumonia, and had received al- HRS-AKI. The most common AKI phenotype in this group was
+bumin 60 g for two consecutive days. Neither of these patients ATN in 48 (57%) patients, followed by hypovolemia-induced in
+had known underlying cardiac disease. 21 (25%), and miscellaneous in 15 (18%). Causes of AKI in the
+Table 1. Kidney- and patient-related outcomes by study group, in patients with persistent AKI after 48 h.
+AKI meeting HRS-AKI criteria AKI not meeting HRS-AKI criteria
+Kidney outcomesa n = 23b n = 84
+Overall response 61% 70%
+Full response 48% 50%
+Partial response 13% 20%
+Patient outcomesc n = 13b n = 60
+Overall 90-day transplant-free survival 23% 60%
+By AKI response
+AKI response 29% 74%
+AKI no response 17% 24%
+AKI, acute kidney injury; HRS, hepatorenal syndrome.
+aFor kidney outcomes, all AKI episodes were considered.
+b23 of the 30 HRS-AKI patients were treated with terlipressin and albumin and were included in this analysis.
+cFor patient outcomes, only the ﬁrst episode of AKI was considered. Patients who received a liver transplant or were lost to follow-up within 90 days were excluded from this
+analysis, corresponding to 4 and 0 in AKI-HRS and 2 and 1 in non-HRS-AKI, respectively.
+444 Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+Response | No response
+[/TABLE]
+[TABLE 2]
+No | Yes
+[/TABLE]
+[TABLE 3]
+Specific treatment for AKI | Terlipressin and albumin
+[/TABLE]
+[TABLE 4]
+Kidneyoutcomesa | | n=23b | n=84
+Overallresponse | | 61% | 70%
+Fullresponse | | 48% | 50%
+Partialresponse | | 13% | 20%
+Patientoutcomesc | | n=13b | n=60
+Overall90-daytransplant-freesurvival | | 23% | 60%
+ByAKIresponse | | |
+AKIresponse | | 29% | 74%
+AKInoresponse | | 17% | 24%
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+Research Article
+Table 2. Characteristics of patients by response to albumin.
+Albumin-responders Albumin non-responders p value
+n = 47 n = 92
+Age, years 63 [57-68] 61 [54-67] 0.41
+Male gender 38 (81) 75 (82) 1
+Cirrhosis etiology
+Alcohol 26 (55) 62 (67) 0.29
+MASLD 6 (13) 7 (8)
+HCV 5 (11) 4 (4)
+Type 2 diabetes 18 (38) 28 (30) 0.47
+Chronic kidney disease 7 (15) 20 (22) 0.37
+Ascites 36 (77) 81 (88) 0.09
+Child-Pugh score, A/B/C 3/23/21 (6/49/45) 2/36/54 (2/39/59) 0.16
+Infection 27 (57) 59 (64) 0.47
+Gastrointestinal bleeding 3 (6) 9 (10) 0.75
+Hospital-acquired AKI 17 (36) 34 (37) 1
+AKI stage at diagnosis, 1A/1B/2/3 1/35/8/3 (2/75/17/6) 12/34/22/24 (13/37/24/26) <0.001
+MELD 21 [17-24] 27 [21-32] <0.001
+MELD-Na 26 [21-29) 30 [24-33] <0.001
+Creatinine (mg/dl) 1.7 [1.6-2.0] 2.1 [1.7-3.0] <0.001
+Sodium (mEq/L) 134 [128-136] 132 [129-137] 0.88
+Bilirubin (mg/dl) 2.6 [1.6-3.9] 4.1 [1.6-11.5] 0.06
+Albumin (g/L) 31 [27-34] 28 [25-33] 0.15
+CRP (mg/dl) 2.7 [0.5-5.1] 4.0 [2.1-8.4] 0.01
+WBC (×109/L) 6.6 [4.0-10.6] 7.8 [4.5-12.0] 0.20
+Platelets (×109/L) 84 [51-122] 92 [56-147] 0.53
+INR 1.5 [1.3-1.8] 1.7 [1.4-2.2] 0.09
+Daily amount of albumin received in the ﬁrst 48 h (g/kg), weight-based 0.6 [0.4-0.8] 0.8 [0.5-1.2] 0.01
+Continuous variables are presented as median [IQR], categorical as n (%). P value in bold designates statistical signiﬁcance of <0.05.
+Statistical signiﬁcance using Fisher’s exact test, Mann-Whitney U test or Kruskal Wallis test, as appropriate.
+AKI, acute kidney injury; CRP, C-reactive protein; INR, international normalized ratio; MASLD, metabolic dysfunction-associated steatotic liver disease; MELD, model for end-stage
+liver disease; WBC, white blood count.
+15 patients in the miscellaneous group were: cardiorenal syn- transplantation. Urinary NGAL levels in patients with HRS-AKI
+drome in 3, obstructive nephropathy in 2, glomerulonephritis in were signiﬁcantly lower than those of patients with ATN (98
+1, interstitial nephritis in 1, and mixed or unclassiﬁable in 8. [53-198] vs. 446 [134-1,654] lg/g creatinine, p <0.001), but not
+Comparison of baseline characteristics of these different phe- signiﬁcantly different from those of patients with other AKI
+notypes is shown in Table S2. phenotypes (86 [53-450] and 85 [69-153] lg/g creatinine for
+Fifty-nine of the 84 (70%) AKI episodes responded to hypovolemia-induced and miscellaneous AKI, respectively;
+treatment of speciﬁc precipitating factors, in combination with Fig. S2). The AUROC for uNGAL to differentiate ATN vs. nonRRT in 16 cases. The response rate was higher in patients with ATN was 0.783 (95% CI 0.691-0.874, p <0.001). The best
+hypovolemia-induced AKI compared to ATN or miscellaneous cut-off for uNGAL that maximized the Youden index was 307
+causes, yet differences were not statistically signiﬁcant (86% lg/g creatinine. Of note, 15/41 (37%) patients with ATN had a
+vs. 65% and 67%, respectively, p = 0.20). Urinary NGAL was uNGAL below this cut-off, while 3/30 patients with HRS-AKI
+not associated with response, neither in the overall group of had a uNGAL above this cut-off.
+patients not meeting HRS-AKI criteria, nor in the subgroup of Terlipressin was administered as a continuous infusion, at a
+patients with ATN (210 vs. 351 lg/g creatinine in response vs. maximum median daily dose of 4 mg [2-6], for a median
+non-response, respectively, in the whole group, p = 0.10; and duration of 6 days [3-11]. The median time from AKI diagnosis
+319 vs. 503 lg/g creatinine in response vs. non-response, to terlipressin administration was only 2.5 days [1-6]. At the
+respectively, in the ATN subgroup, p = 0.15). Of note, 6 AKI time of terlipressin initiation, the median serum creatinine was
+episodes considered to be miscellaneous AKI were thought to 2.4 mg/dl [1.9-2.8], while the AKI stage was 1B in 13 patients,
+have a functional component to the AKI, whilst not meeting stage 2 in 6 and stage 3 in only 4. The response rate in the
+strict HRS-AKI criteria due to mild hematuria or proteinuria. Five group of patients with HRS-AKI receiving terlipressin and alof these six patients were treated with terlipressin and albumin, bumin was 61%. Median serum creatinine at initiation of terliand two of them had response to therapy. pressin was not signiﬁcantly different in terlipressin responders
+vs. non-responders (2.2 [1.9-2.8] mg/dl vs. 2.5 [2.0-2.7] mg/dl,
+Patients with HRS-AKI p = 0.64). In addition, response to terlipressin was numerically
+Only 30 of the 114 (26%) AKI episodes not responding to al- higher in patients with serum creatinine <2.5 mg/dl vs. >−2.5 mg/
+bumin met criteria for HRS-AKI. Baseline characteristics of dl at the time of terlipressin initiation, though the difference did
+these patients are shown in Table S2. Of the 30 AKI episodes, not reach statistical signiﬁcance (9/12 [75%] vs. 5/11 [46%],
+23 were treated with terlipressin and albumin, while the respectively, p = 0.21). Similarly, there was no signiﬁcant difremaining seven were not because of comorbidities that could ference in response in patients with AKI-HRS stage 1B
+increase the risk of ischemic events or therapeutic limitations compared to those with stage 2 or 3 (8/13 [62%] vs. 6/10 [60%],
+due to advanced age and/or contraindications to liver respectively, p = 1). One patient who did not respond to
+Journal of Hepatology, September 2024. vol. 81 j 441–450 445
+[TABLE 1]
+| | n=47 | | n=92 |
+Age,years | | 63[57-68] | | 61[54-67] | 0.41
+Malegender | | 38(81) | | 75(82) | 1
+Cirrhosisetiology | | | | |
+Alcohol | | 26(55) | | 62(67) | 0.29
+MASLD | | 6(13) | | 7(8) |
+HCV | | 5(11) | | 4(4) |
+Type2diabetes | | 18(38) | | 28(30) | 0.47
+Chronickidneydisease | | 7(15) | | 20(22) | 0.37
+Ascites | | 36(77) | | 81(88) | 0.09
+Child-Pughscore,A/B/C | | 3/23/21(6/49/45) | | 2/36/54(2/39/59) | 0.16
+Infection | | 27(57) | | 59(64) | 0.47
+Gastrointestinalbleeding | | 3(6) | | 9(10) | 0.75
+Hospital-acquiredAKI | | 17(36) | | 34(37) | 1
+AKIstageatdiagnosis,1A/1B/2/3 | | 1/35/8/3(2/75/17/6) | | 12/34/22/24(13/37/24/26) | <0.001
+MELD | | 21[17-24] | | 27[21-32] | <0.001
+MELD-Na | | 26[21-29) | | 30[24-33] | <0.001
+Creatinine(mg/dl) | | 1.7[1.6-2.0] | | 2.1[1.7-3.0] | <0.001
+Sodium(mEq/L) | | 134[128-136] | | 132[129-137] | 0.88
+Bilirubin(mg/dl) | | 2.6[1.6-3.9] | | 4.1[1.6-11.5] | 0.06
+Albumin(g/L) | | 31[27-34] | | 28[25-33] | 0.15
+CRP(mg/dl) | | 2.7[0.5-5.1] | | 4.0[2.1-8.4] | 0.01
+WBC(×109/L) | | 6.6[4.0-10.6] | | 7.8[4.5-12.0] | 0.20
+Platelets(×109/L) | | 84[51-122] | | 92[56-147] | 0.53
+INR | | 1.5[1.3-1.8] | | 1.7[1.4-2.2] | 0.09
+Dailyamountofalbuminreceivedinthefirst48h(g/kg),weight-based | | 0.6[0.4-0.8] | | 0.8[0.5-1.2] | 0.01
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+Validating EASL algorithm for AKI in cirrhosis
+terlipressin received RRT. Urinary NGAL levels were not CI 1.79-9.83, p = 0.001) for death at 90 days, using
+signiﬁcantly different in terlipressin responders compared to hypovolemia-induced AKI as baseline. In the second model
+non-responders (87 vs. 79 lg/g creatinine, respectively, p = adjusting for age, MELD-Na, urinary NGAL was signiﬁcantly
+0.67). Twelve patients (52%) treated with terlipressin for HRS- associated with 90-day mortality (HR 1.0002; 95% CI 1.00006-
+AKI had clinically signiﬁcant adverse events that required a 1.0003; p = 0.03) (Table S3).
+reduction of terlipressin dose (n = 1) or discontinuation of
+treatment (n = 11), including four who experienced diarrhea, Comparison with a control group of patients with cirrhosis
+two with pulmonary edema, one with cardiac ischemia with and AKI not managed with the EASL management
+pulmonary edema, and two with peripheral ischemia (Table 3). algorithm
+One of the three patients who developed pulmonary edema
+There were no major differences between the study group andhad underlying congestive heart failure (New York Heart Asthe control group in patient characteristics except for a slightlysociation <3) secondary to severe mitral regurgitation. Pulmohigher frequency of stage 2 and 3 AKI in the study groupnary edema in this case occurred on day 11 of terlipressin use,
+compared to the control group (Table 5). The frequency of AKIat a dose of 8 mg/24 h, after having received a total of 380 g of
+recovery was higher and the 90-day mortality lower in the groupalbumin, and having achieved partial response of AKI, with a
+treated with the EASL algorithm compared to the control group.serum creatinine of 4.0 mg/dl decreasing to 1.9 mg/dl (baseline
+serum creatinine of 1.2 mg/dl). All patients recovered following
+terlipressin discontinuation, and there was no death attributable Discussion
+to the use of terlipressin. Response to terlipressin was lower in The management algorithm for AKI in cirrhosis that was evalpatients with such adverse events compared to those without uated in this study is based on three principles: identiﬁcation
+(42% vs. 82, respectively), though this did not reach statistical and treatment of potential triggering factors (mainly infections
+signiﬁcance (p = 0.09). and hypovolemia), an albumin challenge for 2 days in patients
+with severe AKI (stage >−1B) without clinical evidence of volume
+depletion (no albumin challenge for hypovolemic patients whoSurvival
+are treated with saline, blood or other ﬂuids as needed), and
+At 90 days and considering only the ﬁrst episode of AKI, out of treatment with terlipressin in non-responders to the albumin
+the 139 individual patients included, 82 (59%) were alive, 45 test who meet diagnostic criteria for HRS-AKI. The main ﬁnd-
+(32%) had died, 10 (7%) had undergone liver transplantation, ings of this prospective study are: i) the response rate was high
+and 2 (1%) were lost to follow-up. Survival of patients ac- and similar across AKI phenotypes: 85%, 65% and 61% for
+cording to AKI response is shown in Table 1B and Fig. 3A,B. hypovolemia-induced, ATN and HRS-AKI, respectively; ii) only
+Similarly, probability of survival by AKI phenotype is presented 17/202 episodes (8%) required treatment with RRT; iii) the 2-
+in Fig. S3. In HRS-AKI, 90-day transplant-free survival was low, day albumin infusion test was associated with a positive
+even in patients who responded to terlipressin. Only one patient response in approximately one-third of patients; and iv) the
+with HRS-AKI and without response to terlipressin survived algorithm allowed for rapid identiﬁcation of patients with HRSwithout liver transplantation. AKI, so that patients were treated with terlipressin after a very
+In the whole cohort, patients who died by 90 days had more short period following the diagnosis of AKI, with an associated
+advanced liver disease with higher Child-Pugh and MELD-Na high response rate achieved. The current results, therefore,
+scores, as well as higher rates of infection and of ATN and indicate that the EASL management algorithm for AKI is a very
+HRS-AKI phenotypes, than those that were still alive by 90 days useful tool in clinical practice due to its simplicity, easy appli-
+(Table 4). In the subgroup of patients with uNGAL available (n = cability, and high effectiveness. It is important to emphasize
+75, of whom 42 were alive and 33 had died by 90 days), uNGAL that the EASL AKI management algorithm is simple and
+was higher in patients who died than in those who survived straightforward, so that it can easily be applied to most settings
+(157 [80-442] vs. 83 [53-397] lg/g creatinine, respectively, p = and countries and does not require special tools or training. The
+0.046). There was no signiﬁcant difference in 90-day mortality exceptions may be access to albumin, which may not be
+in those with or without CKD (30% vs. 33%, respectively, available everywhere, as well as to terlipressin, which may not
+p = 0.83). be available and/or may be too expensive. The latter can
+In the ﬁrst Cox regression model adjusting for age and however be substituted by norepinephrine.
+MELD-Na, ATN and HRS-AKI were, respectively, associated This study provides interesting information about the usewith HRs of 3.09 (95% CI 1.37-6.97, p = 0.006) and 4.19 (95% fulness of an albumin infusion test as part of the diagnostic
+criteria for HRS-AKI in cirrhosis. The use of this albumin challenge has been controversial because it is only based on expert
+Table 3. Clinically signiﬁcant adverse events associated with terlipressin opinion and may delay the initiation of therapy with terlipressin
+and albumin in the 23 patients with HRS-AKI.
+in patients with HRS-AKI, thus potentially reducing the likeliAdverse events n = 12 hood of response to therapy. Our ﬁndings strongly support the
+Diarrhea/gastrointestinal symptoms 4 use of the albumin test in the diagnosis of HRS-AKI because it
+Pulmonary edema 2 was associated with response to therapy in 34% of patients.
+Pulmonary edema with cardiac ischemia 1 This is an important ﬁnding because it reduced the need for
+Peripheral ischemia 2
+Atrial ﬁbrillation 1 terlipressin therapy in a signiﬁcant proportion of patients. The
+Bradycardia 1 downside of it was that 1% of patients treated developed
+Hyponatremia 1 pulmonary edema. Therefore, patients treated should be
+AKI, acute kidney injury; HRS, hepatorenal syndrome. carefully monitored for the development of respiratory
+446 Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+Diarrhea/gastrointestinalsymptoms | | 4
+Pulmonaryedema | | 2
+Pulmonaryedemawithcardiacischemia | | 1
+Peripheralischemia | | 2
+Atrialfibrillation | | 1
+Bradycardia | | 1
+Hyponatremia | | 1
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+Research Article
+A B
+1.0 p = 0.012 by log-rank 1.0 p <0.001 by log-rank
+0.8 0.8 Non HRS-AKI, responders
+Albumin responder
+survival 0.6 survival 0.6
+HRS-AKI, responders
+Albumin non-responder
+0.4 0.4
+Non HRS-AKI, non-responders Transplant-free Transplant-free
+0.2 0.2 HRS-AKI, non-responders
+0.0 0.0
+0 30 60 90 0 30 60 90
+Days Days
+N° at risk N° at risk
+27 24 22 20 44 37 34 34
+68 42 37 33 11 7 5 3
+15 6 5 4
+6 1 1 1
+Fig. 3. 90-day transplant-free survival by response to albumin and by HRS-AKI criteria and response. (A) Patients who were not treated with albumin have been
+excluded from this analysis. Level of signiﬁcance: p = 0.012 (log-rank). (B) Level of signiﬁcance: p <0.001 (log-rank). AKI, acute kidney injury; HRS, hepatorenal syndrome.
+complications even when albumin is only given for 2 days. Of due to the effectiveness of the algorithm in ruling out causes
+note, the use of albumin should be considered as an integral of AKI other than HRS-AKI (that would not have responded to
+part of the EASL AKI algorithm rather than a standalone treat- terlipressin) and ruling in true-positive cases, together with a
+ment, alongside other important measures such as holding rapid initiation of speciﬁc therapy. While we used the prediuretics, providing antibiotics in the presence of infection, etc. determined ICA’s deﬁnition of AKI response, supported by
+Regarding the use of ﬂuids other than albumin, the 2018 EASL the EASL guidelines, ad hoc analyses using an older deﬁnition
+guidelines in fact recommend that patients with hypovolemia of response of serum creatinine <−1.5 mg/dl at least 2 days
+due to ﬂuid losses or gastrointestinal bleeding be treated with apart yielded a lower rate of 10/23 (41%) response to terlisaline or packed red blood cells, respectively, and not pressin. Of the four patients who were no longer considered to
+with albumin.9 have responded according to this older deﬁnition: two paThe application of the management algorithm resulted in a tients had partial response, with serum creatinine decreasing
+rapid diagnosis of HRS-AKI, which allowed for a rapid initia- from 2.8 mg/dl to 1.8 mg/dl and from 4.0 mg/dl to 2.0 mg/dl,
+tion of therapy with terlipressin. Current evidence indicates respectively; one patient had responded fully with the serum
+that early initiation of terlipressin at lower levels of serum creatinine back to within 0.3 mg/dl of baseline, but had a new
+creatinine is associated with higher likelihood of episode of AKI 24 h later with a rise in serum creatinine; and
+response.16,17 In the current cohort, the median serum one patient with a baseline serum creatinine of 1.2 mg/dl
+creatinine at the start of terlipressin therapy was of only responded, with serum creatinine decreasing from 1.7 mg/dl
+2.4 mg/dl, which is lower than the pretreatment serum creat- down to 1.4 mg/dl on two measurements 48 h apart, but with
+inine values in most of the randomized-controlled trials one reading of serum creatinine of 1.5 mg/dl in between. On
+(RCTs), including a mean of 3.5 mg/dl in patients included in the other hand, it should also be emphasized that the number
+the CONFIRM trial, a study comparing terlipressin vs. placebo of patients who were diagnosed with HRS-AKI was low
+in patients with type 1 HRS published recently.18 As such, compared to the total number of cases with AKI included, only
+using the AKI management algorithm results in earlier initiation 30 of 202 (15% of all cases), with 23 being eligible for terliof terlipressin, at a median serum creatinine that is lower than pressin therapy. These values indicate that among patients
+the prior cut-off for type 1 HRS. Moreover, the median time with cirrhosis and impaired kidney function, HRS-AKI is the
+from diagnosis of AKI to start of terlipressin therapy was of exception rather than the rule, a message that should be kept
+only 2.5 days, which conﬁrms that diagnosis of HRS-AKI was in mind when caring for hospitalized patients with decomdone very quickly and was rapidly followed by speciﬁc ther- pensated cirrhosis. These ﬁndings are supported by a recent
+apy. Notably, with this approach, the response rate to terli- large multicentric retrospective study.21 Our results therefore
+pressin was 61%, an efﬁcacy rate similar or higher than that suggest that terlipressin should truly be given to a relatively
+reported in most RCTs.1,18–20 This high response rate is likely small proportion of all patients with AKI.
+Journal of Hepatology, September 2024. vol. 81 j 441–450 447
+[TABLE 1]
+N° at risk |
+| 27 24 22 20
+| 68 42 37 33
+[/TABLE]
+[TABLE 2]
+N° at risk |
+| 44 37 34 34
+| 11 7 5 3
+| 15 6 5 4
+| 6 1 1 1
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+Validating EASL algorithm for AKI in cirrhosis
+Table 4. Characteristics of patients by survival status at 90 days.
+Alive Dead p value
+n = 82 n = 45
+Age 63 [54-68] 63 (56-68) 0.91
+Male gender 63 (77) 34 (76) 1
+Cirrhosis etiology
+Alcohol 41 (50) 30 (67) 0.17
+HCV 8 (10) 3 (7)
+MASLD 13 (16) 1 (2)
+DM 33 (40) 14 (31) 0.34
+CKD 18 (22) 8 (18) 0.65
+Ascites 56 (68) 43 (96) 0.001
+Infection 38 (46) 33 (73) 0.005
+Gastrointestinal bleeding 10 (12) 5 (11) 1
+Child-Pugh score, A/B/C 11/42/29 (13/51/35) 0/11/34 (0/24/76) <0.001
+Hospital-acquired AKI 24 (29) 18 (40) 0.24
+AKI stage at diagnosis, 1A/1B/2/3 16/38/12/16 (20/46/15/20) 15/16/4/10 (33/36/9/22) 0.32
+AKI phenotype
+Hypovolemia 45 (55) 9 (20) 0.009
+ATN 15 (18) 17 (38)
+HRS-AKI 4 (5) 14 (31)
+Miscellaneous 18 (22) 5 (11)
+MELD 21 [17-26] 28 [21-32] <0.001
+MELD-Na 25 [20-29] 31[25-35] <0.001
+Creatinine (mg/dl) 1.9 [1.5-2.6] 1.9 [1.5-2.5] 0.91
+Sodium (mEq/L) 135 [130-138] 130 [125-135] <0.001
+Bilirubin (mg/dl) 2.5 [1.1-4.6] 5.4 [2.7-18] <0.001
+Albumin (g/L) 30 [26-35] 26 [23-31] 0.003
+CRP (mg/dl) 2.9 [0.8-5.4] 3.5 [2.1-6.6] 0.10
+WBC (×109/L) 6.6 [4.2-10.2] 9.1 [5.1-12.0] 0.053
+Platelets (×109/L) 106 [60-167] 90 [52-134] 0.09
+INR 1.4 [1.3-1.7] 1.7 [1.4-2.4] 0.002
+uNGAL on day 3 (lg/g creat)1 83 [53-397] 157 [80-442] 0.046
+Patients who underwent LT (n = 10) or were lost to follow-up (n = 2) were excluded from this analysis. P value in bold designates statistical signiﬁcance of <0.05.
+Continuous variables are presented as median (IQR), categorical as n (%).
+Statistical signiﬁcance using Fisher’s exact test, Mann-Whitney U test or Kruskal Wallis test, as appropriate.
+AKI, acute kidney injury; CKD, chronic kidney disease; CRP, C-reactive protein; DM, diabetes mellitus; INR, international normalized ratio; MASLD, metabolic-associated steatotic
+liver disease; MELD, model for end-stage liver disease; uNGAL, urinary neutrophil gelatinase-associated lipocalin; WBC, white blood count.
+1Available in 75/139 patients.
+Despite the high response rate overall and in all phenotypes, in patients with HRS-AKI being treated with terlipressin who are
+AKI remains a severe complication with a 90-day transplant- transplant candidates.22
+free survival rate of only 59%. These numbers are much RCTs on terlipressin have shown that some patients treated
+worse in patients with HRS-AKI. Indeed, in the absence of liver with terlipressin for HRS-AKI develop respiratory failure due to
+transplantation, patients with HRS-AKI have poor prognosis, pulmonary edema.18,23,24 This important side effect has been
+even for those who respond to terlipressin, with a 90-day sur- reported mainly in patients with severe liver failure, particularly
+vival rate of 29%. These results call for MELD exception points those with acute-on-chronic liver failure grade 3.18 The
+Table 5. Comparison of characteristics and outcomes of the control group and study group.
+Control group12 Study group (current study)
+Recruitment years 2009-2011 2019-2021
+Number of AKI episodes 177 202
+Age, years 60 ± 12 61 ± 10
+Etiology of cirrhosis, alcohol/HCV (%) 79/68 (45/39) 123/16 (61/8)
+Serum creatinine at AKI diagnosis, mg/dl 1.8 ± 1.0 2.2 ± 1.1
+Bilirubin, mg/dl 6.1 ± 7.9 6.7 ± 9.3
+Albumin, g/L 25 ± 5 29 ± 6
+INR 1.6 ± 0.5 1.7 ± 0.6
+Child-Pugh score, A/B/C (%) 12/71/94 (7/40/53) 14/83/105 (7/41/52)
+MELD at AKI diagnosis 21 ± 7 24 ± 7
+AKI stage at diagnosis, 1/2/3 (%) 136/20/21 (77/11/12) 132/36/34 (66/18/17)
+AKI recovery1 107/177 (60) 158/202 (78)
+Mortality at 90 days2 93/166 (56) 45/127 (35)
+AKI, acute kidney injury; INR, international normalized ratio; MELD, model for end-stage liver disease. Values are presented in mean ± SD or n (%).
+1AKI recovery, deﬁned as AKI stage 2-3 to stage 1 or no AKI, or AKI stage 1 to no AKI, during hospitalization.
+2Excluding lost to follow-up and liver transplant.
+448 Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+| | n=82 | | n=45 | |
+Age | | 63[54-68] | | 63(56-68) | | 0.91
+Malegender | | 63(77) | | 34(76) | | 1
+Cirrhosisetiology | | | | | |
+Alcohol | | 41(50) | | 30(67) | | 0.17
+HCV | | 8(10) | | 3(7) | |
+MASLD | | 13(16) | | 1(2) | |
+DM | | 33(40) | | 14(31) | | 0.34
+CKD | | 18(22) | | 8(18) | | 0.65
+Ascites | | 56(68) | | 43(96) | | 0.001
+Infection | | 38(46) | | 33(73) | | 0.005
+Gastrointestinalbleeding | | 10(12) | | 5(11) | | 1
+Child-Pughscore,A/B/C | | 11/42/29(13/51/35) | | 0/11/34(0/24/76) | | <0.001
+Hospital-acquiredAKI | | 24(29) | | 18(40) | | 0.24
+AKIstageatdiagnosis,1A/1B/2/3 | | 16/38/12/16(20/46/15/20) | | 15/16/4/10(33/36/9/22) | | 0.32
+AKIphenotype | | | | | |
+Hypovolemia | | 45(55) | | 9(20) | | 0.009
+ATN | | 15(18) | | 17(38) | |
+HRS-AKI | | 4(5) | | 14(31) | |
+Miscellaneous | | 18(22) | | 5(11) | |
+MELD | | 21[17-26] | | 28[21-32] | | <0.001
+MELD-Na | | 25[20-29] | | 31[25-35] | | <0.001
+Creatinine(mg/dl) | | 1.9[1.5-2.6] | | 1.9[1.5-2.5] | | 0.91
+Sodium(mEq/L) | | 135[130-138] | | 130[125-135] | | <0.001
+Bilirubin(mg/dl) | | 2.5[1.1-4.6] | | 5.4[2.7-18] | | <0.001
+Albumin(g/L) | | 30[26-35] | | 26[23-31] | | 0.003
+CRP(mg/dl) | | 2.9[0.8-5.4] | | 3.5[2.1-6.6] | | 0.10
+WBC(×109/L) | | 6.6[4.2-10.2] | | 9.1[5.1-12.0] | | 0.053
+Platelets(×109/L) | | 106[60-167] | | 90[52-134] | | 0.09
+INR | | 1.4[1.3-1.7] | | 1.7[1.4-2.4] | | 0.002
+uNGALonday3(lg/gcreat)1 | | 83[53-397] | | 157[80-442] | | 0.046
+[/TABLE]
+[TABLE 2]
+Recruitmentyears | | 2009-2011 | 2019-2021
+NumberofAKIepisodes | | 177 | 202
+Age,years | | 60±12 | 61±10
+Etiologyofcirrhosis,alcohol/HCV(%) | | 79/68(45/39) | 123/16(61/8)
+SerumcreatinineatAKIdiagnosis,mg/dl | | 1.8±1.0 | 2.2±1.1
+Bilirubin,mg/dl | | 6.1±7.9 | 6.7±9.3
+Albumin,g/L | | 25±5 | 29±6
+INR | | 1.6±0.5 | 1.7±0.6
+Child-Pughscore,A/B/C(%) | | 12/71/94(7/40/53) | 14/83/105(7/41/52)
+MELDatAKIdiagnosis | | 21±7 | 24±7
+AKIstageatdiagnosis,1/2/3(%) | | 136/20/21(77/11/12) | 132/36/34(66/18/17)
+AKIrecovery1 | | 107/177(60) | 158/202(78)
+Mortalityat90days2 | | 93/166(56) | 45/127(35)
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+Research Article
+pathogenic mechanisms are not completely understood but Our study has several limitations. As mentioned previously,
+may be related, at least in part, to excessive albumin admin- given that this is a non-randomized trial, the true beneﬁcial
+istration causing circulatory overload, together with increased effect of the different interventions in the EASL AKI algorithm
+systemic vascular resistance causing increased cardiac after- cannot be ascertained. To circumvent this issue, we compared
+load and decreased cardiac output.25 The results of our study the outcomes in our study group with those of a prospectively
+provide evidence of the frequency of this complication in a real- collected historical control group.12 Although these ﬁndings
+life scenario. Notably, this complication was observed in 3 of should be interpreted with caution, the comparison shows that
+the 23 (13%) patients, a rate similar to that observed in the the current algorithm is associated with higher AKI recovery
+CONFIRM trial.18 This occurred even though terlipressin was and lower 90-day mortality. This may be due to early mangiven as a continuous infusion rather than in bolus, a form of agement of AKI and earlier use of terlipressin therapy for HRSadministration that reduces ischemic adverse events,26 and AKI in the current study. Moreover, tools such as point-of-care
+that care was taken not to give too much albumin the days ultrasound may be used to guide albumin administration in the
+before starting treatment with terlipressin. Thus, it seems that future, but were not used in the current study. Second, we had
+this complication may occur despite the application of some a relatively small number of patients with HRS-AKI, therefore
+preventive measures. Therefore, more research is needed to the study could be underpowered for the analysis of predictors
+explore the pathophysiology of this complication and improve of response to terlipressin. Finally, the study was performed in a
+methods to prevent it. single unit with a long-standing experience in the diagnosis and
+We have conﬁrmed the utility of urinary NGAL to differen- management of renal complications of cirrhosis, and ﬁndings
+tiate ATN and non-ATN AKI in a real-life scenario. We found a may not be generalizable to all settings. However, the EASL
+cut-off of 307 lg/g creatinine, which differs slightly from algorithm is straightforward, simple, and clear, so that it can be
+previous studies reporting a cut-off of 220-244 lg/g creatinine easily followed, without signiﬁcant obstacles to its application
+and 220 ng/ml (non-normalized uNGAL),4,11,27 but was similar in clinical practice. Important work from the Global AKI
+to that found in another study where the cut-off was 365 ng/ collaboration, an international prospective study on AKI in
+ml.28 With an AUROC of 0.78, uNGAL should not be used in cirrhosis, will provide much needed data on differing practices
+isolation to differentiate AKI phenotype, as this approach may and outcomes.29
+lead to misclassiﬁcation of certain patients. Contrary to a In conclusion, our prospective study provides important
+recent cohort study,27 we did not identify uNGAL as a pre- evidence supporting the effectiveness of the EASL AKI mandictor of terlipressin response in HRS-AKI. Our data are in line agement algorithm in clinical practice, with high response rates
+with a previous study from our group.11 Moreover, uNGAL throughout the different AKI stages and phenotypes, thus
+was an independent predictive factor for 90-day transplant- providing validation of this algorithm in real clinical practice.
+free survival. As such, at this time, it seems that uNGAL may Furthermore, our ﬁndings indicate that survival in subgroups of
+be most useful in the differential diagnosis and prognosis of patients, particularly those with HRS-AKI, is poor in the
+AKI in cirrhosis. absence of liver transplantation, even with treatment response.
+Afﬁliations
+1Liver Unit, Hospital Clinic de Barcelona, Barcelona, Spain; 2Institut d’Investigacions Biomèdiques August Pi i Sunyer (IDIBAPS), Barcelona, Spain; 3Centro de
+Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas (CIBEReHD), Madrid, Spain; 4Faculty of Medicine and Health Sciences, University of
+Barcelona, Spain; 5Toronto Centre for Liver Disease, University Health Network, Toronto, Canada; 6Hepatology Unit, Digestive Service, Parc Taulí University
+Hospital, Institut d’Investigació i Innovació Parc Taulí I3PT, Universitat Autònoma de Barcelona, Sabadell, Spain; 7Biochemistry and Molecular Genetics department,
+Hospital Clinic, Barcelona, Spain; 8Institute for Immunity, Transplantation and Infection, Stanford University School of Medicine, Stanford, California, USA;
+9Nephrology and Kidney Transplant department, Hospital Clinic, Barcelona, Spain
+Abbreviations patients, collected data and contributed to manuscript writing. LN, EA, MPG, MC,
+EP, JGG, AS, ABR, MC, MJM recruited patients, collected data, and contributed
+AKI, acute kidney injury; ATN, acute tubular necrosis; CKD, chronic kidney disto writing the manuscript. MM provided expertise on urinary NGAL measurement
+ease; EASL, European Association for the Study of Liver; HRS, hepatorenal
+and reviewed the manuscript. ES contributed to study design, patient recruitsyndrome; MELD, model for end-stage liver disease; uNGAL, urinary neutrophil
+ment, data collection and manuscript drafting. EP provided expertise for diaggelatinase-associated lipocalin.
+nosis ascertainment of recruited patients and contributed to manuscript writing.
+NF, IG and EP contributed to manuscript writing. PG oversaw the study design
+Financial support and manuscript drafting. All authors approved the ﬁnal manuscript.
+ATM received funding from the Canadian Association for the Study of Liver and
+the Canadian Liver Foundation. This work has been supported by the ISCIII- Data availability statement
+Subdirección General de Evaluación and European Regional Development Fund The data sets of this study are available from the corresponding author upon
+for the Plan Nacional I+D+I (grant number PI20/00579 to PG). reasonable request.
+Conﬂict of interest Acknowledgements
+PG consults for and received grants from Gilead, Grifols, and Mallinckrodt, and We would like to acknowledge the support provided from the nurses and the
+consults for Novartis, Martin, and Ferring. The other authors have declared no administrative staff of the Liver Unit in Barcelona. We are indebted to Roser
+conﬂict of interest. Poblet, Beatriz Marquez and Nicki van Berckel for their administrative support in
+Please refer to the accompanying ICMJE disclosure forms for further details. the preparation and submission of the manuscript. We would also like to thank
+the patients and their families for their participation in this study.
+Authors’ contributions
+ATM designed the study, recruited patients, collected data, performed statistical Supplementary data
+analyses, and drafted the manuscript. CS designed the study, recruited patients, Supplementary data to this article can be found online at https://doi.org/10.1016/
+collected data, and contributed to manuscript writing. AJ and LE recruited j.jhep.2024.03.006.
+Journal of Hepatology, September 2024. vol. 81 j 441–450 449
+[TABLE 1]
+pathogenic mechanisms are not completely understood but Ourstudy hasseverallimitations. Asmentioned previously,
+may be related, at least in part, to excessive albumin admin- given that this is a non-randomized trial, the true beneficial
+istration causing circulatory overload, together with increased effect of the different interventions in the EASL AKI algorithm
+systemic vascular resistance causing increased cardiac after- cannotbeascertained.Tocircumventthisissue,wecompared
+loadand decreased cardiac output.25 The resultsof our study theoutcomesinourstudygroupwiththoseofaprospectively
+provideevidenceofthefrequencyofthiscomplicationinareal- collected historical control group.12 Although these findings
+life scenario. Notably, this complication was observed in 3 of shouldbeinterpretedwithcaution,thecomparisonshowsthat
+the 23 (13%) patients, a rate similar to that observed in the the current algorithm is associated with higher AKI recovery
+CONFIRM trial.18 This occurred even though terlipressin was and lower 90-day mortality. This may be due to early mangiven as a continuous infusion rather than in bolus, a form of agementofAKIandearlieruseofterlipressintherapyforHRSadministration that reduces ischemic adverse events,26 and AKIinthecurrentstudy.Moreover,toolssuchaspoint-of-care
+that care was taken not to give too much albumin the days ultrasoundmaybeusedtoguidealbuminadministrationinthe
+before starting treatment with terlipressin. Thus, it seems that future,butwerenotusedinthecurrentstudy.Second,wehad
+this complication may occur despite the application of some a relatively small number of patients with HRS-AKI, therefore
+preventive measures. Therefore, more research is needed to thestudycouldbeunderpoweredfortheanalysisofpredictors
+explore the pathophysiology of this complication and improve ofresponsetoterlipressin.Finally,thestudywasperformedina
+methodstoprevent it. singleunitwithalong-standingexperienceinthediagnosisand
+We have confirmed the utility of urinary NGAL to differen- management of renal complications of cirrhosis, and findings
+tiateATNandnon-ATNAKIinareal-lifescenario.Wefounda may not be generalizable to all settings. However, the EASL
+l cut-off of 307 g/g creatinine, which differs slightly from algorithmisstraightforward,simple,andclear,sothatitcanbe
+previousstudiesreportingacut-offof220-244l g/gcreatinine easily followed, without significant obstacles to its application
+and220ng/ml(non-normalizeduNGAL),4,11,27butwassimilar in clinical practice. Important work from the Global AKI
+to that found in another study where the cut-off was 365 ng/ collaboration, an international prospective study on AKI in
+ml.28 With an AUROC of 0.78, uNGAL should not be used in cirrhosis,willprovidemuchneededdataondifferingpractices
+isolationtodifferentiateAKIphenotype,asthisapproachmay andoutcomes.29
+lead to misclassification of certain patients. Contrary to a In conclusion, our prospective study provides important
+recent cohort study,27 we did not identify uNGAL as a pre- evidence supporting the effectiveness of the EASL AKI mandictorofterlipressinresponseinHRS-AKI.Ourdataareinline agementalgorithminclinicalpractice,withhighresponserates
+with a previous study from our group.11 Moreover, uNGAL throughout the different AKI stages and phenotypes, thus
+was an independent predictive factor for 90-day transplant- providing validation of this algorithm in real clinical practice.
+free survival. As such, at this time, it seems that uNGAL may Furthermore,ourfindingsindicatethatsurvivalinsubgroupsof
+be most useful in the differential diagnosis and prognosis of patients, particularly those with HRS-AKI, is poor in the
+AKI in cirrhosis. absenceoflivertransplantation,evenwithtreatmentresponse.
+Affiliations
+1Liver Unit, Hospital Clinic de Barcelona, Barcelona, Spain; 2Institut d’Investigacions Biomèdiques August Pi i Sunyer (IDIBAPS), Barcelona, Spain; 3Centro de
+Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas (CIBEReHD), Madrid, Spain; 4Faculty of Medicine and Health Sciences, University of
+Barcelona, Spain; 5Toronto Centre for Liver Disease, University Health Network, Toronto, Canada; 6Hepatology Unit, Digestive Service, Parc Taulí University
+Hospital,Institutd’InvestigacióiInnovacióParcTaulíI3PT,UniversitatAutònomadeBarcelona,Sabadell,Spain;7BiochemistryandMolecularGeneticsdepartment,
+Hospital Clinic, Barcelona, Spain; 8Institute for Immunity, Transplantation and Infection, Stanford University School of Medicine, Stanford, California, USA;
+9NephrologyandKidneyTransplantdepartment,HospitalClinic,Barcelona,Spain
+Abbreviations patients,collecteddataandcontributedtomanuscriptwriting.LN,EA,MPG,MC,
+EP,JGG,AS,ABR,MC,MJMrecruitedpatients,collecteddata,andcontributed
+AKI,acutekidneyinjury;ATN,acutetubularnecrosis;CKD,chronickidneydistowritingthemanuscript.MMprovidedexpertiseonurinaryNGALmeasurement ease; EASL, European Association for the Study of Liver; HRS, hepatorenal
+and reviewed the manuscript. ES contributed to study design, patient recruit- syndrome;MELD,modelforend-stageliverdisease;uNGAL,urinaryneutrophil
+ment,datacollectionandmanuscriptdrafting.EPprovidedexpertisefordiag- gelatinase-associatedlipocalin.
+nosisascertainmentofrecruitedpatientsandcontributedtomanuscriptwriting.
+NF,IGandEPcontributedtomanuscriptwriting.PGoversawthestudydesign
+Financialsupport andmanuscriptdrafting.Allauthorsapprovedthefinalmanuscript.
+ATMreceivedfundingfromtheCanadianAssociationfortheStudyofLiverand
+the Canadian Liver Foundation. This work has been supported by the ISCIII- Dataavailabilitystatement
+SubdirecciónGeneraldeEvaluaciónandEuropeanRegionalDevelopmentFund The data sets of this study areavailable from the correspondingauthor upon
+forthePlanNacionalI+D+I(grantnumberPI20/00579toPG). reasonablerequest.
+fl
+Con ictofinterest Acknowledgements
+PGconsultsforandreceivedgrantsfromGilead,Grifols,andMallinckrodt,and We would like to acknowledgethe support provided from the nurses and the
+consultsforNovartis,Martin,andFerring.Theotherauthorshavedeclaredno administrative staff of the Liver Unit in Barcelona. We are indebted to Roser
+conflictofinterest. Poblet,BeatrizMarquezandNickivanBerckelfortheiradministrativesupportin
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. thepreparationandsubmissionofthemanuscript.Wewouldalsoliketothank
+thepatientsandtheirfamiliesfortheirparticipationinthisstudy.
+Authors’contributions
+Supplementarydata ATMdesignedthestudy,recruitedpatients,collecteddata,performedstatistical
+analyses,anddraftedthemanuscript.CSdesignedthestudy,recruitedpatients, Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+collected data, and contributed to manuscript writing. AJ and LE recruited j.jhep.2024.03.006.
+[/TABLE]
+
+======================== PAGE 11 [text_layer] ========================
+Validating EASL algorithm for AKI in cirrhosis
+References [16] Piano S, Schmidt HH, Ariza X, et al. Association between grade of acute on
+chronic liver failure and response to terlipressin and albumin in patients with
+Author names in bold designate shared co-ﬁrst authorship hepatorenal syndrome. Clin Gastroenterol Hepatol 2018;16:1792–1800.e3.
+[17] Boyer TD, Sanyal AJ, Garcia-Tsao G, et al. Predictors of response to terli-
+[1] Ginès P, Solà E, Angeli P, et al. Hepatorenal syndrome. Nat Rev Dis pressin plus albumin in hepatorenal syndrome (HRS) type 1: relationship of
+Primers 2018;4:23. serum creatinine to hemodynamics. J Hepatol 2011;55:315–321.
+[2] Huelin P, Piano S, Solà E, et al. Validation of a staging system for acute [18] Wong F, Pappas SC, Curry MP, et al. Terlipressin plus albumin for the
+kidney injury in patients with cirrhosis and association with acute-on-chronic treatment of type 1 hepatorenal syndrome. New Engl J Med 2021;384:
+liver failure. Clin Gastroenterol Hepatol 2017;15. 818–828.
+[3] Maiwall R, Kumar S, Chandel SS, et al. AKI in patients with acute on chronic [19] Cavallin M, Kamath PS, Merli M, et al. Terlipressin plus albumin versus
+liver failure is different from acute decompensation of cirrhosis. Hepatol Int midodrine and octreotide plus albumin in the treatment of hepatorenal
+2015;9:627–639. syndrome: a randomized trial. Hepatology 2015;62:567–574.
+[4] Allegretti AS, Parada XV, Endres P, et al. Urinary NGAL as a diagnostic and [20] Allegretti AS, Israelsen M, Krag A, et al. Terlipressin versus placebo or no
+prognostic marker for acute kidney injury in cirrhosis: a prospective study. intervention for people with cirrhosis and hepatorenal syndrome. Cochrane
+Clin Transl Gastroenterol 2021;12:e00359. Database Syst Rev 2017;6.
+[5] Desai AP, Knapp SM, Orman ES, et al. Changing epidemiology and out- [21] Patidar KR, Belcher JM, Regner KR, et al. Incidence and outcomes of acute
+comes of acute kidney injury in hospitalized patients with cirrhosis - a US kidney injury including hepatorenal syndrome in hospitalized patients with
+population-based study. J Hepatol 2020;73:1092–1099. cirrhosis in the US. J Hepatol 2023;79.
+[6] Nadim MK, Garcia-Tsao G. Acute kidney injury in patients with cirrhosis. [22] Angeli P, Gines P. Hepatorenal syndrome, MELD score and liver transNew Engl J Med 2023;388:733–745. plantation: an evolving issue with relevant implications for clinical practice.
+[7] Ginès P, Krag A, Abraldes JG, et al. Liver cirrhosis. Lancet 2021;398: J Hepatol 2012;57:1135–1140.
+1359–1376. [23] Martín-Llahí M, Pépin MN, Guevara M, et al. Terlipressin and albumin vs.
+[8] Angeli P, Ginès P, Wong F, et al. Diagnosis and management of acute kidney albumin in patients with cirrhosis and hepatorenal syndrome: a randomized
+injury in patients with cirrhosis: revised consensus recommendations of the study. Gastroenterology 2008;134:1352–1359.
+International Club of Ascites. J Hepatol 2015;62:968–974. [24] Boyer TD, Sanyal AJ, Wong F, et al. Terlipressin plus albumin is more
+[9] EASL Clinical Practice Guidelines for the management of patients with effective than albumin alone in improving renal function in patients with
+decompensated cirrhosis. J Hepatol 2018;69:406–460. cirrhosis and hepatorenal syndrome type 1. Gastroenterology 2016;150:
+[10] Biggins SW, Angeli P, Garcia-Tsao G, et al. Diagnosis, evaluation, and 1579–1589.e2.
+management of ascites and hepatorenal syndrome. Hepatology 2021. [25] Pichler RH, Swenson ER, Leary PJ, et al. Terlipressin: hopes fulﬁlled or
+https://doi.org/10.1002/hep.31884. dashed? Clin J Am Soc Nephrol 2022;17:140–142.
+[11] Huelin P, Solà E, Elia C, et al. Neutrophil gelatinase-associated lipocalin for [26] Cavallin M, Piano S, Romano A, et al. Terlipressin given by continuous
+assessment of acute kidney injury in cirrhosis: a prospective study. Hep- intravenous infusion versus intravenous boluses in the treatment of hepatology 2019;70:319–333. atorenal syndrome: a randomized controlled study. Hepatology 2016;63:
+[12] Fagundes C, Barreto R, Guevara M, et al. A modiﬁed acute kidney injury 983–992.
+classiﬁcation for diagnosis and risk stratiﬁcation of impairment of kidney [27] Gambino C, Piano S, Stenico M, et al. Diagnostic and prognostic perforfunction in cirrhosis. J Hepatol 2013;59:474–481. mance of urinary neutrophil gelatinase-associated lipocalin in patients with
+[13] Schrier RW. Diagnostic value of urinary sodium, chloride, urea, and ﬂow. cirrhosis and acute kidney injury. Hepatology 2023;77:1630–1638.
+J Am Soc Nephrol 2011;22:1610–1613. [28] Belcher JM, Sanyal AJ, Peixoto AJ, et al. Kidney biomarkers and differential
+[14] Fagundes C, Pépin M-N, Guevara M, et al. Urinary neutrophil gelatinase- diagnosis of patients with cirrhosis and acute kidney injury. Hepatology
+associated lipocalin as biomarker in the differential diagnosis of impair- 2014;60:622–632.
+ment of kidney function in cirrhosis. J Hepatol 2012;57:267–273. [29] Study Details. International registry of acute kidney injury in cirrhosis: the
+[15] Salerno F, Gerbes A, Ginès P, et al. Diagnosis, prevention and treatment of GLOBAL AKI project | ClinicalTrials.gov. https://clinicaltrials.gov/study/NCT
+hepatorenal syndrome in cirrhosis. Gut 2007;56:1310. 05387811.
+450 Journal of Hepatology, September 2024. vol. 81 j 441–450
+[TABLE 1]
+Ref | erences | [16] | PianoS,SchmidtHH,ArizaX,etal.Associationbetweengradeofacuteon
+| | | chronicliverfailureandresponsetoterlipressinandalbumininpatientswith
+Auth | ornamesinbolddesignatesharedco-firstauthorship | | hepatorenalsyndrome.ClinGastroenterolHepatol2018;16:1792–1800.e3.
+| | [17] | BoyerTD,SanyalAJ,Garcia-TsaoG,etal.Predictorsofresponsetoterli-
+[1] | Ginès P, Solà E, Angeli P, et al. Hepatorenal syndrome. Nat Rev Dis | | pressinplusalbumininhepatorenalsyndrome(HRS)type1:relationshipof
+| Primers2018;4:23. | | serumcreatininetohemodynamics.JHepatol2011;55:315–321.
+[2] | HuelinP,PianoS,SolàE,etal.Validationofastagingsystemforacute | [18] | Wong F, Pappas SC, Curry MP, et al. Terlipressin plus albumin for the
+| kidneyinjuryinpatientswithcirrhosisandassociationwithacute-on-chronic | | treatment of type 1 hepatorenal syndrome. New Engl J Med 2021;384:
+| liverfailure.ClinGastroenterolHepatol2017;15. | | 818–828.
+[3] | MaiwallR,KumarS,ChandelSS,etal.AKIinpatientswithacuteonchronic | [19] | Cavallin M, Kamath PS, Merli M, et al. Terlipressin plus albumin versus
+| liverfailureisdifferentfromacutedecompensationofcirrhosis.HepatolInt | | midodrine and octreotide plus albumin in the treatment of hepatorenal
+| 2015;9:627–639. | | syndrome:arandomizedtrial.Hepatology2015;62:567–574.
+[4] | AllegrettiAS,ParadaXV,EndresP,etal.UrinaryNGALasadiagnosticand | [20] | AllegrettiAS,IsraelsenM,KragA,etal.Terlipressinversusplaceboorno
+| prognosticmarkerforacutekidneyinjuryincirrhosis:aprospectivestudy. | | interventionforpeoplewithcirrhosisandhepatorenalsyndrome.Cochrane
+| ClinTranslGastroenterol2021;12:e00359. | | DatabaseSystRev2017;6.
+[5] | Desai AP, Knapp SM, Orman ES, et al. Changing epidemiology and out- | [21] | PatidarKR,BelcherJM,RegnerKR,etal.Incidenceandoutcomesofacute
+| comesofacutekidneyinjuryinhospitalizedpatientswithcirrhosis-aUS | | kidneyinjuryincludinghepatorenalsyndromeinhospitalizedpatientswith
+| population-basedstudy.JHepatol2020;73:1092–1099. | | cirrhosisintheUS.JHepatol2023;79.
+[6] | Nadim MK, Garcia-Tsao G. Acute kidney injury in patients with cirrhosis. | [22] | Angeli P, Gines P. Hepatorenal syndrome, MELD score and liver trans-
+| NewEnglJMed2023;388:733–745. | | plantation:anevolvingissuewithrelevantimplicationsforclinicalpractice.
+[7] | Ginès P, Krag A, Abraldes JG, et al. Liver cirrhosis. Lancet 2021;398: | | JHepatol2012;57:1135–1140.
+| 1359–1376. | [23] | Martín-LlahíM,Pépin MN,GuevaraM,etal.Terlipressin andalbuminvs.
+[8] | AngeliP,GinèsP,WongF,etal.Diagnosisandmanagementofacutekidney | | albumininpatientswithcirrhosisandhepatorenalsyndrome:arandomized
+| injuryinpatientswithcirrhosis:revisedconsensusrecommendationsofthe | | study.Gastroenterology2008;134:1352–1359.
+| InternationalClubofAscites.JHepatol2015;62:968–974. | [24] | Boyer TD, Sanyal AJ, Wong F, et al. Terlipressin plus albumin is more
+[9] | EASL Clinical Practice Guidelines for the management of patients with | | effective than albumin alone in improving renal function in patients with
+| decompensatedcirrhosis.JHepatol2018;69:406–460. | | cirrhosis and hepatorenal syndrome type 1. Gastroenterology 2016;150:
+[10] | Biggins SW, Angeli P, Garcia-Tsao G, et al. Diagnosis, evaluation, and | | 1579–1589.e2.
+| management of ascites and hepatorenal syndrome. Hepatology 2021. | [25] | Pichler RH, Swenson ER, Leary PJ, et al. Terlipressin: hopes fulfilled or
+| https://doi.org/10.1002/hep.31884. | | dashed?ClinJAmSocNephrol2022;17:140–142.
+[11] | HuelinP,SolàE,EliaC,etal.Neutrophilgelatinase-associatedlipocalinfor | [26] | Cavallin M, Piano S, Romano A, et al. Terlipressin given by continuous
+| assessmentof acutekidney injury in cirrhosis: aprospective study. Hep- | | intravenous infusion versus intravenous boluses in the treatment of hep-
+| atology2019;70:319–333. | | atorenal syndrome: a randomized controlled study. Hepatology 2016;63:
+[12] | FagundesC,BarretoR,GuevaraM,etal.Amodifiedacutekidneyinjury | | 983–992.
+| classification for diagnosis and risk stratification of impairment of kidney | [27] | GambinoC,PianoS,StenicoM,etal.Diagnosticandprognosticperfor-
+| functionincirrhosis.JHepatol2013;59:474–481. | | manceofurinaryneutrophilgelatinase-associatedlipocalininpatientswith
+[13] | Schrier RW. Diagnostic value of urinary sodium, chloride, urea, and flow. | | cirrhosisandacutekidneyinjury.Hepatology2023;77:1630–1638.
+| JAmSocNephrol2011;22:1610–1613. | [28] | BelcherJM,SanyalAJ,PeixotoAJ,etal.Kidneybiomarkersanddifferential
+[14] | FagundesC, Pépin M-N, GuevaraM, etal.Urinaryneutrophil gelatinase- | | diagnosis of patients with cirrhosis and acute kidney injury. Hepatology
+| associated lipocalin as biomarker in the differential diagnosis of impair- | | 2014;60:622–632.
+| mentofkidneyfunctionincirrhosis.JHepatol2012;57:267–273. | [29] | Study Details.Internationalregistryofacutekidney injury incirrhosis: the
+[15] | SalernoF,GerbesA,GinèsP,etal.Diagnosis,preventionandtreatmentof | | GLOBALAKIproject|ClinicalTrials.gov.https://clinicaltrials.gov/study/NCT
+| hepatorenalsyndromeincirrhosis.Gut2007;56:1310. | | 05387811.
+[/TABLE]

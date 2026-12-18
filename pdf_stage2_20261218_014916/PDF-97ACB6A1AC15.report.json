@@ -1,0 +1,29 @@
+{
+  "file_name": "Table-of-Contents_kint.pdf",
+  "file_sha256": "97acb6a1ac155830a2d6c27d6254a2441bac86bff502c715b34773691021e43b",
+  "file_size_bytes": 145908,
+  "page_count": 1,
+  "pages_with_extractable_text": 1,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [],
+  "total_extracted_characters": 767,
+  "excerpt_count": 1,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 767,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

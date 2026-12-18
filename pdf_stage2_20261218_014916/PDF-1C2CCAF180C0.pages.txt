@@ -1,0 +1,1658 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392
+https://doi.org/10.1007/s00125-024-06196-3
+GUIDELINES
+EASL–EASD–EASO Clinical Practice Guidelines on the management
+of metabolic dysfunction‑associated steatotic liver disease (MASLD):
+Executive Summary
+European Association for the Study of the Liver1 · European Association for the Study of Diabetes2 · European
+Association for the Study of Obesity3
+Published online: 13 June 2024
+© by the European Association for the Study of Diabetes 2024, corrected publication 2024
+Abstract
+Metabolic dysfunction-associated steatotic liver disease (MASLD), previously termed non-alcoholic fatty liver disease (NAFLD),
+is defined as steatotic liver disease (SLD) in the presence of one or more cardiometabolic risk factor(s) and the absence of harmful
+alcohol intake. The spectrum of MASLD includes steatosis, metabolic dysfunction-associated steatohepatitis (MASH, previously
+NASH), fibrosis, cirrhosis and MASH-related hepatocellular carcinoma (HCC). This joint EASL–EASD–EASO guideline provides
+an update on definitions, prevention, screening, diagnosis and treatment for MASLD. Case-finding strategies for MASLD with liver
+fibrosis, using non-invasive tests, should be applied in individuals with cardiometabolic risk factors, abnormal liver enzymes and/
+or radiological signs of hepatic steatosis, particularly in the presence of type 2 diabetes or obesity with additional metabolic risk
+factor(s). A stepwise approach using blood-based scores (such as the fibrosis-4 index [FIB-4]) and, sequentially, imaging techniques
+(such as transient elastography) is suitable to rule-out/in advanced fibrosis, which is predictive of liver-related outcomes. In adults
+with MASLD, lifestyle modification—including weight loss, dietary changes, physical exercise and discouraging alcohol consumption—as well as optimal management of comorbidities—including use of incretin-based therapies (e.g. semaglutide, tirzepatide)
+for type 2 diabetes or obesity, if indicated—is advised. Bariatric surgery is also an option in individuals with MASLD and obesity.
+If locally approved and dependent on the label, adults with non-cirrhotic MASH and significant liver fibrosis (stage ≥2) should be
+considered for a MASH-targeted treatment with resmetirom, which demonstrated histological effectiveness on steatohepatitis and
+fibrosis with an acceptable safety and tolerability profile. No MASH-targeted pharmacotherapy can currently be recommended
+for the cirrhotic stage. Management of MASH-related cirrhosis includes adaptations of metabolic drugs, nutritional counselling,
+surveillance for portal hypertension and HCC, as well as liver transplantation in decompensated cirrhosis.
+Keywords  Diabetes · Glucagon-like peptide · Hepatocellular carcinoma · Liver fibrosis · MASH · MASLD · NAFLD ·
+NASH · Non-invasive tests · Resmetirom
+Abbreviations
+ALD Alcohol-related liver disease
+ALT Alanine aminotransferase
+The full guidelines were developed by the European Association CPG Clinical Practice Guidelines
+for the Study of the Liver (EASL), the European Association for the CSPH Clinically significant portal hypertensionStudy of Diabetes (EASD) and the European Association for the
+Study of Obesity (EASO), and jointly published in the Journal of EASD European Association for the Study of
+Hepatology (DOI https://​doi.​org/​10.​1016/j.​jhep.​2024.​04.​031) and Diabetes
+Obesity Facts (DOI https://​doi.​org/​10.​1159/​00053​9371). This is an EASL European Association for the Study of the
+executive summary of the guidelines produced with permission. LiverEither citation can be used when citing the full version of the
+guidelines or the executive summary.
+* European Association for the Study of Diabetes 2 European Association for the Study of Diabetes e.V.,
+info@easd.org Rheindorfer Weg 3, 40591 Düsseldorf, Germany
+3 EASO Brussels Office, The Library, 10 Square Ambiorix,1 The EASL Building – Home of Hepatology, 7 rue Daubin, 1000 Brussels, Belgium CH 1203 Geneva, Switzerland
+Vol.:(0123456789)
+[TABLE 1]
+Diabetologia (2024) 67:2375–2392 | | | | | | |
+https://doi.org/10.1007/s00125-024-06196-3 | | | | | | |
+GUIDELINES | | | | | | |
+EASL–EASD–EASO Clini | cal Practic | e | Guidelines o | n the man | agement | |
+of metabolic dysfunctio | n‑associa | te | d steatotic li | ver disease | (MASLD): | |
+Executive Summary | | | | | | |
+European Association for the Study | of the Liver1 · | Eu | ropean Associatio | n for the Study o | f Diabetes2 · E | u | ropean
+Association for the Study of Obesit | y3 | | | | | |
+Published online: 13 June 2024 | | | | | | |
+© by the European Association for the Study o | f Diabetes 2024, cor | rec | ted publication 2024 | | | |
+Abstract | | | | | | |
+Metabolic dysfunction-associated steat | otic liver disease | (M | ASLD), previously t | ermed non-alcoho | lic fatty liver dis | e | ase (NAFLD),
+is defined as steatotic liver disease (SLD | ) in the presenc | e of | one or more cardio | metabolic risk fact | or(s) and the abs | e | nce of harmful
+alcohol intake. The spectrum of MASL | D includes steat | osi | s, metabolic dysfunct | ion-associated ste | atohepatitis (MA | | SH, previously
+NASH), fibrosis, cirrhosis and MASH-r | elated hepatocell | ula | r carcinoma (HCC). | This joint EASL–E | ASD–EASO gu | i | deline provides
+an update on definitions, prevention, scr | eening, diagnosi | s an | d treatment for MAS | LD. Case-finding | strategies for M | A | SLD with liver
+fibrosis, using non-invasive tests, shoul | d be applied in i | ndi | viduals with cardiom | etabolic risk facto | rs, abnormal live | r | enzymes and/
+or radiological signs of hepatic steatosi | s, particularly in | th | e presence of type 2 | diabetes or obesit | y with additiona | l | metabolic risk
+factor(s). A stepwise approach using blo | od-based scores | (su | ch as the fibrosis-4 in | dex [FIB-4]) and, | sequentially, ima | g | ing techniques
+(such as transient elastography) is suita | ble to rule-out/in | ad | vanced fibrosis, whi | ch is predictive of | liver-related outc | o | mes. In adults
+with MASLD, lifestyle modification—i | ncluding weight | los | s, dietary changes, ph | ysical exercise and | discouraging al | c | ohol consumption—as well as optimal management | of comorbidities | —i | ncluding use of incre | tin-based therapie | s (e.g. semaglut | i | de, tirzepatide)
+for type 2 diabetes or obesity, if indicate | d—is advised. B | ari | atric surgery is also | an option in indivi | duals with MAS | L | D and obesity.
+If locally approved and dependent on th | e label, adults w | ith | non-cirrhotic MASH | and significant li | ver fibrosis (stag | e | ≥2) should be
+considered for a MASH-targeted treatm | ent with resmeti | ro | m, which demonstrat | ed histological eff | ectiveness on ste | a | tohepatitis and
+fibrosis with an acceptable safety and t | olerability profi | le. | No MASH-targeted | pharmacotherapy | can currently be | | recommended
+for the cirrhotic stage. Management of | MASH-related | cirr | hosis includes adapt | ations of metaboli | c drugs, nutritio | n | al counselling,
+surveillance for portal hypertension an | d HCC, as well a | s li | ver transplantation i | n decompensated | cirrhosis. | |
+Keywords Diabetes · Glucagon-like p | eptide · Hepato | cel | lular carcinoma · Li | ver fibrosis · MA | SH · MASLD · | N | AFLD ·
+NASH · Non-invasive tests · Resmetir | om | | | | | |
+| | | Abbreviati | ons | | |
+| | | ALD | Alcohol-related l | iver disease | |
+| | | ALT | A lanine aminotr | ansferase | |
+The full guidelines were developed by the E | uropean Associati | on | CPG | Clinical Practice | Guidelines | |
+for the Study of the Liver (EASL), the Euro | pean Association f | or t | he CSPH | Clinically signifi | cant portal hyp | e | rtension
+Study of Diabetes (EASD) and the Europea | n Association for t | he | | | | |
+Study of Obesity (EASO), and jointly publi | shed in the Journa | l of | EASD | European Associ | ation for the St | u | dy of
+Hepatology (DOI https://d oi.o rg/1 0.1 016/j.j | hep.2 024.0 4.0 31) | and | | Diabetes | | |
+Obesity Facts (DOI https://d oi.o rg/1 0.1 159/ | 0 00539 371). This | is a | n EASL | European Associ | ation for the St | u | dy of the
+executive summary of the guidelines produc | ed with permissio | n. | | Liver | | |
+Either citation can be used when citing the f | ull version of the | | | | | |
+guidelines or the executive summary. | | | | | | |
+* European Association for the Study of D | iabetes | | 2 European | Association for the | Study of Diabetes | e | .V.,
+info@easd.org | | | Rheindor | fer Weg 3, 40591 Dü | sseldorf, Germany | |
+| | | 3 | | | |
+1 | | | EASO Br | ussels Office, The L | ibrary, 10 Square | A | mbiorix,
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+2376 Diabetologia (2024) 67:2375–2392
+EASO European Association for the Study of Obesity The current Clinical Practice Guidelines (CPGs) for
+ELF Enhanced liver fibrosis the diagnosis, treatment and follow-up of individuals with
+FIB-4 Fibrosis-4 index MASLD have been generated as a joint effort by the EuroGLP1RA Glucagon-like peptide 1 receptor agonists pean Association for the Study of the Liver (EASL), EuroHCC Hepatocellular carcinoma pean Association for the Study of Diabetes (EASD) and
+LoE Level of evidence European Association for the Study of Obesity (EASO).
+LSM Liver stiffness measurement They update the multi-society NAFLD CPG released in
+MASH Metabolic dysfunction-associated 2016 [3].
+steatohepatitis Intensified research efforts in recent years have signifiMASLD Metabolic dysfunction-associated steatotic cantly expanded our understanding of the pathophysiology
+liver disease and natural course of the disease. This has culminated in
+MetALD Metabolic dysfunction-associated steatotic improved diagnostic tools and novel therapeutic options,
+liver disease with moderate (increased) alco- which is reflected in the expanded scope of the current
+hol intake CPG. The availability of improved treatment options
+NAFLD Non-alcoholic fatty liver disease underlines the need to identify at-risk individuals with
+SGLT2 Sodium–glucose cotransporter-2 MASLD early, as we now possess the tools to positively
+SLD Steatotic liver disease influence the course of the disease, which is expected to
+VCTE Vibration-controlled transient elastography prevent relevant clinical events.
+These CPGs are targeted at healthcare providers involved
+in the care of individuals with (or at risk of) MASLD. They
+provide a framework for the early identification of affected
+individuals, risk stratification and therapeutic management
+including non-pharmacological and pharmacological treatIntroduction ment. Furthermore, they provide guidance on the management of end-stage MASLD and MASLD in the setting of
+Metabolic dysfunction-associated steatotic liver disease advanced liver disease and liver transplantation.
+(MASLD) has become the most common chronic liver The purpose of this document is to assist physicians, affected
+disease, and its prevalence will likely continue to rise. The and at-risk individuals, healthcare providers and health-polipresence of MASLD is tightly linked to type 2 diabetes, cymakers from Europe and worldwide in the decision-making
+obesity and other cardiometabolic risk factors. MASLD is process, by providing evidence-based data, which also takes
+associated with an increased risk of cardiovascular events, into consideration the burden of clinical management for the
+chronic kidney disease, hepatic and extrahepatic malignan- healthcare system. The recommendations are intended to guide
+cies, and liver-related outcomes, including liver failure and clinical practice in circumstances where all possible resources
+hepatocellular carcinoma (HCC). Therefore, the high socio- and therapies are available. Thus, users should adapt the recomeconomic burden of MASLD poses a global health chal- mendations to their local regulations, availability of resources,
+lenge that needs to be addressed by medical societies and infrastructure and cost–benefit strategies.
+policymakers [1].
+MASLD is defined as the presence of excess triglyceride
+storage in the liver in the presence of at least one cardio- Preamble
+metabolic risk factor. The term MASLD comprises different conditions, including isolated liver steatosis (metabolic The nomenclature of SLD and definition of MASLD were
+dysfunction-associated steatotic liver, MASL), metabolic established in June 2023, following an international, multidysfunction-associated steatohepatitis (MASH), as well as society guided Delphi process [2]. The diagnosis of MASLD
+fibrosis and cirrhosis. MASH is characterised by histological requires the presence of at least one cardiometabolic risk facfeatures of hepatocellular ballooning and lobular inflamma- tor in an individual with documented steatosis. This has raised
+tion. MASLD replaces the old term non-alcoholic fatty liver concerns as to whether evidence generated under the NAFLD
+disease (NAFLD) and is embedded in the new consensus definition would still apply to individuals with MASLD.
+definition of steatotic liver disease (SLD). Besides MASLD, Several re-examinations from existing cohort studies supSLD also includes MASLD with moderate (increased) alco- port that NAFLD-related findings can be fully extrapolated
+hol intake (MetALD), alcohol-related liver disease (ALD), to individuals with MASLD. As an example, analyses of a
+specific aetiologies of SLD (e.g. drug-induced, monogenic large tertiary care NAFLD cohort and the population-based
+diseases) and cryptogenic SLD (Fig. 1) [2]. Nutrition Examination Survey (NHANESIII) data found a
+[TABLE 1]
+2 376 | | | | | | Diabetologia | (2024) 67:2375–2392
+EASO European Ass | ociation for the Stud | y | of Obesity | The curre | nt Clinical Pra | ctice Guidel | ines (CPGs) for
+ELF Enhanced live | r fibrosis | | | the diagnosis, | treatment and | follow-up of | individuals with
+FIB-4 F ibrosis-4 ind | ex | | | MASLD have | been generate | d as a joint e | ffort by the EuroGLP1RA Glucagon-like | peptide 1 receptor a | g | onists | pean Associat | ion for the Stu | dy of the Live | r (EASL), EuroHCC H epatocellula | r carcinoma | | | pean Associa | tion for the St | udy of Diabe | tes (EASD) and
+LoE Level of evide | nce | | | European As | sociation for t | he Study of O | besity (EASO).
+LSM Liver stiffness | measurement | | | They update | the multi-soci | ety NAFLD | CPG released in
+MASH M etabolic dys | function-associated | | | 2016 [3]. | | |
+steatohepatitis | | | | Intensified | research effor | ts in recent y | ears have signifiMASLD Metabolic dys | function-associated | s | teatotic | cantly expand | ed our underst | anding of the | pathophysiology
+liver disease | | | | and natural c | ourse of the di | sease. This h | as culminated in
+MetALD Metabolic dys | function-associated | s | teatotic | improved dia | gnostic tools a | nd novel the | rapeutic options,
+liver disease w | ith moderate (incre | as | ed) alco- | which is refl | ected in the ex | panded scop | e of the current
+hol intake | | | | CPG. The av | ailability of | improved tre | atment options
+NAFLD Non-alcoholic | fatty liver disease | | | underlines th | e need to ide | ntify at-risk i | ndividuals with
+SGLT2 S odium–gluco | se cotransporter-2 | | | MASLD earl | y, as we now p | ossess the to | ols to positively
+SLD Steatotic liver | disease | | | influence the | course of the | disease, whic | h is expected to
+VCTE Vibration-con | trolled transient elas | t | ography | prevent relev | ant clinical eve | nts. |
+| | | | These CPG | s are targeted a | t healthcare p | roviders involved
+| | | | in the care of | individuals wit | h (or at risk o | f) MASLD. They
+| | | | provide a fram | ework for the | early identifi | cation of affected
+| | | | individuals, ri | sk stratificatio | n and therape | utic management
+| | | | including non | -pharmacologi | cal and pharm | acological treatIntroduction | | | | ment. Further | more, they pro | vide guidanc | e on the manage-
+| | | | ment of end-s | tage MASLD | and MASLD | in the setting of
+Metabolic dysfunction-as | sociated steatotic l | i | ver disease | advanced live | r disease and l | iver transplan | tation.
+(MASLD) has become t | he most common c | h | ronic liver | The purpos | e of this docume | nt is to assist p | hysicians, affected
+disease, and its prevalence | will likely continue | | to rise. The | and at-risk ind | ividuals, health | care provider | s and health-polipresence of MASLD is ti | ghtly linked to typ | e | 2 diabetes, | cymakers from | Europe and w | orldwide in the | decision-making
+obesity and other cardiom | etabolic risk factors | . | MASLD is | process, by pr | oviding eviden | ce-based data, | which also takes
+associated with an increas | ed risk of cardiovas | c | ular events, | into considera | tion the burden | of clinical ma | nagement for the
+chronic kidney disease, he | patic and extrahepat | i | c malignan- | healthcare syst | em. The recom | mendations are | intended to guide
+cies, and liver-related outc | omes, including live | r | failure and | clinical practic | e in circumstan | ces where all | possible resources
+hepatocellular carcinoma ( | HCC). Therefore, th | e | high socio- | and therapies a | re available. Th | us, users shoul | d adapt the recomeconomic burden of MA | SLD poses a global | h | ealth chal- | mendations to | their local regu | lations, availab | ility of resources,
+lenge that needs to be add | ressed by medical | so | cieties and | infrastructure | and cost–benefi | t strategies. |
+policymakers [1]. | | | | | | |
+MASLD is defined as th | e presence of exces | s | triglyceride | | | |
+storage in the liver in the | presence of at least | | one cardio- | Preamble | | |
+metabolic risk factor. The | term MASLD com | p | rises differ- | | | |
+ent conditions, including i | solated liver steatosi | s | (metabolic | The nomencla | ture of SLD a | nd definition | of MASLD were
+dysfunction-associated st | eatotic liver, MASL | ) | , metabolic | established in | June 2023, fol | lowing an int | ernational, multidysfunction-associated ste | atohepatitis (MASH | ) | , as well as | society guided | Delphi proces | s [2]. The diag | nosis of MASLD
+fibrosis and cirrhosis. MAS | H is characterised b | y | histological | requires the pr | esence of at lea | st one cardiom | etabolic risk facfeatures of hepatocellular | ballooning and lobul | a | r inflamma- | tor in an indivi | dual with docu | mented steatos | is. This has raised
+tion. MASLD replaces the | old term non-alcoho | li | c fatty liver | concerns as to | whether eviden | ce generated u | nder the NAFLD
+disease (NAFLD) and is | embedded in the ne | w | consensus | definition wo | uld still apply | to individual | s with MASLD.
+definition of steatotic liver | disease (SLD). Besi | d | es MASLD, | Several re-ex | aminations fro | m existing co | hort studies supSLD also includes MASL | D with moderate (inc | r | eased) alco- | port that NAF | LD-related fin | dings can be f | ully extrapolated
+hol intake (MetALD), alco | hol-related liver dis | e | ase (ALD), | to individuals | with MASLD | . As an exam | ple, analyses of a
+specific aetiologies of SL | D (e.g. drug-induced | , | monogenic | large tertiary | care NAFLD c | ohort and the | population-based
+diseases) and cryptogenic | SLD (Fig. 1) [2]. | | | Nutrition Exa | mination Surv | ey (NHANES | III) data found a
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2377
+Steatotic liver disease
+Hepatic steatosis identified by imaging or biopsy
+Presence of any of the cardiometabolic
+criteria?
+YES NO
+Metabolic dysfunction- Presence (history) of
+associated NO alcohol consumption >20 g/day in women NO
+steatotic liver disease and >30 g/day in men?
+(MASLD)
+YES
+Alcohol intake Other causes of
+>50 g/day in women and YES steatosis?
+>60 g/day in men?
+if inflammation and YES NO ballooning on histology NO YES
+Metabolic dysfunction- MetALD Alcohol-related liver • Drug-induced liver Cryptogenic SLD
+associated (20–50 g/day in women disease (ALD) disease (DILI)
+steatohepatitis and (>50 g/day in women • Monogenic diseases
+(MASH) 30–60 g/day in men) and >60 g/day in men) • Miscellaneous
+Fig. 1   Flow chart for SLD and its sub-categories [2]. SLD, diagnosed The quantity of alcohol intake, the drinking pattern, and the type of
+histologically or by imaging, has many potential aetiologies. MASLD alcohol consumed should be assessed in all individuals with SLD
+is defined as the presence of hepatic steatosis in conjunction with (at using detailed medical history, psychometric instruments and/or valileast) one cardiometabolic risk factor and no other discernible cause. dated biomarkers
+nearly complete overlap between NAFLD and MASLD popu- The draft statements and recommendations of the CPG
+lations, with 99.8% accordance in the NAFLD cohort, while panel were sent to an international 46-member Delphi panel,
+only 5.3% of individuals with NAFLD in the NHANESIII including clinicians, patient representatives and other stakedatabase did not fulfil the MASLD criteria [4]. In addition, holders competent in the field of MASLD, for consensus
+clinical characteristics were almost identical, and non-invasive agreement, where ≥95% agreement was classified as strong
+tests showed equal accuracy and cut-offs for both definitions consensus and 75–95% were classified as consensus. Neutral
+[4]. Finally, long-term follow-up showed similar mortality votes were not counted when calculating the consensus.
+rates, with slightly higher mortality in MASLD compared to
+NAFLD [4]. Therefore, we have transferred the evidence on
+NAFLD to the MASLD population and use the term MASLD Definition, prevalence and natural course
+interchangeably. Notably, MetALD represents a distinct entity
+to which our recommendations and statements generated with Is the presence of steatotic liver in the general population an
+the ‘pure’ NAFLD definition may not apply. important factor in identifying individuals at risk for liverrelated outcomes, independent of the presence of other hepatotoxic factors?
+Methods
+Recommendations
+The levels of evidence (LoE) for all statements and recommendations were developed by applying the Oxford Centre for • The incidental finding of steatosis should prompt assessEvidence-based Medicine system (electronic supplementary ment of the potential aetiology of SLD, alongside tests
+material [ESM] Table 1) [5]. The strength of recommenda- for the presence of advanced fibrosis, as this could detertions reflects the quality (grade) of underlying evidence (ESM mine the risk of liver-related and/or cardiovascular outTable 2). In cases where the committee determined guidance comes and appropriate care (LoE 3, strong recommento be necessary despite a lack of available supporting literature, dation, strong consensus).
+a recommendation was developed based on expert opinion and • MASLD, ALD and MetALD are the most common
+consensus. causes of SLD, but other causes such as drug-induced
+[TABLE 1]
+Diabetologia (2024) | 67:2375– | 2392 | | | | | | | | 2377
+| | | | Steatotic li | ver | disease | | | |
+| | | | Hepatic steatosis identif | ied | by imaging or biopsy | | | |
+| | | | Presence of any of | the | cardiometabolic | | | |
+| | | | crite | ria | ? | | | |
+| | | | YES | | NO | | | |
+Metabolic dys | function- | | | Presence | (his | tory) of | | | |
+associa | ted | | NO | alcohol consumption | >2 | 0 g/day in women | | NO | |
+steatotic live | r disease | | | and >30 g/ | day | in men? | | | |
+(MASL | D) | | | | | | | | |
+| | | | YES | | | | | |
+| | | | Alcohol intake | | | | Other cau | ses of |
+| | | >50 g | /day in women and | | YES | | steato | sis? |
+| | | >6 | 0 g/day in men? | | | | | |
+if inflammati | on and | | | | | | | | |
+ballooning on | histology | | | | | | | YES | NO |
+| | | NO | YES | | | | | |
+Metabolic dys | function- | | MetALD | Alcohol-r | elat | ed liver • Dru | g-in | duced liver | Cryptog | enic SLD
+associa | ted | ( | 20–50 g/day in wom | en diseas | e ( | ALD) dise | ase | (DILI) | |
+steatohep | atitis | | and | (>50 g/day | in | women • Mo | nog | enic diseases | |
+(MAS | H) | | 30–60 g/day in men | ) and >60 g/ | day | in men) • Mis | cell | aneous | |
+Fig. 1 Flow chart | for SLD a | nd its | sub-categories [2] | . SLD, diagnosed | | The quantity of alco | ho | l intake, the drin | king pattern, | and the type of
+histologically or b | y imaging | , has | many potential aeti | ologies. MASLD | | alcohol consumed s | ho | uld be assessed | in all indivi | duals with SLD
+is defined as the p | resence o | f hepa | tic steatosis in con | junction with (at | | using detailed medi | cal | history, psychom | etric instrum | ents and/or valileast) one cardiom | etabolic r | isk fac | tor and no other d | iscernible cause. | | dated biomarkers | | | |
+nearly complete | overlap | betwe | en NAFLD and | MASLD popu- | | The draft state | m | ents and reco | mmendation | s of the CPG
+lations, with 99. | 8% acco | rdanc | e in the NAFLD | cohort, while | | panel were sent to | an | international | 46-member | Delphi panel,
+only 5.3% of in | dividual | s wit | h NAFLD in th | e NHANESIII | | including clinicia | ns, | patient repres | entatives an | d other stakedatabase did no | t fulfil t | he M | ASLD criteria [ | 4]. In addition, | | holders compete | nt | in the field of | MASLD, | for consensus
+clinical characte | ristics w | ere al | most identical, an | d non-invasive | | agreement, where | ≥ | 95% agreeme | nt was class | ified as strong
+tests showed eq | ual accu | racy a | nd cut-offs for b | oth definitions | | consensus and 75 | –9 | 5% were classi | fied as cons | ensus. Neutral
+[4]. Finally, lon | g-term | follow | -up showed si | milar mortality | | votes were not co | un | ted when calc | ulating the | consensus.
+rates, with sligh | tly highe | r mor | tality in MASL | D compared to | | | | | |
+NAFLD [4]. Th | erefore, | we ha | ve transferred t | he evidence on | | | | | |
+NAFLD to the M | ASLD | popul | ation and use the | term MASLD | | Definition, pr | ev | alence an | d natural | course
+interchangeably. | Notably | , Met | ALD represents | a distinct entity | | | | | |
+to which our rec | ommend | ation | s and statements | generated with | | Is the presence of | ste | atotic liver in | the general | population an
+the ‘pure’ NAFL | D defin | ition | may not apply. | | | important factor | in | identifying ind | ividuals at | risk for liver-
+| | | | | | related outcomes, | in | dependent of th | e presence | of other hepa-
+| | | | | | totoxic factors? | | | |
+Methods | | | | | | | | | |
+| | | | | | Recommenda | tio | ns | |
+The levels of ev | idence | (LoE) | for all stateme | nts and recom- | | | | | |
+mendations were | develop | ed by | applying the Ox | ford Centre for | | • The incidental | fi | nding of steato | sis should p | rompt assessEvidence-based | Medici | ne sys | tem (electronic | supplementary | | ment of the p | ote | ntial aetiology | of SLD, a | longside tests
+material [ESM] | Table 1 | ) [5]. | The strength of | recommenda- | | for the presen | ce | of advanced fi | brosis, as th | is could detertions reflects the | quality | (grade | ) of underlying | evidence (ESM | | mine the risk | of | liver-related a | nd/or cardi | ovascular outTable 2). In case | s where | the c | ommittee determ | ined guidance | | comes and ap | pro | priate care (L | oE 3, stron | g recommento be necessary d | espite a | lack o | f available suppo | rting literature, | | dation, stron | g c | onsensus). | |
+a recommendati | on was d | evelo | ped based on exp | ert opinion and | | • MASLD, AL | D | and MetALD | are the m | ost common
+consensus. | | | | | | causes of SL | D, | but other caus | es such as | drug-induced
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+2378 Diabetologia (2024) 67:2375–2392
+liver disease and monogenic SLD should be considered, emerging evidence does not support a protective effect
+depending on the context (LoE 3, strong recommenda- of light to moderate amounts of alcohol, particularly in
+tion, strong consensus). individuals with cardiometabolic risk factors (LoE 3,
+• General population-based screening for SLD is not strong consensus).
+advised (LoE 3, strong recommendation, strong consensus). Recommendations
+Statement • The amount, pattern and history of alcohol intake should
+be documented in all individuals with SLD (LoE 3,
+• While the presence of steatotic liver in the general popu- strong recommendation, strong consensus).
+lation is not independently associated with liver-related • Alcohol intake may be qualitatively and quantitatively
+outcomes, the stage of liver fibrosis and persistently assessed by validated instruments and/or specific bioelevated liver enzymes are associated with liver-related markers in individuals with SLD (ESM Table 5) (LoE
+outcomes (LoE 3, strong consensus). 3, open recommendation, strong consensus).
+• Individuals with SLD, particularly those with moderA proposal for the simplified diagnostic work-up of ate or high alcohol intake, should be discouraged from
+a case of SLD is outlined in Fig. 1. Cardiometabolic risk consuming alcohol (LoE 3, strong recommendation,
+factors and their cut-offs for the definition of MASLD are consensus).
+summarised in ESM Table 3. Other causes of SLD (ESM • All alcohol consumption should be stopped completely
+Table 4) should be considered when all other factors have and permanently in individuals with advanced fibrosis
+been excluded (Fig. 1). or cirrhosis (LoE 3, strong recommendation, strong
+consensus).
+Which risk factors and comorbidities have the greatest
+impact on the natural history of the hepatic disease includ- Prevention
+ing HCC in MASLD?
+In the general population or high-risk groups, can non-pharmaStatements cological measures be recommended to prevent the development
+of MASLD and its adverse complications, including HCC?
+• Type 2 diabetes and obesity (particularly abdominal obesity) are the metabolic diseases with the strongest impact Recommendation
+on the natural history of MASLD, including progression
+to MASLD/MASH-related advanced fibrosis, cirrhosis • In the general population, non-pharmacological measures
+and hepatocellular carcinoma (LoE 2, strong consen- should be recommended to prevent the development of
+sus). MASLD and its complications, including hepatocellular
+• Men aged >50 years, postmenopausal women and indi- carcinoma, and preventive measures should be reinforced
+viduals with multiple cardiometabolic risk factors are at in high-risk groups (LoE 3, strong recommendation,
+increased risk of progressive fibrosis and the develop- strong consensus).
+ment of cirrhosis and its complications (LoE 2, strong
+consensus).
+Screening, case‑finding, diagnosis
+Does any alcohol consumption in adults with non-cirrhotic and monitoring
+or cirrhotic MASLD have an adverse effect on the natural
+course of liver disease? Should a policy of screening for MASLD at risk of fibrotic
+disease (or fibrosis progression) in primary care or at
+Statements the non-hepatology specialist level be implemented in the
+general population or only in individuals with cardio-
+• Accumulating evidence shows that alcohol consumption metabolic risk factors?
+and metabolic risk factors have modifying effects on the Which at-risk individuals should undergo case-finding
+onset and progression of chronic liver disease, which are for MASLD at risk of fibrotic disease (or fibrosis progresindependent and can be synergistic (LoE 2, strong con- sion) in the primary care (or other specialty) setting to
+sensus). reduce hepatic complications of MASLD?
+• The presumed beneficial health effects of moderate alcohol consumption are inconsistent across studies, and
+[TABLE 1]
+2 37 | 8 | | | | | | | Diabet | olog | ia (2024) 67:2375–2392
+| liver disease an | d mon | ogenic SLD should | be considered, | | emerging ev | idence | does not sup | port | a protective effect
+| depending on th | e cont | ext (LoE 3, strong | recommenda- | | of light to m | oderate | amounts of | alco | hol, particularly in
+| tion, strong con | sens | us). | | | individuals | with ca | rdiometaboli | c ri | sk factors (LoE 3,
+• | General popul | ation- | based screening f | or SLD is not | | strong conse | nsus). | | |
+| advised (LoE 3 | , stro | ng recommendatio | n, strong con- | | | | | |
+| sensus). | | | | | Recommend | ations | | |
+| Statement | | | | • | The amount, | pattern | and history o | f al | cohol intake should
+| | | | | | be documen | ted in | all individua | ls | with SLD (LoE 3,
+• | While the prese | nce of | steatotic liver in the | general popu- | | strong reco | mmend | ation, strong | co | nsensus).
+| lation is not ind | epend | ently associated wi | th liver-related | • | Alcohol inta | ke may | be qualitativ | ely | and quantitatively
+| outcomes, the | stage | of liver fibrosis an | d persistently | | assessed by | validat | ed instrumen | ts a | nd/or specific bio-
+| elevated liver e | nzyme | s are associated wi | th liver-related | | markers in i | ndividu | als with SLD | (E | SM Table 5) (LoE
+| outcomes (LoE | 3, str | ong consensus). | | | 3, open reco | mmend | ation, stron | g co | nsensus).
+| | | | | • | Individuals | with SL | D, particula | rly | those with moder-
+| A proposal for | the s | implified diagnost | ic work-up of | | ate or high a | lcohol | intake, shoul | d be | discouraged from
+a c | ase of SLD is o | utline | d in Fig. 1. Cardio | metabolic risk | | consuming a | lcohol | (LoE 3, stro | ng | recommendation,
+fac | tors and their cu | t-offs | for the definition o | f MASLD are | | consensus). | | | |
+sum | marised in ES | M Tab | le 3. Other causes | of SLD (ESM | • | All alcohol c | onsum | ption should | be s | topped completely
+Tab | le 4) should be | consi | dered when all oth | er factors have | | and permane | ntly in | individuals | with | advanced fibrosis
+bee | n excluded (Fig | . 1). | | | | or cirrhosis | (LoE 3 | , strong reco | m | mendation, strong
+| | | | | | consensus). | | | |
+Wh | ich risk factors | and | comorbidities hav | e the greatest | | | | | |
+imp | act on the natur | al his | tory of the hepatic | disease includ- | | Prevention | | | |
+ing | HCC in MASL | D? | | | | | | | |
+| | | | | In t | he general po | pulation | or high-risk g | rou | ps, can non-pharma-
+| Statements | | | | col | ogical measur | es be rec | ommended to | pre | vent the development
+| | | | | of | MASLD and it | s advers | e complicatio | ns, | including HCC?
+• | Type 2 diabetes | and o | besity (particularly a | bdominal obe- | | | | | |
+| sity) are the met | abolic | diseases with the st | rongest impact | | Recommend | ation | | |
+| on the natural hi | story | of MASLD, includi | ng progression | | | | | |
+| to MASLD/MA | SH-r | elated advanced fib | rosis, cirrhosis | • | In the genera | l popula | tion, non-pha | rma | cological measures
+| and hepatocellu | lar ca | rcinoma (LoE 2, s | trong consen- | | should be re | comme | nded to preve | nt t | he development of
+| sus). | | | | | MASLD and | its com | plications, in | clu | ding hepatocellular
+• | Men aged >50 | years, | postmenopausal w | omen and indi- | | carcinoma, a | nd prev | entive measur | es s | hould be reinforced
+| viduals with mu | ltiple | cardiometabolic ris | k factors are at | | in high-risk | groups | (LoE 3, stro | ng | recommendation,
+| increased risk o | f pro | gressive fibrosis an | d the develop- | | strong conse | nsus). | | |
+| ment of cirrhos | is and | its complications ( | LoE 2, strong | | | | | |
+| consensus). | | | | | | | | |
+| | | | | Sc | reening, c | ase‑fi | nding, dia | gn | osis
+Do | es any alcohol c | onsum | ption in adults wit | h non-cirrhotic | an | d monitor | ing | | |
+or | cirrhotic MASL | D hav | e an adverse effect | on the natural | | | | | |
+cou | rse of liver dise | ase? | | | Sho | uld a policy | of scre | ening for MA | SL | D at risk of fibrotic
+| | | | | dis | ease (or fib | rosis p | rogression) i | n p | rimary care or at
+| Statements | | | | the | non-hepatol | ogy spe | cialist level | be i | mplemented in the
+| | | | | gen | eral popula | tion or | only in ind | ivid | uals with cardio-
+• | Accumulating e | viden | ce shows that alcoho | l consumption | me | tabolic risk f | actors? | | |
+| and metabolic ri | sk fac | tors have modifyin | g effects on the | Wh | ich at-risk i | ndivid | uals should | und | ergo case-finding
+| onset and progre | ssion | of chronic liver dis | ease, which are | for | MASLD at r | isk of fi | brotic diseas | e (o | r fibrosis progres-
+| independent and | can | be synergistic (LoE | 2, strong con- | sio | n) in the pri | mary c | are (or othe | r sp | ecialty) setting to
+| sensus). | | | | red | uce hepatic | compli | cations of M | ASL | D?
+• | The presumed b | enefic | ial health effects of | moderate alco- | | | | | |
+| hol consumptio | n are | inconsistent acros | s studies, and | | | | | |
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2379
+Recommendations • Clinical care pathways may be adopted based on the
+sequential application of non-invasive scores and imag-
+• Healthcare providers may consider case-finding strate- ing tests in adults with MASLD or at-risk individuals,
+gies for MASLD with liver fibrosis in individuals with recognising that most adults with MASLD are seen in
+cardiometabolic risk factors (ESM Table 3), abnormal non-hepatology settings (LoE 2, weak recommendaliver enzymes and/or radiological signs of hepatic stea- tion, strong consensus).
+tosis (LoE 3, weak recommendation, consensus).
+• Healthcare providers should look for MASLD with liver In adults with MASLD, should non-invasive scores, circufibrosis either in individuals with (1) type 2 diabetes; lating biomarkers, liver stiffness measurement and imaging
+(2) abdominal obesity and ≥1 additional metabolic risk methods replace liver biopsy for the diagnosis of MASH and/
+factor(s) (ESM Table 3); or (3) abnormal liver function or advanced fibrosis?
+tests (LoE 3, strong recommendation, consensus).
+Recommendation
+Statement
+• Blood biomarker-derived scores and elastography should
+• Early diagnosis of fibrosis and subsequent appropriate be used to exclude advanced fibrosis, while elastogramanagement can potentially prevent progression to cir- phy is better suited to predict advanced fibrosis (LoE 2,
+rhosis and its complications and may justify screening in strong recommendation, consensus).
+these populations at risk (LoE 3, strong consensus).
+Statements
+In the adult population with MASLD, are selected non-invasive scores and imaging modalities more useful than liver • None of these non-invasive methods can assess relevant
+enzyme testing for the detection of MASLD with fibrosis? microscopic features of MASLD such as ballooning or
+In adults with MASLD or at-risk individuals, are clinical lobular inflammation (LoE 2, strong consensus).
+care pathways based on the sequential application of non- • Some blood biomarker-based scores may help to identify
+invasive scores and imaging cost-effective for the identifi- individuals with MASH at risk of disease progression
+cation and management of individuals with MASLD at risk (LoE 3, consensus).
+of fibrotic disease (or of fibrosis progression) compared to • Blood biomarker-derived scores and elastography
+referral based on physician’s discretion? can help in risk stratification for clinical outcomes, as
+observational studies have identified thresholds related
+Recommendations to liver-related outcomes and mortality (LoE 3, strong
+consensus).
+• In adults with MASLD, non-invasive scores based on • In most cases, liver biopsy is not required for clinical
+combinations of blood tests or combinations of blood management of individuals with MASLD; however,
+tests with imaging techniques measuring mechanical liver biopsy is still required for the definite diagnosis
+properties and/or hepatic fat content should be used for of steatohepatitis and can help to rule out alternative
+the detection of fibrosis since their diagnostic accuracy causes of liver disease (LoE 1, strong consensus).
+is higher than standard liver enzyme testing (alanine
+aminotransferase [ALT] and aspartate aminotransferase Non-invasively obtained blood-based biomarkers
+[AST]) (LoE 2, strong recommendation, strong con- (such as FIB-4 and ELF) and measurements of liver
+sensus). stiffness (vibration-controlled transient elastography
+• In adults with MASLD, a multi-step approach is recom- [VCTE] or magnetic resonance elastography [MRE])
+mended (detailed in Fig. 2): first, an established non- are suitable for reliably detecting advanced fibrosis with
+patented blood-based score, such as the fibrosis-4 index positive and negative predictive values strongly depend-
+(FIB-4), should be used. Thereafter, established imaging ent on the chosen cut-off values and the prevalence of
+techniques, such as liver elastography, are recommended fibrosis of different stages in the studied population
+as a second step to further clarify the fibrosis stage if (Table 1).
+fibrosis is still suspected or in high-risk groups (LoE 2,
+strong recommendation, strong consensus). In adults with MASLD, should non-invasive scores, circu-
+• Tests of specific collagen-related blood constituents lating biomarkers, liver stiffness measurement and imag-
+(e.g. enhanced liver fibrosis [ELF]) may serve as an ing techniques be used as a surrogate for liver biopsy to
+alternative to imaging to identify advanced liver fibro- monitor progression of MASH and predict liver-related
+sis (LoE 2, open recommendation, consensus). outcomes?
+[TABLE 1]
+Diab | etologia (2024) 67:23 | 75–2392 | | | | | | 2379
+| Recommendatio | ns | | • | Clinical care path | ways | may be adopte | d based on the
+| | | | | sequential applicat | ion of | non-invasive sc | ores and imag-
+• | Healthcare provi | ders may consider ca | se-finding strate- | | ing tests in adults | with M | ASLD or at-ri | sk individuals,
+| gies for MASLD | with liver fibrosis in | individuals with | | recognising that m | ost ad | ults with MAS | LD are seen in
+| cardiometabolic | risk factors (ESM Ta | ble 3), abnormal | | non-hepatology se | ttings | (LoE 2, weak | recommenda-
+| liver enzymes an | d/or radiological sign | s of hepatic stea- | | tion, strong conse | nsus). | |
+| tosis (LoE 3, wea | k recommendation, | consensus). | | | | |
+• | Healthcare provi | ders should look for M | ASLD with liver | In a | dults with MASLD | , shou | ld non-invasive | scores, circu-
+| fibrosis either in | individuals with (1) | type 2 diabetes; | lati | ng biomarkers, live | r stiffn | ess measureme | nt and imaging
+| (2) abdominal ob | esity and ≥1 addition | al metabolic risk | met | hods replace liver b | iopsy | for the diagnosi | s of MASH and/
+| factor(s) (ESM T | able 3); or (3) abnorm | al liver function | or a | dvanced fibrosis? | | |
+| tests (LoE 3, stro | ng recommendation | , consensus). | | | | |
+| | | | | Recommendation | | |
+| Statement | | | | | | |
+| | | | • | Blood biomarker-d | erived | scores and elast | ography should
+• | Early diagnosis | of fibrosis and subseq | uent appropriate | | be used to exclude | adva | nced fibrosis, w | hile elastogra-
+| management can | potentially prevent p | rogression to cir- | | phy is better suited | to pre | dict advanced fi | brosis (LoE 2,
+| rhosis and its com | plications and may ju | stify screening in | | strong recommen | dation | , consensus). |
+| these populations | at risk (LoE 3, stron | g consensus). | | | | |
+| | | | S | tatements | | |
+In t | he adult populati | on with MASLD, are s | elected non-inva- | | | | |
+siv | e scores and ima | ging modalities more | useful than liver | • | None of these non- | invasi | ve methods can | assess relevant
+enz | yme testing for th | e detection of MASLD | with fibrosis? | | microscopic featur | es of | MASLD such a | s ballooning or
+In | adults with MAS | LD or at-risk individ | uals, are clinical | | lobular inflammati | on (L | oE 2, strong co | nsensus).
+car | e pathways based | on the sequential ap | plication of non- | • | Some blood biomar | ker-ba | sed scores may | help to identify
+inv | asive scores and | imaging cost-effectiv | e for the identifi- | | individuals with M | ASH | at risk of disea | se progression
+cat | ion and managem | ent of individuals wit | h MASLD at risk | | (LoE 3, consensus | ). | |
+of | fibrotic disease (o | r of fibrosis progress | ion) compared to | • | Blood biomarker | -deriv | ed scores and | elastography
+refe | rral based on ph | ysician’s discretion? | | | can help in risk str | atifica | tion for clinica | l outcomes, as
+| | | | | observational studi | es hav | e identified thr | esholds related
+| Recommendatio | ns | | | to liver-related out | comes | and mortality ( | LoE 3, strong
+| | | | | consensus). | | |
+• | In adults with M | ASLD, non-invasive | scores based on | • | In most cases, live | r biop | sy is not requi | red for clinical
+| combinations of | blood tests or combi | nations of blood | | management of in | divid | uals with MAS | LD; however,
+| tests with imagi | ng techniques measu | ring mechanical | | liver biopsy is stil | l requi | red for the defi | nite diagnosis
+| properties and/or | hepatic fat content s | hould be used for | | of steatohepatitis | and ca | n help to rule | out alternative
+| the detection of | fibrosis since their dia | gnostic accuracy | | causes of liver dis | ease (L | oE 1, strong c | onsensus).
+| is higher than st | andard liver enzyme | testing (alanine | | | | |
+| aminotransferase | [ALT] and aspartate | aminotransferase | | Non-invasively o | btain | ed blood-base | d biomarkers
+| [AST]) (LoE 2, s | trong recommendat | ion, strong con- | (su | ch as FIB-4 and | ELF) | and measure | ments of liver
+| sensus). | | | stif | fness (vibration- | contro | lled transient | elastography
+• | In adults with M | ASLD, a multi-step ap | proach is recom- | [V | CTE] or magnetic | reso | nance elastogr | aphy [MRE])
+| mended (detaile | d in Fig. 2): first, an | established non- | are | suitable for reliab | ly det | ecting advance | d fibrosis with
+| patented blood-b | ased score, such as th | e fibrosis-4 index | pos | itive and negative | predi | ctive values str | ongly depend-
+| (FIB-4), should b | e used. Thereafter, est | ablished imaging | ent | on the chosen cu | t-off | values and the | prevalence of
+| techniques, such | as liver elastography, a | re recommended | fib | rosis of different | stage | s in the studi | ed population
+| as a second step | to further clarify the | fibrosis stage if | (Ta | ble 1). | | |
+| fibrosis is still su | spected or in high-ris | k groups (LoE 2, | | | | |
+| strong recomme | ndation, strong cons | ensus). | In a | dults with MASLD | , shou | ld non-invasive | scores, circu-
+• | Tests of specific | collagen-related bl | ood constituents | lati | ng biomarkers, liv | er stiff | ness measurem | ent and imag-
+| (e.g. enhanced l | iver fibrosis [ELF]) | may serve as an | ing | techniques be use | d as a | surrogate for | liver biopsy to
+| alternative to im | aging to identify adva | nced liver fibro- | mo | nitor progression | of MA | SH and predic | t liver-related
+| sis (LoE 2, open | recommendation, | consensus). | out | comes? | | |
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+2380 Diabetologia (2024) 67:2375–2392
+Type 2 diabetes
+or
+obesity + ≥1 cardiometabolic risk factor(s)
+or
+persistently elevated liver enzymes
+FIB-4*
+A
+<1.3 1.3 2.67 >2.67
+B VCTE
+or alternative test***
+<8.0 kPa ≥8.0 kPa
+Intensified management
+Hepatology referral
+of comorbidities**
+re-assess FIB-4 • Diagnostic work-up and management plan for
+at ≤1 year liver-related outcomes
+• Intensified management of comorbidities (in a
+Re-assess FIB-4 FIB-4 FIB-4 multidisciplinary team)
+every 1 3 years <1.3 ≥1.3
+* FIB-4 thresholds valid for age ≤65 years (for age >65 years: lower FIB-4 cut-off is 2.0)
+** e.g. lifestyle intervention, treatment of comorbidities (e.g. GLP1RA), bariatric procedures
+*** e.g. MRE, SWE, ELF, with adapted thresholds
+A and B are options, depending on medical history, clinical context and local resources
+Fig. 2   Proposed strategy for non-invasive assessment of the risk for individuals with MASLD and advanced fibrosis. The algorithm can
+advanced fibrosis and liver-related outcomes in individuals with met- also be applied in case of incident finding of steatosis. This strategy
+abolic risk factors or signs of SLD. Individuals with (1) type 2 diabe- is intended to identify individuals at risk of developing liver-related
+tes or (2) abdominal obesity and ≥1 additional cardiometabolic risk outcomes. MRE, magnetic resonance elastography; SWE, shear wave
+factor(s) or (3) persistently elevated liver enzymes should undergo a elastography
+multi-step diagnostic process, as indicated in the figure, to identify
+Recommendations Recommendations
+• In adults with MASLD, sequential assessment with non- • Clinicians in specialised centres may consider assessing
+invasive tools may assist in ruling out fibrosis progres- the genetic risk profile (e.g. PNPLA3 p.I148M variant
+sion (LoE 3, weak recommendation, strong consen- and/or polygenic risk scores) to personalise risk stratisus). fication, but this concept should be evaluated in larger
+• In adults with MASLD, non-invasive tools (Table 1) can prospective studies (LoE 3, open recommendation,
+help predict the risk of overall and liver-related events consensus).
+and mortality (LoE 2, weak recommendation, strong • Genetic risk variants can be evaluated in clinical studies
+consensus). for stratification of disease risk progression and sub-phenotyping of MASLD (LoE 3, open recommendation,
+Evidence for the ability of non-invasive tests to predict strong consensus).
+outcomes in MASLD as well as suggested thresholds for • Clinicians can consider referring individuals with a
+diagnostic purposes are summarised in Table 1. strong family history of severe disease in first degree
+relatives or early presentation with a severe phenotype,
+In adults with MASLD, does genetic testing (alone or especially in the absence of metabolic triggers (and/or
+in combination) provide an additional advantage over e.g. in individuals with normal body weight), for the
+other non-invasive scores and imaging in predicting risk evaluation of coexisting, treatable, genetic causes of liver
+of liver disease development, severity, progression and disease by next-generation sequencing approaches (LoE
+liver-related outcomes, or response to specific therapeu- 4, open recommendation, consensus).
+tic approaches?
+[TABLE 1]
+<1 | .3
+[/TABLE]
+[TABLE 2]
+1.3 | 2.67
+[/TABLE]
+[TABLE 3]
+<8.0 | kPa
+[/TABLE]
+[TABLE 4]
+≥8.0 | kPa
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2381
+Table 1   Targets of different non-invasive techniques (selection) and suggested thresholds for ruling out/in certain features of MASLD
+Non-invasive test Biological processes reﬂected Rule-out Rule-in Prediction of
+cut-off cut-off liver-related
+outcomes
+Primary target: hepatic
+steatosis
+US scan—standard Lipid content N/A N/A +
+VCTE: CAP [8] Lipid content S1: 248 dB/m ?
+S2: 268 dB/m
+S3: 280 dB/m
+MRI—MRI-PDFF Lipid content S1: 5% +
+S2: 11–18%
+S3: 16–23%
+Primary target: hepatic
+ﬁbrosis
+AST/ALT ratio Stress to hepatocytes F3: 0.8 F3: 1.0 +
+FIB-4 Stress to hepatocytes, hypersplenism F2: 0.66–0.89 F2: 2.67 ++
+F3: 1.3 F3: 2.67
+APRI Stress to hepatocytes, hypersplenism F3: 0.5 F3: 1.5 ++
+NFS Stress to hepatocytes, hypersplenism, F3: −1.455 F3: 0.676 ++
+metabolic burden
+ELF Collagen metabolism F3: 7.7 F3: 9.8 +++
+ADAPT Collagen metabolism, hypersplenism, F3: 4.46 F3: 7.15 ?
+metabolic burden
+VCTE: LSM (liver Fibrosis, extracellular volume fraction F3: 8 kPa F3: 12 kPa +++
+¶ stiffness)
+US—2D-SWE Fibrosis, extracellular volume fraction F3: 8 kPa F3: 10.5 kPa +++
+MRI—MRE Fibrosis, extracellular volume fraction F2: 3.14 kPa +++
+F3: 3.53 kPa
+F4: 4.45 kPa
+MEFIB Stress to hepatocytes, ﬁbrosis, F2: MRE <3.3 F2: MRE ≥3.3 +++
+hypersplenism kPa and FIB-4 kPa and FIB-4
+<1.6 ≥1.6
+Primary target: ‘at-risk
+MASH’
+FAST Stress to hepatocytes, ﬁbrosis, lipid content 0.35 0.67 ++
+MAST Stress to hepatocytes, ﬁbrosis, lipid content 0.165 0.242 ++
+Corrected T1 Extracellular volume fraction, (ﬁbrosis) 825 ms 875 ms ++
+NIS2+ Stress to hepatocytes, ﬁbrosis, extracellular 0.46 0.68 ?
+matrix remodelling
+The predictive value of the procedure for liver-related outcomes (e.g. cirrhosis complications, HCC, liver-related death) is qualitatively depicted
+(+ low, ++ moderate, +++ high, ? unknown)
+Merged cells represent non-invasive techniques with single cut-offs
+ADAPT, age, presence of diabetes, PRO‐C3, and platelet count; APRI, AST to platelet ratio index; AST, aspartate aminotransferase; CAP, controlled
+attenuation parameter; F1–F4, fibrosis stage (F2: moderate fibrosis, F3: severe fibrosis, F4: cirrhosis); FAST, FibroScan-AST; MAST, MRI-AST;
+MEFIB, MRE combined with FIB-4; MRE, magnetic resonance elastography; N/A, not applicable; NFS, NAFLD fibrosis score; PDFF, proton density fat fraction; S1–S3, stage of steatosis (S1: mild [<10% hepatocytes], S2: moderate [10%–30% hepatocytes], S3: severe [>30% hepatocytes] steatosis); SWE, shear wave elastography; US, ultrasound
+Is the assessment of metabolic abnormalities (e.g. insulin ease, sleep apnoea, polycystic ovary syndrome) and carsensitivity/resistance) useful for risk stratification or man- diovascular risk in adults with MASLD (LoE 2, strong
+agement of adults with MASLD? recommendation, strong consensus).
+In adults with MASLD, should diagnostic procedures be • At initial diagnosis of MASLD and at regular followperformed for associated comorbidities (e.g. cardiovascular up intervals, laboratory tests and physical examinadiseases, diabetes, dyslipidaemia or obesity)? tions for related comorbidities are recommended
+(Table 2) (LoE 2, strong recommendation, strong
+Recommendations consensus).
+• Adults with MASLD should be encouraged to participate
+• Clinicians should assess associated comorbidities (e.g. in extrahepatic cancer screening according to current
+type 2 diabetes, dyslipidaemia, hypertension, kidney dis- guidelines, based on their exposure to obesity and type
+[TABLE 1]
+Diabetologi | a (2024) | 67:2375–2392 | | | | | | | | | 2381
+Table 1 Ta | rgets of | different non-in | v | asive techniques | (selec | tion) and suggested | thresholds for ruling o | ut/in certain f | eatures of | MASLD |
+Non | -invasiv | e test | | Biological proc | esses r | eflected | Rule-out | Rule-i | n | Predictionof |
+| | | | | | | cut-off | cut-of | f | liver-related |
+| | | | | | | | | | outcomes |
+Prim | ary targ | et: hepatic | | | | | | | | |
+steat | osis | | | | | | | | | |
+| USsca | n—standard | | Lipid content | | | N/A | N/A | | + |
+| VCTE: | CAP[8] | | Lipid content | | | S1: 2 | 48 dB/m | | ? |
+| | | | | | | S2: 2 | 68 dB/m | | |
+| | | | | | | S3: 2 | 80 dB/m | | |
+| MRI— | MRI-PDFF | | Lipid content | | | S1 | : 5% | | + |
+| | | | | | | S2: 1 | 1–18% | | |
+| | | | | | | S3: 1 | 6–23% | | |
+Prim | ary targ | et: hepatic | | | | | | | | |
+fibro | sis | | | | | | | | | |
+| AST/A | LT ratio | | Stress to hepato | cytes | | F3: 0.8 | F3: 1. | 0 | + |
+| FIB-4 | | | Stress to hepato | cytes, | hypersplenism | F2: 0.66–0.89 | F2: 2.6 | 7 | ++ |
+| | | | | | | F3: 1.3 | F3: 2.6 | 7 | |
+| APRI | | | Stress to hepato | cytes, | hypersplenism | F3: 0.5 | F3: 1. | 5 | ++ |
+| NFS | | | Stress to hepato | cytes, | hypersplenism, | F3:−1.455 | F3: 0.6 | 76 | ++ |
+| | | | metabolic burde | n | | | | | |
+| ELF | | | Collagen metab | olism | | F3: 7.7 | F3: 9. | 8 | +++ |
+| ADAP | T | | Collagen metab | olism, | hypersplenism, | F3: 4.46 | F3: 7.1 | 5 | ? |
+| | | | metabolic burde | n | | | | | |
+| VCTE: | LSM(liver | | Fibrosis, extrac | ellular | volume fraction | F3: 8 kPa | F3: 12 k | Pa | +++ |
+¶ | stiffnes | s) | | | | | | | | |
+| US—2 | D-SWE | | Fibrosis, extrac | ellular | volume fraction | F3: 8 kPa | F3: 10.5 | kPa | +++ |
+| MRI— | MRE | | Fibrosis, extrac | ellular | volume fraction | F2: 3 | .14 kPa | | +++ |
+| | | | | | | F3: 3 | .53 kPa | | |
+| | | | | | | F4: 4 | .45 kPa | | |
+| MEFIB | | | Stress to hepato | cytes, | fibrosis, | F2: MRE <3.3 | F2: MRE | ≥3.3 | +++ |
+| | | | hypersplenism | | | kPa and FIB-4 | kPa and F | IB-4 | |
+| | | | | | | <1.6 | ≥1.6 | | |
+Prim | ary targ | et: ‘at-risk | | | | | | | | |
+MA | SH’ | | | | | | | | | |
+| FAST | | | Stress to hepato | cytes, | fibrosis, lipid cont | ent 0.35 | 0.67 | | ++ |
+| MAST | | | Stress to hepato | cytes, | fibrosis, lipid cont | ent 0.165 | 0.242 | | ++ |
+| Correc | ted T1 | | Extracellular vo | lume f | raction, (fibrosis) | 825 ms | 875 m | s | ++ |
+| NIS2+ | | | Stress to hepato | cytes, | fibrosis, extracellu | lar 0.46 | 0.68 | | ? |
+| | | | matrix remodell | ing | | | | | |
+The predict | ive valu | e of the proced | u | re for liver-relate | d outc | omes (e.g. cirrhosis | complications, HCC, | liver-related d | eath) is | qualitatively dep | icted
+(+ low, ++ | modera | te, +++ high, ? | | unknown) | | | | | | |
+Merged cel | ls repres | ent non-invasiv | e | techniques with | single | cut-offs | | | | |
+ADAPT, ag | e, prese | nce of diabetes, | P | RO‐C3, and plat | elet cou | nt; APRI, AST to p | latelet ratio index; AST | , aspartate am | inotransfe | rase; CAP, contr | olled
+attenuation | paramet | er; F1–F4, fibro | | sis stage (F2: mo | derate | fibrosis, F3: severe | fibrosis, F4: cirrhosis); | FAST, Fibro | Scan-AST | ; MAST, MRI- | AST;
+MEFIB, M | RE com | bined with FIB- | 4 | ; MRE, magnetic | reson | ance elastography; N | /A, not applicable; NF | S, NAFLD fib | rosis scor | e; PDFF, proton | density fat fract | ion; S1– | S3, stage of ste | a | tosis (S1: mild [< | 10% h | epatocytes], S2: mo | derate [10%–30% hepat | ocytes], S3: s | evere [>3 | 0% hepatocytes] | steatosis); SWE | , shear w | ave elastograph | y | ; US, ultrasound | | | | | | |
+Is the ass | essme | nt of metabol | i | c abnormaliti | es (e. | g. insulin | ease, sleep apnoea, | polycystic | ovary sy | ndrome) and | carsensitivity | /resist | ance) useful | f | or risk stratifi | cation | or man- | diovascular risk in | adults with | MASL | D (LoE 2, str | ong
+agement | of adul | ts with MASL | | D? | | | recommendation, | strong con | sensus) | . |
+In adults | with | MASLD, sho | u | ld diagnostic | proce | dures be • | At initial diagnosi | s of MASL | D and | at regular fol | lowperforme | d for as | sociated com | o | rbidities (e.g. | cardi | ovascular | up intervals, labo | ratory test | s and p | hysical exam | inadiseases, | diabet | es, dyslipidae | | mia or obesity) | ? | | tions for related | comorbid | ities ar | e recommen | ded
+| | | | | | | (Table 2) (LoE 2, | strong re | comme | ndation, str | ong
+Recom | mend | ations | | | | | consensus). | | | |
+| | | | | | • | Adults with MASL | D should be | encour | aged to partici | pate
+• Clinic | ians sh | ould assess | a | ssociated com | orbid | ities (e.g. | in extrahepatic ca | ncer screen | ing acc | ording to cur | rent
+type 2 | diabet | es, dyslipidae | | mia, hypertensi | on, ki | dney dis- | guidelines, based o | n their exp | osure to | obesity and | type
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+2382 Diabetologia (2024) 67:2375–2392
+2 diabetes as risk factors for extrahepatic malignancies dysplastic or regenerative nodules (LoE 3, open recom-
+(LoE 3, strong recommendation, strong consensus). mendation, strong consensus).
+• Assessment of insulin resistance (e.g. using the homeostasis model assessment of insulin resistance [HOMA-IR] or Algorithms combining demographic and clinical variaestimates derived from the oral glucose tolerance test) may bles with blood-based biomarkers to assess the risk of HCC
+be considered to clarify metabolic dysfunction in adults development are summarised in ESM Table 7. However,
+with (suspected) MASLD and without an established diag- none of these calculators have been validated in Phase III/
+nosis of type 2 diabetes (LoE 3, weak recommendation, IV studies.
+consensus).
+In adults with non-cirrhotic MASLD or MASH, is surveil- Treatment of MASLD: general considerations
+lance indicated for early detection of HCC?
+In adults with MASLD, which of the following—reduction
+Recommendations of steatosis, resolution of MASH, improvement of fibrosis,
+stabilisation of fibrosis, prevention of progression to cir-
+• In adults with non-cirrhotic MASLD or MASH in the rhosis—is the most relevant therapeutic target for improving
+absence of severe fibrosis (i.e. those with fibrosis stage liver-related outcomes?
+<F3) assessed by non-invasive markers or liver biopsy,
+surveillance for early detection of hepatocellular carci- Statements
+noma is currently not recommended (LoE 3, weak recommendation, consensus). • In adults with MASLD and advanced fibrosis or cir-
+• In adults with non-cirrhotic MASLD or MASH in the rhosis, regression of fibrosis has been associated with
+presence of severe fibrosis (F3) assessed by non-invasive a reduced risk of liver-related outcomes (LoE 2, strong
+markers or liver biopsy, surveillance may be considered consensus).
+based on an individual risk assessment (LoE 4, weak • Improvement in disease activity and resolution of steatorecommendation, strong consensus). hepatitis have been associated with regression of fibrosis
+(LoE 2, strong consensus).
+Should HCC monitoring programmes be implemented in • Reduction of steatosis has been associated with histoall adults with MASH-related cirrhosis, or should they be logical improvements (particularly necro-inflammation)
+implemented based on risk stratification? in some pharmacological intervention studies (LoE 2,
+strong consensus).
+Recommendations • Since improved mortality has not been demonstrated
+for any of these treatment-induced histological changes,
+• According to current guidelines, hepatocellular carci- further long-term follow-up studies are needed to demnoma monitoring programmes should be applied to indi- onstrate that halting disease progression and/or reduction
+viduals with MASLD-related cirrhosis (LoE 3, strong of steatosis, resolution of steatohepatitis or regression of
+recommendation, strong consensus). fibrosis translate into a reduced risk of clinical outcomes
+• Risk stratification can help in optimising strategies for (LoE 3, strong consensus).
+monitoring individuals at higher risk of hepatocellular
+carcinoma (ESM Tables 6 and 7) (LoE 4, weak recom- In adults with MASLD, should non-invasive scores, serum
+mendation, strong consensus). markers, liver stiffness measurements and imaging be used
+• As ultrasound-based surveillance has a low sensitivity for as a substitute for liver biopsy for monitoring therapeutic
+detection of hepatocellular carcinoma at an early-stage, responses?
+particularly in adults with MASLD-related cirrhosis
+and obesity, alpha-fetoprotein (AFP) measurement can Statements
+be combined with ultrasound in individuals at high risk
+(LoE 3, open recommendation, consensus). • Non-invasive tests have been linked with histologically
+• Cross-sectional imaging by MRI may be undertaken in assessed treatment response, but the most appropriate
+selected adults at high risk with persistent poor visu- non-invasive test may depend on the type of intervention
+alisation at ultrasound, particularly in individuals with and patient-related factors (LoE 2, strong consensus).
+[TABLE 1]
+2 38 | 2 | | | | | Diabeto | logia (2024) 67:2375–2392
+| 2 diabetes as risk fact | ors for extrahe | patic malignancies | | dysplastic or reg | enerative nodules | (LoE 3, open recom-
+| (LoE 3, strong recom | mendation, st | rong consensus). | | mendation, str | ong consensus). |
+• | Assessment of insulin r | esistance (e.g. u | sing the homeosta- | | | |
+| sis model assessment o | f insulin resista | nce [HOMA-IR] or | | Algorithms com | bining demograph | ic and clinical varia-
+| estimates derived from | the oral glucose | tolerance test) may | ble | s with blood-bas | ed biomarkers to a | ssess the risk of HCC
+| be considered to clarif | y metabolic dy | sfunction in adults | dev | elopment are s | ummarised in ES | M Table 7. However,
+| with (suspected) MAS | LD and without | an established diag- | non | e of these calcu | lators have been v | alidated in Phase III/
+| nosis of type 2 diabete | s (LoE 3, weak | recommendation, | IV | studies. | |
+| consensus). | | | | | |
+In | adults with non-cirrho | tic MASLD or | MASH, is surveil- | Tr | eatment of M | ASLD: genera | l considerations
+lan | ce indicated for early | detection of HC | C? | | | |
+| | | | In | adults with MAS | LD, which of the | following—reduction
+| Recommendations | | | of s | teatosis, resolu | tion of MASH, im | provement of fibrosis,
+| | | | sta | bilisation of fib | rosis, prevention | of progression to cir-
+• | In adults with non-ci | rrhotic MASLD | or MASH in the | rho | sis—is the most | relevant therapeuti | c target for improving
+| absence of severe fibr | osis (i.e. those | with fibrosis stage | live | r-related outco | mes? |
+| <F3) assessed by non | -invasive marke | rs or liver biopsy, | | | |
+| surveillance for early | detection of he | patocellular carci- | | Statements | |
+| noma is currently not | recommended ( | LoE 3, weak rec- | | | |
+| ommendation, conse | nsus). | | • | In adults with | MASLD and adva | nced fibrosis or cir-
+• | In adults with non-ci | rrhotic MASLD | or MASH in the | | rhosis, regressi | on of fibrosis has | been associated with
+| presence of severe fibr | osis (F3) assess | ed by non-invasive | | a reduced risk o | f liver-related outc | omes (LoE 2, strong
+| markers or liver biops | y, surveillance | may be considered | | consensus). | |
+| based on an individu | al risk assessm | ent (LoE 4, weak | • | Improvement in | disease activity an | d resolution of steato-
+| recommendation, str | ong consensus | ). | | hepatitis have be | en associated with | regression of fibrosis
+| | | | | (LoE 2, strong | consensus). |
+Sho | uld HCC monitoring | programmes b | e implemented in | • | Reduction of st | eatosis has been a | ssociated with histoall | adults with MASH-re | lated cirrhosis, | or should they be | | logical improve | ments (particularly | necro-inflammation)
+imp | lemented based on ris | k stratification | ? | | in some pharma | cological interve | ntion studies (LoE 2,
+| | | | | strong consens | us). |
+| Recommendations | | | • | Since improved | mortality has no | t been demonstrated
+| | | | | for any of these | treatment-induced | histological changes,
+• | According to current | guidelines, he | patocellular carci- | | further long-ter | m follow-up studie | s are needed to dem-
+| noma monitoring prog | rammes should | be applied to indi- | | onstrate that halt | ing disease progre | ssion and/or reduction
+| viduals with MASLD | -related cirrhos | is (LoE 3, strong | | of steatosis, reso | lution of steatohep | atitis or regression of
+| recommendation, str | ong consensus | ). | | fibrosis translate | into a reduced ris | k of clinical outcomes
+• | Risk stratification can | help in optimi | sing strategies for | | (LoE 3, strong | consensus). |
+| monitoring individual | s at higher risk | of hepatocellular | | | |
+| carcinoma (ESM Tabl | es 6 and 7) (Lo | E 4, weak recom- | In | adults with MAS | LD, should non-in | vasive scores, serum
+| mendation, strong co | nsensus). | | ma | rkers, liver stiffn | ess measurements | and imaging be used
+• | As ultrasound-based s | urveillance has a | low sensitivity for | as | a substitute for | liver biopsy for m | onitoring therapeutic
+| detection of hepatocel | lular carcinoma | at an early-stage, | res | ponses? | |
+| particularly in adults | with MASLD | -related cirrhosis | | | |
+| and obesity, alpha-fet | oprotein (AFP) | measurement can | | Statements | |
+| be combined with ultr | asound in indiv | iduals at high risk | | | |
+| (LoE 3, open recomm | endation, con | sensus). | • | Non-invasive te | sts have been link | ed with histologically
+• | Cross-sectional imagi | ng by MRI ma | y be undertaken in | | assessed treatm | ent response, but | the most appropriate
+| selected adults at hig | h risk with per | sistent poor visu- | | non-invasive tes | t may depend on th | e type of intervention
+| alisation at ultrasound | , particularly i | n individuals with | | and patient-relat | ed factors (LoE 2, | strong consensus).
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2383
+Table 2   Diagnostic procedures to identify relevant comorbidities of MASLD
+Comorbidity Assessment/parameter
+Obesity BMI
+Waist circumference
+Waist to height ratio
+Further investigationsa:
+Body composition analysis (if available)
+TSH and free thyroxine (if suspicion of hypothyroidism)
+Type 2 diabetes or insulin resistance Fasting plasma glucose
+HbA1c
+Oral glucose tolerance test, 2 h post-load glucose
+Fasting plasma insulin and/or C-peptide
+HOMA-IR
+Further investigationsa:
+Insulin resistance indices from oral glucose tolerance test or mixed meal tests
+Dyslipidaemia Fasting plasma triglycerides
+Fasting plasma total, LDL- and HDL-cholesterol
+Once in a lifetime: measurement of lipoprotein (a)
+Further investigationsa:
+Non-esterified fatty acids
+Apolipoprotein B
+Kidney disease Creatinine in plasma and urine
+Albumin in serum and urine
+Estimated glomerular filtration rate (eGFR)
+Cardiovascular disease Fasting plasma uric acid
+Serum high-sensitivity C-reactive protein (hsCRP)
+Serum ferritin
+Systolic and diastolic blood pressure
+Further investigationsa:
+24 h ambulatory blood pressure monitoring
+Echocardiography for heart failure
+Serum NT-ProBNP
+Transferrin saturation
+Atherosclerosis Complete blood count; Platelets
+Elevated lipoprotein (a) is an independent causal risk factor for atherosclerotic cardiovascular disease
+Further investigationsa:
+Fibrinogen
+Homocysteine
+Von Willebrand factor antigen
+Carotid artery intima media thickness
+EchoDoppler plaque instability
+Coronary artery calcification
+Obstructive sleep apnoea Neck circumference
+Epworth score
+Further investigationsa:
+Sleep studies
+Overnight pulse oximetry
+Polisomnography
+CPAP trial
+PCOS Sex hormones: LH, FSH, testosterone, SHBG
+Ovarian ultrasound
+a According to clinical evaluation and a priori probability
+CPAP, continuous positive airway pressure; FSH, follicle-stimulating hormone; HDL, high-density lipoprotein; HOMA-IR, homeostatic model
+assessment of insulin resistance; LDL, low-density lipoprotein; LH, luteinising hormone; NT-ProBNP, N-terminal pro-B-type natriuretic peptide;
+PCOS, polycystic ovary syndrome; SHBG, sex hormone binding globulin; TSH, thyroid-stimulating hormone
+[TABLE 1]
+Diabetologia (2 | 024) 67 | :2375–2392 | | | | | | | | | | 2383
+Table 2 Diagn | ostic pr | ocedures to ident | ify relevant comorbiditie | s of M | ASLD | | | | | | |
+Comorbidity | | | | Asses | sment/par | amete | r | | | | |
+Obesity | | | | BMI | | | | | | | |
+| | | | Waist | circumfer | ence | | | | | |
+| | | | Waist | to height | ratio | | | | | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | Bod | y compo | sition | analysis | (if avail | able | ) | |
+| | | | TS | H and free | thyro | xine (if | suspicio | n of | hypothyroidism) | |
+Type 2 diabetes | or insuli | n resistance | | Fastin | g plasma | gluco | se | | | | |
+| | | | HbA 1c | | | | | | | |
+| | | | Oral g | lucose tol | eranc | e test, 2 | h post-l | oad | glucose | |
+| | | | Fastin | g plasma | insuli | n and/or | C-pepti | de | | |
+| | | | HOM | A-IR | | | | | | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | Insu | lin resist | ance i | ndices fr | om oral | gluc | ose tolerance test | or mixed meal tests |
+Dyslipidaemia | | | | Fastin | g plasma | trigly | cerides | | | | |
+| | | | Fastin | g plasma | total, | LDL- an | d HDL- | chol | esterol | |
+| | | | Once i | n a lifeti | me: m | easurem | ent of li | popr | otein (a) | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | Non | -esterifie | d fatty | acids | | | | |
+| | | | Apo | lipoprote | in B | | | | | |
+Kidney disease | | | | Creati | nine in pl | asma | and urin | e | | | |
+| | | | Album | in in ser | um an | d urine | | | | |
+| | | | Estim | ated glom | erular | filtratio | n rate (e | GFR | ) | |
+Cardiovascular d | isease | | | Fastin | g plasma | uric a | cid | | | | |
+| | | | Serum | high-sen | sitivit | y C-reac | tive pro | tein | (hsCRP) | |
+| | | | Serum | ferritin | | | | | | |
+| | | | Systol | ic and dia | stolic | blood p | ressure | | | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | 24 h | ambulat | ory bl | ood pre | ssure mo | nito | ring | |
+| | | | Ech | ocardiogr | aphy | for hear | t failure | | | |
+| | | | Ser | um NT-Pr | oBNP | | | | | |
+| | | | Tra | nsferrin s | aturati | on | | | | |
+Atherosclerosis | | | | Comp | lete blood | coun | t; Platel | ets | | | |
+| | | | Elevat | ed lipopr | otein ( | a) is an | indepen | dent | causal risk factor | for atherosclerotic car | diovas-
+| | | | cula | r disease | | | | | | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | Fibr | inogen | | | | | | |
+| | | | Ho | mocystein | e | | | | | |
+| | | | Von | Willebra | nd fac | tor anti | gen | | | |
+| | | | Car | otid arter | y intim | a medi | a thickne | ss | | |
+| | | | Ech | oDoppler | plaqu | e instab | ility | | | |
+| | | | Cor | onary art | ery ca | lcificati | on | | | |
+Obstructive slee | p apnoea | | | Neck | circumfer | ence | | | | | |
+| | | | Epwor | th score | | | | | | |
+| | | | Furthe | r investig | ations | a: | | | | |
+| | | | Slee | p studies | | | | | | |
+| | | | Ove | rnight pu | lse ox | imetry | | | | |
+| | | | Poli | somnogr | aphy | | | | | |
+| | | | CP | AP trial | | | | | | |
+PCOS | | | | Sex ho | rmones: | LH, F | SH, test | osterone | , SH | BG | |
+| | | | Ovaria | n ultraso | und | | | | | |
+a | | | | | | | | | | | |
+According to | clinical | evaluation and a | priori probability | | | | | | | | |
+CPAP, continu | ous po | sitive airway pres | sure; FSH, follicle-stimu | lating | hormon | e; H | DL, hig | h-densi | ty l | ipoprotein; HO | MA-IR, homeostati | c model
+assessment of | insulin | resistance; LDL, | low-density lipoprotein; | LH, lut | einising | horm | one; N | T-ProB | NP, | N-terminal pro | -B-type natriuretic | peptide;
+PCOS, polycys | tic ovar | y syndrome; SHB | G, sex hormone binding | globuli | n; TSH, | thyro | id-stim | ulating | hor | mone | |
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+2384 Diabetologia (2024) 67:2375–2392
+• Longitudinal changes in non-invasive test results have been non-invasively (LoE 1, strong recommendation,
+correlated with changes in the risk of adverse outcomes on strong consensus).
+a cohort or population level (LoE 3, consensus). • In adults with MASLD and overweight, dietary and
+• In the setting of randomised controlled trials, and behavioural therapy-induced weight loss should aim at a
+depending on the mode of intervention, changes of sustained reduction of ≥5% to reduce liver fat, 7–10% to
+non-invasive markers (e.g. MRI-estimated proton improve liver inflammation and ≥10% to improve fibrosis
+density fat fraction [MRI-PDFF] relative reduction by (LoE 2, strong recommendation, strong consensus).
+≥30%, ALT reduction by ≥17 U/l) have been associated with resolution of steatohepatitis (LoE 2, strong Statement
+consensus).
+• Liver biopsy is not suited for monitoring disease evolu- • Further follow-up studies are needed to determine the
+tion or response to therapy in routine clinical practice long-term effectiveness of dietary and behavioural therapydue to its invasiveness and procedure-related limitations induced weight loss (including its magnitude) on clinical
+(LoE 5, strong consensus). liver-related outcomes and liver-related mortality (LoE 3,
+strong consensus).
+Recommendations
+Figure 3 gives an overview of the lifestyle management
+• At the individual level, non-invasive tests may be repeatedly for individuals with MASLD.
+used to assess fibrosis progression in a tailored fashion but
+may provide limited information about treatment response In adults with MASLD, is changing diet quality effective in
+(LoE 5, weak recommendation, strong consensus). reducing histologically/non-invasively assessed liver dam-
+• In individual cases and in clinical trials, liver biopsy can be age/fibrosis and liver-related outcomes compared with no
+used to monitor disease progression or response to treat- intervention?
+ment (LoE 1, open recommendation, strong consensus).
+Recommendation
+In adults with MASLD, can the management of liver disease and extrahepatic comorbidities within multidisciplinary • In adults with MASLD, improving diet quality (simiteams involving hepatologists and other specialists improve lar to the Mediterranean dietary pattern), limiting the
+clinical outcomes? consumption of ultra-processed food (rich in sugars
+and saturated fat) and avoiding sugar-sweetened beverRecommendation ages should be recommended to improve histologically
+or non-invasively assessed liver injury (LoE 2, strong
+• Given the multidirectional connections between recommendation, strong consensus).
+MASLD and cardiometabolic comorbidities, a multidisciplinary approach is recommended to ensure all Statement
+components are appropriately targeted to improve both
+liver-related and extrahepatic outcomes (LoE 3, strong • There is little evidence that improving diet quality benrecommendation, strong consensus). eficially impacts clinical liver-related outcomes (LoE 3,
+consensus).
+Treatment of MASLD: non‑pharmacological In adults with MASLD, are physical activity and exercise
+therapy effective at reducing histologically/non-invasively assessed
+liver damage/fibrosis and liver-related outcomes compared
+In adults with MASLD, what is the efficacy of dietary and with no intervention?
+behavioural therapy-induced weight loss on histologically/
+non-invasively assessed liver damage/fibrosis and liver- Recommendation
+related outcomes compared with no intervention?
+• In adults with MASLD, physical activity and exercise
+Recommendations should be recommended to reduce steatosis, tailored to
+the individual’s preference and ability (preferably >150
+• In adults with MASLD, dietary and behavioural min/week of moderate- or 75 min/week of vigoroustherapy-induced weight loss should be recommended intensity physical activity) (LoE 1, strong recommento improve liver injury, as assessed histologically or dation, strong consensus).
+[TABLE 1]
+2 38 | 4 | | | | | | | Diabetolo | gia (2024) 67:2375–2392
+• | Longitudinal change | s in | non-invasive test | results have been | | non-invasively (LoE | 1, | strong | recommendation,
+| correlated with chan | ges | in the risk of adv | erse outcomes on | | strong consensus). | | |
+| a cohort or populati | on le | vel (LoE 3, con | sensus). | • | In adults with MASL | D a | nd over | weight, dietary and
+• | In the setting of r | and | omised contro | lled trials, and | | behavioural therapy-in | duce | d weigh | t loss should aim at a
+| depending on the | mo | de of intervent | ion, changes of | | sustained reduction of | ≥5% | to reduc | e liver fat, 7–10% to
+| non-invasive mar | ker | s (e.g. MRI-es | timated proton | | improve liver inflamma | tion | and ≥10 | % to improve fibrosis
+| density fat fraction | [M | RI-PDFF] relat | ive reduction by | | (LoE 2, strong recom | men | dation, | strong consensus).
+| ≥30%, ALT reduct | ion | by ≥17 U/l) h | ave been associ- | | | | |
+| ated with resolutio | n of | steatohepatitis | (LoE 2, strong | | Statement | | |
+| consensus). | | | | | | | |
+• | Liver biopsy is not | suit | ed for monitorin | g disease evolu- | • | Further follow-up stu | dies | are need | ed to determine the
+| tion or response to | the | rapy in routine | clinical practice | | long-term effectiveness | of di | etary and | behavioural therapy-
+| due to its invasiven | ess | and procedure-re | lated limitations | | induced weight loss (in | cludi | ng its m | agnitude) on clinical
+| (LoE 5, strong con | sen | sus). | | | liver-related outcomes | and li | ver-relat | ed mortality (LoE 3,
+| | | | | | strong consensus). | | |
+| Recommendations | | | | | | | |
+| | | | | | Figure 3 gives an over | view | of the li | festyle management
+• | At the individual leve | l, n | on-invasive tests | may be repeatedly | for | individuals with MAS | LD. | |
+| used to assess fibros | is pr | ogression in a ta | ilored fashion but | | | | |
+| may provide limited | info | rmation about tr | eatment response | In | adults with MASLD, is | chan | ging die | t quality effective in
+| (LoE 5, weak recom | me | ndation, strong | consensus). | red | ucing histologically/n | on-in | vasively | assessed liver dam-
+• | In individual cases a | nd i | n clinical trials, li | ver biopsy can be | age | /fibrosis and liver-rel | ated | outcome | s compared with no
+| used to monitor dis | ease | progression or | response to treat- | int | ervention? | | |
+| ment (LoE 1, open r | eco | mmendation, st | rong consensus). | | | | |
+| | | | | | Recommendation | | |
+In | adults with MASLD | , c | an the managem | ent of liver dis- | | | | |
+eas | e and extrahepatic c | omo | rbidities within | multidisciplinary | • | In adults with MASL | D, im | provin | g diet quality (simitea | ms involving hepato | logi | sts and other sp | ecialists improve | | lar to the Mediterrane | an d | ietary p | attern), limiting the
+clin | ical outcomes? | | | | | consumption of ultra | -pro | cessed f | ood (rich in sugars
+| | | | | | and saturated fat) and | avoi | ding sug | ar-sweetened bever-
+| Recommendation | | | | | ages should be recom | mend | ed to im | prove histologically
+| | | | | | or non-invasively asse | ssed | liver in | jury (LoE 2, strong
+• | Given the multid | ire | ctional conne | ctions between | | recommendation, str | ong | consen | sus).
+| MASLD and cardi | om | etabolic comor | bidities, a mul- | | | | |
+| tidisciplinary appr | oac | h is recommend | ed to ensure all | | Statement | | |
+| components are ap | prop | riately targeted | to improve both | | | | |
+| liver-related and ex | trah | epatic outcome | s (LoE 3, strong | • | There is little evidence | that | improv | ing diet quality ben-
+| recommendation, | str | ong consensus) | . | | eficially impacts clinic | al liv | er-relate | d outcomes (LoE 3,
+| | | | | | consensus). | | |
+Tr | eatment of MA | SLD | : non‑phar | macological | In | adults with MASLD, a | re ph | ysical a | ctivity and exercise
+th | erapy | | | | effe | ctive at reducing histo | logic | ally/non | -invasively assessed
+| | | | | live | r damage/fibrosis and | liver | -related | outcomes compared
+In | adults with MASLD | , w | hat is the efficac | y of dietary and | wit | h no intervention? | | |
+beh | avioural therapy-in | duc | ed weight loss o | n histologically/ | | | | |
+non | -invasively assess | ed l | iver damage/fib | rosis and liver- | | Recommendation | | |
+rel | ated outcomes comp | are | d with no interv | ention? | | | | |
+| | | | | • | In adults with MASL | D, ph | ysical a | ctivity and exercise
+| Recommendations | | | | | should be recommend | ed to | reduce | steatosis, tailored to
+| | | | | | the individual’s prefer | ence | and abil | ity (preferably >150
+• | In adults with M | AS | LD, dietary a | nd behavioural | | min/week of moderat | e- or | 75 min | /week of vigorous-
+| therapy-induced w | eig | ht loss should b | e recommended | | intensity physical acti | vity) | (LoE 1, | strong recommen-
+| to improve liver in | jur | y, as assessed h | istologically or | | dation, strong consen | sus). | |
+[/TABLE]
+
+======================== PAGE 11 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2385
+Weight loss goals Recommendations to all MASLD lmplementation
+Diet quality Physical activity
+MASLD ≥5% for steatosis • Mediter anean diet • Tailored to the individual’s • Multidisciplinary care
+with reduction • Minimising processed preference and ability • Lifestyle evaluation overweight individual's meat, ultra-processed • >150 min/week of during healthcare visits
+/obesity the ≥7–10% for MASH foods and sugar- moderate- or 75 min/week • Affordable structured
+and fibrosis reduction sweetened beverages of vigorous-intensity lifestyle interventions condition physical activity
+Consider incretin- • lncreasing unprocessed/ • Individualised plan
+patient’s preferences and clinical baseddrugs weight loss minimally processed foods •OtherMinimisinglifestylesedentaryhabits time depending on the
+economic constraints MASLD chosen and • Smoking: avoidance
+with Consider bariatric • Behavio ral therapy
+class II or III diet procedures • Alcohol: discouraged or
+obesity avoidance in advanced
+fibrosis or cirrhosis preferences
+MASH cirrhosis weight-loss
+of • Lifestyle adapted to the severity of liver disease and
+nutritional status
+MASLD Type • Sarcopenia or decompensated cirrhosis: high-protein diet
+with 3–5% weight reduction and late-evening snack
+normal
+• Compensated cirrhosis with obesity: moderate weight
+weight reduction plus high-protein intake and physical activity
+Prevention of MASLD and HCC Long-term goals:
+• Preventing obesity Quality of life and survival
+• Healthy diet Cardiometabolic benefits
+• Regular physical activity Prevention of cirrhosis, HCC, T2D, cardiovascular disease
+• Avoiding smoking and alcohol
+Fig. 3   Lifestyle management algorithm for MASLD. Behavioural Overweight: BMI of 25–29.9 kg/m2 (non-Asian) or 23–24.9 (Asian),
+therapy includes: self-monitoring, clinicians providing affected indi- Obesity: ≥30 kg/m2 (non-Asian) ≥25 kg/m2 (Asian). Class II obesity:
+viduals with self-efficacy and motivation, setting realistic negotiable BMI ≥35 kg/m2 (non-Asian) or BMI ≥30 kg/m2 (Asian). Normal
+goals and overcoming barriers. Examples of unprocessed/minimally weight: BMI<25 kg/m2 (non-Asian) or <23 kg/m2 (Asian). T2D, type
+processed foods: vegetables, fruits (not juice), low-fat dairy, nuts, 2 diabetes
+olive oil, legumes, unprocessed fish and poultry. Overweight/obesity:
+Statement or exercise on liver histology, fibrosis and liver-related
+clinical outcomes (LoE 5, consensus).
+• In comparison to the well-documented cardiometabolic
+benefits, there is less robust evidence for benefits of In adults with MASLD, are nutraceuticals (food supplements,
+physical activity and exercise on histological outcomes, herbal products, gut microbiota-modifying agents) effective to
+non-invasively assessed liver damage/fibrosis and liver- reduce histologically/non-invasively assessed liver damage/fibrorelated clinical outcomes (LoE 5, strong consensus). sis and liver-related outcomes compared with no intervention?
+In adults with MASLD who are normal weight, are diet and Recommendation
+exercise interventions effective in reducing histologically/
+non-invasively assessed liver damage/fibrosis and liver- • In adults with MASLD, nutraceuticals cannot be recrelated outcomes in comparison with no intervention? ommended since there is insufficient evidence of their
+effectiveness in reducing histologically/non-invasively
+Recommendation assessed liver damage/fibrosis and liver-related outcomes
+in MASLD, nor of their safety (LoE 2, open recommen-
+• In normal-weight adults with MASLD, diet and exercise dation, strong consensus).
+interventions should be recommended to reduce liver fat
+(LoE 3, strong recommendation, strong consensus). Statement
+Statement • In adults with MASLD, coffee consumption has been
+associated with improvements in liver damage and
+• In normal-weight adults with MASLD there is currently reduced liver-related clinical outcomes in observational
+no evidence regarding the beneficial effect of diet and/ studies (LoE 4, strong consensus).
+[TABLE 1]
+Weight loss goals Recommendations to all MASLD lmplementation Diet quality Physical activity s'laudividni MASLD (cid:129) Mediteranean diet (cid:129) Tailored to the individual’s (cid:129) Multidisciplinary care ≥5% for steatosis with (cid:129) Minimising processed preference and ability (cid:129) Lifestyle evaluation reduction overweight meat, ultra-processed (cid:129) >150 min/week of during healthcare visits /obesity foods and sugar- moderate- or 75 min/week (cid:129) Affordable structured eht noitidnoc ≥7–10% for MASH sweetened beverages of vigorous-intensity lifestyle interventions and fibrosis reduction physical activity (cid:129) lncreasing unprocessed/ (cid:129) Individualised plan minimally processed foods (cid:129) Minimising sedentary time depending on the lacinilcdna Consider incretin- based weight loss patient’s preferences and nesohc Other lifestyle habits drugs economic constraints MASLD (cid:129) Smoking: avoidance with (cid:129) Behavio ral therapy class II or III (cid:129) Alcohol: discouraged or teid secnereferp Consider bariatric procedures obesity avoidance in advanced ssol-thgiew fibrosis or cirrhosis MASH cirrhosis (cid:129) Lifestyle adapted to the severity of liver disease and fo nutritional status epyT MASLD (cid:129) Sarcopenia or decompensated cirrhosis: high-protein diet with 3–5% weight reduction and late-evening snack normal (cid:129) Compensated cirrhosis with obesity: moderate weight weight reduction plus high-protein intake and physical activity Prevention of MASLD and HCC Long-term goals: (cid:129) Preventing obesity Quality of life and survival (cid:129) Healthy diet Cardiometabolic benefits (cid:129) Regular physical activity Prevention of cirrhosis, HCC, T2D, cardiovascular disease (cid:129) Avoiding smoking and alcohol | Recommendations to all MASLD | | lmplementation
+| Diet quality (cid:129) Mediteranean diet (cid:129) Minimising processed meat, ultra-processed foods and sugar- sweetened beverages (cid:129) lncreasing unprocessed/ minimally processed foods | Physical activity (cid:129) Tailored to the individual’s preference and ability (cid:129) >150 min/week of moderate- or 75 min/week of vigorous-intensity physical activity (cid:129) Minimising sedentary time Other lifestyle habits (cid:129) Smoking: avoidance (cid:129) Alcohol: discouraged or avoidance in advanced fibrosis or cirrhosis | (cid:129) Multidisciplinary care (cid:129) Lifestyle evaluation during healthcare visits (cid:129) Affordable structured lifestyle interventions (cid:129) Individualised plan depending on the patient’s preferences and economic constraints (cid:129) Behavio ral therapy
+| MASH cirrhosis (cid:129) Lifestyle adapted to the severity of liver disease and nutritional status (cid:129) Sarcopenia or decompensated cirrhosis: high-protein diet and late-evening snack (cid:129) Compensated cirrhosis with obesity: moderate weight reduction plus high-protein intake and physical activity | |
+| Long-term goals: Quality of life and survival Cardiometabolic benefits Prevention of cirrhosis, HCC, T2D, cardiovascular disease | |
+[/TABLE]
+[TABLE 2]
+| Weight loss goals
+| ≥5% for steatosis reduction ≥7–10% for MASH and fibrosis reduction Consider incretin- based weight loss drugs
+| Consider bariatric procedures
+[/TABLE]
+
+======================== PAGE 12 [text_layer] ========================
+2386 Diabetologia (2024) 67:2375–2392
+Treatment of MASLD: pharmacological therapy not currently be recommended as MASH-targeted therapies
+(LoE 5, strong recommendation, strong consensus).
+In adults with MASH, is there sufficient evidence to recom- • GLP1RAs are safe to use in MASH (including compenmend prescription of existing non-glucose-lowering drugs to sated cirrhosis) and should be used for their respective
+reduce histologically/non-invasively assessed liver damage/ indications, namely type 2 diabetes and obesity, as their
+fibrosis and liver-related outcomes compared to no pharma- use improves cardiometabolic outcomes (LoE 2, strong
+cological intervention? recommendation, strong consensus).
+• Where available, pioglitazone is safe to use in adults with
+Recommendations non-cirrhotic MASH but given the lack of robust demonstration of histological efficacy on steatohepatitis and
+• If approved locally and dependent on the label, adults with liver fibrosis in large Phase III trials, pioglitazone cannot
+non-cirrhotic MASH with significant liver fibrosis (stage be recommended as a MASH-targeted therapy (LoE 2,
+≥2) should be considered for treatment with resmetirom as a weak recommendation, consensus).
+MASH-targeted therapy, as this treatment demonstrated histo- • There is insufficient evidence to recommend the use of
+logical efficacy on steatohepatitis and fibrosis in a large Phase sodium–glucose cotransporter-2 (SGLT2) inhibitors or metIII registrational trial with an acceptable safety and tolerability formin as MASH-targeted therapies; however, they are safe to
+profile (LoE 2, strong recommendation, consensus). use in MASLD and should be used for their respective indica-
+• Treatment with resmetirom, if approved locally, may be con- tions, namely type 2 diabetes, heart failure and chronic kidney
+sidered for individuals with MASLD who are non-cirrhotic disease (LoE 3, strong recommendation, strong consensus).
+and with documentation of either: (1) advanced fibrosis;
+(2) at-risk steatohepatitis with significant fibrosis (by liver Statements
+biopsy, when available, or by non-invasive panels validated
+for that purpose); or (3) risk of adverse liver-related out- • In case of substantial weight loss induced by GLP1RAs,
+comes (e.g. by elastography- or biomarker-defined thresh- a hepatic histological benefit could be expected, although
+olds) (LoE 3, open recommendation, consensus). this has not been extensively documented so far (LoE 2,
+• No MASH-targeted pharmacotherapy can currently be strong consensus).
+recommended for adults with MASH at the cirrhotic stage • There is insufficient evidence to support using any other
+(LoE 5, weak recommendation, strong consensus). glucose-lowering drug class as MASH-targeted therapies
+• Given the lack of robust demonstration of histological (LoE 5, strong consensus).
+efficacy on steatohepatitis and liver fibrosis derived from
+large Phase III trials and potential long-term risks, vitamin Figure 4 summarises the recommended choice of pharE cannot be recommended as a MASH-targeted therapy macological treatment options in individuals with MASH,
+(LoE 2, weak recommendation, strong consensus). depending on comorbidities and stage of disease.
+Statement In adults with MASH, is there sufficient evidence to recommend
+prescription of existing weight-loss agents to reduce histologi-
+• For individuals with MASLD undergoing therapy with cally/non-invasively assessed liver damage/fibrosis and liverresmetirom, data on sustainability of histological benefits, related outcomes compared to no pharmacological intervention?
+individual prediction of response, liver-related outcomes
+and long-term safety are not currently available (LoE 5, Recommendation
+strong consensus).
+• Non-incretin-based weight-loss agents are not recomIn adults with MASH, is there sufficient evidence to recommend mended as MASH-targeted therapies (LoE 5, strong
+prescription of existing glucose-lowering drugs to reduce histo- recommendation, strong consensus).
+logically/non-invasively assessed liver damage/fibrosis and liverrelated outcomes compared to no pharmacological intervention?
+Treatment of MASLD: surgical
+Recommendations and endoscopic therapy
+• In the absence of a formal demonstration of histological In adults with MASLD and obesity, are bariatric/metabolic surimprovement in large, well conducted, Phase III trials, gery procedures or endoscopic weight-loss interventions effecglucagon-like peptide 1 receptor agonists (GLP1RA) can- tive to reduce histologically/non-invasively assessed liver damage
+and liver-related outcomes compared with no intervention?
+[TABLE 1]
+2 38 | 6 | | | | | | | | Diabetologia | (2024 | ) 67:2375–2392
+Tre | atment of MA | SLD: | p | har | macologic | al therapy | | not currently be recom | mended as MASH | -targe | ted therapies
+| | | | | | | | (LoE 5, strong recom | mendation, stro | ng co | nsensus).
+In | adults with MASH | , is th | er | e suffi | cient eviden | ce to recom- | • | GLP1RAs are safe to | use in MASH (in | cludi | ng compenme | nd prescription of | existi | ng | non-g | lucose-lowe | ring drugs to | | sated cirrhosis) and | should be used fo | r the | ir respective
+red | uce histologically | /non-i | nv | asive | ly assessed li | ver damage/ | | indications, namely t | ype 2 diabetes an | d obe | sity, as their
+fibr | osis and liver-rela | ted o | utc | omes | compared to | no pharma- | | use improves cardiom | etabolic outcom | es (L | oE 2, strong
+col | ogical interventio | n? | | | | | | recommendation, st | rong consensus). | |
+| | | | | | | • | Where available, piog | litazone is safe to | use i | n adults with
+| Recommendatio | ns | | | | | | non-cirrhotic MASH | but given the lac | k of | robust dem-
+| | | | | | | | onstration of histolog | ical efficacy on s | teato | hepatitis and
+• | If approved locally | and d | ep | ende | nt on the labe | l, adults with | | liver fibrosis in large | Phase III trials, pi | oglita | zone cannot
+| non-cirrhotic MA | SH w | ith | signi | ficant liver fi | brosis (stage | | be recommended as | a MASH-targeted | ther | apy (LoE 2,
+| ≥2) should be cons | idered | fo | r trea | tment with re | smetirom as a | | weak recommendat | ion, consensus). | |
+| MASH-targeted th | erapy, | as t | his tre | atment demo | nstrated histo- | • | There is insufficient | evidence to reco | mmen | d the use of
+| logical efficacy on | steatoh | ep | atitis | and fibrosis in | a large Phase | | sodium–glucose cotran | sporter-2 (SGLT2 | ) inhi | bitors or met-
+| III registrational tri | al with | an | acce | ptable safety a | nd tolerability | | formin as MASH-targe | ted therapies; howe | ver, th | ey are safe to
+| profile (LoE 2, str | ong re | co | mme | ndation, cons | ensus). | | use in MASLD and sho | uld be used for thei | r resp | ective indica-
+• | Treatment with res | metiro | m, | if ap | proved locally | , may be con- | | tions, namely type 2 dia | betes, heart failure | and c | hronic kidney
+| sidered for individ | uals w | ith | MA | SLD who are | non-cirrhotic | | disease (LoE 3, strong | recommendation, | stron | g consensus).
+| and with docume | ntatio | n o | f eith | er: (1) advan | ced fibrosis; | | | | |
+| (2) at-risk steatohe | patiti | s w | ith si | gnificant fibr | osis (by liver | | Statements | | |
+| biopsy, when avail | able, o | r b | y no | n-invasive pan | els validated | | | | |
+| for that purpose); | or (3) | ri | sk of | adverse liver | -related out- | • | In case of substantial | weight loss induc | ed b | y GLP1RAs,
+| comes (e.g. by ela | stogra | ph | y- or | biomarker-de | fined thresh- | | a hepatic histological | benefit could be e | xpect | ed, although
+| olds) (LoE 3, ope | n reco | m | mend | ation, conse | nsus). | | this has not been exte | nsively document | ed so | far (LoE 2,
+• | No MASH-target | ed ph | ar | maco | therapy can | currently be | | strong consensus). | | |
+| recommended for | adults | w | ith M | ASH at the c | irrhotic stage | • | There is insufficient e | vidence to suppo | rt usi | ng any other
+| (LoE 5, weak rec | omm | en | datio | n, strong co | nsensus). | | glucose-lowering dru | g class as MASH- | targe | ted therapies
+• | Given the lack of | robu | st | demo | nstration of | histological | | (LoE 5, strong cons | ensus). | |
+| efficacy on steato | hepati | tis | and l | iver fibrosis | derived from | | | | |
+| large Phase III tria | ls and | po | tentia | l long-term r | isks, vitamin | | Figure 4 summarises | the recommende | d cho | ice of phar-
+| E cannot be reco | mmen | ded | as a | MASH-targ | eted therapy | ma | cological treatment o | ptions in individ | uals | with MASH,
+| (LoE 2, weak rec | omm | en | datio | n, strong co | nsensus). | dep | ending on comorbidi | ties and stage of | diseas | e.
+| Statement | | | | | | In a | dults with MASH, is th | ere sufficient evide | nce t | o recommend
+| | | | | | | pre | scription of existing w | eight-loss agents t | o redu | ce histologi-
+• | For individuals w | ith M | A | SLD | undergoing t | herapy with | cal | ly/non-invasively asse | ssed liver damage/ | fibro | sis and liver-
+| resmetirom, data o | n sust | ain | abili | ty of histolog | ical benefits, | rela | ted outcomes compare | d to no pharmacolo | gical | intervention?
+| individual predict | ion of | re | spon | se, liver-relat | ed outcomes | | | | |
+| and long-term saf | ety ar | e n | ot cu | rrently avail | able (LoE 5, | | Recommendation | | |
+| strong consensus | ). | | | | | | | | |
+| | | | | | | • | Non-incretin-based | weight-loss agent | s are | not recomIn a | dults with MASH, | is ther | e s | uffici | ent evidence t | o recommend | | mended as MASH-t | argeted therapies | (Lo | E 5, strong
+pre | scription of existin | g gluc | ose | -lowe | ring drugs to | reduce histo- | | recommendation, st | rong consensus). | |
+log | ically/non-invasivel | y asse | sse | d live | r damage/fibr | osis and liver- | | | | |
+rela | ted outcomes comp | ared t | o n | o pha | rmacological | intervention? | | | | |
+| | | | | | | Tr | eatment of MAS | LD: surgical | |
+| Recommendatio | ns | | | | | an | d endoscopic th | erapy | |
+• | In the absence of | a for | mal | dem | onstration of | histological | In a | dults with MASLD an | d obesity, are baria | tric/m | etabolic sur-
+| improvement in l | arge, | we | ll co | nducted, Pha | se III trials, | ger | y procedures or endos | copic weight-loss i | nterv | entions effec-
+| glucagon-like pep | tide 1 | rec | eptor | agonists (G | LP1RA) can- | tive | to reduce histologically | /non-invasively ass | essed | liver damage
+| | | | | | | and | liver-related outcome | s compared with no | inter | vention?
+[/TABLE]
+
+======================== PAGE 13 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2387
+Recommendations Recommendations
+• In adults with non-cirrhotic MASLD who have an • In adults with MASH cirrhosis, it is recommended that
+approved indication, bariatric surgery should be con- dietary and lifestyle recommendations be adapted to the
+sidered, because it can induce long-term beneficial severity of liver disease, nutritional status and the preseffects on the liver and is associated with remission of ence of sarcopenia/sarcopenic obesity (LoE 2, strong
+type 2 diabetes and improvement of cardiometabolic recommendation, strong consensus).
+risk factors (LoE 3, strong recommendation, strong • In adults with sarcopenia, sarcopenic obesity or decomconsensus). pensated cirrhosis, it is recommended that a high-protein
+• In adults with MASLD-related compensated advanced diet is provided, as well as a late-evening snack (LoE 2,
+chronic liver disease/compensated cirrhosis who have strong recommendation, consensus).
+an approved indication, bariatric surgery can be con- • Moderate weight reduction can be suggested in adults
+sidered but careful evaluation (indication, type of sur- with compensated cirrhosis and obesity, with an emphagery, presence of clinically significant portal hyper- sis on high protein intake and physical activity to maintension) by a multidisciplinary team with experience tain muscle mass and reduce the risk of sarcopenia (LoE
+in bariatric surgery in this particular population is 3, weak recommendation, strong consensus).
+required (LoE 4, weak recommendation, strong consensus). The approach of the majority of nutritional interventions
+• Metabolic/bariatric endoscopic procedures require fur- in cirrhosis is to supply at least 35 kcal/kg of body weight/
+ther validation as MASH-targeted therapy and cannot day, with a daily recommended protein intake of 1.2–1.5
+currently be recommended (LoE 4, weak recommen- g/kg of body weight/day, and recommended strategies are
+dation, strong consensus). summarised in ESM Table 8.
+In adults with MASH-related cirrhosis, how should pharmacologic interventions for diabetes and lipid control or cardiovascuEnd‑stage liver disease and liver lar prevention be adapted to the severity of the liver condition?
+transplantation
+Recommendations
+In adults with MASH-related cirrhosis, should dietary and
+lifestyle recommendations be adapted to the severity of • Metformin can be used in adults with compensated cirrhosis
+liver disease, nutritional status and sarcopenia? and preserved renal function but should not be used in adults
+Preferred pharmacological options for treating comorbidities
+MASH-targeted T2D Dyslipidaemia Obesity
+GLP1RA
+MASLD/
+If locally approved: (e.g. semaglutide,
+MASH resmetirom liraglutide, dulaglutide) GLP1RA
+without cirrhosis
+in F2/F3 fibrosis and coagonists (e.g. semaglutide,
+(F0–F3)
+(e.g. tirzepatide) liraglutide) and
+coagonists
+SGLT2 inhibitors (e.g. tirzepatide)
+(e.g. empagliflozin,
+Statins
+dapagliflozin)
+Bariatric
+Metformin* interventions
+Check indication for (special caution in MASLD/
+liver transplantation Insulin case of compensated MASH with
+in case of (in case of cirrhosis) compensated
+decompensation or decompensated cirrhosis (F4)
+HCC cirrhosis)
+*if glomerular filtration rate >30 ml/min
+Fig. 4   Treatment recommendations beyond lifestyle modification in MASLD/MASH. The recommended choice of pharmacological treatment
+options in individuals with MASLD/MASH is dependent on comorbidities and stage of disease. T2D, type 2 diabetes
+[TABLE 1]
+Diab | etologia (2024) 67:2375–2392 | | | | | | | | | 2387
+| Recommendations | | | | | Recommendations | | | |
+• | In adults with non-cirr | hotic | MASL | D who have an | • | In adults with MAS | H c | irrhosis, it | is recom | mended that
+| approved indication, bar | iatri | c surger | y should be con- | | dietary and lifestyle r | ec | ommendat | ions be a | dapted to the
+| sidered, because it can | indu | ce long | -term beneficial | | severity of liver dise | ase | , nutrition | al status | and the pres-
+| effects on the liver and i | s ass | ociated w | ith remission of | | ence of sarcopenia/s | arc | openic ob | esity (L | oE 2, strong
+| type 2 diabetes and imp | rove | ment of | cardiometabolic | | recommendation, st | ro | ng consen | sus). |
+| risk factors (LoE 3, stro | ng r | ecomme | ndation, strong | • | In adults with sarcop | eni | a, sarcope | nic obesi | ty or decom-
+| consensus). | | | | | pensated cirrhosis, it | is r | ecommend | ed that a | high-protein
+• | In adults with MASLD-r | elate | d compe | nsated advanced | | diet is provided, as w | ell | as a late-e | vening s | nack (LoE 2,
+| chronic liver disease/co | mpen | sated cir | rhosis who have | | strong recommenda | tio | n, consen | sus). |
+| an approved indication, | baria | tric sur | gery can be con- | • | Moderate weight red | uc | tion can b | e sugges | ted in adults
+| sidered but careful evalu | ation | (indica | tion, type of sur- | | with compensated cir | rh | osis and ob | esity, wi | th an empha-
+| gery, presence of clinic | ally | significa | nt portal hyper- | | sis on high protein in | tak | e and phy | sical acti | vity to main-
+| tension) by a multidisci | plina | ry team | with experience | | tain muscle mass and | re | duce the ri | sk of sarc | openia (LoE
+| in bariatric surgery in | this | particul | ar population is | | 3, weak recommend | ati | on, strong | consen | sus).
+| required (LoE 4, weak r | ecom | mendat | ion, strong con- | | | | | |
+| sensus). | | | | | The approach of the | maj | ority of nu | tritional | interventions
+• | Metabolic/bariatric endo | scopi | c proced | ures require fur- | in c | irrhosis is to supply | at l | east 35 kc | al/kg of | body weight/
+| ther validation as MAS | H-tar | geted the | rapy and cannot | day | , with a daily recom | me | nded prot | ein intak | e of 1.2–1.5
+| currently be recommend | ed (L | oE 4, w | eak recommen- | g/k | g of body weight/da | y, a | nd recom | mended | strategies are
+| dation, strong consensu | s). | | | sum | marised in ESM Ta | ble | 8. | |
+| | | | | In a | dults with MASH-rela | ted | cirrhosis, | how shou | ld pharmaco-
+| | | | | logi | c interventions for dia | bete | s and lipid | control o | r cardiovascuEn | d‑stage liver diseas | e an | d liver | | lar | prevention be adapted | to | the severity | of the liv | er condition?
+tra | nsplantation | | | | | | | | |
+| | | | | | Recommendations | | | |
+In | adults with MASH-relate | d cirr | hosis, sh | ould dietary and | | | | | |
+life | style recommendations | be a | dapted t | o the severity of | • | Metformin can be used | in | adults with | compen | sated cirrhosis
+live | r disease, nutritional sta | tus a | nd sarc | openia? | | and preserved renal fu | ncti | on but shou | ld not be | used in adults
+| | | | | Preferre | d pharmacological options | for | treating com | orbidities |
+| | MASH | -targeted | | T2D | Dyslipidae | mia | | Obesit | y
+| MASLD/ I MASH | f locall | y approved | G : (e.g. | LP1RA semaglut | ide, | | | |
+| without cirrhosis (F0–F3) | res in F2/ | metirom F3 fibrosis | liraglutid and | e, dulagl coagoni | utide) sts | | (e | GLP1R .g. semagl | A utide,
+| | | | (e.g. | tirzepati | de) | | | liraglutide) coagoni | and sts
+| | | | SGLT | 2 inhibit | ors | | ( | e.g. tirzepa | tide)
+| | | | (e.g.e | mpagliflo | zin, | | | |
+| | | | | | Statins | | | |
+| | | | dap | agliflozin | ) | | | |
+| | | | | | | | | Bariatri | c
+| C MASLD/ li MASH with | heck i ver tra | ndication f nsplantati | Me or on I | tformin* nsulin | | | (s cas | interventi pecial caut e of compe | ons ion in nsated
+| compensated d cirrhosis (F4) | in ecom | case of pensation HCC | (in or deco ci | case of mpensat rrhosis) | ed | | | cirrhosi | s)
+| | | | *if glomerular | filtration rate | >30 ml/min | | | |
+Fig. | 4 Treatment recommendatio | ns bey | ond lifest | yle modification in | MASLD/ | MASH. The recommen | ded | choice of p | harmacolo | gical treatment
+opti | ons in individuals with MASL | D/M | ASH is dep | endent on comorbid | ities and | stage of disease. T2D, ty | pe | 2 diabetes | |
+[/TABLE]
+
+======================== PAGE 14 [text_layer] ========================
+2388 Diabetologia (2024) 67:2375–2392
+with decompensated cirrhosis, especially when there is con- comorbidities in the pre- and post-transplant phase be different
+comitant renal impairment, because of the risk of lactic aci- from that of individuals with liver disease of other aetiologies?
+dosis (LoE 3, strong recommendation, strong consensus).
+• Sulfonylureas should be avoided in adults with hepatic Statement
+decompensation because of the risk of hypoglycaemia
+(LoE 4, weak recommendation, strong consensus). • Adults with MASLD are at increased risk of major car-
+• GLP-1 receptor agonists can be used in adults with diovascular events in the pre-, peri- and post-transplant
+Child–Pugh class A cirrhosis, according to its indication phase (LoE 2, strong consensus).
+(LoE 2, weak recommendation, strong consensus).
+• SGLT2 inhibitors can be used in adults with Child–Pugh Recommendations
+class A and B cirrhosis (LoE 4, weak recommendation,
+consensus). • Adults with MASLD who are candidates for liver trans-
+• Statins can be used in adults with chronic liver disease, plantation should be evaluated by a multidisciplinary
+including those with compensated cirrhosis; they should team for cardiovascular and metabolic comorbidities to
+be used in adults according to cardiovascular risk guide- mitigate the risk of major cardiovascular events in the
+lines to reduce cardiovascular events (LoE 1, strong rec- pre-, peri- and post-transplant phase (LoE 3, strong recommendation, strong consensus). ommendation, strong consensus).
+• A comprehensive screening for comorbidities in adults with
+In adults with MASLD, can non-invasive scores, serum mark- MASLD before liver transplantation (ESM Table 9), includers, liver stiffness measurements and/or imaging replace ing a stepwise and risk-adjusted cardiac work-up algorithm
+hepatic venous pressure gradient (HVPG) and endoscopy (Fig. 5), may help to optimise management of adults with
+in identifying individuals with clinically significant portal MASLD before, during and after liver transplantation (LoE
+hypertension and varices requiring treatment, respectively? 5, weak recommendation, strong consensus).
+Recommendations In potential liver transplant recipients with MASH and
+severe obesity, do pharmacologic treatments, endoscopic
+• Liver stiffness measurement (LSM) by vibration-controlled interventions and bariatric surgery for weight loss improve
+transient elastography (VCTE) ≤15 kPa plus platelet count outcomes before and after transplantation?
+≥150×109/l may be used to rule out clinically significant
+portal hypertension (CSPH) in adults with MASLD (LoE Recommendations
+3, weak recommendation, strong consensus).
+• If CSPH is present, non-selective beta-blockers may be • Adults with obesity and end-stage MASLD listed for
+started unless contraindicated (LoE 3, weak recommen- liver transplantation should undergo therapeutic interdation, strong consensus). ventions aimed at weight reduction without worsening
+• In adults with compensated advanced chronic liver dis- sarcopenia as this will improve peri-operative outcomes
+ease but LSM ≥20 kPa and/or platelet count <150×109/l, (LoE 3, strong recommendation, strong consensus).
+an upper gastrointestinal endoscopy should be performed • Implementation of dietary modification and supervised
+to screen for varices unless they already fulfil the crite- physical exercise should be the first line management
+ria to initiate non-selective beta-blockers (LoE 3, strong approach with the objective of reducing BMI <40 kg/m2
+recommendation, strong consensus). and ideally <35 kg/m2 (LoE 1, strong recommendation,
+strong consensus).
+Statement • In adults with end-stage MASLD listed for liver transplantation, pharmacological weight-loss strategies may
+• The threshold of LSM ≥25 kPa to rule in CSPH is only be considered after careful risk–benefit assessment (e.g.
+applicable to non-obese (BMI <30 kg/m2) adults with presence of sarcopenia, liver function impairment) (LoE
+MASLD; while obesity can confound LSM, current evi- 4, weak recommendation, consensus).
+dence is insufficient to suggest the optimal non-invasive • In adults with compensated cirrhosis and without clinitest to rule in CSPH in adults with MASLD and obesity cally significant portal hypertension, sleeve gastrectomy
+(LoE 3, strong consensus). prior to liver transplantation may be considered as an
+alternative option to dietary or pharmacological weight
+In adults with MASLD who are candidates for liver trans- loss (LoE 3, open recommendation, strong consensus).
+plantation, should the evaluation of (cardiometabolic) • In case of decompensated cirrhosis, bariatric surgery is
+contraindicated and needs to be discussed in the context
+[TABLE 1]
+2 38 | 8 | | | | | | Diabetologi | a (2024) 67:2375–2392
+| with decompensated cirr | hosis, especiall | y when there is con- | co | morbidities in the | pre- and | post-transplan | t phase be different
+| comitant renal impairme | nt, because of | the risk of lactic aci- | fro | m that of individu | als with | liver disease o | f other aetiologies?
+| dosis (LoE 3, strong rec | ommendation | , strong consensus). | | | | |
+• | Sulfonylureas should b | e avoided in | adults with hepatic | | Statement | | |
+| decompensation becau | se of the risk | of hypoglycaemia | | | | |
+| (LoE 4, weak recomm | endation, str | ong consensus). | • | Adults with MA | SLD a | re at increased | risk of major car-
+• | GLP-1 receptor agoni | sts can be us | ed in adults with | | diovascular eve | nts in th | e pre-, peri- a | nd post-transplant
+| Child–Pugh class A cirr | hosis, accord | ing to its indication | | phase (LoE 2, s | trong c | onsensus). |
+| (LoE 2, weak recomm | endation, str | ong consensus). | | | | |
+• | SGLT2 inhibitors can b | e used in adul | ts with Child–Pugh | | Recommendati | ons | |
+| class A and B cirrhosis | (LoE 4, weak | recommendation, | | | | |
+| consensus). | | | • | Adults with MA | SLD w | ho are candida | tes for liver trans-
+• | Statins can be used in a | dults with ch | ronic liver disease, | | plantation shou | ld be e | valuated by a | multidisciplinary
+| including those with co | mpensated cir | rhosis; they should | | team for cardio | vascular | and metaboli | c comorbidities to
+| be used in adults accord | ing to cardiov | ascular risk guide- | | mitigate the ris | k of ma | jor cardiovasc | ular events in the
+| lines to reduce cardiova | scular events ( | LoE 1, strong rec- | | pre-, peri- and p | ost-tran | splant phase ( | LoE 3, strong rec-
+| ommendation, strong | consensus). | | | ommendation, | strong | consensus). |
+| | | | • | A comprehensiv | e screeni | ng for comorbi | dities in adults with
+In a | dults with MASLD, can | non-invasive s | cores, serum mark- | | MASLD before l | iver tran | splantation (ES | M Table 9), includers | , liver stiffness measur | ements and/o | r imaging replace | | ing a stepwise an | d risk-a | djusted cardiac | work-up algorithm
+hep | atic venous pressure g | radient (HVP | G) and endoscopy | | (Fig. 5), may hel | p to opt | imise manage | ment of adults with
+in i | dentifying individuals | with clinicall | y significant portal | | MASLD before, | during a | nd after liver tr | ansplantation (LoE
+hyp | ertension and varices r | equiring treat | ment, respectively? | | 5, weak recomm | endati | on, strong con | sensus).
+| Recommendations | | | In | potential liver | transpl | ant recipients | with MASH and
+| | | | sev | ere obesity, do | pharma | cologic treat | ments, endoscopic
+• | Liver stiffness measurem | ent (LSM) by | vibration-controlled | int | erventions and b | ariatric | surgery for w | eight loss improve
+| transient elastography (V | CTE) ≤15 kP | a plus platelet count | out | comes before an | d after | transplantatio | n?
+| ≥150×109/l may be use | d to rule out c | linically significant | | | | |
+| portal hypertension (CS | PH) in adults | with MASLD (LoE | | Recommendati | ons | |
+| 3, weak recommendati | on, strong co | nsensus). | | | | |
+• | If CSPH is present, no | n-selective be | ta-blockers may be | • | Adults with ob | esity an | d end-stage | MASLD listed for
+| started unless contraind | icated (LoE 3 | , weak recommen- | | liver transplant | ation sh | ould undergo | therapeutic inter-
+| dation, strong consens | us). | | | ventions aimed | at weig | ht reduction | without worsening
+• | In adults with compens | ated advance | d chronic liver dis- | | sarcopenia as th | is will i | mprove peri-o | perative outcomes
+| ease but LSM ≥20 kPa | and/or platelet | count <150×109/l, | | (LoE 3, strong | recom | mendation, str | ong consensus).
+| an upper gastrointestina | l endoscopy s | hould be performed | • | Implementation | of diet | ary modificati | on and supervised
+| to screen for varices un | less they alre | ady fulfil the crite- | | physical exercis | e shou | ld be the first | line management
+| ria to initiate non-select | ive beta-block | ers (LoE 3, strong | | approach with t | he objec | tive of reducin | g BMI <40 kg/m2
+| recommendation, stro | ng consensus | ). | | and ideally <35 | kg/m2 ( | LoE 1, strong | recommendation,
+| | | | | strong consens | us). | |
+| Statement | | | • | In adults with e | nd-stag | e MASLD lis | ted for liver trans-
+| | | | | plantation, phar | macolo | gical weight-l | oss strategies may
+• | The threshold of LSM | ≥25 kPa to ru | le in CSPH is only | | be considered af | ter care | ful risk–bene | fit assessment (e.g.
+| applicable to non-obes | e (BMI <30 | kg/m2) adults with | | presence of sarc | openia, | liver function | impairment) (LoE
+| MASLD; while obesity | can confound | LSM, current evi- | | 4, weak recom | mendat | ion, consensu | s).
+| dence is insufficient to | suggest the op | timal non-invasive | • | In adults with c | ompens | ated cirrhosis | and without clini-
+| test to rule in CSPH in | adults with M | ASLD and obesity | | cally significant | portal | hypertension, s | leeve gastrectomy
+| (LoE 3, strong consen | sus). | | | prior to liver tr | ansplan | tation may be | considered as an
+| | | | | alternative optio | n to di | etary or pharm | acological weight
+In | adults with MASLD wh | o are candida | tes for liver trans- | | loss (LoE 3, ope | n reco | mmendation, s | trong consensus).
+pla | ntation, should the e | valuation of | (cardiometabolic) | • | In case of deco | mpensat | ed cirrhosis, b | ariatric surgery is
+| | | | | contraindicated | and nee | ds to be discu | ssed in the context
+[/TABLE]
+
+======================== PAGE 15 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2389
+Fig. 5   Cardiovascular work-up All LT candidates (baseline :tests)algorithm in the evaluation of
+individuals with MASLD before • Past medical history
+liver transplantation. Adults • CV disease symptoms
+with MASLD who are candi- • Resting 12 lead ECG • Transthoracic echocardiographydates for liver transplantation
+should be evaluated by a multidisciplinary team using a stepwise and risk-adjusted cardiac Suspicious findings in baseline tests or
+work-up algorithm to mitigate age >50 years or ≥2 CV risk factors
+the risk of major cardiovascular
+events in the pre-, peri- and
+post-transplant phase (modified Dobutamine stress echocardiography*
+from [6, 7]). CCTA, coronary (or equivalent) or findings cardiac magnetic resonance stresscomputed tomography angiog- imaging*, alternative: CCTAraphy; CV, cardiovascular; DSE,
+dobutamine stress echocardiography; ECG, electrocardiogram; Positive findings in DSE orLT, liver transplantation; TTE, clinical suspiciontransthoracic echocardiography. Unremarkable
+*Indicates suboptimal sensitivity in high-risk populations Cardiology referral, CCTA or
+coronary angiography
+Multidisciplinary discussion
+between transplant team, cardiology
+and anaesthesia team to optimise
+management of CV disease and
+related comorbidities
+of considering liver transplantation (LoE 4, open recom- ney disease which can negatively impact long-term surmendation, strong consensus). vival (LoE 2, strong consensus).
+• No specific issues related to MASLD are known to alter
+Statement choice of medication or target values; the risk of recurrence of severe, fibrotic steatohepatitis reinforces the
+• Weight loss and optimised treatment of comorbidities need to obtain optimal control of cardiometabolic risk
+before transplantation may confer a benefit in terms of factors (LoE 5, strong consensus).
+cardiovascular morbidity, as well as long-term survival • The benefit of controlling weight and obesity-related
+and reduced recurrence of severe MASLD after liver comorbidities on recurrence of MASLD post-liver transtransplantation (LoE 3, strong consensus). plant and on progression to advanced fibrosis is expected
+but needs to be demonstrated in dedicated trials (LoE 5,
+In adults who received liver transplantation due to MASLD- strong consensus).
+related end-stage liver disease, can non-pharmacologic or
+pharmacologic measures reduce the risk of MASLD recur- Recommendations
+rence and improve long-term outcomes compared with no
+intervention? • In adults transplanted for MASLD-related end-stage
+liver disease, therapeutic interventions to control
+Statements obesity and related cardiometabolic complications
+are recommended (LoE 3, strong recommendation,
+• In adults transplanted for MASLD-related end-stage liver strong consensus).
+disease, there is a high risk of recurrence of MASLD • After liver transplantation, standard non-pharmacologafter liver transplantation, especially in adults with sev- ical dietary and lifestyle interventions should be unieral metabolic risk factors (LoE 3, strong consensus). versally implemented; pharmacological management of
+• Adults transplanted for MASLD-related end-stage liver hypertension, type 2 diabetes and lipid disorders should
+disease are also at risk of cardiovascular events and kid- be implemented according to general clinical guidelines
+(LoE 3, strong recommendation, strong consensus).
+[TABLE 1]
+Diabetologia (2024) 67: | 2375–2392 | | | | | | | | | 2389
+Fig. 5 Cardiovascular | work-up | | | | | | | | : |
+algorithm in the evalu | ation of | | | | | | | All LT candi | dates (baseline tests) |
+individuals with MAS | LD before | | | | | | • | Past medic | al history |
+liver transplantation. A | dults | | | | | | • | CV disease | symptoms |
+| | | | | | | • | Resting 12 l | ead ECG |
+with MASLD who are | candi- | | | | | | • | Transthorac | ic echocardiography |
+dates for liver transpla | ntation | | | | | | | | |
+should be evaluated by | a multi- | | | | | | | | |
+disciplinary team usin | g a step- | | | | | | | | |
+wise and risk-adjusted | cardiac | | | | | | | | Suspicious finding | s in baseline testsor
+| | | | | | | | | age >50 yearsor | ≥2 CV risk factors
+work-up algorithm to | mitigate | | | | | | | | |
+the risk of major cardi | ovascular | | | | | | | | |
+events in the pre-, peri | - and | | | | | | | | |
+post-transplant phase ( | modified | | | sg | | D | obu | tamine stre | ss echocardiography* |
+| | | | nid | | | | (or eq | uivalent) or |
+from [6, 7]). CCTA, c computed tomography | oronary angiog- | | | nif | | | car | diac magne | tic resonance stress |
+raphy; CV, cardiovasc | ular; DSE, | | | elba | | | | imaging*, a | lternative: CCTA |
+dobutamine stress ech | ocardiog- | | | kr | | | | | |
+raphy; ECG, electroca | rdiogram; | | | a | | | | | |
+| | | | me | | | | | Positive findi | ngs in DSE or
+LT, liver transplantatio | n; TTE, | | | rn | | | | | clinical | suspicion
+transthoracic echocard | iography. | | | U | | | | | |
+*Indicates suboptimal | sensitiv- | | | | | | | | |
+ity in high-risk popula | tions | | | | | | | | |
+| | | | | | | | Cardiology | referral, CCTA or |
+| | | | | | | | coronary | angiography |
+| | | | | | | | Multidiscip | linary discussion |
+| | | | | | b | et | ween transp | lant team, cardiology |
+| | | | | | | an | d anaesthe | sia team to optimise |
+| | | | | | | m | anagement | of CV disease and |
+| | | | | | | | related | comorbidities |
+of considering l | iver transpl | antation (LoE 4 | , open reco | m- | | ne | y d | isease wh | ich can negatively im | pact long-term surmendation, str | ong conse | nsus). | | | | vi | val | (LoE 2, s | trong consensus). |
+| | | | | • | N | o s | pecific iss | ues related to MASL | D are known to alter
+Statement | | | | | | ch | oic | e of medi | cation or target value | s; the risk of recur-
+| | | | | | re | nc | e of sever | e, fibrotic steatohepa | titis reinforces the
+• Weight loss an | d optimise | d treatment of | comorbidit | ies | | ne | ed | to obtain | optimal control of c | ardiometabolic risk
+before transpla | ntation ma | y confer a bene | fit in terms | of | | fa | cto | rs (LoE 5 | , strong consensus). |
+cardiovascular | morbidity, | as well as long | -term survi | val | • | Th | e | benefit of | controlling weight | and obesity-related
+and reduced re | currence o | f severe MAS | LD after liv | er | | co | m | orbidities | on recurrence of MAS | LD post-liver transtransplantation | (LoE 3, str | ong consensus | ). | | | pl | ant | and on pr | ogression to advanced | fibrosis is expected
+| | | | | | bu | t n | eeds to be | demonstrated in dedi | cated trials (LoE 5,
+In adults who recei | ved liver tr | ansplantation d | ue to MASL | D- | | st | ron | g consen | sus). |
+related end-stage l | iver diseas | e, can non-pha | rmacologic | or | | | | | |
+pharmacologic me | asures red | uce the risk of | MASLD rec | ur- | | Re | co | mmendat | ions |
+rence and improve | long-term | outcomes com | pared with | no | | | | | |
+intervention? | | | | | • | In | ad | ults tran | splanted for MASLD | -related end-stage
+| | | | | | liv | er | disease, | therapeutic interv | entions to control
+Statements | | | | | | ob | es | ity and r | elated cardiometabo | lic complications
+| | | | | | ar | e r | ecommen | ded (LoE 3, strong | recommendation,
+• In adults transpl | anted for M | ASLD-related | end-stage li | ver | | st | ro | ng consen | sus). |
+disease, there i | s a high ri | sk of recurrenc | e of MASL | D | • | Af | te | r liver tran | splantation, standard | non-pharmacologafter liver trans | plantation, | especially in ad | ults with se | v- | | ic | al | dietary an | d lifestyle interventi | ons should be unieral metabolic r | isk factors | (LoE 3, strong | consensus | ). | | ve | rsa | lly imple | mented; pharmacolog | ical management of
+• Adults transpla | nted for M | ASLD-related e | nd-stage liv | er | | hy | pe | rtension, t | ype 2 diabetes and lip | id disorders should
+disease are also | at risk of c | ardiovascular e | vents and k | id- | | be | im | plemente | d according to genera | l clinical guidelines
+| | | | | | (L | oE | 3, stron | g recommendation, s | trong consensus).
+[/TABLE]
+
+======================== PAGE 16 [text_layer] ========================
+2390 Diabetologia (2024) 67:2375–2392
+Box 1. Key research agenda in MASLD (selected topics).
+General management, natural history, prevention and screening
+• To develop widely implementable, efficient and cost-effective point of care diagnostics for case-finding; to define referral pathways for individuals with
+cardiometabolic risk factors in different national healthcare contexts.
+• To understand individual susceptibility and determinants of fibrosis progression, course of cirrhosis and HCC occurrence in individuals with MASLD.
+• To better describe the natural history of the MetALD segment of the SLD population and to develop reliable and quantitative biomarkers of alcohol
+consumption; to examine the relationship between metabolic dysfunction and amount of alcohol consumed on the progression of liver injury.
+• To develop and implement national policies increasing awareness of SLD and prevention of MASLD in individuals of all ages including children and
+adolescents.
+Use of non-invasive tests (NITs) in MASLD
+• To qualify the most performant biomarkers for different contexts of use (diagnostic, monitoring, prognostic and treatment response) in individuals with
+MASLD.
+• To determine, in the context of pharmacological therapy, if improvement in histological surrogates translates into clinical benefit; if changes in NITs mirror
+histological changes; and if future trials can use NITs as surrogates of treatment response.
+• To determine personalised, risk-based HCC surveillance strategies in both cirrhotic and non-cirrhotic MASLD and MetALD individuals.
+• To understand how AI-assisted diagnostics, including digital pathology, can improve risk stratification, determine treatment response and facilitate the conduct
+of therapeutic trials.
+• To evaluate the application of Baveno VII criteria of clinically significant portal hypertension and the role of spleen stiffness measurement in individuals with
+MASLD.
+Treatment for MASLD and comorbidities
+• To improve on personalised lifestyle and dietary approaches for weight reduction, maintenance of weight loss and the identification of individuals most likely
+to benefit from non-pharmacological interventions alone.
+• To identify early predictors of non-response to pharmacological intervention and to define clear stopping rules for MASH-targeted pharmacotherapy in
+non-responders.
+• To evaluate the impact of controlling metabolic comorbidities on the hepatic disease course in MASLD.
+• To determine weight loss-independent mechanisms of MASLD improvement for incretin-based, weight loss-based or glucose-lowering treatments.
+• To determine whether improvement in steatotic liver injury will have a beneficial effect on metabolic dysfunction and control of comorbidities in MASLD.
+• To prospectively assess the potential additive or synergistic effects of combining drugs intended to treat MASH and/or cardiometabolic comorbidities.
+• To develop effective pharmacological treatments for individuals with MASH-related cirrhosis.
+• GLP1 receptor agonists may be considered to control sentative: Luca Valenti8,9; EASD co-chair: Michael Roden10,11,12;
+weight and obesity-related comorbidities, although EASD panel members: Fritz Schick13, Hannele Yki-Järvinen14,15, Amalia Gastaldelli16; EASO co-chair: Roberto Vettor17; EASO specific trials in transplant recipients are needed (LoE panel members: Gema Frühbeck18, Dror Dicker19. (Affiliations:
+5, weak recommendation, strong consensus). 1Department of Hepatology and Gastroenterology, Charité – Universitätsmedizin Berlin, Berlin, Germany; 2Department of Medicine
+and Therapeutics, The Chinese University of Hong Kong, Hong
+Kong SAR, China; 3Sorbonne Université, Institute of CardiomeFuture directions tabolism and Nutrition, Hospital Pitié Salpêtrière, Paris, France;
+4Department of Medical Sciences, Division of Gastroenterology,
+University of Turin, Turin, Italy; 5Department of Gastroenterology
+Despite the enormous advances in the field, many impor- and Hepatology, Antwerp University Hospital, Edegem, Belgium;
+tant areas on the management of MASLD require further 6School of Public Health, Faculty of Social Welfare and Health
+evidence to refine our clinical practice. Some of these areas, Sciences, University of Haifa, Haifa, Israel; 7Department of Gastro- enterology Tel-Aviv Medical Center, Tel-Aviv, Israel; 8Departmentwhere further research is pressingly needed, are listed in of Pathophysiology and Transplantation, Università degli Studi di
+Box 1. Milano, Milan, Italy; 9Fondazione IRCCS Ca’ Granda Ospedale
+Maggiore Policlinico, Milan, Italy; 10Department of Endocrinology
+Supplementary Information  The online version contains supplemen- and Diabetology, Medical Faculty, Heinrich-Heine University and
+tary material available at https://​doi.​org/​10.​1007/​s00125-​024-​06196-3. University Hospital, Düsseldorf, Germany; 11Institute for Clinical
+Diabetology, German Diabetes Center, Leibniz Center for DiabeAcknowledgements  Clinical Practice Guideline Panel: Chair: Frank tes Research at Heinrich Heine University Düsseldorf, Düsseldorf,
+Tacke1; Assistant to Chair: Paul Horn1; EASL panel members: Vin- Germany; 12German Center for Diabetes Research (DZD), Partner
+cent Wai-Sun Wong2, Vlad Ratziu3, Elisabetta Bugianesi4, Sven Düsseldorf, München-Neuherberg, Germany; 13Department of RadiFrancque5, Shira Zelber-Sagi6,7; EASL Governing Board repre- ology, University Hospital of Tübingen, Tübingen, Germany; 14Uni-
+[TABLE 1]
+2 390 | | | | | | | | | Diabetolog | ia ( | 2024) 67:2375–2392
+B | ox 1. Key resear | ch agenda in | MASLD (selec | ted topics). | | | | | | |
+G | eneral manageme | nt, natural histo | ry, prevention an | d screening | | | | | | |
+• | To develop widely i | mplementable, e | fficient and cost-e | ffective point o | f care diag | no | stics for case-findin | g; to define refer | ral pathways for in | divi | duals with
+| cardiometabolic ris | k factors in differ | ent national healt | hcare contexts | . | | | | | |
+• | To understand indiv | idual susceptibil | ity and determina | nts of fibrosis p | rogressio | n, c | ourse of cirrhosis a | nd HCC occurre | nce in individuals w | ith | MASLD.
+• | To better describe t | he natural histor | y of the MetALD s | egment of the | SLD popu | lat | ion and to develop r | eliable and quan | titative biomarkers | of a | lcohol
+| consumption; to ex | amine the relatio | nship between m | etabolic dysfun | ction and | am | ount of alcohol con | sumed on the pr | ogression of liver in | jury | .
+• | To develop and imp | lement national | policies increasing | awareness of | SLD and | pr | evention of MASLD | in individuals of | all ages including c | hild | ren and
+| adolescents. | | | | | | | | | |
+U | se of non-invasive | tests (NITs) in | MASLD | | | | | | | |
+• | To qualify the most | performant biom | arkers for differen | t contexts of u | se (diagno | sti | c, monitoring, progn | ostic and treatm | ent response) in in | divi | duals with
+| MASLD. | | | | | | | | | |
+• | To determine, in the | context of phar | macological thera | py, if improvem | ent in hist | olo | gical surrogates tra | nslates into clini | cal benefit; if chang | es i | n NITs mirror
+| histological change | s; and if future t | rials can use NITs | as surrogates | of treatme | nt | response. | | | |
+• | To determine perso | nalised, risk-bas | ed HCC surveillan | ce strategies i | n both cirr | ho | tic and non-cirrhotic | MASLD and Me | tALD individuals. | |
+• | To understand how | AI-assisted diag | nostics, including | digital patholo | gy, can im | pro | ve risk stratification | , determine treat | ment response and | fac | ilitate the conduct
+| of therapeutic trials | . | | | | | | | | |
+• | To evaluate the app | lication of Bave | no VII criteria of cli | nically signific | ant portal | hy | pertension and the r | ole of spleen stiff | ness measuremen | t in | individuals with
+| MASLD. | | | | | | | | | |
+Tr | eatment for MASL | D and comorbi | dities | | | | | | | |
+• | To improve on pers | onalised lifestyle | and dietary appro | aches for wei | ght reducti | on | , maintenance of we | ight loss and the | identification of in | divi | duals most likely
+| to benefit from non | -pharmacologica | l interventions alo | ne. | | | | | | |
+• | To identify early pre | dictors of non-re | sponse to pharma | cological inter | vention an | d t | o define clear stopp | ing rules for MA | SH-targeted pharm | aco | therapy in
+| non-responders. | | | | | | | | | |
+• | To evaluate the imp | act of controllin | g metabolic comor | bidities on the | hepatic di | se | ase course in MASL | D. | | |
+• | To determine weigh | t loss-independ | ent mechanisms o | f MASLD impr | ovement f | or i | ncretin-based, weig | ht loss-based or | glucose-lowering tr | eat | ments.
+• | To determine wheth | er improvement | in steatotic liver in | jury will have | a beneficia | l e | ffect on metabolic d | ysfunction and c | ontrol of comorbidi | ties | in MASLD.
+• | To prospectively as | sess the potenti | al additive or syne | rgistic effects o | f combini | ng | drugs intended to tr | eat MASH and/o | r cardiometabolic c | om | orbidities.
+• | To develop effective | pharmacologic | al treatments for in | dividuals with | MASH-rel | ate | d cirrhosis. | | | |
+• G | LP1 receptor | agonists m | ay be consid | ered to co | ntrol | | sentative: Luca | Valenti8,9; EA | SD co-chair: M | ic | hael Roden10,11,12;
+w | eight and ob | esity-relat | ed comorbid | ities, alth | ough | | EASD panel me | mbers: Fritz | Schick13, Hann | ele | Yki-Järvinen14,15,
+| | | | | | | Amalia G astald | elli16; EASO | co-chair: Rob | ert | o Vettor17; EASO
+s | pecific trials i | n transplant | recipients ar | e needed ( | LoE | | panel members: | Gema Frühb | eck18, Dror Di | cke | r19. (Affiliations:
+5 | , weak recom | mendation | , strong con | sensus). | | | 1Department of | Hepatology a | nd Gastroentero | lo | gy, Charité – Uni-
+| | | | | | | versitätsmedizin | Berlin, Berlin | , Germany; 2De | par | tment of Medicine
+| | | | | | | and Therapeutic | s, The Chine | se University o | f H | ong Kong, Hong
+| | | | | | | Kong SAR, Chi | na; 3Sorbonn | e Université, In | sti | tute of CardiomeFut | ure directi | ons | | | | | tabolism and N | utrition, Hosp | ital Pitié Salpê | triè | re, Paris, France;
+| | | | | | | 4Department of | Medical Scie | nces, Division | of | Gastroenterology,
+| | | | | | | University of Tu | rin, Turin, Ita | ly; 5Departmen | t of | Gastroenterology
+Des | pite the enorm | ous advanc | es in the fiel | d, many im | por- | | and Hepatology, | Antwerp Un | iversity Hospita | l, | Edegem, Belgium;
+tant | areas on the | managemen | t of MASLD | require fu | rther | | 6School of Publ | ic Health, Fa | culty of Social | W | elfare and Health
+evid | ence to refine | our clinical | practice. Som | e of these a | reas, | | Sciences, Univer | sity of Haifa, | Haifa, Israel; 7D | ep | artment of Gastro-
+| | | | | | | enterology Tel-A | viv Medical | Center, Tel-Aviv | , I | srael; 8Department
+whe | re further rese | arch is pre | ssingly need | ed, are list | ed in | | of Pathophysiol | ogy and Trans | plantation, Uni | ver | sità degli Studi di
+Box | 1. | | | | | | Milano, Milan, | Italy; 9Fonda | zione IRCCS C | a’ | Granda Ospedale
+| | | | | | | Maggiore Policl | inico, Milan, I | taly; 10Departm | ent | of Endocrinology
+Supp | lementary Infor | mation The o | nline version co | ntains suppl | emen- | | and Diabetology | , Medical Fac | ulty, Heinrich- | Hei | ne University and
+tary | material available | at https://d oi. | o rg/1 0.1 007/s 00 | 125-0 24-0 6 | 196-3. | | University Hosp | ital, Düsseldo | rf, Germany; 1 | 1In | stitute for Clinical
+| | | | | | | Diabetology, Ge | rman Diabete | s Center, Leibn | iz | Center for DiabeAckn | owledgements | Clinical Pract | ice Guideline P | anel: Chair: | Frank | | tes Research at | Heinrich Hein | e University Dü | sse | ldorf, Düsseldorf,
+Tack | e1; Assistant to | Chair: Paul H | orn1; EASL pan | el members | : Vin- | | Germany; 12Ger | man Center fo | r Diabetes Res | ear | ch (DZD), Partner
+cent | Wai-Sun Wong | 2, Vlad Ratzi | u3, Elisabetta | Bugianesi4, | Sven | | Düsseldorf, Mün | chen-Neuherb | erg, Germany; 1 | 3D | epartment of RadiF ran | cque5, Shira Ze | lber-Sagi6,7; | EASL Govern | ing Board r | epre- | | ology, Universit | y Hospital of T | übingen, Tübin | gen | , Germany; 14Uni-
+[/TABLE]
+
+======================== PAGE 17 [text_layer] ========================
+Diabetologia (2024) 67:2375–2392 2391
+versity of Helsinki and Helsinki University Hospital, Department Advisory Boards from Lilly, and Novo Nordisk as well as payment
+of Medicine, Helsinki, Finland; 15Minerva Foundation Institute for of honoraria for lectures as Member of the OPEN Spain Initiative.
+Medical Research, Helsinki, Finland; 16Institute of Clinical Physiol- Sven Francque holds a senior clinical investigator fellowship from
+ogy, National Research Council-CNR, Pisa, Italy; 17Department of the Research Foundation Flanders (FWO) and has acted as consultMedicine-DIMED, Universita' degli Studi di Padova, Padua, Italy; ant for Astellas, Falk Pharma, Genfit, Gilead Sciences, GlympsBio,
+18Department of Endocrinology and Nutrition, Clínica Universi- Janssens Pharmaceutica, Inventiva, Merck Sharp & Dome, Pfizer,
+dad de Navarra, CIBEROBN, IdiSNA, Pamplona, Spain; 19Internal Roche. He has acted as consultant for Abbvie, Actelion, Aelin TheraMedicine D & Obesity Clinic, Hasharon Hospital-Rabin Medical peutics, AgomAb, Aligos Therapeutics, Allergan, Alnylam, Astellas,
+Center. Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel) Astra Zeneca, Bayer, Boehringer Ingelheim, Bristoll-Meyers Squibb,
+CSL Behring, Coherus, Echosens, Dr. Falk Pharma, Eisai, Enyo,The authors would like to thank the members of the Delphi Panel Galapagos, Galmed, Genetech, Genfit, Genflow Biosciences, Gileadof this Clinical Practice Guideline for their valuable contribution: Sciences, Intercept, Inventiva, Janssens Pharmaceutica, PRO.MED.Quentin Anstee, Marco Arrese, Heike Bantel, Giulia Besutti, Jérôme CS Praha, Julius Clinical, Madrigal, Medimmune, Merck Sharp &Boursier, Christopher Byrne, Ali Canbay, Cyrielle Caussy, Helena Dome, Mursla Bio, NGM Bio, Novartis, Novo Nordisk, Promethera,Cortez-Pinto, Mattias Ekstedt, Mirto Foletto, Jacob George, Liana Roche, Siemens Healthineers, and lectured for for Abbvie, Aller-Gheorghe, Isabel Graupera, Hannes Hagström, Kate Hallsworth, Onno gan, Bayer, Eisai, Genfit, Gilead Sciences, Janssens Cilag, Intercept,Holleboom, Achim Kautz, Marko Korenjak, Karoline Lackner, Chris- Inventiva, Merck Sharp & Dome, Novo Nordisk, Promethera, Sie-tos Lionis, Giulio Marchesini, Juris J. Meier, Juan M. Mendive, Luca mens. Dror Dicker received grants, personal fees, and nonfinancialMiele, Geltrude Mingrone, J. Bernadette Moore, Philip Newsome, support from NovoNordisk and Eli Lilly, and personal fees and non-George Papatheodoridis, Valerie Paradis, Gianluca Perseghin, Ralph financial support from Boehringer Ingelheim outside the submittedPeterli, Salvatore Petta, Manuel Romero-Gomez, Jörn M. Schatten- work. Vlad Ratziu serves as a consultant for Novo-Nordisk, Mad-berg, Silvia Sookoian, Wendy Spearman, Norbert Stefan, Maja Thiele, rigal, Boehringer-Ingelheim, GSK, and 89 Bio; and has a grant toDina Tiniakos, Emmanouil Tsochatzis, Bernard Van Beers, José Wil- institution from MSD. Fritz Schick declares no conflict of interestlemse, Yusuf Yilmaz, and Volkan Yumuk. The authors would also like pertaining to this article. Roberto Vettor has received honoraria fromto thank the external reviewers, and the EASL, EASD and EASO Gov- Novo Nordisk, Eli Lilly and AstraZeneca, and has served on advisoryerning Boards for their valuable contribution to the review process. boards for Novo Nordisk and Eli Lilly.
+Authors’ relationships and activities  Luca Valenti has disclosed Contribution statement  Each panel member was responsible for draft-speaking engagements with Viatris, Novo Nordisk, and GSK; con- ing a specific section of the guidelines. The Panel Chair and Assistantsulting roles with Novo Nordisk, Pfizer, Boehringer Ingelheim, Resa- to Chair were then responsible for compiling and extensively revisinglis, and MSD; and received unrestricted grant support from Gilead. the full manuscript text, which was subsequently reviewed, revised andElisabetta Bugianesi serves as a consultant for Novo Nordisk, approved by all panel members.Boehringer Ingelheim, Eli Lilly, Pfizer, Bristol-Myers Squibb, and
+MSD. Amalia Gastaldelli has acted as a consultant for Boehringer
+Ingelheim, Eli Lilly and Company, and Metadeq Diagnostics; Open Access  This article is licensed under a Creative Commons Attriparticipated in advisory boards for Boehringer Ingelheim, Merck bution 4.0 International License, which permits use, sharing, adaptaSharp & Dohme, Novo Nordisk, Metadeq Diagnostics, and Pfizer; tion, distribution and reproduction in any medium or format, as long
+and received speaker's honorarium or other fees from Eli Lilly and as you give appropriate credit to the original author(s) and the source,
+Company, Merck Sharp & Dohme, Novo Nordisk, and Pfizer. Frank provide a link to the Creative Commons licence, and indicate if changes
+Tacke’s lab has received research funding from Gilead, AstraZen- were made. The images or other third party material in this article are
+eca, and MSD (funding to the institution); he has received hono- included in the article's Creative Commons licence, unless indicated
+raria for consulting or lectures from AstraZeneca, Gilead, AbbVie, otherwise in a credit line to the material. If material is not included in
+BMS, Boehringer, Intercept, Falk, Inventiva, MSD, GSK, Orpha- the article's Creative Commons licence and your intended use is not
+lan, Merz, Pfizer, Alnylam, Novo Nordisk, Sanofi, and Novartis. permitted by statutory regulation or exceeds the permitted use, you will
+Michael Roden has participated in consulting for and/or scientific need to obtain permission directly from the copyright holder. To view a
+advisory boards of BMS, Boehringer Ingelheim Pharma, Echosens, copy of this licence, visit http://​creat​iveco​mmons.​org/​licen​ses/​by/4.​0/.
+Eli Lilly, Madrigal, MSD, Novo Nordisk, as well as in clinical trials
+supported by Boehringer Ingelheim, Novo Nordisk, and Nutricia/
+Danone. Paul Horn received grants from Novo Nordisk (through Referencesthe University of Birmingham) and MSD (through Charité - Universitätsmedizin Berlin); speaking fees from Orphalan; and travel
+support from IPSEN. Hannele Yki-Järvinen declares no conflicts 1. Karlsen TH, Sheron N, Zelber-Sagi S et al (2022) The EASLof interest regarding the present work. Shira Zelber-Sagi received Lancet Liver Commission: protecting the next generation of
+travel support for attending a conference and honoraria for a lecture Europeans against liver disease complications and premature
+presentation in this conference by AbbVie, a one-time consulting fee mortality. Lancet 399(10319):61–116. https://​doi.​org/​10.​1016/​
+by SIEMENS, and holds an unpaid leadership role as Chair-elect of S0140-​6736(21)​01701-3
+the EASL public health committee. Vincent Wong has served as a 2. Rinella ME, Lazarus JV, Ratziu V et al (2023) A multi-society Delconsultant or advisory board member for AbbVie, Boehringer Ingel- phi consensus statement on new fatty liver disease nomenclature. J
+heim, Echosens, Gilead Sciences, Intercept, Inventiva, Novo Nord- Hepatol 79(6):1542–56. https://​doi.​org/​10.​1016/j.​jhep.​2023.​06.​003
+isk, Pfizer, Sagimet Biosciences, TARGET PharmaSolutions, and 3. European Association for the Study of the Liver (2016) EASLVisirna; a speaker for Abbott, AbbVie, Echosens, Gilead Sciences, EASD-EASO Clinical Practice Guidelines for the management
+Novo Nordisk, and Unilab; received a research grant from Gilead of non-alcoholic fatty liver disease. J Hepatol 64(6):1388–402.
+Sciences, and is a co-founder of Illuminatio Medical Technology. https://​doi.​org/​10.​1016/j.​jhep.​2015.​11.​004
+Gema Frühbeck received payment of honoraria for attendance to
+[TABLE 1]
+Diabetologia (2 | 024) 67:23 | 75–2392 | | | | | | | 2391
+versity of Hel | sinki and | Helsinki Universit | y Hospital | , Department | A | dvisory Bo | ards from | Lilly, and Novo Nordisk as | well as payment
+of Medicine, | Helsinki, F | inland; 15Minerva | Foundatio | n Institute for | o | f honoraria | for lectur | es as Member of the OPEN | Spain Initiative.
+Medical Resea | rch, Helsi | nki, Finland; 16Inst | itute of Cli | nical Physiol- | S | ven Francq | ue holds a | senior clinical investigator | fellowship from
+ogy, National | Research | Council-CNR, Pisa | , Italy; 17D | epartment of | t | he Research | Foundati | on Flanders (FWO) and has | acted as consultMedicine-DIM | ED, Uni | versita' degli Studi | di Padova, | Padua, Italy; | a | nt for Astell | as, Falk P | harma, Genfit, Gilead Scien | ces, GlympsBio,
+18Department | of Endoc | rinology and Nutr | ition, Clín | ica Universi- | J | anssens Pha | rmaceuti | ca, Inventiva, Merck Sharp | & Dome, Pfizer,
+dad de Navarr | a, CIBER | OBN, IdiSNA, Pam | plona, Spa | in; 19Internal | R | oche. He ha | s acted as | consultant for Abbvie, Actel | ion, Aelin TheraMedicine D & | Obesity | Clinic, Hasharon | Hospital-R | abin Medical | p | eutics, Ago | mAb, Alig | os Therapeutics, Allergan, A | lnylam, Astellas,
+Center. Facult | y of Medi | cine, Tel Aviv Uni | versity, Tel | Aviv, Israel) | A | stra Zeneca | , Bayer, B | oehringer Ingelheim, Bristol | l-Meyers Squibb,
+| | | | | C | SL Behrin | g, Coheru | s, Echosens, Dr. Falk Phar | ma, Eisai, Enyo,
+The authors w | ould like | to thank the memb | ers of the | Delphi Panel | G | alapagos, G | almed, G | enetech, Genfit, Genflow Bio | sciences, Gilead
+of this Clinica | l Practice | Guideline for thei | r valuable | contribution: | S | ciences, Int | ercept, In | ventiva, Janssens Pharmaceu | tica, PRO.MED.
+Quentin Anste | e, Marco | Arrese, Heike Bante | l, Giulia B | esutti, Jérôme | C | S Praha, Ju | lius Clini | cal, Madrigal, Medimmune, | Merck Sharp &
+Boursier, Chri | stopher B | yrne, Ali Canbay, | Cyrielle Ca | ussy, Helena | D | ome, Mursl | a Bio, NG | M Bio, Novartis, Novo Nord | isk, Promethera,
+Cortez-Pinto, | Mattias E | kstedt, Mirto Folet | to, Jacob G | eorge, Liana | R | oche, Siem | ens Healt | hineers, and lectured for fo | r Abbvie, AllerGheorghe, Isab | el Graupe | ra, Hannes Hagström | , Kate Hall | sworth, Onno | g | an, Bayer, E | isai, Genfi | t, Gilead Sciences, Janssens | Cilag, Intercept,
+Holleboom, A | chim Kaut | z, Marko Korenjak, | Karoline L | ackner, Chris- | I | nventiva, M | erck Shar | p & Dome, Novo Nordisk, | Promethera, Sietos Lionis, Giu | lio March | esini, Juris J. Meier | , Juan M. M | endive, Luca | m | ens. Dror D | icker rec | eived grants, personal fees, | and nonfinancial
+Miele, Geltru | de Mingro | ne, J. Bernadette M | oore, Phil | ip Newsome, | s | upport from | NovoNor | disk and Eli Lilly, and perso | nal fees and nonGeorge Papath | eodoridis, | Valerie Paradis, Gi | anluca Per | seghin, Ralph | fi | nancial sup | port from | Boehringer Ingelheim outsi | de the submitted
+Peterli, Salvat | ore Petta, | Manuel Romero-G | omez, Jörn | M. Schatten- | w | ork. Vlad R | atziu ser | ves as a consultant for Nov | o-Nordisk, Madberg, Silvia So | okoian, W | endy Spearman, Nor | bert Stefan | , Maja Thiele, | r | igal, Boehri | nger-Inge | lheim, GSK, and 89 Bio; a | nd has a grant to
+Dina Tiniakos, | Emmano | uil Tsochatzis, Bern | ard Van Be | ers, José Wil- | i | nstitution fr | om MSD. | Fritz Schick declares no co | nflict of interest
+lemse, Yusuf Y | ilmaz, an | d Volkan Yumuk. Th | e authors w | ould also like | p | ertaining to | this articl | e. Roberto Vettor has receive | d honoraria from
+to thank the ex | ternal revi | ewers, and the EASL | , EASD an | d EASO Gov- | N | ovo Nordis | k, Eli Lilly | and AstraZeneca, and has se | rved on advisory
+erning Boards | for their v | aluable contributio | n to the rev | iew process. | | | | |
+| | | | | b | oards for N | ovo Nordi | sk and Eli Lilly. |
+Authors’ relat | ionships a | nd activities Luc | a Valenti h | as disclosed | | | | |
+speaking enga | gements | with Viatris, Novo | Nordisk, an | d GSK; con- | C i | ontribution ng a specific | statement section of | Each panel member was resp the guidelines. The Panel Ch | onsible for draft- air and Assistant
+sulting roles w | ith Novo | Nordisk, Pfizer, Boe | hringer Ing | elheim, Resa- | t | o Chair were | then resp | onsible for compiling and ext | ensively revising
+lis, and MSD; | and recei | ved unrestricted gra | nt support | from Gilead. | t | he full manu | script text, | which was subsequently revi | ewed, revised and
+Elisabetta Bu | gianesi s | erves as a consult | ant for N | ovo Nordisk, | a | pproved by a | ll panel m | embers. |
+Boehringer In | gelheim, | Eli Lilly, Pfizer, Br | istol-Myers | Squibb, and | | | | |
+MSD. Amalia | Gastaldel | li has acted as a co | nsultant fo | r Boehringer | | | | |
+Ingelheim, E | li Lilly a | nd Company, and | Metadeq | Diagnostics; | O | pen Access | This artic | le is licensed under a Creative | Commons Attriparticipated i | n advisory | boards for Boehr | inger Ingel | heim, Merck | b | ution 4.0 Int | ernationa | l License, which permits use, | sharing, adaptaSharp & Doh | me, Novo | Nordisk, Metadeq | Diagnostic | s, and Pfizer; | ti | on, distribut | ion and re | production in any medium o | r format, as long
+and received s | peaker's h | onorarium or other | fees from | Eli Lilly and | a | s you give a | ppropriate | credit to the original author( | s) and the source,
+Company, Me | rck Sharp | & Dohme, Novo N | ordisk, and | Pfizer. Frank | p | rovide a link | to the Cre | ative Commons licence, and i | ndicate if changes
+Tacke’s lab ha | s receive | d research funding | from Gilea | d, AstraZen- | w | ere made. T | he images | or other third party material | in this article are
+eca, and MSD | (funding | to the institution) | ; he has re | ceived hono- | i | ncluded in th | e article's | Creative Commons licence, | unless indicated
+raria for consu | lting or l | ectures from AstraZ | eneca, Gil | ead, AbbVie, | o | therwise in | a credit lin | e to the material. If material | is not included in
+BMS, Boehri | nger, Inter | cept, Falk, Inventi | va, MSD, | GSK, Orpha- | t | he article's C | reative C | ommons licence and your in | tended use is not
+lan, Merz, Pfi | zer, Alny | lam, Novo Nordisk | , Sanofi, a | nd Novartis. | p | ermitted by | statutory r | egulation or exceeds the perm | itted use, you will
+Michael Rode | n has part | icipated in consult | ing for and | /or scientific | n | eed to obtain | permissio | n directly from the copyright | holder. To view a
+advisory boar | ds of BMS | , Boehringer Ingel | heim Pharm | a, Echosens, | c | opy of this li | cence, vis | it http://c reati vecom mons.o rg | /l icens es/b y/4.0 /.
+Eli Lilly, Mad | rigal, MS | D, Novo Nordisk, as | well as in | clinical trials | | | | |
+supported by | Boehring | er Ingelheim, Novo | Nordisk, | and Nutricia/ | | | | |
+Danone. Paul | Horn rec | eived grants from | Novo Nord | isk (through | R | eferenc | es | |
+the University | of Birmi | ngham) and MSD | (through C | harité - Uni- | | | | |
+versitätsmediz | in Berlin | ); speaking fees fro | m Orphala | n; and travel | | | | |
+support from | IPSEN. H | annele Yki-Järvin | en declares | no conflicts | | 1. Karlsen | TH, Sher | on N, Zelber-Sagi S et al (2 | 022) The EASLof interest reg | arding th | e present work. Shi | ra Zelber- | Sagi received | | Lancet | Liver Co | mmission: protecting the ne | xt generation of
+travel support | for attend | ing a conference an | d honorari | a for a lecture | | Europea | ns agains | t liver disease complication | s and premature
+presentation in | this conf | erence by AbbVie, a | one-time c | onsulting fee | | mortalit | y. Lancet | 399(10319):61–116. https:// | d oi.o rg/1 0.1 016/
+by SIEMENS, | and holds | an unpaid leadersh | ip role as | Chair-elect of | | S0140-6 | 736(21)0 1 | 701-3 |
+the EASL pub | lic health | committee. Vince | nt Wong ha | s served as a | | 2. Rinella | ME, Lazar | us JV, Ratziu V et al (2023) A | multi-society Delconsultant or a | dvisory b | oard member for Ab | bVie, Boe | hringer Ingel- | | phi cons | ensus state | ment on new fatty liver diseas | e nomenclature. J
+heim, Echosen | s, Gilead | Sciences, Intercept | , Inventiva | , Novo Nord- | | Hepatol | 79(6):1542 | –56. https:// doi. org/ 10. 1016/j | . jhep. 2023. 06. 003
+isk, Pfizer, Sa | gimet Bio | sciences, TARGE | T PharmaS | olutions, and | | 3. Europea | n Associa | tion for the Study of the Liv | er (2016) EASLVisirna; a spe | aker for A | bbott, AbbVie, Ech | osens, Gil | ead Sciences, | | EASD-E | ASO Cli | nical Practice Guidelines for | the management
+Novo Nordisk | , and Uni | lab; received a rese | arch grant | from Gilead | | of non-a | lcoholic f | atty liver disease. J Hepatol | 64(6):1388–402.
+Sciences, and | is a co-fo | under of Illuminat | io Medical | Technology. | | https://d | oi.o rg/1 0. | 1016/j.j hep.2 015.1 1.0 04 |
+Gema Frühbe | ck receive | d payment of hon | oraria for a | ttendance to | | | | |
+[/TABLE]
+
+======================== PAGE 18 [text_layer] ========================
+2392 Diabetologia (2024) 67:2375–2392
+4. Younossi ZM, Paik JM, Stepanova M, Ong J, Alqahtani S, Henry - Patients with cardiovascular disease. J Hepatol 78(6):1089–104.
+L (2024) Clinical profiles and mortality rates are similar for https://​doi.​org/​10.​1016/j.​jhep.​2023.​03.​023
+metabolic dysfunction-associated steatotic liver disease and non- 7. Burra P, Becchetti C, Germani G (2020) NAFLD and liver transplanalcoholic fatty liver disease. J Hepatol. https://​doi.​org/​10.​1016/j.​ tation: Disease burden, current management and future challenges.
+jhep.​2024.​01.​014 JHEP Rep 2(6):100192. https://​doi.​org/​10.​1016/j.​jhepr.​2020.​100192
+5. OCEBM Levels of Evidence Working Group. “The Oxford 2011 8. Karlas T, Petroff D, Sasso M et al (2017) Individual patient data
+Levels of Evidence”. Oxford Centre for Evidence-Based Medi- meta-analysis of controlled attenuation parameter (CAP) technolcine. 2011. Available from: https://​www.​cebm.​ox.​ac.​uk/​resou​ ogy for assessing steatosis. J Hepatol 66(5):1022–30. https://​doi.​
+rces/​levels-​of-​evide​nce/​ocebm-​levels-​of-​evide​nce. Accessed 27 org/​10.​1016/j.​jhep.​2016.​12.​022
+Jan 2023
+6. Tsochatzis EA, Watt KD, VanWagner LB, Verna EC, Berzigotti Publisher's Note  Springer Nature remains neutral with regard to
+A (2023) Evaluation of recipients with significant comorbidity jurisdictional claims in published maps and institutional affiliations.
+[TABLE 1]
+392 | | | | | | | | | | | | Diabet | ol | ogia (20 | 24) 67:2375–2392
+4. | Younossi ZM | , | Paik JM, S | tepanov | a M, Ong | J, Alqaht | ani S, Henry | | | - Patients with ca | rdiovascular | disease. | J | Hepatol | 78(6):1089–104.
+| L (2024) Cl | in | ical profil | es and | mortality | rates are | similar for | | | https://d oi.o rg/1 0 | .1 016/j.j hep | .2 023.0 3 | .0 | 23 |
+| metabolic dy | sf | unction-as | sociated | steatotic | liver dise | ase and non- | | 7. | Burra P, Becchetti | C, Germani | G (2020) | N | AFLD a | nd liver transplan-
+| alcoholic fat | ty | liver disea | se. J He | patol. http | s://d oi.o r | g/1 0.1 016/j. | | | tation: Disease bu | rden, curren | t manage | me | nt and f | uture challenges.
+| jhep.2 024.0 1 | .0 | 14 | | | | | | | JHEP Rep 2(6):10 | 0192. https: | // doi. org/ 1 | 0. | 1016/j. j | hepr. 2020. 100192
+5. | OCEBM Le | vel | s of Evide | nce Wo | rking Gro | up. “The | Oxford 2011 | | 8. | Karlas T, Petroff | D, Sasso M | et al (20 | 17 | ) Indivi | dual patient data
+| Levels of Ev | id | ence”. Ox | ford Ce | ntre for E | vidence- | Based Medi- | | | meta-analysis of c | ontrolled a | ttenuation | p | aramete | r (CAP) technol-
+| cine. 2011. | A | vailable fr | om: htt | ps://w ww. | c ebm.o x. | a c.u k/r esou | | | ogy for assessing | steatosis. J | Hepatol | 66 | (5):102 | 2–30. https://d oi.
+| rces/l evels-o | f- | eviden ce/o | cebm-l e | vels-o f-e v | iden ce. | Accessed 27 | | | org/1 0.1 016/j.j he | p.2 016.1 2.0 | 22 | | |
+| Jan 2023 | | | | | | | | | | | | | |
+6. | Tsochatzis E | A | , Watt KD | , VanW | agner LB, | Verna E | C, Berzigotti | P | ubli | sher's Note Spri | nger Natur | e remain | s | neutral | with regard to
+| A (2023) Ev | al | uation of r | ecipien | ts with si | gnificant | comorbidity | j | uris | dictional claims in | published | maps and | in | stitutio | nal affiliations.
+[/TABLE]

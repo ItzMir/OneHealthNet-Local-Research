@@ -1,0 +1,183 @@
+{
+  "source": {
+    "source_code": "PDF-DAA7D522EE21",
+    "title": "Application of digital pathology in liver transplantation",
+    "issuing_organization": "REVIEW_REQUIRED",
+    "version": "REVIEW_REQUIRED",
+    "jurisdiction": "REVIEW_REQUIRED",
+    "source_url": "",
+    "license_note": "STAGING ONLY — confirm source metadata and reuse rights before import.",
+    "reuse_permission_status": "pending_review",
+    "permission_reference": ""
+  },
+  "excerpts": [
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 1",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\nApplication of digital pathology in liver transplantation\nTo the Editor: and acute rejection? Clinically, these are more signiﬁcant\nGambella et al.1 proposed a novel approach to assess donor concerns and serve as crucial criteria for assessing the\nliver steatosis in liver transplantation by integrating deep method’s clinical signiﬁcance and applicability. Consequently, I\nlearning algorithms with Banff consensus recommendations. propose that the authors conduct further research to juxtapose\nApplying an automated digital algorithm to a series of donor liver this method with these conventional liver transplantation evalbiopsy specimens veriﬁes Banff consensus recommendations’ uation standards to illustrate its merits and drawbacks.\naccuracy and practicability. It establishes a standardized data- The article’s most notable contribution is its utilization of\nset for impartially assessing the donor’s liver’s fat content. Such deep learning algorithms for segmenting and evaluating donor\ndata would be utilized to optimize the allocation and trans- liver fat. However, the article must comprehensively explain the\nplantation effect of the donor’s liver."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 2",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "would be utilized to optimize the allocation and trans- liver fat. However, the article must comprehensively explain the\nplantation effect of the donor’s liver. This is an essential appli- algorithm’s principles and implementation and conduct a\ncation of digital pathology in the ﬁeld of liver transplantation, and comparative analysis with other established digital pathology\nit is a signiﬁcant contribution. Nevertheless, I would also like to methods. For instance, are there alternative image analysis\nhighlight a few deﬁciencies in the article. techniques that yield comparable or superior outcomes, such\nTo begin with, the article’s sample size is relatively limited, as conventional image processing methods that rely on\nconsisting of a mere 292 donor liver biopsy specimens, of threshold, morphology, texture, color, and so forth, or sophiswhich the majority (75%) contain fat content below 30%. This ticated image segmentation techniques that utilize alternative\nmay restrict the generalizability and applicability of this method deep learning architectures like Mask R-CNN,7 DeepLab,8 and\nto donor livers containing varying degrees of lipidosis. so on?"
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 3",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ity and applicability of this method deep learning architectures like Mask R-CNN,7 DeepLab,8 and\nto donor livers containing varying degrees of lipidosis. so on? Can the algorithm be applied to various image condiFurthermore, additional clinical and pathological characteristics tions, including staining, magniﬁcation, and resolution? Does\nof the donor’s liver, including but not limited to age, gender, the algorithm demand substantial computational resources and\nbody mass index, blood glucose, blood lipids, transaminase, quantity of annotation data? Does the algorithm support visuand degree of ﬁbrosis, are not mentioned in the article. These alization and interpretability? These are critical areas of concern\nfactors could impact the quality and efﬁcacy of the donor liver and challenges within the domain of digital pathology, and\nduring transplantation.2 Therefore, I recommend that the au- these issues are also crucial components in assessing the althors increase the sample size in future research and incor- gorithm’s scientiﬁc and technical merits."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 4",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ese issues are also crucial components in assessing the althors increase the sample size in future research and incor- gorithm’s scientiﬁc and technical merits. Hence, I propose that\nporate a more signiﬁcant number of obese liver donors and the authors expound upon the algorithm’s underlying principles\ndonor liver characteristics that are more pertinent to the efﬁ- and implementation in subsequent investigations and conduct\ncacy and robustness of this method. a comparative analysis with alternative digital pathology\nWhen investigating the utilization of digital pathology in the techniques.\nliver transplantation domain, we emphasize sample size and Moreover, in contemporary research, obtaining replication\nrepresentativeness concerns. Prior research has demonstrated and transparency in AI modeling is an urgent challenge that\nthe importance of sufﬁcient sample size when developing deep must be resolved immediately. To accomplish this, we suggest\nlearning models that can generalize widely."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 5",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "mportance of sufﬁcient sample size when developing deep must be resolved immediately. To accomplish this, we suggest\nlearning models that can generalize widely. An investigation implementing a set of standardized criteria for input data (e.g.,\nexamining the application of deep learning to identify micro- how images are obtained, processed, and stored), processing\nsatellite instability in colorectal tumors, for instance, analyzed criteria (e.g., data segmentation, performance evaluation met-\n8,836 tumor samples.3 A deep learning model was trained rics, model optimization strategies), and output result criteria\nusing data from 1,225 patients with gastric cancer in another (e.g., how AI model prediction outcomes are interpreted and\nstudy.4 The model was subsequently validated using data from represented). The process of staining standardization by\n753 patients with gastric cancer in two cohorts. These exam- employing GAN in the study by Gambella et al.1 ensured color\nples demonstrate the importance of selecting a sample set that and luminance uniformity across slides, a crucial step in\nis both sufﬁciently large and diverse to guarantee the validity enhancing model performance and dependability. Implementand accuracy of AI models when assessing liver pathology."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 6",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ly large and diverse to guarantee the validity enhancing model performance and dependability. Implementand accuracy of AI models when assessing liver pathology. ing these standardization measures will not only improve the\nFurthermore, the article’s primary conclusion relies on the study’s transparency, but it will also facilitate the replication\nsubstantial correspondence between deep learning algorithms and validation of ﬁndings by other researchers, thereby proand Banff consensus recommendations rather than being pelling the ﬁeld of digital pathology in liver transplantation\ncompared to conventional evaluation standards for liver evaluation forward.\ntransplantation. Regarding the donor risk index5 or the donor In conclusion, the article by Gambella et al. is a signiﬁcant\nliver survival index,6 is there a correlation between the lipid endeavor, as it introduces a novel approach to assessing donor\ncontent of the donor liver and either statistic? Is there a cor- liver steatosis during liver transplantation and a fresh concept\nrelation between the lipid content of the donor liver and various for the practical implementation of digital pathology in this\nlong-term outcomes following liver transplantation, including domain."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 7",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "the donor liver and various for the practical implementation of digital pathology in this\nlong-term outcomes following liver transplantation, including domain. Conversely, the article does possess certain debut not limited to chronic transplant liver disease, early trans- ﬁciencies that necessitate reﬁnement and perfection in subseplant dysfunction, primary non-function, patient survival rate, quent investigations.\nJournal of Hepatology, September 2024. vol. 81 j e112–e113\n[TABLE 1]\nLetter to the Editor |\nApplication of digital pathol | ogy in liver transplantation\nTotheEditor: | and acute rejection? Clinically, these are more significant\nGambella et al.1 proposed a novel approach to assess donor | concerns and serve as crucial criteria for assessing the\nliver steatosis in liver transplantation by integrating deep | method’sclinicalsignificanceandapplicability.Consequently,I\nlearning algorithms with Banff consensus recommendations."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 8",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "iver transplantation by integrating deep | method’sclinicalsignificanceandapplicability.Consequently,I\nlearning algorithms with Banff consensus recommendations. | proposethattheauthorsconductfurtherresearchtojuxtapose\nApplyinganautomateddigitalalgorithmtoaseriesofdonorliver | this method with these conventional liver transplantation evalbiopsyspecimensverifiesBanffconsensusrecommendations’ | uationstandardstoillustrateits meritsanddrawbacks.\naccuracyandpracticability.Itestablishesastandardizeddata- | The article’s most notable contribution is its utilization of\nsetforimpartiallyassessingthedonor’sliver’sfatcontent.Such | deeplearningalgorithmsforsegmentingandevaluatingdonor\ndata would be utilized to optimize the allocation and trans- | liverfat.However,thearticlemustcomprehensivelyexplainthe\nplantationeffectofthedonor’sliver.Thisisanessentialappli- | algorithm’s principles and implementation and conduct a\ncationofdigitalpathologyinthefieldoflivertransplantation,and | comparative analysis with other established digital pathology\nitisasignificantcontribution.Nevertheless,Iwouldalsoliketo | methods. For instance, are there alternative image analysis\nhighlightafewdeficienciesinthearticle."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 9",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "itisasignificantcontribution.Nevertheless,Iwouldalsoliketo | methods. For instance, are there alternative image analysis\nhighlightafewdeficienciesinthearticle. | techniques that yield comparable or superior outcomes, such\nTo begin with, the article’s sample size is relatively limited, | as conventional image processing methods that rely on\nconsisting of a mere 292 donor liver biopsy specimens, of | threshold, morphology, texture, color, and so forth, or sophiswhich the majority (75%) contain fat content below 30%. This | ticated image segmentation techniques that utilize alternative\nmayrestrictthegeneralizabilityandapplicabilityofthismethod | deeplearningarchitectureslikeMaskR-CNN,7DeepLab,8and\nto donor livers containing varying degrees of lipidosis. | so on? Can the algorithm be applied to various image condiFurthermore,additionalclinicalandpathologicalcharacteristics | tions, including staining, magnification, and resolution? Does\nof the donor’s liver, including but not limited to age, gender, | thealgorithmdemandsubstantialcomputationalresourcesand\nbody mass index, blood glucose, blood lipids, transaminase, | quantity of annotation data? Does the algorithm support visuand degree of fibrosis, are not mentioned in the article."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 10",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ood glucose, blood lipids, transaminase, | quantity of annotation data? Does the algorithm support visuand degree of fibrosis, are not mentioned in the article. These | alizationandinterpretability?Thesearecriticalareasofconcern\nfactorscouldimpactthequalityandefficacyofthedonorliver | and challenges within the domain of digital pathology, and\nduring transplantation.2 Therefore, I recommend that the au- | these issues are also crucial components in assessing the althors increase the sample size in future research and incor- | gorithm’sscientificandtechnicalmerits.Hence,Iproposethat\nporate a more significant number of obese liver donors and | theauthorsexpounduponthealgorithm’sunderlyingprinciples\ndonor liver characteristics that are more pertinent to the effi- | andimplementationinsubsequentinvestigations andconduct\ncacyandrobustnessofthismethod."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 11",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "nciples\ndonor liver characteristics that are more pertinent to the effi- | andimplementationinsubsequentinvestigations andconduct\ncacyandrobustnessofthismethod. | a comparative analysis with alternative digital pathology\nWheninvestigating theutilization ofdigital pathology inthe | techniques.\nliver transplantation domain, we emphasize sample size and | Moreover, in contemporary research, obtaining replication\nrepresentativenessconcerns.Priorresearchhasdemonstrated | and transparency in AI modeling is an urgent challenge that\ntheimportanceofsufficientsamplesizewhendevelopingdeep | mustberesolvedimmediately.Toaccomplishthis,wesuggest\nlearning models that can generalize widely."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 12",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "ge that\ntheimportanceofsufficientsamplesizewhendevelopingdeep | mustberesolvedimmediately.Toaccomplishthis,wesuggest\nlearning models that can generalize widely. An investigation | implementingasetofstandardizedcriteriaforinputdata(e.g.,\nexamining the application of deep learning to identify micro- | how images are obtained, processed, and stored), processing\nsatellite instability in colorectal tumors, for instance, analyzed | criteria (e.g., data segmentation, performance evaluation met-\n8,836 tumor samples.3 A deep learning model was trained | rics, model optimization strategies), and output result criteria\nusing data from 1,225 patients with gastric cancer in another | (e.g., how AI model prediction outcomes are interpreted and\nstudy.4Themodelwassubsequentlyvalidatedusingdatafrom | represented). The process of staining standardization by\n753 patients with gastric cancer in two cohorts. These exam- | employingGANinthestudybyGambellaetal.1ensuredcolor\nplesdemonstratetheimportanceofselectingasamplesetthat | and luminance uniformity across slides, a crucial step in\nis both sufficiently large and diverse to guarantee the validity | enhancing model performance and dependability. ImplementandaccuracyofAImodelswhenassessingliverpathology."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 13",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "iciently large and diverse to guarantee the validity | enhancing model performance and dependability. ImplementandaccuracyofAImodelswhenassessingliverpathology. | ing these standardization measures will not only improve the\nFurthermore, the article’s primary conclusion relies on the | study’s transparency, but it will also facilitate the replication\nsubstantialcorrespondencebetweendeeplearningalgorithms | and validation of findings by other researchers, thereby proand Banff consensus recommendations rather than being | pelling the field of digital pathology in liver transplantation\ncompared to conventional evaluation standards for liver | evaluationforward.\ntransplantation. Regarding the donor risk index5 or the donor | In conclusion, the article by Gambella et al. is a significant\nliver survival index,6 is there a correlation between the lipid | endeavor,asitintroducesanovelapproachtoassessingdonor\ncontent of the donor liver and either statistic? Is there a cor- | liver steatosis during liver transplantation and a fresh concept\nrelationbetweenthelipidcontentofthedonorliverandvarious | for the practical implementation of digital pathology in this\nlong-term outcomes following liver transplantation, including | domain."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 1 · passage 14",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "fthedonorliverandvarious | for the practical implementation of digital pathology in this\nlong-term outcomes following liver transplantation, including | domain. Conversely, the article does possess certain debut not limited to chronic transplant liver disease, early trans- | ficienciesthatnecessitaterefinementandperfectioninsubseplant dysfunction, primary non-function, patient survival rate, | quentinvestigations.\n[/TABLE]"
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 1",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\nYang Li,† Received 19 February 2024; Received in revised form 19 March 2024;\nFengQi Yang,† Accepted 20 March 2024; Available online 26 March 2024\nKai Liu* https://doi.org/10.1016/j.jhep.2024.03.024\nComprehensive pediatrics & Pulmonary and Critical Care Medicine, © 2024 European Association for the Study of the Liver. Published by\nKunming Children’s Hospital, No.28, Shulin Street, Kunming 650103, Elsevier B.V. All rights reserved.\nYunnan Province, China\n*Corresponding author. Address: Comprehensive pediatrics &\nPulmonary and Critical Care Medicine, Kunming Children’s Hospital,\nShulin Street 28, Kunming, 650103, China. †These authors contributed equally to the work.\nE-mail address: ynkmlk@foxmail.com (K. Liu)\nFinancial support References\nThe authors did not receive any ﬁnancial support to produce this manuscript. [1] Gambella A, Salvi M, Molinaro L, et al. Improved assessment of donor liver\nsteatosis using Banff consensus recommendations and deep learning algorithms. J Hepatol 2024;80:495–504.\n[2] Dutkowski P, Schlegel A, Müllhaupt B, et al. Current and future trends in liver\nConﬂicts of interest transplantation in Europe. Liver Transpl 2018;24:282–294.\nThe authors declare no conﬂicts of interest. [3] Echle A, Grabsch HI, Quirke P, et al."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 2",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "cts of interest transplantation in Europe. Liver Transpl 2018;24:282–294.\nThe authors declare no conﬂicts of interest. [3] Echle A, Grabsch HI, Quirke P, et al. Clinical-grade detection of microsatellite\nPlease refer to the accompanying ICMJE disclosure forms for further details. instability in colorectal tumors by deep learning. Gastroenterology\n2020;159(4):1406–1416.e11. https://doi.org/10.1053/j.gastro.2020.06.021.\n[4] Jiang Y, Liang X, Wang W, et al. Noninvasive prediction of occult peritoneal\nAuthors’ contributions metastasis in gastric cancer using deep learning. JAMA Netw Open 2021;4(1):\ne2032269. https://doi.org/10.1001/jamanetworkopen.2020.32269. Published\nAll authors read and approved the ﬁnal version of the manuscript. 2021 Jan 4.\n[5] Feng S, Goodrich NP, Bragg-Gresham JL, et al. Characteristics associated\nwith liver graft failure: the concept of a donor risk index. Am J Transpl\nData availability statement 2006;6:783–790.\n[6] Durand F, Renz JF, Alkofer B, et al. Report of the Paris consensus meeting onThe data underlying this article will be shared by the corresponding author on\nexpanded criteria donors in liver transplantation. Liver Transpl 2008;14:reasonable request."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 3",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "derlying this article will be shared by the corresponding author on\nexpanded criteria donors in liver transplantation. Liver Transpl 2008;14:reasonable request. No data were generated during the writing of this study.\n1694–1707.\n[7] He K, Gkioxari G, Dollár P, et al. Mask R-CNN. IEEE Trans Pattern Anal Mach\nIntell 2020;42:386–397.\nSupplementary data [8] Chen LC, Papandreou G, Kokkinos I, et al. DeepLab: semantic image segSupplementary data to this article can be found online at https://doi.org/10.1016/ mentation with deep convolutional nets, atrous convolution, and fully conj.jhep.2024.03.024. nected CRFs. IEEE Trans Pattern Anal Mach Intell 2018;40:834–848.\nJournal of Hepatology, September 2024. vol."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 4",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "rous convolution, and fully conj.jhep.2024.03.024. nected CRFs. IEEE Trans Pattern Anal Mach Intell 2018;40:834–848.\nJournal of Hepatology, September 2024. vol. 81 j e112–e113 e113\n[TABLE 1]\nYangLi,† | Re | ceived19February2024;Receivedinrevisedform19March2024;\nFengQiYang,† | | Accepted20March2024;Availableonline26March2024\nKaiLiu* | | https://doi.org/10.1016/j.jhep.2024.03.024\nComprehensivepediatrics&PulmonaryandCriticalCareMedicine, | © | 2024EuropeanAssociationfortheStudyoftheLiver.Publishedby\nKunmingChildren’sHospital,No.28,ShulinStreet,Kunming650103, | | ElsevierB.V.Allrightsreserved.\nYunnanProvince,China | |\n*Correspondingauthor.Address:Comprehensivepediatrics& | |\nPulmonaryandCriticalCareMedicine,KunmingChildren’sHospital, | |\nShulinStreet28,Kunming,650103,China. | †Th | eseauthorscontributedequallytothework.\nE-mailaddress:ynkmlk@foxmail.com(K.Liu) | |\nFinancialsupport | Re | ferences\nTheauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 5",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "quallytothework.\nE-mailaddress:ynkmlk@foxmail.com(K.Liu) | |\nFinancialsupport | Re | ferences\nTheauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | [1] | GambellaA,SalviM,MolinaroL,etal.Improvedassessmentofdonorliver\n| | steatosisusingBanffconsensusrecommendationsanddeeplearningalgo-\n| | rithms.JHepatol2024;80:495–504.\nfl | [2] | DutkowskiP,SchlegelA,MüllhauptB,etal.Currentandfuturetrendsinliver\nCon ictsofinterest | | transplantationinEurope.LiverTranspl2018;24:282–294.\nTheauthorsdeclarenoconflictsofinterest. | [3] | EchleA,GrabschHI,QuirkeP,etal.Clinical-gradedetectionofmicrosatellite\nPleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | | instability in colorectal tumors by deep learning. Gastroenterology\n| | 2020;159(4):1406–1416.e11.https://doi.org/10.1053/j.gastro.2020.06.021.\n| [4] | JiangY,LiangX,WangW,etal.Noninvasivepredictionofoccultperitoneal\nAuthors’contributions | | metastasisingastriccancerusingdeeplearning.JAMANetwOpen2021;4(1):\n| | e2032269. https://doi.org/10.1001/jamanetworkopen.2020.32269. Published\nAllauthorsreadandapprovedthefinalversionofthemanuscript. | | 2021Jan4.\n| [5] | FengS,GoodrichNP,Bragg-GreshamJL,etal.Characteristicsassociated\n| | with liver graft failure: the concept of a donor risk index."
+    },
+    {
+      "section_title": "Application of digital pathology in liver transplantation · PDF page 2 · passage 6",
+      "page_reference": "localpdf://Application-of-digital-pathology-in-liver-transpla.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "nuscript. | | 2021Jan4.\n| [5] | FengS,GoodrichNP,Bragg-GreshamJL,etal.Characteristicsassociated\n| | with liver graft failure: the concept of a donor risk index. Am J Transpl\nDataavailabilitystatement | | 2006;6:783–790.\nThedataunderlyingthisarticlewillbesharedbythecorrespondingauthoron | [6] | DurandF,RenzJF,AlkoferB,etal.ReportoftheParisconsensusmeetingon\nreasonablerequest.Nodataweregeneratedduringthewritingofthisstudy. | | expanded criteria donors in liver transplantation. Liver Transpl 2008;14:\n| | 1694–1707.\n| [7] | HeK,GkioxariG,DollárP,etal.MaskR-CNN.IEEETransPatternAnalMach\n| | Intell2020;42:386–397.\nSupplementarydata | [8] | ChenLC,PapandreouG,KokkinosI,etal.DeepLab:semanticimagesegSupplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | | mentation with deep convolutional nets, atrous convolution, and fully conj.jhep.2024.03.024. | | nectedCRFs.IEEETransPatternAnalMachIntell2018;40:834–848.\n[/TABLE]"
+    }
+  ],
+  "recommendations": [],
+  "document_metadata": {
+    "file_name": "Application-of-digital-pathology-in-liver-transpla.pdf",
+    "file_sha256": "daa7d522ee21fab3cc402845b64c92cb596b47bb1202db1ac7b24f2bed5dae64",
+    "file_size_bytes": 319219,
+    "page_count": 2,
+    "pages_with_extractable_text": 2,
+    "pages_ocr": [],
+    "pages_needing_visual_review": [
+      2
+    ],
+    "pages_with_embedded_images": [
+      2
+    ],
+    "total_extracted_characters": 18257,
+    "excerpt_count": 20,
+    "ocr_requested": false,
+    "status": "ok",
+    "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+    "page_details": [
+      {
+        "page_number": 1,
+        "extraction_method": "text_layer",
+        "character_count": 12690,
+        "table_count": 1,
+        "embedded_image_count": 0,
+        "needs_visual_review": false,
+        "ocr_or_render_note": ""
+      },
+      {
+        "page_number": 2,
+        "extraction_method": "text_layer",
+        "character_count": 5567,
+        "table_count": 1,
+        "embedded_image_count": 1,
+        "needs_visual_review": true,
+        "ocr_or_render_note": ""
+      }
+    ],
+    "staging_only": true
+  },
+  "workflow_status": "staging_only_not_importable",
+  "review_flags": {
+    "source_metadata_review_required": true,
+    "reuse_permission_review_required": true,
+    "clinical_excerpt_review_required": true,
+    "flowchart_and_table_visual_review_required": true
+  }
+}

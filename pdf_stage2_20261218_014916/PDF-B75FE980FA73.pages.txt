@@ -1,0 +1,922 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Research Article
+Liver Transplantation
+Transplant beneﬁt-based offering of deceased donor livers in
+the United Kingdom
+Authors
+Elisa Allen, Rhiannon Taylor, Alexander Gimson, Douglas Thorburn
+Correspondence
+elisa.allen@nhsbt.nhs.uk (E. Allen).
+Graphical abstract
+Pre-national liver offering scheme Post-national liver offering scheme
+The donor liver is offered The donor liver is offered
+to the local centre to the patient with the
+The centre decides the highest predicted
+patient to transplant - transplant benefit (highest
+generally, by highest need need and utility)
+Less patients die on the waiting list and
+their survival post-transplantation is preserved
+post-NLOS compared with pre-NLOS
+100
+18 months post (n = 1,489)
+95 91 (89, 94)
+(%) 18 months prior (n = 1,395)
+listing 90 86 (83, 89)
+from
+85 Survival
+80
+Log-rank p value = 0.0049
+75
+Transplant centre Waiting-list patient 0 1 2 3 4 5 6 Transplant centre Waiting-list patient
+Months post-listing
+Donor after brain death liver
+Donor zone High-need waiting-list patient Survival from listing of the population is significantly Donor after brain death liver Highest-needutility waiting-listhighest-patient
+greater in the post- period compared with pre-NLOS
+Highlights Impact and implications
+In 2018 the UK introduced a beneﬁt-based scheme to offer The National Liver Offering Scheme (NLOS) was introduced in
+deceased donor livers. the UK in 2018 to increase transparency of the deceased donor
+liver offering process, maximise the overall survival of the
+Beneﬁt is predicted using a patient’s need for, and the utility
+waiting list population, and improve equity of access to liver
+of, a transplant.
+transplantation. To our knowledge, it is the ﬁrst scheme that
+The novelty of the scheme relates to the incorporation of offers organs based on statistical prediction of transplant
+predicted utility. beneﬁt: the transplant beneﬁt score. The results are important
+to the transplant community – from healthcare practitioners to
+The scheme reduces waiting-list mortality and preserves patients – and demonstrate that, in the ﬁrst two years of NLOS
+post-transplant outcomes. offering, waiting list mortality fell while post-transplant survival
+Life-year gain from transplantation is maximised for the was not negatively impacted, thus delivering on the scheme’s
+waiting list population. objectives. The scheme continues to be monitored to ensure
+that the transplant beneﬁt score remains up-to-date and that
+signals that suggest the possible disadvantage of some patients are investigated.
+https://doi.org/10.1016/j.jhep.2024.03.020
+© 2024 NHS Blood and Transplant. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC
+BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/). J. Hepatol. 2024, 81, 471–478
+[TABLE 1]
+Pre-national liver offering scheme Post-national liver offering scheme The donor liver is offered The donor liver is offered to the local centre to the patient with the The centre decides the highest predicted patient to transplant - transplant benefit (highest generally, by highest need need and utility) Less patients die on the waiting list and their survival post-transplantation is preserved post-NLOS compared with pre-NLOS 100 18 months post (n = 1,489) 95 91 (89, 94) 18 months prior (n = 1,395) )%( 90 gnitsil 86 (83, 89) morf lavivruS 85 80 Log-rank p value = 0.0049 75 Transplant centre Waiting-list patient 0 1 2 3 4 5 6 Transplant centre Waiting-list patient Months post-listing Donor after brain death liver High-need waiting-list patient Survival from listing of the population is significantly Donor after brain death liver Highest-need highest- Donor zone greater in the post- period compared with pre-NLOS utility waiting-list patient |
+| Transplant centre Waiting-list patient Donor after brain death liver High-need waiting-list patient Donor zone
+[/TABLE]
+[TABLE 2]
+Transplant centre Waiting-list patient Donor after brain death liver Highest-need highest- utility waiting-list patient
+[/TABLE]
+[TABLE 3]
+aiting-list patient
+ghest-need highest- lity waiting-list patient
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+Liver Transplantation
+Transplant beneﬁt-based offering of deceased donor livers in
+the United Kingdom
+Elisa Allen1,*, Rhiannon Taylor1, Alexander Gimson2, Douglas Thorburn3
+Journal of Hepatology 2024. vol. 81 j 471–478
+Background & Aims: The National Liver Offering Scheme (NLOS) was introduced in the UK in 2018 to offer livers from deceased
+donors to patients on the national waiting list based, for most patients, on calculated transplant beneﬁt. Before NLOS, livers were
+offered to transplant centres by geographic donor zones and, within centres, by estimated recipient need for a transplant.
+Methods: UK Transplant Registry data on patient registrations and transplants were analysed to build statistical models for
+survival on the list (M1) and survival post-transplantation (M2). A separate cohort of registrations – not seen by the models before –
+was analysed to simulate what liver allocation would have been under M1, M2 and a transplant beneﬁt score (TBS) model
+(combining both M1 and M2), and to compare these allocations to what had been recorded in the UK Transplant Registry. The
+number of deaths on the waiting list and patient life years were used to compare the different simulation scenarios and to select
+the optimal allocation model. Registry data were monitored, pre- and post-NLOS, to understand the performance of the scheme.
+Results: The TBS was identiﬁed as the optimal model to offer donation after brain death (DBD) livers to adult and large paediatric
+elective recipients. In the ﬁrst 2 years of NLOS, 68% of DBD livers were offered using the TBS to this type of recipient. Monitoring
+data indicate that mortality on the waiting list post-NLOS signiﬁcantly decreased compared with pre-NLOS (p <0.0001), and that
+patient survival post-listing was signiﬁcantly greater post- compared to pre-NLOS (p = 0.005).
+Conclusions: In the ﬁrst two years of NLOS offering, waiting list mortality fell while post-transplant survival was not negatively
+impacted, delivering on the scheme’s objectives.
+© 2024 NHS Blood and Transplant. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access
+article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction for a transplant) were distributed based on locality of the donor
+and past transplant activity of centres. Donor hospitals
+Liver transplantation is currently the only treatment for endbelonged to a transplant centre’s locality (or donor zone) based
+stage liver failure. The number of deceased liver donors and
+on the share of patients registered for a transplant in that centre
+transplants increased in the UK over recent years (except
+relative to the national number of elective adult registrations;
+during the COVID-19 pandemic) with 823 transplants pershare of donors and share of registrations was balanced. Upon
+formed in 2021/22 compared to 784 in 2012/13. Despite this,
+receiving an offer, the centres used to prioritise recipients
+an important proportion of patients die or become too sick
+within their local waiting list using the United Kingdom Endwhile waiting. Of 1,046 new elective liver-only registrations in
+Stage Liver Disease (UKELD) score5 (supplementary data), an
+the UK between April 2019 and March 2020, 52 (5%) patients
+indicator of disease severity where higher values correspond todied within 6 months after joining the transplant list,2 with
+patients who are more seriously ill (see Table S1 for a comequivalent ﬁgures being 82 (8%) and 71 (7%) in 2016/17 and
+parison of the UKELD score with other commonly used scores).2017/18, respectively.3,4
+Offers were made to centres rather than to named individuals. If
+The National Liver Offering Scheme (NLOS) was introduced
+the local centre declined the offer for all patients on its list, the
+in the UK on 20 March 2018 for all donation after brain death
+organ would be offered to centres in other regions in the
+(DBD) livers, with the aim of nationalising liver offering across
+country, based on proximity (for donation after circulatory
+the UK, increasing transparency and objectivity of the offering
+death [DCD]) or lowest recent transplant activity (for DBD;
+process, maximising the overall survival of the waiting list
+Fig. S1). It was recognised that recipients with similar poor
+population (whether before or after transplant), and improving
+predicted survival on the waiting list and a good prognosis after
+equity of access to transplantation. Before NLOS, livers for
+receiving the transplant (utility) did not have equity of access to
+adult elective recipients (who comprise most recipients waiting
+Keywords: Liver transplantation; transplant beneﬁt; equity of access; organ donation after brain death; organ donation after circulatory death; survival on
+the waiting list; survival post-transplantation; organ offering and allocation.
+Received 8 September 2023; received in revised form 23 February 2024; accepted 11 March 2024; available online 21 March 2024
+* Corresponding author. Address: Fox Den Road, Stoke Gifford, Bristol, BS34 8RR, UK; Tel.: +44(0)1179757588.
+E-mail address: elisa.allen@nhsbt.nhs.uk (E. Allen).
+https://doi.org/10.1016/j.jhep.2024.03.020
+Journal of Hepatology, September 2024. vol. 81 j 471–478
+[TABLE 1]
+Research Article
+LiverTransplantation
+Transplant benefit-based offering of deceased donor livers in
+the United Kingdom
+ElisaAllen1,*,RhiannonTaylor1,AlexanderGimson2,DouglasThorburn3
+JournalofHepatology 2024.vol.81j471–478
+Background&Aims:TheNationalLiverOfferingScheme(NLOS)wasintroducedintheUKin2018toofferliversfromdeceased
+donorstopatientsonthenationalwaitinglistbased,formostpatients,oncalculatedtransplantbenefit.BeforeNLOS,liverswere
+offeredto transplantcentresbygeographicdonorzonesand,withincentres,byestimatedrecipientneedforatransplant.
+Methods: UK Transplant Registry data on patient registrations and transplants were analysed to build statistical models for
+survivalonthelist(M1)andsurvivalpost-transplantation(M2).Aseparatecohortofregistrations–notseenbythemodelsbefore–
+was analysed to simulate what liver allocation would have been under M1, M2 and a transplant benefit score (TBS) model
+(combining bothM1 andM2),andto comparethese allocations to whathadbeenrecorded in theUK TransplantRegistry.The
+numberofdeathsonthewaitinglistandpatientlifeyearswereusedtocomparethedifferentsimulationscenariosandtoselect
+theoptimalallocationmodel.Registrydataweremonitored,pre-andpost-NLOS,tounderstandtheperformanceofthescheme.
+Results:TheTBSwasidentifiedastheoptimalmodeltoofferdonationafterbraindeath(DBD)liverstoadultandlargepaediatric
+electiverecipients.Inthefirst2yearsofNLOS,68%ofDBDliverswereofferedusingtheTBStothistypeofrecipient.Monitoring
+dataindicatethatmortalityonthewaitinglistpost-NLOSsignificantlydecreasedcomparedwithpre-NLOS(p<0.0001),andthat
+patientsurvivalpost-listing wassignificantlygreaterpost- comparedto pre-NLOS(p=0.005).
+Conclusions: In the first two years of NLOS offering, waiting list mortality fell while post-transplant survival was not negatively
+impacted,deliveringonthescheme’sobjectives.
+©2024NHSBloodandTransplant.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.Thisisanopenaccess
+articleundertheCCBY-NC-NDlicense(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction foratransplant)weredistributedbasedonlocalityofthedonor
+and past transplant activity of centres. Donor hospitals
+Liver transplantation is currently the only treatment for end- ’
+belongedtoatransplantcentreslocality(ordonorzone)based stage liver failure. The number of deceased liver donors and
+ontheshareofpatientsregisteredforatransplantinthatcentre transplants increased in the UK over recent years (except
+relative to the national number of elective adult registrations; during the COVID-19 pandemic) with 823 transplants pershareofdonorsandshareofregistrationswasbalanced.Upon formed in 2021/22 compared to 784 in 2012/13. Despite this,
+receiving an offer, the centres used to prioritise recipients an important proportion of patients die or become too sick
+within their local waiting list using the United Kingdom End- while waiting. Of 1,046 new elective liver-only registrations in
+5
+Stage Liver Disease (UKELD) score (supplementary data), an the UK between April 2019 and March 2020, 52 (5%) patients
+indicatorofdiseaseseveritywherehighervaluescorrespondto died within 6 months after joining the transplant list,2 with
+patients who are more seriously ill (see Table S1 for a com- equivalent figures being 82 (8%) and 71 (7%) in 2016/17 and
+parisonoftheUKELDscorewithothercommonlyusedscores). 2017/18,respectively.3,4
+Offersweremadetocentresratherthantonamedindividuals.If TheNationalLiverOfferingScheme(NLOS)wasintroduced
+thelocalcentredeclinedtheofferforallpatientsonitslist,the in the UK on 20 March 2018 for all donation after brain death
+organ would be offered to centres in other regions in the (DBD) livers, with the aim of nationalising liver offering across
+country, based on proximity (for donation after circulatory the UK, increasing transparencyand objectivity of the offering
+death [DCD]) or lowest recent transplant activity (for DBD; process, maximising the overall survival of the waiting list
+Fig. S1). It was recognised that recipients with similar poor population (whether before or after transplant), and improving
+predictedsurvivalonthewaitinglistandagoodprognosisafter equity of access to transplantation. Before NLOS, livers for
+receivingthetransplant(utility)didnothaveequityofaccessto
+adultelectiverecipients(whocomprisemostrecipientswaiting
+Keywords:Livertransplantation;transplantbenefit;equityofaccess;organdonationafterbraindeath;organdonationaftercirculatorydeath;survivalon
+thewaitinglist;survivalpost-transplantation;organofferingandallocation.
+Received8September2023;receivedinrevisedform23February2024;accepted11March2024;availableonline21March2024
+* Correspondingauthor.Address:FoxDenRoad,StokeGifford,Bristol,BS348RR,UK;Tel.:+44(0)1179757588.
+E-mailaddress:elisa.allen@nhsbt.nhs.uk(E.Allen).
+https://doi.org/10.1016/j.jhep.2024.03.020
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Transplant beneﬁt-based offering in the UK
+transplantation due to the geographic nature of the old offer- Registry (UKTR) held by NHS Blood and Transplant (NHSBT) as
+ing scheme. of 9 June 2014 for M1, and as of 6 July 2014 for M2 (cohort
+Early proposals to develop a ‘Universal Liver Transplant sizes: nM1,NC = 3,859, nM1,C = 660, nM2,NC = 2,495, nM2,C = 430).
+Allocation Scheme’ were being discussed by the UK liver How NHSBT uses patient information is described in22 and the
+transplant community as early as 2008.6 A ﬁrst version of the supplementary methods.
+NLOS was presented to the community in 2012 at a Consensus A simulation cohort mimicked the allocation of liver donors
+Conference where it was concluded that more statistical work to recipients according to hypothetical offering scenarios and
+was needed before any change could be introduced and that compared these modelled approaches with the actual organ
+the concept of ‘utility’ should be investigated. A working unit of allocation observed for the organs utilised during the study
+the UK Liver Advisory Group (LAG) was formed in 2013 to period (DBD and DCD). The cohort comprised all UK adult
+compare the existing centre-based scheme with prioritisation elective NHS Group 1 registrations for a liver-only transplant
+of recipients by risk of death or drop out from the waiting list active on the waiting list between 1 January and 31 December
+due to clinical deterioration (need-based offering), prioritisation 2013, including new registrations made during 2013. A total of
+by probability of survival after transplantation (utility-based of- 51 registrations were excluded (see the supplementary data)
+fering) and prioritisation by net life years gained from trans- resulting in a ﬁnal simulation cohort of 1,287 registrations and
+plantation (beneﬁt-based offering). The journey to developing, 629 donors.
+implementing, and monitoring a NLOS for the UK has been
+lengthy and challenging. This paper describes the algorithms Monitoring the impact of the NLOS
+that were set up in the UK to offer DBD livers under the NLOS Data on waiting list and transplants were obtained from the
+and our monitoring of them. It also brieﬂy presents monitoring UKTR as at 20 March 2020 or 16 April 2020, depending on the
+data on the offering of DCD livers, which have thus far feature of the offering scheme examined, with little expected
+continued to be offered outside the NLOS. We report NLOS variation in data conﬁguration between these dates (Table 1).
+performance up to the start of the COVID-19 pandemic, in The monitoring period included 24 months prior to NLOS
+March 2020, as liver donor and transplant activity in the UK was introduction (20 March 2016 to 19 March 2018) and 24 months
+signiﬁcantly impacted by the pandemic. Up-to-date NLOS post-NLOS (20 March 2018 to 19 March 2020), unless otherperformance data are available online.1 We ﬁnish off by com- wise speciﬁed.
+menting on recent (post-pandemic) performance and
+describing recent developments introduced to the scheme Statistical methods
+in October 2022.
+Further information on the software and methods used are
+provided in the supplementary CTAT table.
+Materials and methods
+NLOS development
+Study populations
+Modelling survival on the waiting list
+NLOS development
+Cox proportional hazard regression methods were used to
+Two types of statistical models were developed; (1) survival on
+model time from patient registration to death on the list or
+the waiting list – prioritising those with the shortest predicted
+removal from the list due to deteriorating condition, up to 5
+survival and (2) survival post-liver transplantation – prioritising
+years post-registration (M1), independently for the cancer and
+those with the longest predicted survival. The cohort for the
+non-cancer sub-cohorts. Removals from the waiting list due to
+survival on the waiting list model (M1) comprised all adult (aged
+improved condition or registrations that had not yet ended at
+>−17 years) elective NHS Group 17 registrations for a liver-only the time of analysis were censored. Patients who survived more
+transplant in the UK. The cohort for the survival postthan 5 years on the list were censored at 5 years as this length
+transplantation model (M2) included all adult elective NHS
+of follow-up was deemed appropriate for the purposes of the
+Group 1 liver-only transplants in the UK using deceased donors
+analysis. Registrations ending in transplantation were infor-
+(either DBD or DCD). The M1 and M2 cohorts were split into
+matively censored because donor livers were allocated basedtwo sub-cohorts based on whether the recipient had cancer1 as
+on greatest need during the considered period. Therefore,
+an indication for transplantation, or not, as reported at time of
+transplanted patients are censored from the study when their
+registration or transplant, respectively. For the development
+risk of death is high which means that treating their time to
+cohorts, the period of elective patient registrations was 1
+transplant simply as non-events may result in overoptimistic
+January 2006 to 31 December 2012 for the non-cancer (NC)
+survival estimates. Inverse probability of censoring weights
+sub-cohort and 1 January 2009 to 31 December 2012 for the
+were used to account for informative censoring,8 as recomcancer (C) sub-cohort (as some cancer parameters were not
+mended by.9,23 The probability of censoring was estimated
+collected previously). Registrations ending in living, or domino,
+from a survival model with a Weibull parameterisation where
+donor transplantation as well as multi-organ registrations were
+informative censoring (i.e. transplantation within 5 years) was
+excluded from M1. Data were obtained from the UK Transplant
+the event. The explanatory variables in the Weibull model were
+identical to those used in M1. The inverse probability of
+censoring weights were used to weigh the contribution of each
+patient to the partial likelihood of M1 at each event time. To
+1 Cancer indications for elective liver registration at the time of NLOS development account for the additional uncertainty in the model speciﬁcawere hepatocellular carcinoma (non-cirrhotic), hepatocellular carcinoma (cirrhotic),
+cholangiocarcinoma, hepatoblastoma, secondary hepatic malignancy and other primary tion, a robust “sandwich” estimate of the covariance matrix
+hepatic malignancy. was introduced.
+472 Journal of Hepatology, September 2024. vol. 81 j 471–478
+[TABLE 1]
+Transplant benefit-based offering in the UK |
+transplantation due to the geographic nature of the old offer- | Registry(UKTR)heldbyNHSBloodandTransplant(NHSBT)as
+ingscheme. | of 9 June 2014 for M1, and as of 6 July 2014 for M2 (cohort
+‘ |
+Early proposals to develop a Universal Liver Transplant | sizes:n =3,859,n =660,n =2,495,n =430). M1,NC M1,C M2,NC M2,C
+Allocation Scheme’ were being discussed by the UK liver | HowNHSBTusespatientinformationisdescribedin22andthe
+transplant community as early as 2008.6 A first version of the | supplementarymethods.
+NLOSwaspresentedtothecommunityin2012ataConsensus | A simulation cohort mimicked the allocation of liver donors
+Conference where it was concluded that more statistical work | to recipients according to hypothetical offering scenarios and
+was needed before any change could be introduced and that | compared these modelled approaches with the actual organ
+theconceptof‘utility’shouldbeinvestigated.Aworkingunitof | allocation observed for the organs utilised during the study
+the UK Liver Advisory Group (LAG) was formed in 2013 to | period (DBD and DCD). The cohort comprised all UK adult
+compare the existing centre-based scheme with prioritisation | elective NHS Group 1 registrations for a liver-only transplant
+of recipients by risk of death or drop out from the waiting list | activeonthewaitinglistbetween1Januaryand31December
+duetoclinicaldeterioration(need-basedoffering),prioritisation | 2013,includingnewregistrationsmadeduring2013.Atotalof
+byprobability of survivalafter transplantation (utility-based of- | 51 registrations were excluded (see the supplementary data)
+fering) and prioritisation by net life years gained from trans- | resulting in a final simulation cohort of 1,287 registrations and
+plantation (benefit-based offering). The journey to developing, | 629donors.
+implementing, and monitoring a NLOS for the UK has been |
+lengthy and challenging. This paper describes the algorithms | Monitoring theimpactoftheNLOS
+thatweresetupintheUKtoofferDBDliversundertheNLOS | Data on waiting list and transplants were obtained from the
+andourmonitoring ofthem. Italsobrieflypresents monitoring | UKTRasat20March2020or16April2020,dependingonthe
+data on the offering of DCD livers, which have thus far | feature of the offering scheme examined, with little expected
+continued to be offered outside the NLOS. We report NLOS | variation in data configuration between these dates (Table 1).
+performance up to the start of the COVID-19 pandemic, in | The monitoring period included 24 months prior to NLOS
+March2020,asliverdonorandtransplantactivityintheUKwas | introduction(20March2016to19March2018)and24months
+significantly impacted by the pandemic. Up-to-date NLOS | post-NLOS (20 March 2018 to 19 March 2020), unless otherperformance data are available online.1 We finish off by com- | wisespecified.
+menting on recent (post-pandemic) performance and |
+describing recent developments introduced to the scheme | Statistical methods
+inOctober2022. |
+| Further information on the software and methods used are
+| providedinthesupplementaryCTATtable.
+Materials and methods |
+| NLOSdevelopment
+Studypopulations |
+| Modellingsurvivalonthewaitinglist
+NLOSdevelopment |
+Twotypesofstatisticalmodelsweredeveloped;(1)survivalon | Cox proportional hazard regression methods were used to
+the waiting list – prioritising those with the shortest predicted | model time from patient registration to death on the list or
+survival and (2) survival post-liver transplantation – prioritising | removal from the list due to deteriorating condition, up to 5
+those with the longest predicted survival. The cohort for the | years post-registration (M1), independently for the cancer and
+survivalonthewaitinglistmodel(M1)comprisedalladult(aged | non-cancersub-cohorts.Removalsfromthewaitinglistdueto
+> −17 years) elective NHS Group 17 registrations for a liver-only | improved condition or registrations that had not yet ended at
+transplant in the UK. The cohort for the survival post- | thetimeofanalysiswerecensored.Patientswhosurvivedmore
+transplantation model (M2) included all adult elective NHS | than5yearsonthelistwerecensoredat5yearsasthislength
+Group1liver-onlytransplantsintheUKusingdeceaseddonors | of follow-up was deemed appropriate for the purposes of the
+(either DBD or DCD). The M1 and M2 cohorts were split into | analysis. Registrations ending in transplantation were infortwosub-cohortsbasedonwhethertherecipienthadcancer1as | matively censored because donor livers were allocated based
+an indication for transplantation, or not, as reported attime of | on greatest need during the considered period. Therefore,
+registration or transplant, respectively. For the development | transplanted patients are censored from the study when their
+cohorts, the period of elective patient registrations was 1 | risk of death is high which means that treating their time to
+January 2006 to 31 December 2012 for the non-cancer (NC) | transplant simply as non-events may result in overoptimistic
+sub-cohort and 1 January 2009 to 31 December 2012 for the | survival estimates. Inverse probability of censoring weights
+cancer (C) sub-cohort (as some cancer parameters were not | were used to account for informative censoring,8 as recomcollectedpreviously).Registrationsendinginliving,ordomino, | mended by.9,23 The probability of censoring was estimated
+donortransplantationaswellasmulti-organregistrationswere | from a survival model with a Weibull parameterisation where
+excludedfromM1.DatawereobtainedfromtheUKTransplant | informative censoring (i.e. transplantation within 5 years) was
+| theevent.TheexplanatoryvariablesintheWeibullmodelwere
+| identical to those used in M1. The inverse probability of
+| censoringweightswereusedtoweighthecontributionofeach
+| patient to the partial likelihood of M1 at each event time. To
+1 CancerindicationsforelectiveliverregistrationatthetimeofNLOSdevelopment werehepatocellularcarcinoma(non-cirrhotic),hepatocellularcarcinoma(cirrhotic), | account for the additional uncertainty in the model specificacholangiocarcinoma,hepatoblastoma,secondaryhepaticmalignancyandotherprimary | tion, a robust “sandwich” estimate of the covariance matrix
+hepaticmalignancy. | wasintroduced.
+472 JournalofHepatology,Septem | ber2024.vol.81j471–478
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Research Article
+Table 1. Cohort selection and size used to monitor the impact of the NLOS.†
+Monitoring feature Data inclusion criteria Size of
+cohort, n
+Death on the transplant list and survival from listing Adult elective NHS Group 1 liver patients active or suspended on the liver trans- 2,875
+plant list during a reduced* monitoring period of 18 months were included.
+Registration activity New NHS Group 1 registrations on the UK liver transplant list were included. 4,725
+Offering UK deceased donors (either DBD or DCD) whose liver was offered for trans- 7,736
+plantation, including offers to Dublin for super-urgent (but excluding elective)
+patients, during the monitoring period were included. Offers declined due to the
+patient accepting a previously offered liver were excluded.
+Transplant activity All UK liver transplants from deceased donors (either DBD or DCD) during the 3,903
+monitoring period were included.
+DBD, donation after brain death; DCD, donation after circulatory death; NLOS, National Liver Offering Scheme.
+†The monitoring period included 24 months prior to NLOS introduction (20 March 2016 to 19 March 2018) and 24 months post-NLOS (20 March 2018 to 19 March 2020). Unless
+otherwise stated, registrations, offers, or transplants performed at Dublin, or for intestinal recipients who did not require a liver, or for NHS Group 27 recipients were excluded.
+*The pre-NLOS period was reduced to between 20 March 2016 and 19 September 2017 and post-NLOS to between 20 March 2018 and 19 September 2019 (18 months instead of
+24) to allow for 6-month follow-up.
+An initial set of candidate explanatory variables was identi- in M2 as well as recipient blood group, ethnic group and BMI.
+ﬁed using clinical expertise. Variable selection from the candi- Variable selection was done using stepwise selection at the
+date set was performed using a combination of stepwise 10% signiﬁcance level. The variables included in the imputation
+selection9 at the 5% signiﬁcance level and clinical judgement. model were recipient diabetes, survival time post-transplant,
+Variables with a skewed distribution were transformed using censoring indicator, disease group, age, serum bilirubin2, pothe natural logarithm, as appropriate. Renal support and patient tassium, presence of ascites, BMI, presence of hepatitis C and
+location were missing in around 20% of cases. Multiple impu- ethnic group. Five interaction terms were also included: age*-
+tation (MI) with chained equations was used to impute these serum bilirubin,2 age*presence of ascites, serum bilirubin2*BMI,
+missing data.10 The form of the imputation model was like the disease group*serum bilirubin2 and disease group*potassium.
+M1 model and included the missing variable not being imputed An alternative imputation model could follow24 but we chose
+(i.e. renal support or patient location) as well as the survival time not to do this for similar reasons to M1. After MI, 16% (559/
+and censoring indicator. Twenty-one imputations were run with 3,484) of observations were excluded due to other missing data
+50 burn-in iterations before each ﬁnal imputation. The modal to create the ﬁnal cohorts nM2,NC and nM2,C.
+value out of the 21 imputed values for each patient with missing The predictive ability of both types of models (M1 and M2)
+renal support or patient location was taken as the imputed was assessed using the Gönen and Heller’s Concordance stadatum. A sensitivity analysis that compares our modal value tistic (C-statistic), which ranges between 0.5 (no predictive
+approach with an approach that analyses each imputed dataset ability) and 1.0 (perfect predictive ability).11 The C-statistic
+separately and then combines parameter estimates by Rubin’s standard error was used to calculate a 95% CI for the C-statistic.
+rules10 is shown in the supplementary data. We note that24
+presents an alternative imputation model for survival data The transplant beneﬁt score
+(with non-informative censoring) which we have not imple- Let i denote the i th patient3 awaiting a liver transplant on the
+mented in our study as, according to performance metrics in,24 elective waiting list and suppose that there are n such patients,
+the imputation model recommended by24 and our imputation so that i ¼ 1; :::; n. The transplant beneﬁt score (TBS) for
+model do not perform dissimilarly. Once MI was completed, 6% recipient i is the difference between their expected survival
+(308/4827) of registrations were excluded due to other missing following transplantation with the graft on offer and without a
+data to create the ﬁnal cohorts nM1,NC and nM1,C. transplant:
+Modelling survival post-transplantation TBSi ¼ M2i−M1i (1)
+Cox proportional hazard regression was used to model time
+from patient transplant to the earlier of patient death or graft where M1i is the patient’s expected survival without a transplant
+failure up to 5 years post-transplant (M2), independently for the (survival on the list) and M2i is the patient’s expected survival with a
+cancer and non-cancer sub-cohorts. Deaths with a functioning
+graft were included as events, whilst patients who were alive
+with a functioning graft were censored at the earliest of last
+follow-up or 5 years. A 5-year follow-up period post- 2
+Log-transformed.
+transplantation was considered clinically appropriate for the 3 Patient is deﬁned as any eligible adult, small adult or large paediatric on the elective
+purposes of the analysis. liver-only or combined liver/kidney transplant waiting list and with an indication for
+An initial set of candidate explanatory variables was identi- transplantation in the chronic liver disease (CLD), hepatocellular carcinoma (HCC) or
+ﬁed using clinical expertise. As before, variable selection was variant syndrome in the context of CLD (diuretic resistant ascites and/or chronic hepatic
+performed using a combination of stepwise selection9 and encephalopathy) groups. ‘Eligible’ is deﬁned as any NHS group 1 patient of the type
+above within a ±20 kg weight range relative to the donor’s weight and blood group
+clinical judgement. Skewed variables were transformed using compatible with the donor. An ‘adult’ liver recipient is a patient aged 17 years or over at
+the natural logarithm. MI with chained equations was used to the time of registration and not a small adult. A ‘small adult’ liver recipient is a patient
+impute values missing for diabetes in 26% of recipients. A bi- aged 17 years or over at the time of registration with a body weight of 40 kg or less and
+dual-listing option speciﬁed at the time of offer. A ‘large paediatric’ liver recipient is a
+nary logistic regression model was developed to identify the patient aged 16 years or less at the time of registration, with a body weight of 40 kg or
+variables for the imputation model, using the recipient variables more and dual-listing option speciﬁed at the time of offering.7,12
+Journal of Hepatology, September 2024. vol. 81 j 471–478 473
+[TABLE 1]
+Deathonthetransplantlistandsurvivalfromlisting | | AdultelectiveNHSGroup1liverpatientsactiveorsuspendedonthelivertrans- plantlistduringareduced*monitoringperiodof18monthswereincluded. | 2,875
+Registrationactivity | | NewNHSGroup1registrationsontheUKlivertransplantlistwereincluded. | 4,725
+Offering | | UK deceased donors (either DBD or DCD) whose liver was offered for trans- plantation, including offers to Dublin for super-urgent (but excluding elective) patients,duringthemonitoringperiodwereincluded.Offersdeclinedduetothe patientacceptingapreviouslyofferedliverwereexcluded. | 7,736
+Transplantactivity | | All UK liver transplants from deceased donors (either DBD or DCD) during the monitoringperiodwereincluded. | 3,903
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+Transplant beneﬁt-based offering in the UK
+transplant (survival post-transplantation) over a 5-year period. suspension) plus their expected survival post-registration from
+From equation (1), a patient with low expected survival on the list the end of the simulation period using M1. Patient life years
+(high need) and large expected survival post-transplantation (high were then summed up across all 1,287 registrations to calcuutility) produces a high TBS, whereas a patient with high expected late the total population life years. The secondary outcomes
+survival on the list and low expected survival post-transplantation included median time to transplant by aetiology, percentage of
+achieves a low TBS. We use TBS interchangeably with M3. For each aetiology transplanted, and impact on hepatocellular
+each patient i on the waiting list who is eligible for a liver on offer, carcinoma (HCC) and variant syndrome (VS) cases.
+two quantities are computed at time of organ offering: M1i and M2i,
+as described in the supplementary data. Monitoring the impact of the NLOS
+Descriptive statistics were used. We present median (IQR) for
+Allocating livers under different simulated scenarios to ﬁnd continuous variables and n (%) for categorical variables.
+the optimal offering model Comparisons between groups of interest were done using the
+Computer simulations were run to mimic the allocation of liver v2 or Fisher’s exact tests for categorical variables, and the
+donors to recipients under three different scenarios; based on Kruskal-Wallis test for continuous variables. Survival from
+need (the liver is allocated to the registrant with the shortest listing was estimated using Kaplan-Meier methods; survival
+post-registration survival; M1), utility (the liver is allocated to the time was the time from joining the transplant list to death,
+registrant with the longest post-transplant survival; M2), and regardless of the length of time on the transplant list, whether or
+beneﬁt (the liver is allocated to the registrant with the highest not the patient was transplanted, or any factors associated with
+TBS). These approaches were then compared with the actual such a transplant, e.g. donor type. Survival time was censored
+allocation during 2013 (the period of the simulation cohort). It at either the date of removal from the list, or at the last known
+was assumed that the ﬁrst recipient to be offered the liver in our follow-up date post-transplant when no death date was
+simulations would accept it (hence our use of the word allo- recorded, or at the time of analysis if the patient was on the
+cation during the NLOS development phase and offering af- transplant list at the time of analysis. The log-rank test was
+ter implementation). used for between-group comparisons.
+Requirement to split the donor liver, donor-recipient blood
+group and weight compatibility (recipient weight ±20 kg of Results
+donor weight), as per agreed NHSBT policies at the time, were
+The TBS as the optimal model to offer liversincorporated into the simulation. Both DBD and DCD donor
+livers were included. Patients who were transplanted in real-life The demographic and baseline characteristics of the M1 and
+but not transplanted under a scenario presented the problem of M2 cohorts are presented in Table S2A,B while the status of
+not having an observed death date on the list. We estimated a patients at the end of follow-up is presented in Table S2C,D.
+death date for these patients using M1 from the date on which The set of explanatory variables in M1 and M2 (cancer and nonthe real-life transplant was performed. These patients were cancer) is presented in Table 2, together with the C-statistics
+kept in the pool of potential recipients in the simulations until achieved by each model and 95% CIs. The C-statistics range
+either an organ was allocated to them, or their predicted date of between 0.62 and 0.73, indicating good predictive ability in all
+death was reached. Once a registrant was allocated an organ cases. Variables were selected based on statistical and clinunder a given model, they were excluded from the pool of ical judgement.
+potential recipients. Table 3 shows the two primary outcomes in the simulation.
+The primary outcomes to compare scenarios were number When comparing centre-based allocation – as operating in
+of deaths while on the transplant list and total population life 2013 – with the three simulated scenarios, the number of payears (in the pre- and post-transplant populations combined). tients predicted to die on the transplant list is reduced in both
+Deaths on the list were counted as patients who died or were beneﬁt- and need-based allocation, compared to those who
+removed due to clinical deterioration, including the number of actually died during 2013. Population life years were highest
+patients who died or were removed in real-life during 2013 with beneﬁt- and need-based allocation, and lowest with allowithout being allocated a liver in the simulations. It also cation as operating in 2013. These results led the working unit
+included patients who were transplanted in real-life but not of the LAG to recommend the TBS as the optimal model to offer
+under a model and whose estimated death date on the list DBD livers to adult and large paediatric recipients with chronic
+using M1 was during 2013. Population life years were calcu- liver disease (CLD) with UKELD >49 and those with HCC. It was
+lated for all registrations in the cohort and depended upon the also recommended to regularly update HCC and the clinical
+registration outcome. Life years for patients allocated a liver status of patients while waiting so that offering be done using
+was their observed survival time from registration to date of as up-to-date data as possible. Consequently, since 2017,
+notiﬁcation of a liver offer plus the expected survival post- ‘sequential data’ on all patients registered to the elective liver
+transplant using M2. For patients removed from the list transplant list have been submitted by transplant centres to
+(regardless of removal reason), i.e. those who died or were NHSBT on a regular basis.
+suspended during 2013, life years was the observed survival The impact of the offering models on patient aetiology is
+time from registration to removal date, death date or date of shown in Table S3, where the median waiting time to transplant
+suspension. For a patient still on the waiting list on 1 January for HCC is prolonged in M1 and M3 compared to the operating
+2014, the life years was their observed survival time from scheme in 2013, but is much shorter for patients with hepatitis
+registration to 31 December 2013 (including any period of C cirrhosis (HCV).
+474 Journal of Hepatology, September 2024. vol. 81 j 471–478
+[TABLE 1]
+Transplant benefit-based offering in the UK |
+transplant (survival post-transplantation) over a 5-year period. | suspension)plustheirexpectedsurvivalpost-registrationfrom
+Fromequation(1),apatientwithlowexpectedsurvivalonthelist | the end of the simulation period using M1. Patient life years
+(highneed)andlarge expectedsurvival post-transplantation (high | were then summed up across all 1,287 registrations to calcuutility)producesahighTBS,whereasapatientwithhighexpected | late the total population life years. The secondary outcomes
+survivalonthelistandlowexpectedsurvivalpost-transplantation | includedmediantimetotransplantbyaetiology,percentageof
+achieves a low TBS. We use TBS interchangeably with M3. For | each aetiology transplanted, and impact on hepatocellular
+eachpatientionthewaitinglistwhoiseligibleforaliveronoffer, | carcinoma(HCC)andvariantsyndrome(VS)cases.
+twoquantitiesarecomputedattimeoforganoffering:M1 andM2, i i |
+asdescribedinthesupplementarydata. | Monitoringtheimpact oftheNLOS
+| Descriptive statistics were used. We present median (IQR) for
+fi |
+Allocatingliversunderdifferentsimulatedscenariosto nd | continuous variables and n (%) for categorical variables.
+theoptimaloffering model | Comparisons between groups of interest were done using the
+Computersimulationswereruntomimictheallocationofliver | v2 or Fisher’s exact tests for categorical variables, and the
+donors to recipients under three different scenarios; based on | Kruskal-Wallis test for continuous variables. Survival from
+need (the liver is allocated to the registrant with the shortest | listing was estimated using Kaplan-Meier methods; survival
+post-registrationsurvival;M1),utility(theliverisallocatedtothe | time was the time from joining the transplant list to death,
+registrant with the longest post-transplant survival; M2), and | regardlessofthelengthoftimeonthetransplantlist,whetheror
+benefit (the liver is allocated to the registrant with the highest | notthepatientwastransplanted,oranyfactorsassociatedwith
+TBS). These approaches were then compared with the actual | suchatransplant,e.g.donortype.Survivaltimewascensored
+allocation during 2013 (the period of the simulation cohort). It | ateitherthedateofremovalfromthelist,oratthelastknown
+wasassumedthatthefirstrecipienttobeofferedtheliverinour | follow-up date post-transplant when no death date was
+simulations would accept it (hence our use of the word allo- | recorded, or at the time of analysis if the patient was on the
+cation during the NLOS development phase and offering af- | transplant list at the time of analysis. The log-rank test was
+terimplementation). | usedforbetween-groupcomparisons.
+Requirement to split the donor liver, donor-recipient blood |
+group and weight compatibility (recipient weight ±20 kg of | Results
+donorweight),asperagreedNHSBTpoliciesatthetime,were |
+incorporated into the simulation. Both DBD and DCD donor | TheTBSastheoptimalmodeltoofferlivers
+liverswereincluded.Patientswhoweretransplantedinreal-life | The demographic and baseline characteristics of the M1 and
+butnottransplantedunderascenariopresentedtheproblemof | M2 cohorts are presented in Table S2A,B while the status of
+nothavinganobserveddeathdateonthelist.Weestimateda | patients at the end of follow-up is presented in Table S2C,D.
+deathdateforthesepatientsusingM1fromthedateonwhich | ThesetofexplanatoryvariablesinM1andM2(cancerandnonthe real-life transplant was performed. These patients were | cancer) is presented in Table 2, together with the C-statistics
+kept in the pool of potential recipients in the simulations until | achieved by each model and 95% CIs. The C-statistics range
+eitheranorganwasallocatedtothem,ortheirpredicteddateof | between0.62and 0.73,indicating goodpredictive ability in all
+death was reached. Once a registrant was allocated an organ | cases. Variables were selected based on statistical and clinunder a given model, they were excluded from the pool of | icaljudgement.
+potentialrecipients. | Table3showsthetwoprimaryoutcomesinthesimulation.
+The primary outcomes to compare scenarios were number | When comparing centre-based allocation – as operating in
+of deaths while on the transplant list and total population life | 2013 – with the three simulated scenarios, the number of payears (in the pre- and post-transplant populations combined). | tientspredictedto dieon thetransplant listisreducedinboth
+Deaths on the list were counted as patients who died or were | benefit- and need-based allocation, compared to those who
+removed due to clinical deterioration, including the number of | actually died during 2013. Population life years were highest
+patients who died or were removed in real-life during 2013 | with benefit- and need-based allocation, and lowest with allowithout being allocated a liver in the simulations. It also | cationasoperatingin2013.Theseresultsledtheworkingunit
+included patients who were transplanted in real-life but not | oftheLAGtorecommendtheTBSastheoptimalmodeltooffer
+under a model and whose estimated death date on the list | DBDliverstoadultandlargepaediatricrecipientswithchronic
+using M1 was during 2013. Population life years were calcu- | liverdisease(CLD)withUKELD>49andthosewithHCC.Itwas
+latedforallregistrationsinthecohortanddependeduponthe | also recommended to regularly update HCC and the clinical
+registration outcome. Life years for patients allocated a liver | status of patients while waiting so that offering be done using
+was their observed survival time from registration to date of | as up-to-date data as possible. Consequently, since 2017,
+notification of a liver offer plus the expected survival post- | ‘sequential data’ on all patients registered to the elective liver
+transplant using M2. For patients removed from the list | transplant list have been submitted by transplant centres to
+(regardless of removal reason), i.e. those who died or were | NHSBTona regularbasis.
+suspended during 2013, life years was the observed survival | The impact of the offering models on patient aetiology is
+time from registration to removal date, death date or date of | showninTableS3,wherethemedianwaitingtimetotransplant
+suspension. For a patient still on the waiting list on 1 January | forHCCisprolongedinM1andM3comparedtotheoperating
+2014, the life years was their observed survival time from | schemein2013,butismuchshorterforpatientswithhepatitis
+registration to 31 December 2013 (including any period of | Ccirrhosis(HCV).
+474 JournalofHepatology,Septem | ber2024.vol.81j471–478
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+Research Article
+Table 2. Recipient-, donor- and transplant-related explanatory variables selected (O) to model survival on the waiting list (M1) and survival posttransplantation (M2) for cancer (C) and non-cancer (NC) recipients.
+Explanatory variable [units] (categories) M1C M1NC M2C M2NC
+Recipient-related
+Age [years] O O O O
+Sex (male/female) O O O O
+Presence of hepatitis C (yes/no) O O O
+Disease groupa (2/./10) O O
+Serum creatinine [lmol/L] O O O O
+Serum bilirubin [lmol/L] O O O O
+INR O O O O
+Serum sodium [mmol/L] O O O O
+Potassium [mmol/L] O O
+Albumin [g/L] O O
+Renal support (yes/no) O O O O
+Patient location (in-/out-patient) O O O O
+Year of registration (2006/./2012) O O
+Previous abdominal surgery (yes/no) O O
+Encephalopathy (yes/no) O O
+Presence of ascites (yes/no) O O
+Time on waiting list [days] O O
+Diabetes (yes/no) O O
+Maximum AFP level [IU/ml] O O
+Maximum tumour size [cm] O O
+Number of tumours (one/two/three+) O O
+Interaction terms
+Serum bilirubin * serum sodium O O
+Disease group * serum bilirubin O
+Age * serum creatinine O O
+Disease group * age O
+Donor-related
+Age [years] O O
+Cause of death (intracranial haemorrhage/road trafﬁc accident/other trauma/other) O O
+Body mass index [kg/m2] O O
+History of diabetes (yes/no/unknown) O O
+Donor type (DBD/DCD)b O O
+Interaction terms
+Recipient presence of hepatitis C * donor history of diabetes O O
+Recipient presence of hepatitis C * donor age O O
+Donor type * recipient age O O
+Donor type * recipient serum creatinine O O
+Donor type * recipient disease group O
+Transplant-related
+Donor-recipient blood group compatibility (identical/compatible) O O
+Donor organ transplanted as whole (yes/no)c O O
+C-statistic (95% CI) 0.69 (0.64, 0.75) 0.73 (0.71, 0.76) 0.70 (0.64, 0.75) 0.62 (0.59, 0.64)
+AFP, alpha-fetoprotein; INR, international normalised ratio.
+The C-statistic was computed using Gönen and Heller’s method.11
+aAccording to Roberts et al.14 liver disease categorisation, which maps up to three liver diseases provided as indications for transplantation at patient registration onto only one. For
+patient registrations between 1 January 2006 and 31 August 2007, disease group was determined from primary disease only as it was only possible to record one disease at
+registration during this time. The nine disease categories are (2) hepatitis C cirrhosis, (3) alcoholic liver disease, (4) hepatitis B cirrhosis, (5) primary sclerosing cholangitis, (6) primary
+biliary cirrhosis, (7) auto-immune or cryptogenic disease, (8) metabolic liver disease, (9) other, (10) re-transplant. Category (1) corresponds to the cancer group and is, therefore, not
+needed in NC models. Full details of the disease groups are presented in Table S4.
+bCurrently, this is a ‘mute’ characteristic as only donation after brain death livers are offered via the transplant beneﬁt score.
+cDonations after brain death from donors who are less than 40 years of age, weigh more than 50 kg and have stayed in an intensive therapy unit for less than 5 days meet the criteria
+for liver splitting.12
+The wider NLOS
+Although not the focus of this paper, we brieﬂy describe the
+Table 3. Mortality and patient-years associated with the operating allocation
+scheme in 2013 and the simulated allocation models based on the simulation processes that are currently followed in the UK to offer DBD
+cohort (1,287 registrations and 629 donors). livers to other patient groups outside TBS offering, and to offer
+DCD livers. Full details of patient registration and liver allocation N (%) died/removed1 Patient-years
+criteria are documented in NHSBT online policies.12,13
+Operating scheme in 2013 93 (7%) 4,581
+Need (M1) 48 (4%) 5,187 Cases requiring emergency transplantation are registered
+Utility (M2) 95 (7%) 4,779 using super-urgent transplantation criteria and offered DBD
+Transplant beneﬁt (M3) 48 (4%) 5,262 livers as top priority. For some recipients, the TBS does not
+1Removed due to clinical deterioration. adequately capture the need for transplantation; these
+Journal of Hepatology, September 2024. vol. 81 j 471–478 475
+[TABLE 1]
+Recipient-related | | | | | | |
+Age[years] | | O | O | | O | | O
+Sex(male/female) | | O | O | | O | | O
+PresenceofhepatitisC(yes/no) | | O | | | O | | O
+Diseasegroupa(2/./10) | | | O | | | | O
+Serumcreatinine[lmol/L] | | O | O | | O | | O
+Serumbilirubin[lmol/L] | | O | O | | O | | O
+INR | | O | O | | O | | O
+Serumsodium[mmol/L] | | O | O | | O | | O
+Potassium[mmol/L] | | | | | O | | O
+Albumin[g/L] | | | | | O | | O
+Renalsupport(yes/no) | | O | O | | O | | O
+Patientlocation(in-/out-patient) | | O | O | | O | | O
+Yearofregistration(2006/./2012) | | O | O | | | |
+Previousabdominalsurgery(yes/no) | | | | | O | | O
+Encephalopathy(yes/no) | | | | | O | | O
+Presenceofascites(yes/no) | | | | | O | | O
+Timeonwaitinglist[days] | | | | | O | | O
+Diabetes(yes/no) | | | | | O | | O
+MaximumAFPlevel[IU/ml] | | O | | | O | |
+Maximumtumoursize[cm] | | O | | | O | |
+Numberoftumours(one/two/three+) | | O | | | O | |
+Interactionterms | | | | | | |
+Serumbilirubin*serumsodium | | O | O | | | |
+Diseasegroup*serumbilirubin | | | O | | | |
+Age*serumcreatinine | | | | | O | | O
+Diseasegroup*age | | | | | | | O
+Donor-related | | | | | | |
+Age[years] | | | | | O | | O
+Causeofdeath(intracranialhaemorrhage/roadtrafficaccident/othertrauma/other) | | | | | O | | O
+Bodymassindex[kg/m2] | | | | | O | | O
+Historyofdiabetes(yes/no/unknown) | | | | | O | | O
+Donortype(DBD/DCD)b | | | | | O | | O
+Interactionterms | | | | | | |
+RecipientpresenceofhepatitisC*donorhistoryofdiabetes | | | | | O | | O
+RecipientpresenceofhepatitisC*donorage | | | | | O | | O
+Donortype*recipientage | | | | | O | | O
+Donortype*recipientserumcreatinine | | | | | O | | O
+Donortype*recipientdiseasegroup | | | | | | | O
+Transplant-related | | | | | | |
+Donor-recipientbloodgroupcompatibility(identical/compatible) | | | | | O | | O
+Donororgantransplantedaswhole(yes/no)c | | | | | O | | O
+C-statistic(95%CI) | | 0.69(0.64,0.75) | 0.73(0.71,0.76) | | 0.70(0.64,0.75) | | 0.62(0.59,0.64)
+[/TABLE]
+[TABLE 2]
+Operatingschemein2013 | | 93(7%) | | 4,581
+Need(M1) | | 48(4%) | | 5,187
+Utility(M2) | | 95(7%) | | 4,779
+Transplantbenefit(M3) | | 48(4%) | | 5,262
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+Transplant beneﬁt-based offering in the UK
+individuals are classiﬁed as having VS. Examples of such in- Table 4. Registration outcome for adult elective NHS Group 1 registrations
+dications are patients with poor quality of life associated with on the UK liver transplant list.
+polycystic liver disease, severe pruritus or recurrent cholangitis Registration outcome at 6 months Pre-NLOS1, n Post-NLOS1, n
+when liver synthetic function is preserved, and certain patients after joining the list (%) (%)
+with a genetic liver condition without associated CLD. Patients Remained active/suspended 394 (28) 421 (28)
+with VS are offered DBD livers in proportion to their annual Died/removed due to clinical 118 (8) 66 (4)
+deterioration
+representation of the total elective transplant registrant pool. At Removed due to other reasons 43 (3) 34 (2)
+the time of writing, patients with VS are offered 10% of DBD Transplanted 840 (60) 959 (65)
+livers following a probabilistic decision rule (if the liver is still Total 1,395 (100) 1,480 (100)
+available after offering to priority groups). A decision is made by NLOS, National Liver Offering Scheme.
+the offering algorithm with 10% probability of offering to the pool 120 March 2016 to 19 September 2017 (pre) and 20 March 2018 to 19 September
+of VS recipients, and 90% probability of offering to the pool of 2019 (post).
+patients with CLD (including diuretic-resistant ascites and/or Fig. 1), in accord with the simulations run during NLOS develchronic hepatic encephalopathy groups) and HCC. The proba- opment. The survival rates from listing for patients with CLD and
+bility ﬁgure is regularly reviewed by NHSBT and endorsed by the HCC are shown in Fig. S5. Six-month survival post-listing is
+LAG. If the donor liver is directed to the VS pool, patients are signiﬁcantly greater post-NLOS compared with pre-NLOS for
+prioritised by waiting time on the list – the longest time ﬁrst. patients with CLD (log-rank p value = 0.002), but this comparison
+DCD offering did not change when NLOS was introduced to is non-signiﬁcant for patients with HCC. Interestingly, the surmitigate any unintended consequence of the implementation vival rate at 6 months for patients registered post-NLOS was
+which might result in more prolonged cold ischaemic times and similar for the CLD and HCC groups whereas it was statistically
+associated adverse outcomes for DCD grafts and recipients. A signiﬁcantly greater for patients with HCC compared to those
+DCD organ is offered to the local centre ﬁrst. If the local centre with CLD in the pre-NLOS period (log-rank p value = 0.0001).
+declines, the organ is offered to the other six centres in the country
+ordered by the centres’ geographical proximity to the local centre
+Registration activityand by the centres’ recent levels of transplant activity.
+A Fisher’s exact test to examine the null hypothesis that urgency Any within-fast-track-criteria donor liver (DBD or DCD) that
+status (super-urgent or elective) and period (pre- or post-NLOS)is not accepted for a named patient or, when a DCD, not
+are unrelated showed that urgency status did not differ over pe-accepted by the local or neighbouring centre, is simultaneously
+riods (p >0.99; Table 5A). Equivalent investigations of aetiology ofoffered to all centres via the fast-track offering scheme; a
+super-urgent registration, age group (elective adult or electivescheme designed to rapidly facilitate transplantation and forepaediatric), graft number in elective adults (1st, 2nd,. graft), andshorten the offering process. Fast-track criteria (or triggers) are,
+type of patient (adult elective: CLD, HCC, HCC downstaging, VS,in general terms, met when the liver is at risk of not being utilised within a reasonable time frame because of delays in the
+100
+offering process or change of circumstances in patient
+acceptance. Triggers may also be met if there is a clear trend of
+repeated offer decline for a named patient because of concerns 18 months post (n = 1,489)
+regarding organ quality. Fast-tracked livers may be accepted
+95
+for any blood group-compatible or -identical registrant, mean- 91 (89, 94)
+ing that fast-track offers are not made to named patients but to
+centres. It is a centre’s decision to allocate the liver to a patient
+of their choosing (Figs S3 and S4 for DBD organs). (%) 18 months prior (n = 1,395)
+listing 90
+Impact of the NLOS 86 (83, 89)
+from
+We report on the performance of the NLOS in terms of deaths
+on the waiting list and total population life years (or surrogate 85metrics), as observed from 2 years’ worth of data, and compare Survival
+these outcomes with those in the 2 years preceding the
+implementation of the NLOS.
+80
+Death on the transplant list
+Table 4 shows the outcome, 6 months post-registration, for patients pre- and post-NLOS implementation. The mortality rate for Log-rank p value = 0.0049
+patients on the list post-NLOS signiﬁcantly fell compared with that 75
+of patients on the list pre-NLOS (4% and 8%, respectively; v2 p 0 1 2 3 4 5 6
+Months post-listing
+value <0.0001), supporting the NLOS development simulations.
+Fig. 1. Six-month survival from listing for adult elective liver patients proSurvival from listing as a surrogate to population life years duced using Kaplan-Meier methods. To compare the survival between the
+pre-NLOS (18 months prior curve) and the post-NLOS (18 months post
+The survival at 6 months post-registration for adult elective pacurve) groups, a log-rank test was conducted. Patients were registered betients was statistically signiﬁcantly greater for the post-NLOS tween 20 March 2016 and 19 September 2019; % survival (95% CI). (This ﬁgure
+period compared with pre-NLOS (log-rank p value = 0.005; appears in color on the web.)
+476 Journal of Hepatology, September 2024. vol. 81 j 471–478
+[TABLE 1]
+Remainedactive/suspended | | 394(28) | | 421(28)
+Died/removedduetoclinical deterioration | | 118(8) | | 66(4)
+Removedduetootherreasons | | 43(3) | | 34(2)
+Transplanted | | 840(60) | | 959(65)
+Total | | 1,395(100) | | 1,480(100)
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+Research Article
+Table 5. NLOS monitoring metrics.
+Monitoring metric Pre-NLOS Post-NLOS
+A. All NHS Group 1 liver registrations in the UK (n = 2,314 pre-NLOS; No. elective (%) 2,053 (89) 2,139 (89)
+n = 2,411 post-NLOS) No. super-urgent (%) 261 (11) 272 (11)
+B. DBD donors (n = 1,970 pre-NLOS; n = 2,144 post-NLOS) No. livers offered for donation (%) 1,799 (91) 2,003 (93)
+C. DCD donors (n = 2,320 pre-NLOS; n = 2,498 post-NLOS) No. livers offered for donation (%) 1,900 (82) 2,034 (81)
+D. All DBD liver-only offers (all offers; some ultimately not No. offers (no. donors) 5,487 (1,799) 8,918 (2,003)
+transplanted) Median number (IQR) of offers per donor 2 (1, 5) 3 (1, 7)
+E. DBD liver-only offers (all offers) that were ultimately transplanted No. declined offers (%) 1,614 (50) 3,037 (60)
+(n = 3,256 pre-NLOS; n = 5,085 post-NLOS) No. accepted but not used offers (%) 139 (4) 500 (10)
+No. transplanted offers (%) 1,503 (46) 1,548 (30)
+F. Adult elective liver and liver/kidney DBD donor transplants1 No. (%) 1,201 (78) 1,232 (78)
+(n = 1,543 total transplants pre-NLOS; n = 1,586 post-NLOS) Median (IQR) time to transplant [days] 77 (26, 217) 40 (10, 140)
+Median CIT [hours] 8.6 9.0
+G. Adult elective liver and liver/kidney DCD donor transplants2 (n = 408 No. (%) 393 (96) 357 (98)
+total transplants pre-NLOS; 366 post-NLOS) Median (IQR) time to transplant [days] 61 (24, 174) 52 (20, 130)
+Median CIT [hours] 7.5 7.4
+Offering and transplanting of deceased donor livers in the pre-NLOS (20 March 2016 to 19 March 2018) and post-NLOS (20 March 2018 to 19 March 2020) periods.
+CIT, cold ischaemic time; NLOS, National Liver Offering Scheme.
+1The majority of these transplants were liver-only (1,172/1,201 pre-NLOS; 1,205/1,232 post-NLOS).
+2The majority of these transplants were liver-only (392/393 pre-NLOS; 356/357 post-NLOS).
+hepatoblastoma, liver/cardiothoracic; paediatric elective: hep- parameter estimates in the TBS. A working group was formed.
+atoblastoma, non-hepatoblasma, liver/cardiothoracic) showed The cohort for the new analyses included data up to 2016,
+no signiﬁcant association between the pre- and post-NLOS pe- updating the intelligence provided by the UKTR. The recomriods and these categorisations (data not shown), indicating lack mendations (outside of the scope of this paper) by the group
+of evidence that registration of new patients statistically signiﬁ- included the use of grouped registration year instead of individual
+cantly changed pre- and post-NLOS. registration years in M1, and more stringent model inclusion
+The monitoring results of Offering and Transplant Activity are criteria of explanatory variables in both M1 and M2. The primary
+presented in the supplementary data. directive for the optimal approach was, once again, to minimise
+the number of deaths on the list and to maximise patient life years
+Discussion gained but balanced to serve possibly disadvantaged patients
+This paper describes the development and implementation of such as those with HCC, where concerns had been raised that
+the NLOS. Since its inception, the NLOS has seen nearly 70% prediction of transplant free survival (M1) was overestimated
+of DBD livers prioritised for offering via the TBS (Fig. S6), in line within the models.19 The latest version of the TBS was introduced
+with how the NLOS was designed. To our knowledge, it is the in the UK in October 2022 and continues to be reﬁned in light of
+ﬁrst scheme that offers organs based on statistical prediction of monitored performance.
+transplant beneﬁt. Schemes used in other countries differ from The implementation of the scheme has generated considerthe TBS, mostly offering purely on need for transplantation, and able debate amongst stakeholders including patient groups and
+make direct comparisons difﬁcult. In the US, the key metric for transplant clinicians. Concerns have been expressed about the
+liver allocation is the MELD score, where certain patient pop- restriction in recipient selection when offers are made and the
+ulations, such as those with HCC, may be granted MELD perceived disadvantage of patients who have been less prioriexception points.15,16 Most European countries operate the tised within the scheme, which is associated with increased
+MELD scoring system, too, the exception being Scandia- waiting times. This was never an intended objective of the
+transplant who allocate based on clinical waiting time.17 scheme, where survival on the list is just as valuable as survival
+The authors recognise the limitations of the work. The gesta- post-transplantation but highlights the challenge of ensuring
+tion of the TBS was long. It was then implemented as part of a that communities both understand the principles that underpin
+large programme that transformed transplant processes and this complex offering system and have realistic expectations on
+systems in NHSBT over a period of 5 years. The TBS was intro- whether it delivers on a population as well as individual basis.
+duced as part of a large overhaul of liver transplant processes in The novelty of the NLOS relates to the utility component (M2)
+March 2018 which saw many elements impacted; from data built into the offering process. Predicted utility in the scheme is
+collection forms to national policies and reporting paradigms. It estimated as 5-year patient survival after transplantation. This
+was agreed, prior to its introduction, that the NLOS would be length of follow-up was selected as data were readily available
+monitored and updated on a regular basis – with parameter es- from the UKTR for a current development cohort, while longer
+timates updated as more data accrue – to ensure it accurately follow-up was not. There was also uncertainty regarding accureﬂects up-to-date practice and to provide the opportunity to rately predicting outcomes beyond 5 years where mortality is
+mitigate against any unintended consequence of the scheme. decreasingly directly associated with the transplant. Whether
+Liver offering based on patient beneﬁt represents progress rela- this is the optimal measure of utility has not been tested and will
+tive to the former needs-based offering but it does not come need to be considered as the scheme is taken forward. Similarly,
+without challenges. There is perception that certain patient the potential incorporation of measures of quality of life, which
+groups are disadvantaged and that the beneﬁt to the individual matter to patients and provide a distinct perspective on the
+can be at odds with the good of the waiting list population.18 Also, beneﬁts of transplantation,18 will need to be discussed.
+the TBS does not ﬁt all patients, such as VS. The NLOS monitoring Other approaches to the development of offering schemes
+exercises led the LAG to recommend, in 2021, an update of the have been explored in the literature, such as estimating the
+Journal of Hepatology, September 2024. vol. 81 j 471–478 477
+[TABLE 1]
+A.AllNHSGroup1liverregistrationsintheUK(n=2,314pre-NLOS; n=2,411post-NLOS) | | No.elective(%) | | 2,053(89) | | 2,139(89)
+| | No.super-urgent(%) | | 261(11) | | 272(11)
+B.DBDdonors(n=1,970pre-NLOS;n=2,144post-NLOS) | | No.liversofferedfordonation(%) | | 1,799(91) | | 2,003(93)
+C.DCDdonors(n=2,320pre-NLOS;n=2,498post-NLOS) | | No.liversofferedfordonation(%) | | 1,900(82) | | 2,034(81)
+D. All DBD liver-only offers (all offers; some ultimately not transplanted) | | No.offers(no.donors) | | 5,487(1,799) | | 8,918(2,003)
+| | Mediannumber(IQR)ofoffersperdonor | | 2(1,5) | | 3(1,7)
+E.DBDliver-only offers(alloffers)thatwereultimatelytransplanted (n=3,256pre-NLOS;n=5,085post-NLOS) | | No.declinedoffers(%) | | 1,614(50) | | 3,037(60)
+| | No.acceptedbutnotusedoffers(%) | | 139(4) | | 500(10)
+| | No.transplantedoffers(%) | | 1,503(46) | | 1,548(30)
+F. Adult elective liver and liver/kidney DBD donor transplants1 (n=1,543totaltransplantspre-NLOS;n=1,586post-NLOS) | | No.(%) | | 1,201(78) | | 1,232(78)
+| | Median(IQR)timetotransplant[days] | | 77(26,217) | | 40(10,140)
+| | MedianCIT[hours] | | 8.6 | | 9.0
+G.Adultelectiveliverandliver/kidneyDCDdonortransplants2(n=408 totaltransplantspre-NLOS;366post-NLOS) | | No.(%) | | 393(96) | | 357(98)
+| | Median(IQR)timetotransplant[days] | | 61(24,174) | | 52(20,130)
+| | MedianCIT[hours] | | 7.5 | | 7.4
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+Transplant beneﬁt-based offering in the UK
+potential beneﬁt outcomes whilst accounting for organ scarcity, scheme, including engaging with stakeholders and following a
+and employing machine learning to improve donor-recipient statistical modelling approach based on the well-curated UKTR
+matching.20,21 A recent review of the ethics of donor organ database. Such a scheme currently offers DBD organs nationally
+allocation25 discussed the tension between prioritisation by on the basis of transplant beneﬁt. We provide preliminary evineed and beneﬁt, and highlighted the importance of trans- dence to support that the scheme has delivered on its objective
+parency in the chosen process. of reducing waiting list mortality while preserving post-transplant
+In conclusion, we have demonstrated the multiple steps fol- outcomes and, in so doing, maximising life years gained from
+lowed in establishing the principles of a new liver offering liver transplantation for the waiting list population.
+Afﬁliations
+1Statistics and Clinical Research, NHS Blood and Transplant, Bristol, UK; 2Cambridge Centre for AI in Medicine, University of Cambridge, Cambridge, UK; 3Sheila
+Sherlock Liver Center & UCL Institute for Liver and Digestive Health, Royal Free Hospital, London, UK
+Abbreviations [5] Barber K, Madden S, Allen J, et al. Elective liver transplant list mortality:
+development of a United Kingdom end-stage liver disease score. TransC, cancer; CLD, chronic liver disease; DBD, donation after brain death; DCD,
+plantation 2011;92(4):469–476.
+donation after circulatory death; HCC, hepatocellular carcinoma; HCV, hepatitis C
+[6] Neuberger J, Gimson A, Davies M, et al. Selection of patients for liver transcirrhosis; IPCW, inverse probability of censoring weighted; LAG, liver advisory
+plantation and allocation of donated livers in the UK. Gut 2008;57(2):252–257.
+group; MI, multiple imputation; NC, non-cancer; NHSBT, NHS Blood and
+[7] NHSBT POL200 – introduction to patient selection and organ allocation polTransplant; NLOS, National Liver Offering Scheme; TBS, transplant beneﬁt score;
+icies. https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/26764/
+UKELD, UK end-stage liver disease; UKTR, UK Transplant Registry; VS,
+pol200.pdf [Accessed: 1 February 2024].
+variant syndrome.
+[8] Robins JM, Finkelstein DM. Correcting for noncompliance and dependent
+censoring in an AIDS clinical trial with inverse probability of censoring
+Financial support weighted (IPCW) log-rank tests. Biometrics 2000;56:779–788. https://doi.
+The authors did not receive any ﬁnancial support to produce this manuscript. org/10.1111/j.0006-341X.2000.00779.x.
+[9] Collett D. Modelling survival data in medical research. 4th ed. Boca Raton:
+Conﬂict of interest Taylor and Francis; 2023.
+[10] Rubin DB. Multiple imputation for nonresponse in surveys. New York: J.
+The authors of this study declare that they do not have any conﬂict of interest. Wiley & Sons; 1987.
+Please refer to the accompanying ICMJE disclosure forms for further details. [11] Gönen M, Heller G. Concordance probability and discriminatory power in
+proportional hazards regression. Biometrika 2005;92(4):965–970.
+Authors’ contributions [12] NHSBT POL196 – deceased donor liver distribution and allocation. https://
+EA, RT, DT and AG were part of the working groups that conceived, developed nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/26684/pol196.pdf
+and introduced the National Liver Offering Scheme (NLOS) in the UK. EA and RT [Accessed: 1 February 2024].
+carried out the statistical analyses and wrote the manuscript. DT and AG planned [13] NHSBT POL195 – Liver Transplantation: Selection criteria and recipient regisand edited the manuscript. tration. https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/22847/
+pol195.pdf [Accessed: 1 February 2024].
+[14] Roberts MS, Angus DC, Bryce CL, et al. Survival after liver transplantation in
+Data availability statement
+the United States: a disease-speciﬁc analysis of the UNOS database. Liver
+The data that have been used were submitted by NHSBT and hospital staff Transplant 2004;10(7):886–897.
+(including Specialist Nurses for Organ Donation, National Organ Retrieval Service [15] Elwir S, Lake J. Current status of liver allocation in the United States. Gaspersonnel, transplant surgeons, recipient transplant coordinators and other troenterol Hepatol 2016;12(3):166–170.
+hospital staff) to the UK Transplant Registry (UKTR). Information on how to ac- [16] Kwong AJ, Kim WR, Lake JR, et al. OPTN/SRTR 2019 annual data report: liver.
+cess data from the UKTR can be found online at https://www.odt.nhs.uk/ Am J Transplant 2021;21(Suppl 2):208–315. https://doi.org/10.1111/ajt.16494.
+statistics-and-reports/access-data/ [Accessed: 2 February 2024]. [17] Müller PC, Kabacam G, Vibert E, et al. Current status of liver transplantation
+in Europe. Int J Surg 2020;82(Suppl 2020):22–29. https://doi.org/10.1016/j.
+ijsu.2020.05.062.
+Acknowledgements [18] Lee E, Johnston CJC, Oniscu GC. The trials and tribulations of liver allocaThe content of this manuscript is the responsibility of the authors alone. tion. Transpl Int 2020;33(11):1343–1352. https://doi.org/10.1111/tri.13710.
+We would like to thank all parties involved in the development and intro- [19] Attia A, Rowe IA, Harrison EM, et al. Implausible algorithm output in UK liver
+duction of the NLOS. See the supplementary data. transplantation allocation scheme: importance of transparency. The Lancet
+2023;401:911–912. https://doi.org/10.1016/S0140-6736(23)00114-9.
+Supplementary data [20] Berrevoets J, Jordon J, Bica I, et al. OrganITE: optimal transplant donor organ
+Supplementary data to this article can be found online at http://doi:10.1016/j. offering using an individual treatment effect. 34th conference on neural inforjhep.2024.03.020. mation processing systems (NeurIPS 2020). 2020 [Vancouver, Canada].
+[21] Ayllón MD, Ciria R, Cruz-Ramírez M, et al. Validation of artiﬁcial neural networks as a methodology for donor-recipient matching for liver transReferences
+plantation. Liver Transplant 2018;24(2):192–203. https://doi.org/10.1002/
+[1] NHSBT Liver Advisory Group Papers. https://www.odt.nhs.uk/ lt.24870.
+transplantation/liver/liver-advisory-group/ [Accessed: 1 February 2024]. [22] NHSBT Organ Transplantation. How we use your information. https://www.
+[2] Organ Donation and Transplantation (ODT) Activity Report 2021/22. NHS Blood nhsbt.nhs.uk/organ-transplantation/resources/how-we-use-yourand Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco-assets- information/[Accessed: 1 February 2024].
+corp/27108/activity-report-2021-2022.pdf [Accessed: 1 February 2024]. [23] van Geloven N, le Cessie S, Dekker FW, et al. Transplant as a competing risk
+[3] Organ Donation and Transplantation (ODT) Activity Report 2018/19. NHS in the analysis of dialysis patients. Nephrol Dial Transplant 2017;32(2):ii53–
+Blood and Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco- ii59. https://doi.org/10.1093/ndt/gfx012.
+assets-corp/16537/organ-donation-and-transplantation-activity-report-2 [24] White IR, Royston P. Imputing missing covariate values for the Cox model.
+018-2019.pdf [Accessed: 1 February 2024]. Stat Med 2009;28(15):1982–1998. https://doi.org/10.1002/sim.3618.
+[4] Organ Donation and Transplantation (ODT) Activity Report 2019/20. NHS Blood [25] Bunnik EM. Ethics of allocation of donor organs. Curr Opin Organ Transplant
+and Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco-assets- 2023;28(3):192–196. https://doi.org/10.1097/MOT.0000000000001058.
+corp/19481/activity-report-2019-2020.pdf [Accessed: 1 February 2024].
+478 Journal of Hepatology, September 2024. vol. 81 j 471–478
+[TABLE 1]
+potentialbenefitoutcomeswhilstaccountingfororganscarcity, | sch | eme,in | cludi | ng engagingwith | stakeholders | andfollowing a
+and employing machine learning to improve donor-recipient | stat | istical | mode | llingapproachbas | edonthewel | l-curatedUKTR
+matching.20,21 A recent review of the ethics of donor organ | dat | abase. | Such | aschemecurrently | offersDBDo | rgansnationally
+allocation25 discussed the tension between prioritisation by | on | the bas | is of | transplant benefit | . We provide | preliminary evineed and benefit, and highlighted the importance of trans- | den | cetos | uppor | tthatthescheme | hasdelivered | onitsobjective
+parencyinthechosenprocess. | ofr | educing | waiti | nglistmortalitywh | ilepreserving | post-transplant
+Inconclusion,wehavedemonstratedthemultiplestepsfol- | out | comes | and, | in so doing, maxi | mising life ye | ars gained from
+lowed in establishing the principles of a new liver offering | live | rtransp | lanta | tionforthewaiting | listpopulatio | n.
+Affiliations | | | | | |
+1StatisticsandClinicalResearch,NHSBloodandTransplant,Bristol,UK;2Cambrid | geC | entrefor | AIin | Medicine,Universityof | Cambridge,Cam | bridge,UK;3Sheila
+SherlockLiverCenter&UCLInstituteforLiverandDigestiveHealth,RoyalFreeHo | spital | ,London | ,UK | | |
+Abbreviations | [5] | Barber K | , Mad | den S, Allen J, et al. E | lective liver tran | splant list mortality:
+| | developm | ent of | a United Kingdom e | nd-stage liver dis | ease score. TransC, cancer; CLD, chronic liver disease; DBD, donation after brain death; DCD, | | | | – | |
+donationaftercirculatorydeath;HCC,hepatocellularcarcinoma;HCV,hepatitisC | | plantatio | n2011 | ;92(4):469 476. | |
+| [6] | Neuberge | rJ,Gi | msonA,DaviesM,eta | l.Selectionofpa | tientsforlivertranscirrhosis; IPCW, inverse probabilityofcensoring weighted; LAG, liver advisory | | | | | | –
+group; MI, multiple imputation; NC, non-cancer; NHSBT, NHS Blood and | | plantation | anda | llocationofdonatedlive | rsintheUK.Gut | 2008;57(2):252 257.
+Transplant;NLOS,NationalLiverOfferingScheme;TBS,transplantbenefitscore; UKELD, UK end-stage liver disease; UKTR, UK Transplant Registry; VS, | [7] | NHSBTP icies. ht | OL200 tps://n | –introductiontopatie hsbtdbe.blob.core.wind | ntselectionando ows.net/umbraco | rganallocationpol- -assets-corp/26764/
+variantsyndrome. | [8] | pol200.p RobinsJ | df[Acc M,Fin | essed:1February2024] kelsteinDM.Correctin | . gfornoncomplia | nceanddependent
+| | censoring | in a | n AIDS clinical trial w | ith inverse prob | ability of censoring
+Financialsupport | | weighted | (IPCW | ) log-rank tests. Biom | etrics 2000;56:7 | 79–788. https://doi.
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | | org/10.11 | 11/j.0 | 006-341X.2000.00779.x | . |
+| [9] | CollettD | .Mode | llingsurvivaldatainm | edicalresearch.4 | thed.BocaRaton:
+Conflictofinterest | | Tayloran | dFran | cis;2023. | |
+| [10] | Rubin D | B. Mult | iple imputation for no | nresponse in sur | veys. New York: J.
+Theauthorsofthisstudydeclarethattheydonothaveanyconflictofinterest. | | Wiley&S | ons;1 | 987. | |
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | [11] | Gönen M | , Helle | r G. Concordancepro | bability and disc | riminatory power in
+| | proportio | nalha | zardsregression.Biom | etrika2005;92(4): | 965–970.
+Authors’contributions | [12] | NHSBTP | OL19 | 6–deceaseddonorliv | erdistributionan | dallocation.https://
+EA,RT,DTandAGwerepartoftheworkinggroupsthatconceived,developed | | nhsbtdbe | .blob. | core.windows.net/umbr | aco-assets-corp/ | 26684/pol196.pdf
+andintroducedtheNationalLiverOfferingScheme(NLOS)intheUK.EAandRT | | [Accesse | d:1Fe | bruary2024]. | |
+carriedoutthestatisticalanalysesandwrotethemanuscript.DTandAGplanned | [13] | NHSBTP | OL195 | –LiverTransplantation | :Selectioncriteria | andrecipientregisandeditedthemanuscript. | | tration.ht | tps://n | hsbtdbe.blob.core.wind | ows.net/umbraco | -assets-corp/22847/
+| | pol195.p | df[Acc | essed:1February2024 | ]. |
+| [14] | Roberts | MS,An | gusDC,BryceCL,eta | l.Survivalafterliv | ertransplantationin
+Dataavailabilitystatement | | | | fi | |
+| | theUnite | dStat | es:adisease-speci ca | nalysisoftheUN | OSdatabase.Liver
+The data that have been used were submitted by NHSBT and hospital staff | | Transpla | nt2004 | ;10(7):886–897. | |
+(includingSpecialistNursesforOrganDonation,NationalOrganRetrievalService | [15] | ElwirS,L | akeJ. | Currentstatusofliver | allocationinthe | UnitedStates.Gaspersonnel, transplant surgeons, recipient transplant coordinators and other | | troentero | lHepa | tol2016;12(3):166–170 | . |
+hospitalstaff)totheUKTransplantRegistry(UKTR).Informationonhowtoac- | [16] | KwongA | J,Kim | WR,LakeJR,etal.OPT | N/SRTR2019ann | ualdatareport:liver.
+cess data from the UKTR can be found online at https://www.odt.nhs.uk/ | | AmJTra | nsplant | 2021;21(Suppl2):208– | 315.https://doi.or | g/10.1111/ajt.16494.
+statistics-and-reports/access-data/[Accessed:2February2024]. | [17] | MüllerPC | ,Kab | acamG,VibertE,etal. | Currentstatusof | livertransplantation
+| | inEurop | e.IntJ | Surg2020;82(Suppl2 | 020):22–29.https | ://doi.org/10.1016/j.
+| | ijsu.2020 | .05.06 | 2. | |
+Acknowledgements | [18] | LeeE,Jo | hnsto | nCJC,OniscuGC.The | trialsandtribula | tionsofliverallocaThecontentofthismanuscriptistheresponsibilityoftheauthorsalone. | | tion.Tran | splInt | 2020;33(11):1343–135 | 2.https://doi.org/ | 10.1111/tri.13710.
+We would like to thank all parties involved in the development and intro- | [19] | AttiaA,R | oweIA | ,HarrisonEM,etal.Im | plausiblealgorith | moutputinUKliver
+ductionoftheNLOS.Seethesupplementarydata. | | transplan | tation | allocationscheme:imp | ortanceoftransp | arency.TheLancet
+| | 2023;401 | :911–9 | 12.https://doi.org/10.1 | 016/S0140-6736 | (23)00114-9.
+Supplementarydata | [20] | Berrevoe | tsJ,Jo | rdonJ,BicaI,etal.Org | anITE:optimaltra | nsplantdonororgan
+Supplementary data to this article can be found online at http://doi:10.1016/j. | | offeringu | singa | nindividualtreatmente | ffect.34thconfere | nceonneuralinforjhep.2024.03.020. | | mationpr | ocessi | ngsystems(NeurIPS20 | 20).2020[Vanco | uver,Canada].
+| [21] | AyllónM | D,Ciria | R,Cruz-RamírezM,e | tal.Validationof | artificialneuralnet-
+| | works a | s a m | ethodology for donor | -recipient matchi | ng for liver transReferences | | plantatio | n. Live | r Transplant 2018;24( | 2):192–203. http | s://doi.org/10.1002/
+[1] NHSBT Liver Advisory Group Papers. https://www.odt.nhs.uk/ | | lt.24870. | | | |
+transplantation/liver/liver-advisory-group/[Accessed:1February2024]. | [22] | NHSBT | Organ | Transplantation.Howw | euseyourinform | ation.https://www.
+[2] OrganDonationandTransplantation(ODT)ActivityReport2021/22.NHSBlood | | nhsbt.nh | s.uk/or | gan-transplantation/res | ources/how-we-u | se-yourand Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco-assets- | | informati | on/[Ac | cessed:1February202 | 4]. |
+corp/27108/activity-report-2021-2022.pdf[Accessed:1February2024]. | [23] | vanGelo | venN, | leCessieS,DekkerFW | ,etal.Transplant | asacompetingrisk
+[3] Organ Donation and Transplantation (ODT) Activity Report 2018/19. NHS | | inthean | alysis | ofdialysispatients.Ne | phrolDialTranspl | ant2017;32(2):ii53–
+Blood and Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco- | | ii59.http | s://doi. | org/10.1093/ndt/gfx01 | 2. |
+assets-corp/16537/organ-donation-and-transplantation-activity-report-2 | [24] | WhiteIR, | Royst | onP.Imputingmissing | covariatevalues | fortheCoxmodel.
+018-2019.pdf[Accessed:1February2024]. | | StatMed | 2009; | 28(15):1982–1998.http | s://doi.org/10.100 | 2/sim.3618.
+[4] OrganDonationandTransplantation(ODT)ActivityReport2019/20.NHSBlood | [25] | BunnikE | M.Ethi | csofallocationofdono | rorgans.CurrOp | inOrganTransplant
+and Transplant. https://nhsbtdbe.blob.core.windows.net/umbraco-assets- | | 2023;28( | 3):192– | 196.https://doi.org/10. | 1097/MOT.00000 | 00000001058.
+[/TABLE]

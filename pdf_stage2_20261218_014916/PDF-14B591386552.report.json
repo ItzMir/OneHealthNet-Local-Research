@@ -1,0 +1,126 @@
+{
+  "file_name": "JHEP-at-a-glance-(September-2024)_jhepat.pdf",
+  "file_sha256": "14b5913865528c731eeb0d469e7b916dc7dbb9b5f8e17f7ba7d82c88c7d08944",
+  "file_size_bytes": 1389114,
+  "page_count": 10,
+  "pages_with_extractable_text": 10,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "pages_with_embedded_images": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "total_extracted_characters": 32587,
+  "excerpt_count": 34,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 4380,
+      "table_count": 2,
+      "embedded_image_count": 4,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 2490,
+      "table_count": 1,
+      "embedded_image_count": 1341,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 3850,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "text_layer",
+      "character_count": 1992,
+      "table_count": 0,
+      "embedded_image_count": 3,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 5,
+      "extraction_method": "text_layer",
+      "character_count": 3518,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 6,
+      "extraction_method": "text_layer",
+      "character_count": 3529,
+      "table_count": 1,
+      "embedded_image_count": 1,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 7,
+      "extraction_method": "text_layer",
+      "character_count": 3221,
+      "table_count": 1,
+      "embedded_image_count": 26,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 8,
+      "extraction_method": "text_layer",
+      "character_count": 2283,
+      "table_count": 3,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 9,
+      "extraction_method": "text_layer",
+      "character_count": 4146,
+      "table_count": 3,
+      "embedded_image_count": 7,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 10,
+      "extraction_method": "text_layer",
+      "character_count": 3178,
+      "table_count": 1,
+      "embedded_image_count": 578,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

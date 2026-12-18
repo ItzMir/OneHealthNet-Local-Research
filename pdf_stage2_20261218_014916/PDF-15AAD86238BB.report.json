@@ -1,0 +1,40 @@
+{
+  "file_name": "Colonel-Stephen-A.-Harrison,-M.D.-–-The-passing-of.pdf",
+  "file_sha256": "15aad86238bbea4705166a24f9d794411d7f57c594a3f62ed2e3cc35089ab701",
+  "file_size_bytes": 558833,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1
+  ],
+  "pages_with_embedded_images": [
+    1
+  ],
+  "total_extracted_characters": 12437,
+  "excerpt_count": 14,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 9970,
+      "table_count": 1,
+      "embedded_image_count": 3,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 2467,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

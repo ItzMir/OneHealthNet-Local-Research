@@ -1,0 +1,205 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+From the Editor’s Desk
+From the Editor’s Desk...
+Patrizia Burra*, Frank Tacke, Vlad Ratziu, Stefan Zeuzem, Bruno Sangro, Paolo Angeli
+SELECTION OF THE MONTH
+Biannual US Sensitivity
+Comparison of non-contrast abbreviated MRI vs. US for US and AMRI US and AMRI US and AMRI 45.2%
+liver cancer surveillance. Enroll US only US only US only 71.0%
+Ultrasonography (US) is the mainstay of surveillance in patients DynamicLiver CT 0 10 20 30 40 50 60 7083.9%80 90
+at high risk of developing hepatocellular carcinoma (HCC). 6 months 12 months 18 months 24 months 30 months 36 months
+Diagnostic yield
+However, the sensitivity of US for detecting early-stage HCC is
+limited and non-contrast-enhanced abbreviated MRI (AMRI) has Annual NC-AMRI 1.43% 4.26%
+been proposed as an alternative based on retrospective studies. EnrollUS and AMRI US only US and AMRI US only US and AMRI US only 0 0.5 1 1.5 22.66%2.5 3 3.5 4 4.5
+Kim, Yoon and coworkers have conducted a prospective Dynamic
+study in which 208 patients with an estimated annual risk of Liver CT False Referral Rate
+HCC greater than 5% went through six rounds of surveillance at Simulation of alternating biannual US/NC-AMRI 2.91%3.06%
+6-month intervals. US was used in every round (980 exams) and US and AMRI US and AMRI US and AMRI 3.48%
+AMRI was used in every other round (516 exams) starting at the Enroll US only US only US only 0 Biannual0.5 US1 1.5 2 2.5 3 3.5 4 4.5
+ﬁrst one. After 30 months of follow-up, 34 HCCs were detected DynamicLiver CT AnnualAlternatingNC-AMRIbiannual US/NC-AMRI *p <0.05
+in 31 patients, and all of them were at the very early (64.5%) or
+early (35.5%) stages. Compared to biannual US, annual AMRI Kim, Yoon et al., 2024.
+showed a marginally higher sensitivity (71.0% vs. 45.2%), a Comparison of non-contrast abbreviated MRI vs. ultrasound for liver
+signiﬁcantly higher diagnostic yield (4.26% vs. 1.43%) and a cancer surveillance.
+similar false referral rate (2.91% vs. 3.06). A simulation of
+alternating US and NC-AMRI at 6-month intervals yielded a
+sensitivity of 83.0%. This is the ﬁrst prospective evidence
+supporting the use of AMRI in surveillance programmes for
+patients at very high risk of HCC.
+EXPERIMENTAL AND developed a peptide targeting EFHD2 MASLD. Interestingly, neutralisation of
+TRANSLATIONAL HEPATOLOGY that was effective in reducing MASH scEMC10 via an antibody ameliorated
+Inhibiting inﬂammatory macrophage progression in mice. These data fuel MASLD in mice, suggesting a novel
+activation via EFHD2 decelerates the expectation that this factor could be systemic pathway that could be targeted
+MASLD progression. pharmacologically targeted to prevent to ameliorate both hepatic as well as
+Inﬂammation is considered a key factor MASLD progression in humans. adipose tissue manifestations of the
+metabolic syndrome.in the pathogenesis of metabolic
+dysfunction-associated steatotic liver Neutralising the obesity-related
+disease (MASLD), which determines secreted ER membrane protein Gut dysbiosis drives liver disease in
+progression from simple steatosis to complex reduces steatosis. cystic ﬁbrosis.
+metabolic dysfunction-associated stea- Endoplasmic reticulum (ER) stress is a A substantial fraction of individuals with
+tohepatitis (MASH) and its complica- feature of metabolically injured hepato- cystic ﬁbrosis (CF) will develop CFtions ﬁbrosis and liver cancer. Fu, Liu, cytes in MASLD, and ER stress is related liver disease (CFLD), which is a
+Wu, Chen, Lu, Cao, and coworkers modulated via ER membrane protein major contributor to morbidity and mordemonstrate that monocyte-derived complex (EMC) and its subunits. Chen, tality in CF. Bertolini and coworkers
+macrophages upregulate a molecule Wang, Yang, and coworkers demon- applied sophisticated models of CF in
+termed EF-hand domain family member strate that different EMC10 subunits mice, with or without correcting the
+D2 (EFHD2) in patients with MASH as have counteracting activities on MASLD CFTR gene in the intestine, comwell as in dietary mouse models of pathogenesis, which has already been plemented by experiments with antibiotic
+MASH. In mice, speciﬁc deletion of linked to obesity. The secreted form of treatment or faecal microbiota transfer.
+EFHD2 in myeloid cells ameliorates EMC10 (scEMC10) promoted, while its Restoring the CFTR gene in the intestine
+typical features of progressive MASH membrane-bound form (mEMC10) sup- was sufﬁcient to protect mice from CFLD
+including ﬁbrosis and HCC, due to pressed hepatic steatosis in mice. and antibiotic treatment alone amelioblunted interferon gamma signalling in Similar associations were also observed rated hepatic inﬂammation. These data
+macrophages. The authors further in patients with different stages of indicate that CF-related gut dysbiosis
+Journal of Hepatology, September 2024. vol. 81 j 371–373
+[TABLE 1]
+45.2%
+71.0% 83.9%
+[/TABLE]
+[TABLE 2]
+1.43
+4.26%
+2.66
+[/TABLE]
+[TABLE 4]
+3.06%
+2.91%
+3.48%
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+is a major driver of liver disease in CF JNJ-73763989 and bersacapavir these two predisposing factors. Chen and
+via increased intestinal permeability treatment in nucleos(t)ide analogue coworkers analysed 21,619 participants
+and intestinal inﬂammation. The vali- suppressed patients with chronic from the UK Biobank with data on dietary
+dation of this concept for pathogenesis hepatitis B. intake and PNPLA3, TM6SF2 and a 16-
+of CFLD in humans is eagerly awaited, as Agarwal and coworkers report data from variant hepatic steatosis polygenic risk
+this would open new avenues for micro- a double-blind, placebo-controlled, rand- score (PRS) to study their impact on liver
+biota modulation as a preventive or omised study that enrolled 130 patients fat content (measured by MRI), cT1 (an
+therapeutic approach in CFLD. with nucleos(t)ide analogue (NA)-sup- MRI-based measure of hepatic ﬁbroin-
+ﬂammatory lesions), and liver-related
+mortality. There was a signiﬁcant interaction between diet and genetic markers,
+WT CFTR-KO-GC CFTR-KO and this deleterious interaction was
+CFTR tissue stronger in overweight than in lean people.
+expression Dietary effects on liver fat content were up
+to 3.8 times as high in people bearing the
+Immunohistochemistry ● PNPLA3 mutated gene and 3 times higher
+● scRNAseq PV BD PV BD ↑Bile duct proliferation phenotype ● FITC-dextran ↑ Inflammatory cells in the top vs. the bottom quartile of the
+Liver ● Cytokine proteomic array HA HA ↑Chemokines steatosis PRS. Dietary and genetic predictors were associated with cT1 with the
+● 16S RNAseq
+FITC-dextran phenotype ● Gutmicrobiota Dysbiosis same directionality. Both dietary and ge- Intestinalepithelium ↑Enterobacteriales↑Permeability netic predictors were associated with Cytokine proteomic ●
+array ↑Inflammation Intestinal Portalcirculation liver-related events and mortality. This
+study shows that dietary patterns may
+↓Dysbiosis
+↓Permeability Antibiotics treatment Neomycin PV BD ↓Enterobacteriales inﬂuence the severity of hepatic stea- ↓Liver Inflammation tosis and of inﬂammation/ﬁbrosis even + CFTR-KO HAHA
+polymyxin
+more in people at increased genetic
+WT No differences in:
+free ● Microbiota composition risk than in those at low or average risk.
+Intestinal ● FMT CFTR-KO-GC germ
+Bile duct proliferation ● permeability It also suggests greater beneﬁts of dietary WT (Recipients) Colonized
+Liver Inflammation ●
+CFTR-KO modiﬁcation in individuals with high
+baseline genetic risk. The authors
+Bertolini et al., 2024. conclude that patients at increased geGut dysbiosis drives liver disease in cystic fibrosis. netic risk (based on individual variants or
+PRSs) should be prioritised for intensive
+lifestyle interventions.
+VIRAL HEPATITIS pressed HBeAg-negative chronic hepatitis
+B who received the small-interfering RNA CIRRHOSIS AND LIVER FAILUREB cell characteristics deﬁne HCV
+JNJ-3989 (200 mg subcutaneously every 4reinfection outcome. Prospective validation of the EASL
+weeks)and thecapsid assemblymodulatorIn individuals who are reinfected with management algorithm for AKI in
+bersacapavir (250 mg oral daily) + NA (oralHCV, some will develop a persistent cirrhosis.
+daily; active arm) or placebos (control arm)infection, while a small proportion The management of acute kidney injury
+for 48 weeks. At follow-up Week 24 and 48,repeatedly clear the virus, suggesting (AKI) in cirrhosis is challenging. The EASL
+no patientachieved the primary endpointofnatural protection is possible. guidelines proposed an algorithm, which
+HBsAg seroclearance. A pronounced on-Underwood, Gupta, and coworkers had not been validated. In this study, Ma
+treatment reduction in mean HBsAg fromexamined broad neutralising antibodies and coworkers aimed to prospectively
+baseline at Week 48 in the active arm vs. noand envelope 2-speciﬁc memory B cell evaluate this algorithm in clinical practice
+decline in the control arm was observed. Atresponses longitudinally in 15 individuals through a prospective cohort study of
+follow-up Week 48, reductions fromwith varied reinfection outcomes. Broad consecutive hospitalised patients with
+baseline were >1 log10 IU/ml in 81.5% vs. cirrhosis and AKI. A total of 202 AKI epi-neutralising antibody responses were
+12.5% of patients in the active and con-associated with memory B cell recall, but sodes in 139 patients were included.
+trol arms, respectively.not with reinfection clearance. Strong Overall, treatment response was 80%,
+evidence of antigen imprinting was while renal replacement therapy was
+found, and the B cell receptor reper- MASLD required in only 8% of patients. Response
+toire showed a high level of clonality Genetic risk accentuates dietary to albumin infusion was achieved in onewith ongoing somatic hypermutation effects on hepatic steatosis, third of episodes. Among the patients not
+of many clones over subsequent rein- inﬂammation and ﬁbrosis. responding to albumin, most (74%) did not
+fection events. Single cell tran- There is abundant research data linking meet the diagnostic criteria of HRS-AKI,
+scriptomic analyses showed an activated dietary patterns with MASLD prevalence with ATN being the most common
+transcriptomic proﬁle in HCV-speciﬁc B and genetic polymorphisms with MASLD phenotype. The response rate in patients
+cells that rapidly expanded upon prevalence and severity. However, we lack not meeting HRS-AKI criteria was 70%.
+reinfection. understanding of the interactions between Only 30 patients met the diagnostic criteria
+372 Journal of Hepatology, September 2024. vol. 81 j 371–373
+[TABLE 1]
+ibitnA taert Neomycin + polymyxin CFTR-KO | | | | | HHAA | | ↓Permeability ↓Liver Inflammation
+WT TMF CFTR-KO-GC | eerf )stneipiceR mreg TW | | | dezinoloC | | No differences in: ● Microbiota composition ● Intestinal permeability ● Bile duct proliferation |
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+From the Editor’s Desk
+for HRS-AKI, and response rate to terli- this retrospective study, Ollivier- associated with local factors, high risk
+pressin was 61%. Median time from AKI Hourmand, Lebedel and coworkers factors for thrombosis are associated with
+diagnosis to terlipressin initiation was only aimed to determine factors associated new thrombotic events. Permanent anti-
+2.5 days. While uNGAL (urinary neutrophil with splanchnic or extra-splanchnic new coagulation appears beneﬁcial in this highgelatinase-associated lipocalin) could thrombotic events in this setting. The risk situation.
+differentiate ATN from other phenotypes, study included recent non-cirrhotic portal
+it did not predict response to therapy vein thromboses associated with local
+in HRS-AKI. Ninety-day transplant-free factors. High and low prothrombotic risk LIVER TRANSPLANTATION
+survival was negatively associated factors, prespeciﬁed according to Riport The National Liver Offering Scheme
+with MELD-Na, ATN and HRS-AKI as study criteria, were assessed. During (NLOS) was introduced in the UK in 2018
+well as uNGAL. Thus, the authors follow up, 17 new thrombotic events to offer livers from deceased donors to
+concluded that the application of the EASL occurred after a median follow-up of 52 patients on the national waiting list
+AKI algorithm is associated with very good months. New thrombosis was associ- based, for most patients, on calculated
+response rates and does not signiﬁcantly ated with high risk factors, but inversely transplant beneﬁt. Allen and coworkers
+delay initiation of terlipressin therapy. related to recanalization and anti- assessed the UK Transplant Registry
+data on patient registrations and transplants to build survival on the list (M1)
+and survival post-transplantation (M2)
+Prospective cohort Phenotype of persistent AKI ≥1B Treatment response
+202 AKI episodes after a 2-day albumin challenge statistical models. A separate cohort of
+registrations was analysed to simulate
+42 160 Non HRS-AKI HRS-A KI what liver allocation would have been
+AKI 1A AKI ≥1B + +
+supportive terlipressin/ under M1, M2 and a transplant beneﬁt
+Miscellaneous
++/- RRT albumin score (TBS) model, and to compare 13%
+these allocations to what had been
+recorded in the registry. Number of 2-day Hypovolemia-induced ATN
+albumin 19% 42% deaths on the waiting list and patient life
+challenge
+70% 61% years were used to compare the different
+response response
+HRS-AKI simulation scenarios and to select the
+26% optimal allocation model. The TBS was
+Even with high response, identiﬁed as the optimal model to offer
+34% transplant-free survival is significantly donation after brain death livers to adult
+response reduced, particularly in HRS-AKI
+and large paediatric elective recipients
+and, in the ﬁrst 2 years of NLOS, 68% of
+Ma et al., 2024. donation after brain death livers were
+Prospective validation of the EASL management algorithm for AKI in cirrhosis. offered using the TBS to this type of
+recipient. Monitoring data indicate that
+mortality on the waiting list post-NLOS
+signiﬁcantly decreased compared with
+Recurrent splanchnic and extra- coagulation. When a high-risk factor was pre-NLOS (p <0.0001), and that patient
+splanchnic thrombotic events in non- present, a new thrombotic event occurred survival post-listing is signiﬁcantly
+cirrhotic portal vein thrombosis in 7.4%, 14.6%, 14.6% and 28.8% of pa- greater post- vs. pre-NLOS (p = 0.005). In
+associated with local factors. tients at 1, 3, 5 and 7 years under antico- the ﬁrst 2 years of NLOS offering, waitOne-third of recent non-cirrhotic portal agulants compared to 21.2%, 21.2%, ing list mortality fell while postvein thromboses are associated with local 58% and 58% without anticoagulants. transplant survival was not negatively
+factors. The risk of re-thrombosis after Thus, the authors concluded that in recent impacted, delivering on the scheme’s
+anticoagulation withdrawal is unknown. In non-cirrhotic portal vein thrombosis objectives.
+Patrizia Burra* at Department of Surgery, Oncology and Gastroenterology, Padua University Hospital, Padua, Italy.
+* Corresponding author. E-mail address: burra@unipd.it.
+Frank Tacke at Department of Hepatology and Gastroenterology, Charité Universitätsmedizin Berlin, Berlin, Germany.
+Vlad Ratziu at Insitute for Cardiometabolism and Nutrition, Sorbonne Université and Hospital Pitié Salpêtrière, Paris, France.
+Stefan Zeuzem at Department of Medicine I, Goethe University Hospital, Frankfurt, Germany.
+Bruno Sangro at Liver Unit, Clinica Universidad Navarra and CIBEREHD, Pamplona, Spain.
+Paolo Angeli at Unit of Internal Medicine and Hepatology, University of Padua, Padua, Italy.
+Journal of Hepatology, September 2024. vol. 81 j 371–373 373
+[TABLE 1]
+Prospective cohort 202AKI episodes | |
+42 AKI 1A | 160 AKI ≥1B |
+2-day albumin challenge 34% response | |
+| 2-day albumin challenge |
+| 34% response |
+[/TABLE]
+[TABLE 2]
+Treatmentresponse
+Non HRS-AKI HRS-A KI + + supportive terlipressin/ +/- RRT albumin 70% 61% response response
+Even with high response, transplant-free survival is significantly reduced, particularly in HRS-AKI
+[/TABLE]

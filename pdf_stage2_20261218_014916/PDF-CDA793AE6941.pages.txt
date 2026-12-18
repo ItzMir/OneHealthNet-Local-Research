@@ -1,0 +1,1068 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Research Article
+Viral Hepatitis
+JNJ-73763989 and bersacapavir treatment in nucleos(t)ide
+analogue-suppressed patients with chronic hepatitis B: REEF-2
+Authors
+Kosh Agarwal, Maria Buti, Florian van Bömmel, ., Ronald Kalmeijer, Michael Biermer, Isabelle Lonjon-Domanec
+Correspondence
+kosh.agarwal@nhs.net (K. Agarwal).
+Graphical abstract
+Active treatment group: Control group:
+CHB diagnosis
+JNJ-3989 (200 mg SC Q4W) + JNJ-3989 placebo +
+NA suppressed
+JNJ-6379 (250 mg PO QD) + NA JNJ-6379 placebo + NA
+HBeAg–
+N = 85 N = 45
+Results
+• Mean HBsAg decline = -1.89 log10 U/ml Week 48 • Mean HBsAg decline = -0.06 log10 U/ml
+• 15.6% had HBV DNA <LLOQ and HBsAg (end of all • 0 had HBV DNA <LLOQ and HBsAg <100 IU/ml
+<100 IU/ml (partial cure) treatment) (partial cure)
+No functional cure (primary endpoint) Follow-up Week 24 No functional cure (primary endpoint)
+• No functional cure • No functional cure
+• 81.5% had HBsAg reductions from baseline • 12.5% had HBsAg reductions from baseline
+>1 log10 IU/ml >1 log10 IU/ml
+Follow-up Week 48
+• 46.9% had HBsAg <100 IU/ml (end of study) • 15.0% had HBsAg <100 IU/ml
+• Lower frequency of HBV DNA relapse and ALT • Higher frequency of HBV DNA relapse and ALT
+increases increases
+• 9.1% restarted NA • 26.8% restarted NA
+Highlights Impact and implications
+No functional cure achieved 24 or 48 weeks after 48 weeks Achieving a functional cure from chronic hepatitis B (CHB) with
+of JNJ-3989 + JNJ-6379 + NA. ﬁnite treatments is a major unmet medical need. The current study
+assessed the rate of functional cure and clinical outcome after
+All patients had pronounced declines in HBsAg after 48 controlled nucleos(t)ide analogue (NA) withdrawal in patients with
+weeks of JNJ-3989 + JNJ-6379 + NA. low levels of HBsAg induced by 48 weeks of treatment with the
+small-interfering RNA JNJ-3989 and the capsid assembly modu- Maintained HBsAg declines from JNJ-3989 + JNJ-6379 +
+lator JNJ-6379 plus NA vs. patients who only received NA treatNA up to 48-weeks off-treatment.
+ment. Though functional cure was not achieved by any patient in
+Pronounced HBV DNA and HBsAg suppression off- either arm, the 48-week treatment regimen of JNJ-3989, JNJ-6379,
+treatment after JNJ-3989 + JNJ-6379 + NA. and NA did result in more patients achieving pronounced reductions in HBsAg, with clinically meaningful reductions mainJNJ-3989 + JNJ-6379 treatment was safe and tained for up to 48 weeks off all treatments, as well as fewer offwell tolerated. treatment HBV DNA increases and alanine aminotransferase
+ﬂares. These ﬁndings provide valuable insights for future studies
+investigating potential ﬁnite treatment options, while the reported
+efﬁcacy and safety outcomes may be of interest to healthcare
+providers making treatment decisions for patients with NAsuppressed HBeAg-negative CHB.
+https://doi.org/10.1016/j.jhep.2024.03.046
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/by/4.0/). J. Hepatol. 2024, 81, 404–414
+[TABLE 1]
+(cid:129) Mean HBsAg decline = -1.89 log U/ml 10 (cid:129) 15.6% had HBV DNA <LLOQ and HBsAg <100 IU/ml (partial cure) | Week 48 (end of all treatment) | (cid:129) Mean HBsAg decline = -0.06 log U/ml 10 (cid:129) 0 had HBV DNA <LLOQ and HBsAg <100 IU/ml (partial cure)
+No functional cure (primary endpoint) | Follow-up Week 24 | No functional cure (primary endpoint)
+(cid:129) No functional cure (cid:129) 81.5% had HBsAg reductions from baseline >1 log IU/ml 10 (cid:129) 46.9% had HBsAg <100 IU/ml (cid:129) Lower frequency of HBV DNA relapse andALT increases (cid:129) 9.1% restarted NA | Follow-up Week 48 (end of study) | (cid:129) No functional cure (cid:129) 12.5% had HBsAg reductions from baseline >1 log IU/ml 10 (cid:129) 15.0% had HBsAg <100 IU/ml (cid:129) Higher frequency of HBV DNA relapse andALT increases (cid:129) 26.8% restarted NA
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+Viral Hepatitis
+JNJ-73763989 and bersacapavir treatment in nucleos(t)ide
+analogue-suppressed patients with chronic hepatitis B:
+REEF-2
+Kosh Agarwal1,*, Maria Buti2, Florian van Bömmel3, Pietro Lampertico4,5, Ewa Janczewska6, Marc Bourliere7, Thomas Vanwolleghem8,9,
+Oliver Lenz10, Thierry Verbinnen10, Thomas N. Kakuda11, Cristiana Mayer12, John Jezorwski12, Daniel Muenz13, Maria Beumont10,
+Ronald Kalmeijer12, Michael Biermer10, Isabelle Lonjon-Domanec10
+Journal of Hepatology 2024. vol. 81 j 404–414
+Background & Aims: Functional cure for chronic hepatitis B (CHB) requires ﬁnite treatment. Two agents under investigation with
+the goal of achieving functional cure are the small-interfering RNA JNJ-73763989 (JNJ-3989) and the capsid assembly modulator
+JNJ-56136379 (JNJ-6379; bersacapavir).
+Methods: REEF-2, a phase IIb, double-blind, placebo-controlled, randomized study, enrolled 130 nucleos(t)ide analogue (NA)–
+suppressed hepatitis B e-antigen (HBeAg)–negative patients with CHB who received JNJ-3989 (200 mg subcutaneously every 4
+weeks) + JNJ-6379 (250 mg oral daily) + NA (oral daily; active arm) or placebos for JNJ-3989 and JNJ-6379 +active NA (control
+arm) for 48 weeks followed by 48 weeks off-treatment follow-up.
+Results: At follow-up Week 24, no patients achieved the primary endpoint of functional cure (off-treatment hepatitis B surface
+antigen [HBsAg] seroclearance). No patients achieved functional cure at follow-up Week 48. There was a pronounced ontreatment reduction in mean HBsAg from baseline at Week 48 in the active arm vs. no decline in the control arm (1.89 vs. 0.06
+log10 IU/ml; p = 0.001). At follow-up Week 48, reductions from baseline were >1 log10 IU/ml in 81.5% vs. 12.5% of patients in the
+active and control arms, respectively, and 38/81 (46.9%) patients in the active arm achieved HBsAg <100 IU/ml vs. 6/40 (15.0%)
+patients in the control arm. Off-treatment HBV DNA relapse and alanine aminotransferase increases were less frequent in the
+active arm, with 7/77 (9.1%) and 11/41 (26.8%) patients in the active and control arms, respectively, restarting NAs during
+follow-up.
+Conclusions: Finite 48-week treatment with JNJ-3989 + JNJ-6379 + NA resulted in fewer and less severe post-treatment HBV
+DNA increases and alanine aminotransferase ﬂares, and a higher proportion of patients with off-treatment HBV DNA suppression,
+with or without HBsAg suppression, but did not result in functional cure.
+ClinicalTrials.gov Identiﬁer: NCT04129554.
+© 2024 The Authors. Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under
+the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Introduction HBV RNA transcripts resulting in reduced levels of all HBV
+Chronic HBV infection affects 3.5% of the global population.1 proteins and pregenomic RNA.4 JNJ-6379, an orally adminisThe current treatment options, pegylated interferon and tered capsid assembly modulator, inhibits HBV replication by
+nucleos(t)ide analogues (NAs), suppress viral replication,2 but interfering with capsid assembly and causing the formation of
+rarely lead to functional cure, deﬁned as sustained off- empty capsids (class capsid assembly modulator-empty)5 that
+treatment hepatitis B surface antigen (HBsAg) seroclearance.3 lack HBV DNA and RNA.6,7 Both of these therapeutics have
+Thus, the search continues for a ﬁnite treatment for chronic shown antiviral activity and good safety proﬁles in patients.4,8,9
+hepatitis B (CHB) that can result in functional cure. The phase IIb REEF-1 study (ClinicalTrials.gov Identiﬁer:
+Two antiviral CHB therapies under investigation are JNJ- NCT03982186) investigated 48 weeks of combination
+73763989 (JNJ-3989) and JNJ-56136379 (JNJ-6379; bersa- treatment with JNJ-3989 and/or JNJ-6379 with NA in hepacapavir). JNJ-3989 is composed of two liver-targeted small- titis B e-antigen (HBeAg)–positive or –negative patients who
+interfering RNAs (siRNAs) administered subcutaneously (SC). were either not currently treated or NA suppressed.10 NA
+JNJ-3989 engages endogenous RNA interference to cleave treatment was discontinued at end of treatment (EOT) if
+Keywords: bersacapavir; CAM; capsid assembly modulator; chronic hepatitis B; ﬁnite therapy; HBV; hepatitis B virus; JNJ-56136379; JNJ-73763989;
+NA cessation; siRNA.
+Received 23 August 2023; received in revised form 6 February 2024; accepted 21 March 2024; available online 5 April 2024
+* Corresponding author. Address: Institute of Liver Studies, King’s College Hospital, Denmark Hill, London SE5 9RS, UK; Tel.: +44 7710 057631.
+E-mail address: kosh.agarwal@nhs.net (K. Agarwal).
+https://doi.org/10.1016/j.jhep.2024.03.046
+Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+Research Article
+ViralHepatitis
+JNJ-73763989 and bersacapavir treatment in nucleos(t)ide
+analogue-suppressed patients with chronic hepatitis B:
+REEF-2
+Kosh Agarwal1,*, Maria Buti2, Florian van Bömmel3, Pietro Lampertico4,5, Ewa Janczewska6, Marc Bourliere7, Thomas Vanwolleghem8,9,
+Oliver Lenz10, Thierry Verbinnen10, Thomas N. Kakuda11, Cristiana Mayer12, John Jezorwski12, Daniel Muenz13, Maria Beumont10,
+RonaldKalmeijer12,MichaelBiermer10,IsabelleLonjon-Domanec10
+JournalofHepatology 2024.vol.81j404–414
+Background&Aims:FunctionalcureforchronichepatitisB(CHB)requiresfinitetreatment.Twoagentsunderinvestigationwith
+thegoalofachievingfunctionalcurearethesmall-interferingRNAJNJ-73763989(JNJ-3989)andthecapsidassemblymodulator
+JNJ-56136379(JNJ-6379;bersacapavir).
+Methods: REEF-2, a phase IIb, double-blind, placebo-controlled, randomized study, enrolled 130 nucleos(t)ide analogue (NA)–
+suppressedhepatitisBe-antigen(HBeAg)–negativepatientswithCHBwhoreceivedJNJ-3989(200mgsubcutaneouslyevery4
+weeks)+JNJ-6379(250mgoraldaily)+NA(oraldaily;activearm)orplacebosforJNJ-3989andJNJ-6379+activeNA(control
+arm)for48weeksfollowedby48weeksoff-treatment follow-up.
+Results: At follow-up Week 24, no patients achieved the primary endpoint of functional cure (off-treatment hepatitis B surface
+antigen [HBsAg] seroclearance). No patients achieved functional cure at follow-up Week 48. There was a pronounced ontreatment reduction in meanHBsAg from baseline at Week48 in the active arm vs. no decline in thecontrol arm (1.89vs. 0.06
+>
+log IU/ml;p=0.001).Atfollow-upWeek48,reductionsfrombaselinewere 1log IU/mlin81.5%vs.12.5%ofpatientsinthe 10 10
+activeandcontrolarms,respectively,and38/81(46.9%)patientsintheactivearmachievedHBsAg<100IU/mlvs.6/40(15.0%)
+patients in the control arm. Off-treatment HBV DNA relapse and alanine aminotransferase increases were less frequent in the
+active arm, with 7/77 (9.1%) and 11/41 (26.8%) patients in the active and control arms, respectively, restarting NAs during
+follow-up.
+Conclusions:Finite 48-weektreatmentwithJNJ-3989 +JNJ-6379+NAresultedinfewerandlessseverepost-treatment HBV
+DNAincreasesandalanineaminotransferaseflares,andahigherproportionofpatientswithoff-treatmentHBVDNAsuppression,
+withorwithoutHBsAgsuppression, butdidnotresultinfunctional cure.
+ClinicalTrials.govIdentifier: NCT04129554.
+©2024TheAuthors.PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.Thisisanopenaccessarticleunder
+theCCBYlicense(http://creativecommons.org/licenses/by/4.0/).
+Introduction
+HBV RNA transcripts resulting in reduced levels of all HBV
+ChronicHBVinfectionaffects(cid:2)3.5%oftheglobalpopulation.1 proteins and pregenomic RNA.4 JNJ-6379, an orally adminisThe current treatment options, pegylated interferon and tered capsid assembly modulator, inhibits HBV replication by
+nucleos(t)ide analogues (NAs), suppress viral replication,2 but interfering with capsid assembly and causing the formation of
+rarely lead to functional cure, defined as sustained off- emptycapsids(classcapsidassemblymodulator-empty)5that
+treatment hepatitis B surface antigen (HBsAg) seroclearance.3 lack HBV DNA and RNA.6,7 Both of these therapeutics have
+Thus, the search continues for a finite treatment for chronic shownantiviralactivityandgoodsafetyprofilesinpatients.4,8,9
+hepatitisB(CHB)thatcanresultinfunctional cure. The phase IIb REEF-1 study (ClinicalTrials.gov Identifier:
+Two antiviral CHB therapies under investigation are JNJ- NCT03982186) investigated 48 weeks of combination
+73763989 (JNJ-3989) and JNJ-56136379 (JNJ-6379; bersa- treatment with JNJ-3989 and/or JNJ-6379 with NA in hepacapavir). JNJ-3989 is composed of two liver-targeted small- titis B e-antigen (HBeAg)–positive or –negative patients who
+interfering RNAs (siRNAs) administered subcutaneously (SC). were either not currently treated or NA suppressed.10 NA
+JNJ-3989 engages endogenous RNA interference to cleave treatment was discontinued at end of treatment (EOT) if
+Keywords:bersacapavir;CAM;capsidassemblymodulator;chronichepatitisB;finitetherapy;HBV;hepatitisBvirus;JNJ-56136379;JNJ-73763989;
+NAcessation;siRNA.
+Received23August2023;receivedinrevisedform6February2024;accepted21March2024;availableonline5April2024
+* Correspondingauthor.Address:InstituteofLiverStudies,King’sCollegeHospital,DenmarkHill,LondonSE59RS,UK;Tel.:+447710057631.
+E-mailaddress:kosh.agarwal@nhs.net(K.Agarwal).
+https://doi.org/10.1016/j.jhep.2024.03.046
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Research Article
+patients met predeﬁned NA stopping criteria. Forty-eight This study was conducted according to ethical principles
+weeks of treatment with JNJ-3989 dose-dependently that have their origin in the Declaration of Helsinki and are
+reduced HBsAg; at EOT, nearly 75% of patients treated with consistent with Good Clinical Practice. Study protocols were
+the highest dose of JNJ-3989 (200 mg) reached HBsAg approved by the local independent ethics committee/institu-
+<100 IU/ml and 30% met NA stopping criteria. tional review board. Written informed consent was obtained
+Studies have shown that controlled NA cessation can from all study patients.
+induce HBsAg seroclearance in patients with HBeAg-negative
+CHB,11,12 but the rate varies with generally higher rates in Eu- Endpoints and assessments
+ropean vs. Asian patients.13,14 According to the international
+The primary endpoint was the proportion of patients who
+treatment guidelines for the management of CHB by the Euachieved functional cure, deﬁned as HBsAg seroclearanceropean Association for the Study of the Liver,15 controlled
+(<lower limit of quantiﬁcation [LLOQ] = 0.05 IU/ml) at follow-up
+withdrawal of NA treatment can be considered in non-cirrhotic
+Week 24, without restarting NA treatment. Secondary efﬁcacy
+patients with long-term (>−3 years) NA suppression and HBeAg- endpoints included the proportion of patients who achievednegative CHB if appropriate follow-up is conducted.16,17,18
+HBsAg seroclearance at Week 48 and follow-up Week 48
+Multiple cohort studies of NA withdrawal after long-term
+without restarting NAs, proportion of patients with HBV DNA
+treatment suggest that low levels of HBsAg (preferentially
+<LLOQ (20 IU/ml) at Week 48 and <LLOQ or <2,000 IU/ml at
+<100 IU/ml) when NAs are discontinued are associated with
+follow-up Week 48, change from baseline over time in HBsAg,
+higher likelihood of achieving HBsAg seroclearance and lower
+HBV DNA, and ALT, proportion of patients achieving certainrisk of viral and biochemical relapse.19 The REEF-2 study
+thresholds of HBsAg (e.g., HBsAg <100, <10, and <1, and <0.05
+assessed whether reduction of HBsAg to low levels with 48
+[seroclearance] IU/ml), and proportion of patients with clinical
+weeks of JNJ-3989 treatment (plus viral suppression with NA
+relapse (i.e., HBV DNA >2,000 IU/ml increases with ALT ﬂares
+and JNJ-6379), followed by NA withdrawal, leads to functional
+[conﬁrmed ALT >−3× ULN and >−3× nadir]).cure in the described population.
+Safety and tolerability of the study drugs were evaluated by
+The primary objective of this study was to evaluate the efassessments for adverse events (AEs), abnormal clinical labo-
+ﬁcacy of the REEF-2 treatment regimen and NA stopping as
+ratory tests, 12-lead electrocardiogram, vital signs, and physassessed by off-treatment HBsAg seroclearance 24 weeks afical examination. Patient safety was assured through inclusion
+ter completion of the 48-week treatment phase. Secondary
+of an independent data monitoring committee and an indeobjectives included change in virologic parameters over time
+pendent ﬂare expert panel that reviewed and adjudicated all
+and evaluation of safety and tolerability.
+ALT ﬂares.
+Patients and methods
+Statistical analysis
+Study design and patients The total planned sample size was 120 patients, with 80 and 40
+REEF-2, a phase IIb, double-blind, placebo-controlled, ran- allocated to the active and control arms, respectively. All efﬁ-
+domized study (ClinicalTrials.gov Identiﬁer: NCT04129554), cacy data were analyzed by treatment arm (active vs. control),
+was conducted at 33 centers in seven European countries analysis phase (double-blind treatment phase vs. off-treatment
+(Belgium, France, Germany, Italy, Poland, Spain, and the follow-up), and over time (when applicable). The modiﬁed
+United Kingdom). Non-cirrhotic patients aged 18 to 65 with intent-to-treat analysis set was the primary population used for
+HBeAg-negative CHB who were virologically suppressed with efﬁcacy analyses and included all patients who were randomNA treatment for >−24 months prior to screening were enrolled ized and received >−1 dose of study drug, excluding those
+(Fig. S1). Eligible patients had HBsAg >100 IU/ml at screening, impacted by the COVID-19 pandemic (e.g., those who,
+and HBV DNA <60 IU/ml and alanine aminotransferase (ALT) because of COVID-19 or similar pandemic-related reasons,
+<2.0× upper limit of normal (ULN) on two measurements >−6 withdrew from the study prior to Week 72, or had no efﬁcacy
+months apart (one at screening). assessment for the primary endpoint). The safety population
+Patients were randomized (2:1) to receive JNJ-3989 (200 mg included all patients who received >−1 dose of any study drug.
+SC injection every 4 weeks [Q4W]) + JNJ-6379 (250 mg oral
+tablets daily [QD]) + NA (entecavir, tenofovir alafenamide, or Results
+tenofovir disoproxil fumarate QD; active arm) or JNJ-3989
+Patientsplacebo (SC Q4W) + JNJ-6379 placebo (oral QD) + NA (control arm; Fig. S1). Patients received treatment for 48 weeks and NA-suppressed, HBeAg-negative patients with CHB (N = 130)
+then discontinued all treatments, including NAs, without the were enrolled at European sites with study initiation on
+requirement to meet pre-speciﬁed criteria; this was followed by November 7, 2019, and study completion on June 9, 2022.
+a 48-week off-treatment follow-up phase. NA retreatment Eighty-ﬁve and 45 patients were randomized to the active and
+criteria during follow-up were: conﬁrmed HBeAg seroreversion, control arms, respectively (Fig. 1 and Fig. S1). The modiﬁed
+HBV DNA increase >2,000 IU/ml and ALT >5× ULN, HBV DNA intent-to-treat population included 128 patients, excluding two
+increase >20,000 IU/ml. NA treatment was restarted immedi- who withdrew for COVID-19–related reasons (Fig. 1). Overall,
+ately if there were signs of decreasing or impaired liver function 66.9% of patients were male, 66.2% were White, 19.2% were
+indicated by laboratory or clinical assessments or HBV DNA Asian, the mean age was 46.0 years; the mean duration of NA
+>100,000 IU/ml, regardless of ALT levels (this last criterium was treatment at study entry was 8.3 years (Table 1). All patients
+added during the study via protocol amendment). had baseline HBV DNA <LLOQ, and the mean (SD) baseline
+Journal of Hepatology, September 2024. vol. 81 j 404–414 405
+[TABLE 1]
+patients met predefined NA stopping criteria. Forty-eight | This study was conducted according to ethical principles
+weeks of treatment with JNJ-3989 dose-dependently | that have their origin in the Declaration of Helsinki and are
+reduced HBsAg; at EOT, nearly 75% of patients treated with | consistent with Good Clinical Practice. Study protocols were
+the highest dose of JNJ-3989 (200 mg) reached HBsAg | approved by the local independent ethics committee/institu-
+<100 IU/ml and 30% met NA stopping criteria. | tional review board. Written informed consent was obtained
+Studies have shown that controlled NA cessation can | fromall studypatients.
+induce HBsAg seroclearance in patients with HBeAg-negative |
+CHB,11,12 but the ratevaries with generally higher ratesin Eu- | Endpointsandassessments
+ropean vs. Asian patients.13,14 According to the international |
+| The primary endpoint was the proportion of patients who
+treatment guidelines for the management of CHB by the Eu- | fi
+15 | achieved functional cure, de ned as HBsAg seroclearance
+ropean Association for the Study of the Liver, controlled | < fi
+withdrawalofNAtreatmentcanbeconsideredinnon-cirrhotic | ( lowerlimitofquanti cation[LLOQ]=0.05IU/ml)atfollow-up
+> | Week 24, without restarting NA treatment. Secondary efficacy
+patientswithlong-term(−3years)NAsuppressionandHBeAg- |
+negative CHB if appropriate follow-up is conducted.16,17,18 | endpoints included the proportion of patients who achieved
+Multiple cohort studies of NA withdrawal after long-term | HBsAg seroclearance at Week 48 and follow-up Week 48
+| without restarting NAs, proportion of patients with HBV DNA
+treatment suggest that low levels of HBsAg (preferentially | < < <
+< | LLOQ (20 IU/ml) at Week 48 and LLOQ or 2,000 IU/ml at
+100 IU/ml) when NAs are discontinued are associated with |
+higher likelihood of achieving HBsAg seroclearance and lower | follow-upWeek48,changefrombaselineovertimeinHBsAg,
+19 | HBV DNA, and ALT, proportion of patients achieving certain
+risk of viral and biochemical relapse. The REEF-2 study | < < < <
+assessed whether reduction of HBsAg to low levels with 48 | thresholdsofHBsAg(e.g.,HBsAg 100, 10,and 1,and 0.05
+| [seroclearance] IU/ml), and proportion of patients with clinical
+weeks of JNJ-3989 treatment (plus viral suppression with NA | > fl
+| relapse (i.e., HBV DNA 2,000 IU/ml increases with ALT ares
+andJNJ-6379),followedbyNAwithdrawal,leadstofunctional | fi > >
+cureinthedescribedpopulation. | [con rmedALT−3×ULNand−3×nadir]).
+The primary objective of this study was to evaluate the ef- | Safetyandtolerabilityofthestudydrugswereevaluatedby
+ficacy of the REEF-2 treatment regimen and NA stopping as | assessments for adverse events (AEs), abnormal clinical laboassessedbyoff-treatment HBsAgseroclearance 24weeksaf- | ratory tests, 12-lead electrocardiogram, vital signs, and physter completion of the 48-week treatment phase. Secondary | icalexamination.Patientsafetywasassuredthroughinclusion
+| of an independent data monitoring committee and an indeobjectives included change in virologic parameters over time | fl
+| pendent are expert panel that reviewed and adjudicated all
+andevaluationofsafetyandtolerability. | fl
+| ALT ares.
+Patients and methods |
+| Statistical analysis
+Studydesignandpatients | Thetotalplannedsamplesizewas120patients,with80and40
+REEF-2, a phase IIb, double-blind, placebo-controlled, ran- | allocated to the active and control arms, respectively. All effidomized study (ClinicalTrials.gov Identifier: NCT04129554), | cacydatawereanalyzedbytreatmentarm(activevs.control),
+was conducted at 33 centers in seven European countries | analysisphase(double-blindtreatmentphasevs.off-treatment
+(Belgium, France, Germany, Italy, Poland, Spain, and the | follow-up), and over time (when applicable). The modified
+United Kingdom). Non-cirrhotic patients aged 18 to 65 with | intent-to-treatanalysissetwastheprimarypopulationusedfor
+HBeAg-negative CHB who were virologically suppressed with | efficacy analyses and included all patients who were randomNA treatment for > −24 months prior to screening were enrolled | ized and received > −1 dose of study drug, excluding those
+(Fig.S1).EligiblepatientshadHBsAg>100IU/mlatscreening, | impacted by the COVID-19 pandemic (e.g., those who,
+and HBV DNA <60 IU/ml and alanine aminotransferase (ALT) | because of COVID-19 or similar pandemic-related reasons,
+<2.0× upper limit of normal (ULN) on two measurements > −6 | withdrew from the study prior to Week 72, or had no efficacy
+monthsapart(oneatscreening). | assessment for the primary endpoint). The safety population
+Patientswererandomized(2:1)toreceiveJNJ-3989(200mg | includedall patientswhoreceived> −1doseofanystudydrug.
+SC injection every 4 weeks [Q4W]) + JNJ-6379 (250 mg oral |
+tablets daily [QD]) + NA (entecavir, tenofovir alafenamide, or | Results
+tenofovir disoproxil fumarate QD; active arm) or JNJ-3989 |
+placebo (SC Q4W) + JNJ-6379 placebo (oral QD) + NA (con- | Patients
+trolarm;Fig.S1).Patientsreceivedtreatmentfor48weeksand | NA-suppressed, HBeAg-negative patients with CHB (N = 130)
+then discontinued all treatments, including NAs, without the | were enrolled at European sites with study initiation on
+requirementtomeetpre-specifiedcriteria;thiswasfollowedby | November 7, 2019, and study completion on June 9, 2022.
+a 48-week off-treatment follow-up phase. NA retreatment | Eighty-fiveand45patientswererandomizedtotheactiveand
+criteriaduringfollow-upwere:confirmedHBeAgseroreversion, | control arms, respectively (Fig. 1 and Fig. S1). The modified
+HBVDNAincrease>2,000IU/mlandALT>5×ULN,HBVDNA | intent-to-treatpopulationincluded128patients,excludingtwo
+increase >20,000 IU/ml. NA treatment was restarted immedi- | who withdrew for COVID-19–related reasons (Fig. 1). Overall,
+atelyifthereweresignsofdecreasingorimpairedliverfunction | 66.9% of patients weremale, 66.2% were White, 19.2% were
+indicated by laboratory or clinical assessments or HBV DNA | Asian,themeanagewas46.0years;themeandurationofNA
+>100,000IU/ml,regardlessofALTlevels(thislastcriteriumwas | treatment at study entry was 8.3 years (Table 1). All patients
+addedduringthestudyviaprotocolamendment). | had baseline HBV DNA <LLOQ, and the mean (SD) baseline
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+JNJ-73763989 and bersacapavir treatment in CHB
+Screened adults (N = 214)
+Excluded, not dosed (n = 84)
+• Failure to meet eligibility criteria (n = 62)
+• Withdrawal by patient (n = 5)
+• Lost to follow-up (n = 1)
+• Other (n = 16)
+- Other COVID-19 related (n = 15)
+Dosed and randomized (n = 130)
+Placebo + NA JNJ-3989 + JNJ-6379 + NA
+(control) (active)
+n = 45 n = 85
+Withdrew prematurely (n = 5)
+Withdrew prematurely (n = 4)
+• Withdrawal by patient (n = 3)*
+• Withdrawal by patient (n = 4)*
+• Other (n = 2)
+Discontinued treatment prematurely (n = 8) Discontinued treatment
+prematurely (n = 4) • AE (n = 3)
+• Non-compliance (n = 1)
+• AE (n = 1) • Patient refusal to continue (n = 1)
+• Protocol deviation (n = 1) • Pregnancy (n = 1)
+• Withdrawal by patient (n = 2) • Withdrawal by patient (n = 2)
+Total patients: Total patients:
+• Completed the study (n = 40) • Completed the study (n = 81)
+• Included in mITT analysis (n = 44) • Included in mITT analysis (n = 84)
+• Included in safety analysis (n = 45) • Included in safety analysis (n = 85)
+Fig. 1. Study ﬂow diagram. *One patient’s decision was COVID-19 related. The patients (one in each arm) who withdrew prematurely due to COVID-19–related
+reasons were excluded from the mITT analysis. AE, adverse event; JNJ-3989, JNJ-73763989; JNJ-6379, JNJ-56136379; mITT, modiﬁed intent-to-treat;
+NA, nucleos(t)ide analogue.
+HBsAg levels for the active and control arms were 3.43 (0.53) HBsAg level) and >2 log10 IU/ml reduction in HBsAg from
+and 3.49 (0.70) IU/ml, respectively. baseline at Week 48 did not identify a signiﬁcant factor
+Of the 130 patients enrolled, 81 (95.3%) and 40 (88.9%) in (p < 0.05), though Asian race (odds ratio [OR] [95% CI] = 2.2
+the active and control arms, respectively, completed the study [0.7–7.5]; p = 0.189) and higher baseline HBsAg levels (OR
+(Fig. 1). Most premature study terminations were due to patient [95% CI] = 2.1 [0.7–5.9]; p = 0.159) demonstrated a trend for an
+choice and only 8 (9.4%) and 4 (8.9%) patients in the active and association (Table S1). By follow-up Week 48, mean (SE; range)
+control arms, respectively, discontinued treatment with JNJ- HBsAg change from baseline was –1.46 (0.07; –4.0 to –0.3)
+3989, JNJ-6379, or placebo prematurely (Fig. 1). log10 IU/ml in the active arm and –0.49 (0.12; –4.5 to 0.1)
+log10 IU/ml in the control arm (p < 0.001; Fig. 3A; Table 2;
+Efﬁcacy Fig. S2). At Week 48, follow-up Week 24, and follow-up Week
+48, 54/76 (71.1%), 53/79 (67.1%), and 38/81 (46.9%) patients
+Primary endpoint in the active arm achieved HBsAg <100 IU/ml vs. 1/41 (2.4%),
+At follow-up Week 24, no patients achieved the primary 4/39 (10.3%), and 6/40 (15.0%) patients in the control arm,
+endpoint of functional cure (off-treatment HBsAg seroclear- respectively (Fig. 2).
+ance), and no patients achieved functional cure at follow-up Though mean HBsAg levels increased in the active arm after
+Week 48 (end of the follow-up; Fig. 2). EOT, reductions from baseline were >1 log10 IU/ml in 81.5% of
+patients at follow-up Week 48 vs. 12.5% in the control arm
+HBsAg values (Fig. S2). Furthermore, 13.2% and 18.4% of patients in the
+The secondary endpoint, mean (SE; range) HBsAg change from active arm had declining (>0.2 log10 IU/ml reduction) or stable
+baseline at Week 48, was –1.89 (0.06; –3.4 to –1.0) log10 IU/ml (±0.2 log10 IU/ml change) HBsAg levels, respectively, from
+in the active arm and –0.06 (0.01; –0.3 to 0.2) log10 IU/ml in the Week 48 to follow-up Week 48 (Fig. S3).
+control arm (p < 0.001; Fig. 3A; Table 2; Fig. S2). Preliminary One patient in the active arm achieved transient HBsAg
+multivariate analyses of the association between baseline fac- seroclearance from follow-up Week 28 to follow-up Week 36,
+tors (race, age, sex, NA-treatment duration, and baseline and one in the control arm achieved HBsAg seroclearance at
+406 Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+JNJ-73763989 and bersacapavir treatment in CHB | | | | | |
+Screened adults ( | N | = | 214) | | |
+| | | Ex | cluded, not | dosed (n | = 84)
+| | | (cid:129) | Failure to m | eet eligibili | ty criteria (n = 62)
+| | | (cid:129) | Withdrawal | by patient | (n = 5)
+| | | (cid:129) | Lost to follo | w-up (n = | 1)
+| | | (cid:129) | Other (n = 1 | 6) |
+| | | | - Other CO | VID-19 rel | ated (n = 15)
+Dosed and randomize | d | ( | n = 130) | | |
+Placebo + NA | | | JNJ-3989 + JNJ-6379 + NA | | |
+(control) | | | (active) | | |
+n = 45 | | | n = 85 | | |
+Withdrew prematurely (n = 5) | | | | | |
+| | | Wit | hdrew pre | maturely ( | n = 4)
+(cid:129) Withdrawal by patient (n = 3)* | | | (cid:129) | Withdrawal | by patient | (n = 4)*
+(cid:129) Other (n = 2) | | | | | |
+Discontinued treatment | | | Dis | continued | treatment | prematurely (n = 8)
+prematurely (n = 4) | | | (cid:129) | AE (n = 3) | |
+| | | (cid:129) | Non-compli | ance (n = 1 | )
+• AE (n = 1) | | | (cid:129) | Patient refu | sal to conti | nue (n = 1)
+(cid:129) Protocol deviation (n = 1) | | | (cid:129) | Pregnancy | (n = 1) |
+(cid:129) Withdrawal by patient (n = 2) | | | (cid:129) | Withdrawal | by patient | (n = 2)
+Total patients: | To | t | al patients: | | |
+(cid:129) Completed the study (n = 40) | (cid:129) | | Completed the study (n = 81) | | |
+(cid:129) Included in mITT analysis (n = 44) | (cid:129) | | Included in mITT analysis (n = | 84) | |
+(cid:129) Included in safety analysis (n = 45) | (cid:129) | | Included in safety analysis (n = | 85) | |
+Fig.1. Studyflowdiagram.*Onepatient’sdecisionwasCOVID-19related.T | he | | patients(oneineacharm)who | withdrewp | rematurely | duetoCOVID-19–related
+reasons were excluded from the mITT analysis. AE, adverse event; JNJ-3 | 98 | | 9, JNJ-73763989; JNJ-6379, | JNJ-56136 | 379; mITT | , modified intent-to-treat;
+NA,nucleos(t)ideanalogue. | | | | | |
+| | | > | | |
+HBsAg levels for the active and control arms were 3.43 (0.53) | | | HBsAg level) and 2 l | og IU/m 10 | l reduc | tion in HBsAg from
+and3.49(0.70)IU/ml,respectively. | | | baseline at Week 48 | did not | identify | a significant factor
+Of the 130 patients enrolled, 81 (95.3%) and 40 (88.9%) in | | | (p < 0.05), though Asian | race (od | ds ratio | [OR] [95% CI] = 2.2
+theactiveandcontrolarms,respectively,completedthestudy | | | [0.7–7.5]; p = 0.189) an | d higher | baselin | e HBsAg levels (OR
+(Fig.1).Mostprematurestudyterminationswereduetopatient | | | [95%CI]=2.1[0.7–5.9]; | p=0.159 | )demon | stratedatrendforan
+choiceandonly8(9.4%)and4(8.9%)patientsintheactiveand | | | association(TableS1).B | yfollow-u | pWeek | 48,mean(SE;range)
+control arms, respectively, discontinued treatment with JNJ- | | | HBsAg change from ba | seline w | as –1.46 | (0.07; –4.0 to –0.3)
+| | | | | – | –
+3989,JNJ-6379,orplaceboprematurely (Fig.1). | | | log IU/ml in the activ 10 | e arm a | nd 0.4 | 9 (0.12; 4.5 to 0.1)
+| | | | | < |
+| | | log IU/ml in the contr 10 | ol arm ( | p 0.00 | 1; Fig. 3A; Table 2;
+Efficacy | | | Fig.S2).AtWeek 48,fol | low-up W | eek 24, | andfollow-up Week
+| | | 48, 54/76 (71.1%), 53/7 | 9 (67.1%) | , and 38 | /81 (46.9%) patients
+Primaryendpoint | | | in theactive armachiev | ed HBsA | g<100 I | U/ml vs.1/41 (2.4%),
+At follow-up Week 24, no patients achieved the primary | | | 4/39 (10.3%), and 6/40 | (15.0%) | patients | in the control arm,
+endpoint of functional cure (off-treatment HBsAg seroclear- | | | respectively(Fig.2). | | |
+ance), and no patients achieved functional cure at follow-up | | | ThoughmeanHBsAg | levelsinc | reasedi | ntheactivearmafter
+Week48(endofthefollow-up;Fig.2). | | | | | > |
+| | | EOT,reductionsfromba | selinewe | re 1lo | g IU/mlin81.5%of 10
+| | | patients at follow-up W | eek 48 v | s. 12.5 | % in the control arm
+HBsAgvalues | | | (Fig. S2). Furthermore, | 13.2% a | nd 18.4 | % of patients in the
+| | | | > | |
+Thesecondaryendpoint,mean(SE;range)HBsAgchangefrom | | | active arm had declining | ( 0.2 lo | g IU/m 10 | l reduction) or stable
+– – – | | | | | |
+baselineatWeek48,was 1.89(0.06; 3.4to 1.0)log IU/ml 10 | | | (±0.2 log IU/ml chan 10 | ge) HBsA | g level | s, respectively, from
+– – | | | | | |
+intheactivearmand 0.06(0.01; 0.3to0.2)log IU/mlinthe 10 | | | Week48tofollow-up W | eek48(F | ig.S3). |
+control arm (p < 0.001; Fig. 3A; Table 2; Fig. S2). Preliminary | | | One patient in the a | ctive arm | achiev | ed transient HBsAg
+multivariate analyses of the association between baseline fac- | | | seroclearancefromfollo | w-upWe | ek28to | follow-upWeek36,
+tors (race, age, sex, NA-treatment duration, and baseline | | | and one inthe controla | rmachie | ved HBs | Agseroclearance at
+406 JournalofHepatology,Sept | e | m | ber2024.vol.81j404–41 | 4 | |
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+Research Article
+Table 1. Demographics and baseline characteristics for the ITT population.*
+Placebos + NA (control), n = 45 JNJ-3989 + JNJ-6379 + NA (active), n = 85 Total, N = 130
+Sex, n (%)
+Male 29 (64.4) 58 (68.2) 87 (66.9)
+Female 16 (35.6) 27 (31.8) 43 (33.1)
+Age, years 47.4 (10.55) 45.3 (10.10) 46.0 (10.27)
+Race, n (%)
+White 30 (66.7) 56 (65.9) 86 (66.2)
+Asian 8 (17.8) 17 (20.0) 25 (19.2)
+Black or African American 5 (11.1) 7 (8.2) 12 (9.2)
+Not reported 1 (2.2) 4 (4.7) 5 (3.8)
+Unknown 1 (2.2) 1 (1.2) 2 (1.5)
+Disease characteristics
+HBsAg, log10 IU/ml 3.49 (0.703) 3.43 (0.530) 3.45 (0.594)
+HBsAg level: <100 IU/ml, n (%) 1 (2.2) 0 1 (0.8)
+HBV DNA <LLOQ, n (%)† 45 (100) 85 (100) 130 (100)
+HBV RNA <LOD, n (%)‡ 42 (97.7)§ 77 (92.8)§ 119 (94.4)§
+HBcrAg <LLOQ, n (%)|| 33 (75.0)§ 56 (65.9) 89 (69.0)§
+ALT, U/L 23.9 (10.75) 24.2 (10.89) 24.1 (10.80)
+Fibroscan score, kPa 5.02 (1.301) 5.23 (1.482) 5.16 (1.420)
+Duration of NA at study entry, years 8.1 (4.48) 8.4 (4.79) 8.3 (4.67)
+Stratiﬁcation factors, %
+Asian vs. non-Asian 17.8/82.2 20.0/80.0 19.2/80.8
+Type of NA: ETV vs. TDF/TAF{ 37.8/62.2 38.8/61.2 38.5/61.5
+HBsAg level: <1,000 vs. >−1,000 IU/ml 24.4/75.6 20.0/80.0 21.5/78.5
+ALT, alanine aminotransferase; ETV, entecavir; HBcrAg, hepatitis B core-related antigen; HBsAg, hepatitis B surface antigen; HBV, hepatitis B virus; ITT, intent-to-treat;
+JNJ-3989, JNJ-73763989; JNJ-6379; JNJ-56136379; LLOQ, lower limit of quantiﬁcation; LOD, limit of detection; NA, nucleos(t)ide analogue; TAF, tenofovir alafenamide;
+TDF, tenofovir disoproxil fumarate.
+*Values are mean (SD) unless otherwise noted.
+†HBV DNA, LLOQ = 20 IU/ml.
+‡HBV RNA, LOD = 2.49 log10 copies/ml.
+§Number of patients in the denominator differs from ITT population.
+||HBcrAg, LLOQ = 3.0 log10 U/ml.
+{Two patients were on TAF.
+follow-up Week 36 until the end of the study after a clinical consecutive visits] 1 log10 IU/ml increase from nadir or
+ﬂare (ALT and/or aspartate aminotransferase >3× ULN and >3 conﬁrmed HBV DNA >200 IU/ml if nadir was HBV DNA <LLOQ)
+× nadir) and restarting NA. Two additional patients, one in during the 48-week treatment phase for either arm. Mean ALT
+each arm, became HBsAg seronegative as a result of liver values remained near baseline levels during the treatment
+transplantation that was required due to hepatocellular car- phase; there was a gradual increase in the active arm with 16/
+cinoma on continued NAs for the active arm patient and se- 76 (21.1%) patients having ALT >2× their baseline value (vs.
+vere HBV reactivation for the control arm patient.20 none in the control arm). Mean ALT levels remained in the
+normal range (Fig. 5).
+On-treatment response
+All patients had baseline HBV DNA levels <LLOQ (20 IU/ml), Off-treatment response
+which was maintained at Week 48 in 73/75 (97.3%) and 41/41 Off-treatment clinical relapse (i.e., HBV DNA >2000 IU/ml in-
+(100%) in the active and control arms, respectively (Fig. 4). creases with ALT ﬂares [conﬁrmed ALT >−3× ULN and >−3× nadir])
+There was no viral breakthrough (i.e., conﬁrmed [two were observed in 3/77 (3.9%) and 11/41 (26.8%) patients in the
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA (active)
+80 HBsAg <100 IU/ml
+71.1
+70 67.1 HBsAg <10 IU/ml
+HBsAg <1 IU/ml
+60
+HBsAg <0.05 IU/ml
+(%) 50 46.9
+Patients 4030
+19.7 20.3
+20 15.0 14.8
+10.3
+10 7.7 7.5
+2.3 2.4 3.8
+0 2.5 2.6 1.3 3.7
+Baseline Week 48 Follow-up Follow-up Baseline Week 48 Follow-up Follow-up
+Week 24 Week 48 Week 24 Week 48
+Fig. 2. Proportion of patients who met HBsAg thresholds by time point/visit. HBsAg, hepatitis B surface antigen; JNJ-3989, JNJ-73763989; JNJ-6379,
+JNJ-56136379; NA, nucleos(t)ide analogue.
+Journal of Hepatology, September 2024. vol. 81 j 404–414 407
+[TABLE 1]
+Sex,n(%) | | | | | |
+Male | | 29(64.4) | | 58(68.2) | | 87(66.9)
+Female | | 16(35.6) | | 27(31.8) | | 43(33.1)
+Age,years | | 47.4(10.55) | | 45.3(10.10) | | 46.0(10.27)
+Race,n(%) | | | | | |
+White | | 30(66.7) | | 56(65.9) | | 86(66.2)
+Asian | | 8(17.8) | | 17(20.0) | | 25(19.2)
+BlackorAfricanAmerican | | 5(11.1) | | 7(8.2) | | 12(9.2)
+Notreported | | 1(2.2) | | 4(4.7) | | 5(3.8)
+Unknown | | 1(2.2) | | 1(1.2) | | 2(1.5)
+Diseasecharacteristics | | | | | |
+HBsAg,log IU/ml 10 | | 3.49(0.703) | | 3.43(0.530) | | 3.45(0.594)
+HBsAglevel:<100IU/ml,n(%) | | 1(2.2) | | 0 | | 1(0.8)
+HBVDNA<LLOQ,n(%)† | | 45(100) | | 85(100) | | 130(100)
+HBVRNA<LOD,n(%)‡ | | 42(97.7)§ | | 77(92.8)§ | | 119(94.4)§
+HBcrAg<LLOQ,n(%)|| | | 33(75.0)§ | | 56(65.9) | | 89(69.0)§
+ALT,U/L | | 23.9(10.75) | | 24.2(10.89) | | 24.1(10.80)
+Fibroscanscore,kPa | | 5.02(1.301) | | 5.23(1.482) | | 5.16(1.420)
+DurationofNAatstudyentry,years | | 8.1(4.48) | | 8.4(4.79) | | 8.3(4.67)
+Stratificationfactors,% | | | | | |
+Asianvs.non-Asian | | 17.8/82.2 | | 20.0/80.0 | | 19.2/80.8
+TypeofNA:ETVvs.TDF/TAF{ | | 37.8/62.2 | | 38.8/61.2 | | 38.5/61.5
+HBsAglevel:<1,000vs.>−1,000IU/ml | | 24.4/75.6 | | 20.0/80.0 | | 21.5/78.5
+[/TABLE]
+[TABLE 2]
+Placebos + NA (control) | JNJ-3989 + JNJ-6379 + NA (active)
+15.0 10.3 7.7 7.5 2.3 2.4 2.5 |
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+JNJ-73763989 and bersacapavir treatment in CHB
+A
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA
+Mean (SE) change in HBsAg from baseline, log10 IU/ml
+Week 48 Follow-up Week 48
+0.5
+-0.06 (0.01)
+-0.25 (0.09)
+IU/ml 0.0
+log10
+-0.5 -0.49 (0.12) HBsAg
+(SE) baseline,
+Mean from -1.0
+-1.76 (0.07)*
+-1.89 (0.06)* -1.46 (0.07)* change -1.5
+-2.0
+0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48
+Weeks
+B
+Stopped NA without restarting Restarted NA Discontinued early or did not stop NA
+Stopped NA without restarting
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA (active)
+6 Double-blind Follow-up Double-blind Follow-up
+4
+IU/ml
+log10 2
+HBsAg,
+0
+LLOQ LLOQ
+-2
+0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48 0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48
+Restarted NA, discontinued early, or did not stop NA
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA (active)
+Double-blind Follow-up Double-blind Follow-up 6
+4
+IU/ml
+log10 2
+HBsAg,
+0
+LLOQ LLOQ
+-2
+0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48 0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48
+Weeks Weeks
+Fig. 3. Mean and individual change in HBsAg over time. *p < 0.001 between arms at each time point. Mixed model repeated measures including treatment arm,
+analysis time point (week), their interaction, two randomization stratiﬁcation factors (race and type of NA), baseline blood marker categorical variable, and treatment
+arm by baseline interaction as ﬁxed effects. F, follow-up; HBsAg, hepatitis B surface antigen; JNJ-3989, JNJ-73763989; JNJ-6379, JNJ-56136379; LLOQ, lower limit of
+quantiﬁcation; NA, nucleos(t)ide analogue.
+408 Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+Placebos + NA (control) | JNJ-3989 + JNJ-6379 + NA (active)
+[/TABLE]
+[TABLE 2]
+Placebos + NA (control) | JNJ-3989 + JNJ-6379 + NA (active)
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+Research Article
+at 48 48 0 met
+(0.07)† (46.9) (14.8) (81.5) (16.0) (22.1){ and IU/ml (15.6){ IU/ml (2.6) ULN (1.3) IU/ml (1.3) marker and <LLOQ#
+>−10× blood baseline Week –1.46 Week 38/81 12/81 66/81 13/81 2/77 1/77 1/77 48 <100 12/77 DNA 17/77 <LLOQ# >100,000 >100,000 Week 48. from HBV DNA HBsAg baseline 85 follow-up Follow-up
+= analogue. Week 48. NA), follow-up n HBV ULN (1.3) Change of at <10× 1/77 (7.1) Week type follow-up (active) to
+at (3.6) 6/84 nucleos(t)ide and NA 0 >−5× follow-up off-treatment
+at + 48 (0.06)† 48 (71.1) (19.7) (100) (32.9) 3/83 NA, (race baseline Week Week and off-treatment remained at –1.89 54/76 15/76 76/76 25/76 IU/ml (80.5){ IU/ml (40.3){ IU/ml (33.8) ULN (2.6) factors JNJ-6379 + from IU/ml IU/ml (3.9) quantiﬁcation; who were off-treatment <5× 2/77 <100 31/77 >2,000 26/77 <2,000 62/77 of to 3/77 were >2,000 limit stratiﬁcation patients Change DNA <2,000 HBsAg >−3× JNJ-3989 (68.3%)28 HBV DNA lower (92.2%) and include
+HBV LLOQ, NAs, 71 0 0 — — — randomization and (0.06) ULN (94.8)
+two Baseline Baseline <3× numerators NAs, 3.43 73/77 restarting the JNJ-56136379; interaction, while without restarting
+0||
+their 48 and IU/ml IU/ml (26.8) ULN (24.3) without 48 (0.12) 48 (15.0) (7.5) (2.5) (12.5) (2.5) <LLOQ# (2.4)|| IU/ml (26.8) JNJ-6379, Week 48 1/41 Week Week 1/40 3/40 1/40 follow-up (week), denominator, 6/40 5/40 10/41 DNA <LLOQ# –0.49 11/41 at <100 >100,000 11/41 >−10× the Week point in >100,000 follow-up HBV DNA HBsAg
+time Follow-up JNJ-73763989; baseline HBV follow-up ULN (9.8) included before analysis are out from before <10× 4/41 (27.3)
+45 (28.6) to JNJ-3989, arm, NAs out = dropped n Change >−5× 12/44 12/42 antigen; stopped nadir. treatment (2.4%) dropped >−3× and (control) IU/ml (46.3)|| IU/ml (7.3)|| IU/ml (65.8) one none and surface who
+0 0 0 0 NA B IU/ml including + patients 48 (0.01) 48 (2.4) <2,000 19/41 <100 3/41 >2,000 27/41 ULN (4.9) IU/ml (26.8) 2/41 All >−3× baseline Week NA, NA, ULN effects. Week 1/41 to hepatitis DNA <2,000 HBsAg <5× at –0.06 48. restarted restarted measures >2,000 11/41 AST ﬁxed Placebos from HBV DNA >−3× HBsAg, as Week (27.3%) (7.8%) and/or HBV repeated Change 12 six ALT ULN (61.0) model interaction follow-upat <3× transaminase; follow-up, follow-up, conﬁrmed 0 — — — 25/41 Mixed baselinevalues.* (0.11) (2.3) by during during and suppression stated. point. aspartateDNA nadir. Baseline Baseline 1/44 3.49 arm. data data arm IU/ml. time DNA HBsAg >−3× AST,HBV threshold IU/ml. threshold. 0.05 HBV each at and and otherwise 20
+= relapse**and follow-up treatment at = relapse‡‡ treatment >peak >peak ULN DNA DNA 48§ follow-up and off-treatment off-treatment unless IU/ml arms IU/mlALT, (SE), 48§ each DNA during DNA >−3× HBV virologic DNA clinical DNA (%) with with for HBV Week log10 off-treatment during log10 aminotransferase; reduction reduction HBV ALT HBV level Week n/N variable, mean HBV HBV betweenHBsAg, with IU/ml –1.3 1.3 baseline baseline IU/ml are = = patients IU/ml2. patients log10 log10 ﬂare†† peak alanine peak peak retreatment 77 thresholds follow-up 41 from <100 <10 <LLOQ‡ >−1 from >−2 <0.001 HBsAg, log10 HBsAg Off-treatment follow-up Off-treatment at Off-treatment by ALT ALT Off-treatment by NATable ALT, *Values †p categorical ‡LLOQ §Patients the ||Of {Of #LLOQ **Conﬁrmed ††Conﬁrmed ‡‡Conﬁrmed
+Journal of Hepatology, September 2024. vol. 81 j 404–414 409
+[TABLE 1]
+HBsAg, mean (SE), log10IU/ml | | 3.49(0.11) | | | | –0.06(0.01) | | | | | | | –0.49(0.12) | | | | | | | | 3.43(0.06) | | | –1.89(0.06)† | | | | | –1.46(0.07)† | | | |
+HBsAg | | Baseline | | | | Week48 | | | | | | | Follow-upWeek48 | | | | | | | | Baseline | | | Week48 | | | | | Follow-upWeek48 | | | |
+<100IU/ml | | 1/44(2.3) | | | | 1/41(2.4) | | | | | | | 6/40(15.0) | | | | | | | | 0 | | | 54/76(71.1) | | | | | 38/81(46.9) | | | |
+<10IU/ml | | 0 | | | | 0 | | | | | | | 3/40(7.5) | | | | | | | | 0 | | | 15/76(19.7) | | | | | 12/81(14.8) | | | |
+<LLOQ‡ | | — | | | | 0 | | | | | | | 1/40(2.5) | | | | | | | | — | | | 0 | | | | | 0 | | | |
+>−1log10reduction frombaseline | | — | | | | 0 | | | | | | | 5/40(12.5) | | | | | | | | — | | | 76/76(100) | | | | | 66/81(81.5) | | | |
+>−2log 10reduction frombaseline | | — | | | | 0 | | | | | | | 1/40(2.5) | | | | | | | | — | | | 25/76(32.9) | | | | | 13/81(16.0) | | | |
+| | | | | | | HBVDNA<2,000IU/ml | | | | | | | HBVDNA<LLOQ# | | | | | | | | HBVDNA<2,000IU/ml | | | | | | | | HBVDNA<LLOQ# | | |
+Off-treatmentHBVDNAat follow-upWeek48§ | | | | | | | 19/41(46.3)|| | | | | | | | 1/41(2.4)|| | | | | | | | | 62/77(80.5){ | | | | | | | | 17/77(22.1){ | | |
+| | | | | | | HBVDNA<2,000IU/mland HBsAg<100IU/ml | | | | | | | HBVDNA<LLOQ#and HBsAg<100IU/ml | | | | | | | | HBVDNA<2,000IU/mland HBsAg<100IU/ml | | | | | | | | HBVDNA<LLOQ#and HBsAg<100IU/ml | | |
+Off-treatmentHBVDNAandHBsAg atfollow-upWeek48§ | | | | | | | 3/41(7.3)|| | | | | | | | 0|| | | | | | | | | 31/77(40.3){ | | | | | | | | 12/77(15.6){ | | |
+| | | | | | | >2,000IU/ml | | | | | | | >100,000IU/ml | | | | | | | | >2,000IU/ml | | | | | | | | >100,000IU/ml | | |
+Off-treatmentvirologicrelapse** bypeakHBVDNA | | | | | | | 27/41(65.8) | | | | | | | 11/41(26.8) | | | | | | | | 26/77(33.8) | | | | | | | | 2/77(2.6) | | |
+ALTflare††duringfollow-up | | | | | | | 12/42(28.6) | | | | | | | | | | | | | | | 3/83(3.6) | | | | | | | | | | |
+| | | | <3×ULN | | | | >−3×to<5×ULN | | | | | >−5×to<10×ULN | | | | >−10×ULN | | | <3×ULN | | | >−3×to<5×ULN | | | | | >−5×to<10×ULN | | | | | >−10×ULN
+ALTpeaklevelduringfollow-u | | p | | 25/41(61.0) | | | | 2/41(4.9) | | | | | 4/41(9.8) | | | | 10/41(24.3) | | | 73/77(94.8 | | ) | 2/77(2.6) | | | | | 1/77(1.3) | | | | | 1/77(1.3)
+| | | | | | | | | >2,000IU/ml | | | | | | | >100,000IU/ml | | | | | | | | >2,000IU/ml | | | | | | | | >100,000IU/ml |
+Off-treatmentclinicalrelapse‡‡ bypeakHBVDNA | | | | | | | | | 11/41(26.8) | | | | | | | 11/41(26.8) | | | | | | | | 3/77(3.9) | | | | | | | | 1/77(1.3) |
+NAretreatment | | | | | | | | | 12/44(27.3) | | | | | | | | | | | | | | | 6/84(7.1) | | | | | | | | |
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+JNJ-73763989 and bersacapavir treatment in CHB
+Individual patients Mean
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA (active)
+10
+Double-blind Follow-up Double-blind Follow-up
+8
+IU/ml 6
+log10
+DNA, 4
+HBV
+2
+0
+0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48 0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48
+Weeks Weeks
+Fig. 4. HBV DNA over time in individual patients. In each ﬁgure panel, the orange line is the mean for all patients. F, follow-up; JNJ-3989, JNJ-73763989;
+JNJ-6379, JNJ-56136379; NA, nucleos(t)ide analogue.
+Individual patients Mean
+Placebos + NA (control) JNJ-3989 + JNJ-6379 + NA (active)
+Double-blind Follow-up Double-blind Follow-up
+3,500
+3,000
+1,500
+U/L
+1,000
+ALT,
+500
+0
+0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48 0 8 16 24 32 40 48 F8 F16 F24 F32 F40 F48
+Weeks Weeks
+Fig. 5. ALT over time in individual patients. In each ﬁgure panel, the orange line is the mean for all patients. ALT, alanine aminotransferase; F, follow-up;
+JNJ-3989, JNJ-73763989; JNJ-6379, JNJ-56136379; NA, nucleos(t)ide analogue.
+active and control arms, respectively. Increases in HBV DNA pronounced in the active arm (peak HBV DNA >2,000 IU/ml:
+during follow-up correlated with ALT increases (active: active = 33.8%, control = 65.8%; peak HBV DNA >100,000 IU/ml
+p = 0.0059; control: p <0.0001; Fig. S4), andpeak HBV DNA levels [virologic relapse]: active = 2.6%, control = 26.8%, OR [95%
+>100,000 IU/ml were associated with ALT ﬂares >−3× ULN. In CI] = 9.1 [2.4–34.3], p = 0.001; Table S2), resulting in a subpatients with virologic relapse with conﬁrmed off-treatment peak stantially lower rate of ALT ﬂares (active = 3.6%, control = 28.6%)
+HBV DNA >100,000 IU/ml, peak ALT >3× ULN was observed in 1/ during follow-up. Seven cases of off-treatment transient HBeAg
+2 (50%) and 11/11 (100%) patients in the active and control arms, positivity were observed, and most were in patients from the
+respectively. HBV DNA increases were less frequent and less control arm who met NA retreatment criteria (Table S3). Few
+410 Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+Placebos + NA (control) | JNJ-3989 + JNJ-6379 + NA (active)
+Double-blind |
+[/TABLE]
+[TABLE 2]
+Placebos + NA (control) | JNJ-3989 + JNJ-6379 + NA (active)
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+Research Article
+Table 3. AEs during the 48-week double-blind treatment phase and 48-week off-treatment follow-up phase.
+48-week double-blind treatment phase 48-week off-treatment follow-up phase
+Placebos + NA JNJ-3989 + JNJ-6379 + Placebos + NA JNJ-3989 + JNJ-6379 +
+Patients with >−1, n (%) (control) n = 45 NA (active) n = 85 (control) n = 41 NA (active) n = 84
+AEs 32 (71.1) 69 (81.2) 28 (68.3) 55 (65.5)
+Related AEs 15 (33.3) 38 (44.7) 1 (2.4) 1 (1.2)
+JNJ-3989/placebo 12 (26.7) 34 (40.0) 1 (2.4) 1 (1.2)
+JNJ-6379/placebo 11 (24.4) 36 (42.4) 1 (2.4) 1 (1.2)
+NA (ETV/TDF/TAF) 3 (6.7) 10 (11.8) 0 1 (1.2)
+AEs leading to death 0 0 0 0
+SAEs 1 (2.2) 2 (2.4) 3 (7.3) 2 (2.4)
+Related SAEs 0 0 1 (2.4)* 0
+AEs leading to discontinuation of JNJ-6379 and/or JNJ-3989 1 (2.2) 3 (3.5) — —
+Grade 3 or 4 AEs 2 (4.4) 13 (15.3) 7 (17.1) 7 (8.3)
+ALT increased 0 0 4 (9.8) 2 (2.4)
+eGFR decreased† 0 6 (7.1) 0 1 (1.2)
+AEs of special interest 8 (17.8) 29 (34.1) 11 (26.8) 7 (8.3)
+Renal complications 5 (11.1) 21 (24.7) 0 2 (2.4)
+Injection-site reactions 0 4 (4.7) 0 0
+Hematologic abnormalities 2 (4.4) 2 (2.4) 1 (2.4) 2 (2.4)
+ALT/AST elevations 1 (2.2) 3 (3.5) 10 (24.4) 5 (6.0)
+Cholesterol increases 2 (4.4) 1 (1.2) 0 1 (1.2)
+Most common AEs (>−10% of patients during the double-blind or follow-up phases)
+eGFR decrease (>−10 to <30% decline) 4 (8.9) 17 (20.0) — —
+Headache 5 (11.1) 15 (17.6) 6 (14.6) 8 (9.5)
+Arthralgia 6 (13.3) 7 (8.2) 6 (14.6) 2 (2.4)
+Back pain 5 (11.1) 7 (8.2) 1 (2.4) 5 (6.0)
+COVID-19 2 (4.4) 9 (10.6) 2 (4.9) 10 (11.9)
+ALT increase 1 (2.2) 3 (3.5) 10 (24.4) 5 (6.0)
+AEs, adverse events; ALT, alanine aminotransferase; AST, aspartate aminotransferase; eGFR, estimated glomerular ﬁltration rate; ETV, entecavir; JNJ-3989, JNJ-73763989;
+JNJ-6379, JNJ-56136379; NA, nucleos(t)ide analogue; SAEs, serious adverse events; TAF, tenofovir alafenamide; TDF, tenofovir disoproxil fumarate.
+*One patient experienced severe acute liver failure after stopping NAs that was considered related to study procedure.20
+†Likely due to JNJ-6379 based on its known proﬁle; this was reversible at the end of therapy. Most events designated by investigators as related to treatment, except for in one
+patient in each phase.
+patients in the active arm had ALT ﬂares during the follow-up and 3/41 (7.3%) in the active and control arms, respectively,
+phase with 73/77 (94.8%) having peak ALT levels <3× ULN vs. had HBV DNA <2,000 IU/ml and HBsAg <100 IU/ml; and 12/77
+25/41 (61.0%) in the control arm (Table 2). In contrast, 10/41 (15.6%) and 0 in the active and control arms, respectively, had
+(24.3%) of these patients in the control arm had peak ALT levels HBV DNA <LLOQ and HBsAg <100 IU/ml, which is commonly
+>−10× ULN vs. only 1/77 (1.3%) in the active arm (OR [95% referred to as partial cure21 (Table 2).
+CI] = 28.3 [3.3–245.6], p = 0.002; Table 2 and Table S2). Within the
+active arm, no signiﬁcant association was observed between
+Safetybaseline characteristics, including race, sex, age, and NA treatment duration and HBV DNA >100,000 IU/ml (virologic relapse) or Safety was evaluated as a secondary endpoint throughout the
+ALT >−10× ULN (Table S4). study. During the 48-week treatment phase, >−1 AE was expeSeven of 77 (9.1%) patients in the active arm and 11/41 rienced by 69 (81.2%) patients in the active arm, 38 (44.7%) of
+(26.8%) patients in the control arm met NA retreatment criteria whom had AEs related to treatment, and by 32 (71.1%) patients
+at any time during follow-up (OR [95% CI] = 0.2 [0.1–0.6], in the control arm, 15 (33.3%) of whom had AEs related to
+p = 0.006; Fig. 3B; Tables S2 and S3). Of patients who met treatment (Table 3). During the 48-week follow-up phase, 55
+retreatment criteria, a conﬁrmed increase in HBV DNA to (65.5%) and 28 (68.3%) patients in the active and control arms,
+>20,000 IU/ml was the most common reason patients met respectively, experienced >−1 AE. During treatment, grade 3 or 4
+retreatment criteria during follow-up (active: 3/3 [100%]; con- AEs were experienced by 13 (15.3%) and 2 (4.4%) patients in
+trol: 9/10 [90.0%]). Other reasons in the control arm included an the active and control arms, respectively, most of which were
+HBV DNA increase of >2,000 IU/ml and ALT >5× ULN (6/10 grade 3 (active: 11 [12.9%]; control: 1 [2.2%]). Six (4.6%) pa-
+[60.0%]), HBeAg seroreversion (3/10 [30.0%]), and signs of tients had grade 3 or 4 AEs related to study treatment, all of
+reduced liver function (1/10 [10.0%]). During follow-up, one whom belonged to the active arm. The majority of grade 3 AEs
+patient in the control arm developed a serious AE (SAE) related and 4/6 treatment-related grade 3 AEs during the double-blind
+to discontinuation of NAs. Though this patient restarted NA phase were reported as reduction in estimated glomerular
+treatment immediately when indicated by the restarting criteria, ﬁltration rate based on creatinine levels. During follow-up,
+severe HBV reactivation and acute liver failure necessitated grade 3 or 4 AEs were experienced by seven patients from
+urgent liver transplantation, which was successful.20 each arm, and only one patient from each arm had a grade 3 or
+Among patients who stopped NAs, at follow-up Week 48, 4 AE related to the study drug. Rates of SAEs were low for both
+17/77 (22.1%) and 1/41 (2.4%) patients in the active and con- arms during the treatment phase, occurring in two (2.4%) and
+trol arms, respectively, had HBV DNA <LLOQ; 31/77 (40.3%) one (2.2%) patient(s) in the active and control arms,
+Journal of Hepatology, September 2024. vol. 81 j 404–414 411
+[TABLE 1]
+AEs | | 32(71.1) | | 69(81.2) | | 28(68.3) | | 55(65.5)
+RelatedAEs | | 15(33.3) | | 38(44.7) | | 1(2.4) | | 1(1.2)
+JNJ-3989/placebo | | 12(26.7) | | 34(40.0) | | 1(2.4) | | 1(1.2)
+JNJ-6379/placebo | | 11(24.4) | | 36(42.4) | | 1(2.4) | | 1(1.2)
+NA(ETV/TDF/TAF) | | 3(6.7) | | 10(11.8) | | 0 | | 1(1.2)
+AEsleadingtodeath | | 0 | | 0 | | 0 | | 0
+SAEs | | 1(2.2) | | 2(2.4) | | 3(7.3) | | 2(2.4)
+RelatedSAEs | | 0 | | 0 | | 1(2.4)* | | 0
+AEsleadingtodiscontinuationofJNJ-6379and/orJNJ-3989 | | 1(2.2) | | 3(3.5) | | — | | —
+Grade3or4AEs | | 2(4.4) | | 13(15.3) | | 7(17.1) | | 7(8.3)
+ALTincreased | | 0 | | 0 | | 4(9.8) | | 2(2.4)
+eGFRdecreased† | | 0 | | 6(7.1) | | 0 | | 1(1.2)
+AEsofspecialinterest | | 8(17.8) | | 29(34.1) | | 11(26.8) | | 7(8.3)
+Renalcomplications | | 5(11.1) | | 21(24.7) | | 0 | | 2(2.4)
+Injection-sitereactions | | 0 | | 4(4.7) | | 0 | | 0
+Hematologicabnormalities | | 2(4.4) | | 2(2.4) | | 1(2.4) | | 2(2.4)
+ALT/ASTelevations | | 1(2.2) | | 3(3.5) | | 10(24.4) | | 5(6.0)
+Cholesterolincreases | | 2(4.4) | | 1(1.2) | | 0 | | 1(1.2)
+MostcommonAEs(>−10%ofpatientsduringthedouble-blindorfollow-upphases) | | | | | | | |
+eGFRdecrease(>−10to<30%decline) | | 4(8.9) | | 17(20.0) | | — | | —
+Headache | | 5(11.1) | | 15(17.6) | | 6(14.6) | | 8(9.5)
+Arthralgia | | 6(13.3) | | 7(8.2) | | 6(14.6) | | 2(2.4)
+Backpain | | 5(11.1) | | 7(8.2) | | 1(2.4) | | 5(6.0)
+COVID-19 | | 2(4.4) | | 9(10.6) | | 2(4.9) | | 10(11.9)
+ALTincrease | | 1(2.2) | | 3(3.5) | | 10(24.4) | | 5(6.0)
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+JNJ-73763989 and bersacapavir treatment in CHB
+respectively, and during follow-up, occurring in two (2.4%) and occur over multiple years after NA cessation.11,19,24 Additional
+three (7.3%) patients in the active and control arms, respec- analyses are needed to characterize the immune changes
+tively. There were no deaths. associated with the reduction of HBsAg under JNJ-3989
+treatment vs. natural or NA treatment–associated low HBsAg
+Discussion levels. Another potential limitation is the length of the treatment
+Potential treatment regimens for CHB that aim to provide phase (i.e., 48 weeks); a longer duration of HBsAg suppression
+functional cure, by deﬁnition, should be ﬁnite. Different studies from an extended treatment period may be required to achieve
+suggest that NA discontinuation may be a mechanism to functional cure. Lastly, similar to other large clinical studies in
+achieve HBsAg loss in a subset of non-cirrhotic, HBeAg- CHB, no liver biopsies were taken, and thus assessment of viral
+negative patients who are virologically suppressed by NA or immune changes in the liver could not be performed.
+treatment.15,17,18 While factors associated with off-treatment In the REEF-1 study, patients treated with JNJ-3989 and NA
+response (and absence of relapse) are not completely estab- without JNJ-6379 had greater reductions in mean HBsAg levels
+lished, low HBsAg levels, preferentially <100 IU/ml, at the time than patients treated with JNJ-3989 and NA in combination
+of NA discontinuation have been shown to be the best pre- with JNJ-6379.10 The underlying mechanism of this observadictor of success (i.e., HBsAg loss).11,15 The REEF-2 study tion is not understood, but the current study provides support
+explored the effect of NA stopping in virally suppressed for the REEF-1 ﬁndings that there is no added beneﬁt to onHBeAg-negative patients treated with NAs, with or without treatment HBsAg decline from adding JNJ-6379 to JNJ-3989.
+JNJ-3989 and JNJ-6379, to assess whether increasing the A higher proportion of patients in the active vs. control arm
+proportion of patients with HBsAg levels <100 IU/ml prior to reached off-treatment cutoffs for HBsAg and HBV DNA (e.g.,
+stopping NA treatment increases the efﬁcacy of treat- 43.7% <2,000 IU/ml + HBsAg <100 IU/ml and 16.9% HBV DNA
+ment discontinuation. <LLOQ + HBsAg <100 IU/ml). While functional cure is the ideal
+The primary endpoint of the study, functional cure at follow- treatment goal, durable suppression of viral parameters in the
+up Week 24, was not achieved by any patients. Based on absence of antiviral therapy may be an acceptable treatment
+previous NA stopping studies that included European cohorts goal leading to improved clinical outcomes and suron long-term NA treatment,11,13,19,22 the rate of HBsAg decline vival rates.3,21
+and loss observed in the control arm was lower than expected; During the follow-up phase, a greater proportion of patients
+only one patient in this arm achieved HBsAg loss at follow-up in the control arm experienced off-treatment virologic and
+Week 36 after a viral relapse with ALT ﬂare that required NA clinical relapses, with peak HBV DNA >100,000 IU/ml and peak
+retreatment. The limited HBsAg decline observed is likely ALT >−10× ULN vs. the active arm. Consequently, more patients
+explained by the fact that only 31.7% of patients had HBsAg in the control (27.3%) vs. active (7.1%) arm required NA
+<1,000 IU/ml and only one patient in the control arm had retreatment. Treatment with JNJ-3989 decreased the risk of
+HBsAg <100 IU/ml at the time of NA stopping.13,19,22,23 Of note, severe off-treatment HBV DNA increases and ALT ﬂares and
+this patient had EOT HBsAg of 65 IU/ml and a 1.12 log10 increased the chance of sustained, “indolent,” off-treatment
+reduction in HBsAg from EOT with relatively stable levels from HBV DNA and HBsAg suppression. Longer follow-up data are
+follow-up Week 24 to 48. needed to conﬁrm the sustained off-treatment response in the
+Although functional cure was not achieved, pronounced active arm and to assess potential late relapses and/or events
+and sustained JNJ-3989−induced declines in HBsAg levels of HBsAg seroclearance.
+were observed for patients in the active arm, with 71.1% of The treatment regimens in REEF-2 were safe and wellthese patients achieving HBsAg <100 IU/ml at EOT, which was tolerated, consistent with other studies.4,10 The rates of
+maintained in 46.9% of patients at follow-up Week 48. Even SAEs, laboratory abnormalities, and early treatment discontinwith this high proportion of patients in the active arm uation were similar to those observed in the REEF-1 study arm
+achieving HBsAg <100 IU/ml at Week 48, only one achieved that included JNJ-3989, JNJ-6379, and NA.10 Similar protransient HBsAg seroclearance during the 48-week follow-up portions of patients from each arm of this study experienced
+phase. This indicates that induced reduction of HBsAg SAEs during each phase, however, a higher rate of patients in
+levels with an HBsAg-targeting siRNA is different from natu- the active arm experienced AEs and grade 3 or 4 AEs (most
+rally achieved low HBsAg, with or without NA treatment, in cases reported were grade 3 reductions of estimated glomerterms of increasing the probability of achieving HBsAg sero- ular ﬁltration rate) compared with the control arm. Importantly,
+clearance. While most patients in the active arm had slowly the higher rate of overall AEs in the active arm did not result in
+increasing HBsAg levels during follow-up, 32% showed no an increased rate of AEs leading to discontinuation of the study
+increase and 13% had further reductions in HBsAg after the treatment or death. One patient in the control arm who stopped
+EOT. Mean HBsAg reductions from baseline were 1.89 log10 NA treatment experienced HBV DNA elevations with delayed
+at EOT and 1.46 log10 at the end of follow-up in the active arm, ALT, meeting the criteria for NA retreatment at follow-up Week
+and 0.06 log10 and 0.49 log10, respectively, in the control arm. 11.20 Despite initiation of NA treatment, this patient experiThe observed reduction of HBsAg in some control arm pa- enced sub-acute liver failure and successfully underwent liver
+tients and the slow increase in the active arm, with 32% of transplantation.20 Based on this case, the protocol-speciﬁed
+active arm patients having no increase, may be related to the criteria for NA retreatment were modiﬁed to initiate NA
+immune-stimulating effect of stopping NAs. retreatment immediately in case of HBV DNA >100,000 IU/ml,
+A potential limitation of our study is the relatively short 48- irrespective of ALT levels. With these adapted criteria, stopping
+week follow-up period, as HBsAg seroclearance, virolgic NAs was generally safe. This unfavorable outcome of NA
+relapse, biochemical ﬂares, and/or other clinical outcomes can termination underscores the potential risk of this stopping NA
+412 Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+JNJ-73763989 and bersacapavir treatment in CHB |
+respectively,andduringfollow-up,occurringintwo(2.4%)and | occurovermultiple yearsafterNAcessation.11,19,24Additional
+three (7.3%) patients in the active and control arms, respec- | analyses are needed to characterize the immune changes
+tively.Therewerenodeaths. | associated with the reduction of HBsAg under JNJ-3989
+| treatment vs. natural or NA treatment–associated low HBsAg
+Discussion | levels.Anotherpotentiallimitationisthelengthofthetreatment
+Potential treatment regimens for CHB that aim to provide | phase(i.e.,48weeks);alongerdurationofHBsAgsuppression
+functionalcure,bydefinition,shouldbefinite.Differentstudies | fromanextendedtreatmentperiodmayberequiredtoachieve
+suggest that NA discontinuation may be a mechanism to | functional cure. Lastly, similar to other large clinical studies in
+achieve HBsAg loss in a subset of non-cirrhotic, HBeAg- | CHB,noliverbiopsiesweretaken,andthusassessmentofviral
+negative patients who are virologically suppressed by NA | orimmunechangesinthelivercouldnotbeperformed.
+treatment.15,17,18 While factors associated with off-treatment | IntheREEF-1study,patientstreatedwithJNJ-3989andNA
+response (and absence of relapse) are not completely estab- | withoutJNJ-6379hadgreaterreductionsinmeanHBsAglevels
+lished,lowHBsAglevels,preferentially<100IU/ml,atthetime | than patients treated with JNJ-3989 and NA in combination
+of NA discontinuation have been shown to be the best pre- | with JNJ-6379.10 The underlying mechanism of this observadictor of success (i.e., HBsAg loss).11,15 The REEF-2 study | tion isnotunderstood, butthe current studyprovides support
+explored the effect of NA stopping in virally suppressed | for the REEF-1 findings that there is no added benefit to onHBeAg-negative patients treated with NAs, with or without | treatmentHBsAgdeclinefromaddingJNJ-6379 toJNJ-3989.
+JNJ-3989 and JNJ-6379, to assess whether increasing the | Ahigherproportion ofpatientsintheactivevs.control arm
+proportion of patients with HBsAg levels <100 IU/ml prior to | reached off-treatment cutoffs for HBsAg and HBV DNA (e.g.,
+stopping NA treatment increases the efficacy of treat- | 43.7%<2,000IU/ml+HBsAg<100IU/mland16.9%HBVDNA
+mentdiscontinuation. | <LLOQ+HBsAg<100IU/ml).Whilefunctionalcureistheideal
+Theprimaryendpointofthestudy,functionalcureatfollow- | treatment goal, durable suppression of viral parameters in the
+up Week 24, was not achieved by any patients. Based on | absence of antiviral therapy may be an acceptable treatment
+previous NA stopping studies that included European cohorts | goal leading to improved clinical outcomes and suronlong-termNAtreatment,11,13,19,22therateofHBsAgdecline | vivalrates.3,21
+andlossobservedinthecontrolarmwaslowerthanexpected; | Duringthefollow-upphase,agreaterproportionofpatients
+only one patient in thisarm achieved HBsAgloss atfollow-up | in the control arm experienced off-treatment virologic and
+Week 36 after a viral relapse with ALT flare that required NA | clinicalrelapses,withpeakHBVDNA>100,000IU/mlandpeak
+retreatment. The limited HBsAg decline observed is likely | ALT> −10×ULNvs.theactivearm.Consequently,morepatients
+explained by the fact that only 31.7% of patients had HBsAg | in the control (27.3%) vs. active (7.1%) arm required NA
+<1,000 IU/ml and only one patient in the control arm had | retreatment. Treatment with JNJ-3989 decreased the risk of
+HBsAg<100IU/mlatthetimeofNAstopping.13,19,22,23Ofnote, | severe off-treatment HBV DNA increases and ALT flares and
+| “ ”
+this patient had EOT HBsAg of 65 IU/ml and a 1.12 log 10 | increased the chance of sustained, indolent, off-treatment
+reductioninHBsAgfromEOTwithrelativelystablelevelsfrom | HBV DNA and HBsAg suppression. Longer follow-up data are
+follow-up Week24to 48. | neededtoconfirmthesustainedoff-treatmentresponseinthe
+Although functional cure was not achieved, pronounced | activearmandtoassesspotentiallaterelapsesand/orevents
+and sustained JNJ-3989−induced declines in HBsAg levels | ofHBsAgseroclearance.
+were observed for patients in the active arm, with 71.1% of | The treatment regimens in REEF-2 were safe and wellthesepatientsachievingHBsAg<100IU/mlatEOT,whichwas | tolerated, consistent with other studies.4,10 The rates of
+maintained in 46.9% of patients at follow-up Week 48. Even | SAEs, laboratory abnormalities, and early treatment discontinwith this high proportion of patients in the active arm | uationweresimilartothoseobservedintheREEF-1studyarm
+achieving HBsAg <100 IU/ml at Week 48, only one achieved | that included JNJ-3989, JNJ-6379, and NA.10 Similar protransient HBsAg seroclearance during the 48-week follow-up | portions of patients from each arm of this study experienced
+phase. This indicates that induced reduction of HBsAg | SAEsduring eachphase,however, a higherrateofpatients in
+levels with an HBsAg-targeting siRNA is different from natu- | the active arm experienced AEs and grade 3 or 4 AEs (most
+rally achieved low HBsAg, with or without NA treatment, in | cases reported were grade 3 reductions of estimated glomerterms of increasing the probability of achieving HBsAg sero- | ularfiltrationrate) comparedwiththecontrol arm. Importantly,
+clearance. While most patients in the active arm had slowly | thehigherrateofoverallAEsintheactivearmdidnotresultin
+increasing HBsAg levels during follow-up, 32% showed no | anincreasedrateofAEsleadingtodiscontinuationofthestudy
+increase and 13% had further reductions in HBsAg after the | treatmentordeath.Onepatientinthecontrolarmwhostopped
+| NA treatment experienced HBV DNA elevations with delayed
+EOT. Mean HBsAg reductions from baseline were 1.89 log 10 |
+| ALT,meetingthecriteriaforNAretreatmentatfollow-upWeek
+atEOTand1.46log attheendoffollow-upintheactivearm, 10 |
+| 20
+and0.06log and0.49log respectively,inthecontrolarm. 10 10, | 11. Despite initiation of NA treatment, this patient experiThe observed reduction of HBsAg in some control arm pa- | enced sub-acute liver failure and successfully underwent liver
+tients and the slow increase in the active arm, with 32% of | transplantation.20 Based on this case, the protocol-specified
+activearmpatientshavingnoincrease,mayberelatedtothe | criteria for NA retreatment were modified to initiate NA
+immune-stimulating effect of stopping NAs. | retreatment immediately in case of HBV DNA >100,000 IU/ml,
+A potential limitation of our study is the relatively short 48- | irrespectiveofALTlevels.Withtheseadaptedcriteria,stopping
+week follow-up period, as HBsAg seroclearance, virolgic | NAs was generally safe. This unfavorable outcome of NA
+relapse,biochemicalflares,and/orotherclinicaloutcomescan | termination underscores the potential risk of this stopping NA
+412 JournalofHepatology,Septem | ber2024.vol.81j404–414
+[/TABLE]
+
+======================== PAGE 11 [text_layer] ========================
+Research Article
+intervention as well as the importance of close monitoring and patients with HBsAg levels <100 IU/ml at screening. Of note,
+early retreatment. although REEF-2 recruited only at European sites, 19% of the
+The REEF-2 trial represents, to date, the largest prospective, enrolled patients were Asian.
+randomized study on treatment discontinuation in patients with In conclusion, in the REEF-2 study, the combination of
+CHB with consistent management of NA retreatment according JNJ-3989 + JNJ-6379 + NA resulted in fewer and less severe
+to protocol-speciﬁed criteria. The ﬁndings provide important post-treatment HBV DNA increases and ALT ﬂares, vs. NAinsights for future study design with ﬁnite treatment ap- only treatment, and led to sustained off-treatment HBV DNA
+proaches. REEF-2 recruited fully, despite the COVID-19 and HBsAg suppression, but functional cure from CHB was
+pandemic, and the attrition rate was very low, a testament to not achieved. Combination regimens of JNJ-3989 with imthe patients and expert clinical sites. The lack of functional cure munomodulators are being explored and may be necessary to
+in this trial could potentially be attributed to the exclusion of achieve functional cure.
+Afﬁliations
+1Institute of Liver Studies, King’s College Hospital, London, England; 2Hospital General Universitari Valle Hebron and CIBER-EHD del Instituto Carlos III, Barcelona,
+Spain; 3Leipzig University Medical Center, Department of Medicine II, Division of Hepatology, Leipzig, Germany; 4Foundation IRCCS Ca’ Granda Ospedale
+Maggiore Policlinico, Division of Gastroenterology and Hepatology, Milan, Italy; 5CRC “A.M. and A. Migliavacca” Center for Liver Disease, Department of
+Pathophysiology and Transplantation, University of Milan, Milan, Italy; 6Faculty of Health Sciences, Medical University of Silesia, Katowice, Poland; 7Hôpital Saint
+Joseph, Marseille, France; 8Antwerp University Hospital, Edegem, Belgium; 9Viral Hepatitis Research Group, Laboratory of Experimental Medicine and Pediatrics,
+University of Antwerp, Antwerp, Belgium; 10Janssen Pharmaceutica NV, Beerse, Belgium; 11Janssen Research & Development, LLC, Brisbane, CA, USA; 12Janssen
+Research & Development, LLC, Titusville, NJ, USA; 13IQVIA, Research Triangle Park, NC, USA
+Abbreviations noted on this site, requests for access to the study data can be submitted
+through Yale Open Data Access (YODA) Project site at http://yoda.yale.edu.
+AE, adverse event; ALT, alanine aminotransferase; CHB, chronic hepatitis B;
+EOT, end of treatment; HBeAg, hepatitis B e-antigen; HBsAg, hepatitis B surface
+antigen; JNJ-3989, JNJ-73763989; JNJ-6379, JNJ-56136379; LLOQ, lower limit Acknowledgments
+of quantiﬁcation; NA, nucleos(t)ide analogue; OR, odds ratio; Q4W, every 4
+The authors thank the patients in these studies and the other Janssen staff
+weeks; QD, daily; SAEs, serious adverse events; SC, subcutaneous; siRNA,
+members for their contributions to the studies. This study was sponsored by
+small-interfering RNA; ULN, upper limit of normal.
+Janssen Research & Development, LLC, with medical writing support provided by
+Kim Caldwell, PhD, of Lumanity Communications Inc., and funded by Janssen
+Financial support Research & Development, LLC.
+This study was sponsored by Janssen Research & Development with medical
+writing support provided by Kim Caldwell, PhD, of Lumanity Communications Supplementary data
+Inc., and funded by Janssen. Supplementary data to this article can be found online at https://doi.org/10.1016/
+j.jhep.2024.03.046.
+Conﬂicts of interest
+KA received grants from Abbott and MSD; served as a consultant for Janssen, References
+Assembly, Arbutus, Immunocore, Roche, BMS, Boehringer Ingelheim, Novartis, Author names in bold designate shared co-ﬁrst authorship
+Shinoigi, and Sobi; served as a speaker for Gilead and Sobi; and served on a
+data safety monitoring or advisory board for Drug Farm, NUC-B, and Aligos.
+[1] Yuen MF, Chen DS, Dusheiko GM, et al. Hepatitis B virus infection. Nat Rev
+MBu received grants from Gilead and speaker fees from Gilead and AbbVie.
+Dis Primers 2018;4:18035.
+FvB received grants/research support from BMS, Gilead, Humedics, Roche,
+[2] Lok AS, McMahon BJ, Brown RS Jr, et al. Antiviral therapy for chronic
+and Janssen; received honoraria or consulting fees from AbbVie, Bayer, Gilead,
+hepatitis B viral infection in adults: a systematic review and meta-analysis.
+Eisai, Ipsen, Janssen, MSD/Merck, Novartis, and Roche; and participated in a
+Hepatology 2016;63:284–306.
+company-sponsored speakers bureau from AbbVie, Bayer, Gilead, Eisai, Ipsen,
+[3] Lok AS, Zoulim F, Dusheiko G, et al. Hepatitis B cure: from discovery to
+Janssen, MedUpdate, MSD/Merck, and Novartis. PL served on advisory
+regulatory approval. Hepatology 2017;66:1296–1313.
+boards or speaker bureaus for BMS, Roche, Gilead, GSK, AbbVie, MSD,
+[4] Yuen MF, Locarnini S, Lim TH, et al. Combination treatments including the
+Arrowhead, Alnylam, Janssen, Spring Bank, MYR, Eiger Biopharmaceuticals,
+small-interfering RNA JNJ-3989 induce rapid and sometimes prolonged viral
+Aligos Therapeutics, and Antios Therapeutics. EJ served as a consultant for
+responses in patients with CHB. J Hepatol 2022;77:1287–1298.
+AbbVie, Gilead, and Roche; and received speaker fees from AbbVie, MSD, and
+[5] Zoulim F, Zlotnick A, Buchholz S, et al. Nomenclature of HBV core proteinRoche. MBo served as a consultant for Janssen, Gilead, MBS Pharma, MSD,
+targeting antivirals. Nat Rev Gastroenterol Hepatol 2022;19:748–750.
+GSK, and AbbVie. TVa received grants from Gilead and BMS; served as a
+[6] Janssen HLA, Hou J, Asselah T, et al. Randomised phase II study (JADE) of
+consultant for Janssen, Gilead, and AbbVie; and received speaker fees from
+the HBV capsid assembly modulator JNJ-56136379 with or without a
+Gilead. DM reports relationships with Janssen Pharmaceuticals and IQVIA. OL,
+nucleos(t)ide analogue in patients with chronic hepatitis B infection. Gut
+TVe, TNK, CM, JJ, MBe, RK, MBi, and ILD are or were Janssen employees at
+2023;72:1385–1398.
+the time of study conduct and may hold stock in Johnson & Johnson.
+[7] Verbinnen T, Hodari M, Talloen W, et al. Virology analysis of chronic hepatitis
+Please refer to the accompanying ICMJE disclosure forms for further details.
+B virus-infected patients treated for 28 days with JNJ-56136379 monotherapy. J Viral Hepat 2020;27:1127–1137.
+Authors’ contributions [8] Verbinnen T, Tan Y, Wang G, et al. Anti-HBV activity of the HBV capsid
+All authors were involved in the critical revisions of the manuscript and the review assembly modulator JNJ-56136379 across full-length genotype A-H clinical
+of important content, were accountable for all aspects of the work (accuracy and isolates and core site-directed mutants in vitro. J Antimicrob Chemother
+integrity), and approved the ﬁnal manuscript submitted. At least one author had 2020;75:2526–2534.
+access to all of the data and can vouch for the integrity of the data analyses. OL, [9] Zoulim F, Lenz O, Vandenbossche JJ, et al. JNJ-56136379, an HBV capsid
+TVe, TNK, CM, JJ, MBe, RK, MBi, and ILD designed the protocol and analyzed assembly modulator, is well-tolerated and has antiviral activity in a phase 1
+the data. study of patients with chronic infection. Gastroenterology 2020;159:521–
+533 e529.
+[10] Yuen MF, Asselah T, Jacobson IM, et al. Efﬁcacy and safety of the siRNA
+Data availability statement JNJ-73763989 and/or the capsid assembly modulator JNJ-56136379 (berThe data sharing policy of Janssen Pharmaceutical Companies of Johnson & sacapavir) for the treatment of chronic hepatitis b virus infection: results from
+Johnson is available at https://www.janssen.com/clinical-trials/transparency. As the phase IIb REEF-1 study. Lancet Gastroenterol Hepatol 2023;8:790–802.
+Journal of Hepatology, September 2024. vol. 81 j 404–414 413
+[TABLE 1]
+interventionaswellastheimportanceofclosemonitoringand patients with HBsAg levels <100 IU/ml at screening. Of note,
+earlyretreatment. although REEF-2 recruited only atEuropean sites, 19%of the
+TheREEF-2trialrepresents,todate,thelargestprospective, enrolled patientswereAsian.
+randomizedstudyontreatmentdiscontinuationinpatientswith In conclusion, in the REEF-2 study, the combination of
+CHBwithconsistentmanagementofNAretreatmentaccording JNJ-3989+JNJ-6379+NAresultedinfewerandlesssevere
+to protocol-specified criteria. The findings provide important post-treatment HBV DNA increases and ALT flares, vs. NAinsights for future study design with finite treatment ap- only treatment, and led to sustained off-treatment HBV DNA
+proaches. REEF-2 recruited fully, despite the COVID-19 and HBsAg suppression, but functional cure from CHB was
+pandemic, and the attrition rate was very low, a testament to not achieved. Combination regimens of JNJ-3989 with imthepatientsandexpertclinicalsites.Thelackoffunctionalcure munomodulatorsarebeingexploredandmaybenecessaryto
+in this trial could potentially be attributed to the exclusion of achieve functional cure.
+Affiliations
+1InstituteofLiverStudies,King’sCollegeHospital,London,England;2HospitalGeneralUniversitariValleHebronandCIBER-EHDdelInstitutoCarlosIII,Barcelona,
+Spain; 3Leipzig University Medical Center, Department of Medicine II, Division of Hepatology, Leipzig, Germany; 4Foundation IRCCS Ca’ Granda Ospedale
+Maggiore Policlinico, Division of Gastroenterology and Hepatology, Milan, Italy; 5CRC “A.M. and A. Migliavacca” Center for Liver Disease, Department of
+PathophysiologyandTransplantation,UniversityofMilan,Milan,Italy;6FacultyofHealthSciences,MedicalUniversityofSilesia,Katowice,Poland;7HôpitalSaint
+Joseph,Marseille,France;8AntwerpUniversityHospital,Edegem,Belgium;9ViralHepatitisResearchGroup,LaboratoryofExperimentalMedicineandPediatrics,
+UniversityofAntwerp,Antwerp,Belgium;10JanssenPharmaceuticaNV,Beerse,Belgium;11JanssenResearch&Development,LLC,Brisbane,CA,USA;12Janssen
+Research&Development,LLC,Titusville,NJ,USA;13IQVIA,ResearchTrianglePark,NC,USA
+Abbreviations noted on this site, requests for access to the study data can be submitted
+throughYaleOpenDataAccess(YODA)Projectsiteathttp://yoda.yale.edu.
+AE, adverse event; ALT, alanine aminotransferase; CHB, chronic hepatitis B;
+EOT,endoftreatment;HBeAg,hepatitisBe-antigen;HBsAg,hepatitisBsurface
+antigen;JNJ-3989,JNJ-73763989;JNJ-6379,JNJ-56136379;LLOQ,lowerlimit Acknowledgments
+of quantification; NA, nucleos(t)ide analogue; OR, odds ratio; Q4W, every 4 The authors thank the patients in these studies and the other Janssen staff
+weeks; QD, daily; SAEs, serious adverse events; SC, subcutaneous; siRNA, members for their contributions to the studies. This study was sponsored by
+small-interferingRNA;ULN,upperlimitofnormal.
+JanssenResearch&Development,LLC,withmedicalwritingsupportprovidedby
+KimCaldwell,PhD,ofLumanityCommunicationsInc.,andfundedbyJanssen
+Financialsupport Research&Development,LLC.
+ThisstudywassponsoredbyJanssenResearch&Developmentwithmedical
+writing support provided by Kim Caldwell, PhD, of Lumanity Communications Supplementarydata
+Inc.,andfundedbyJanssen. Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+j.jhep.2024.03.046.
+Conflictsofinterest
+References KAreceivedgrantsfromAbbottandMSD;servedasaconsultantforJanssen,
+Assembly,Arbutus,Immunocore,Roche,BMS,BoehringerIngelheim,Novartis, Authornamesinbolddesignatesharedco-firstauthorship
+Shinoigi,andSobi;servedasaspeakerforGileadandSobi;andservedona
+datasafetymonitoringoradvisoryboardforDrugFarm,NUC-B,andAligos.
+[1] YuenMF,ChenDS,DusheikoGM,etal.HepatitisBvirusinfection.NatRev MBureceivedgrantsfromGileadandspeakerfeesfromGileadandAbbVie.
+DisPrimers2018;4:18035. FvB received grants/research support from BMS, Gilead, Humedics, Roche,
+[2] Lok AS, McMahon BJ, Brown RS Jr, et al. Antiviral therapy for chronic andJanssen;receivedhonorariaorconsultingfeesfromAbbVie,Bayer,Gilead,
+hepatitisBviralinfectioninadults:asystematicreviewandmeta-analysis. Eisai,Ipsen,Janssen,MSD/Merck,Novartis,andRoche;andparticipatedina
+Hepatology2016;63:284–306. company-sponsoredspeakersbureaufromAbbVie,Bayer,Gilead,Eisai,Ipsen,
+[3] Lok AS, Zoulim F,Dusheiko G, et al.Hepatitis B cure: from discoveryto Janssen, MedUpdate, MSD/Merck, and Novartis. PL served on advisory
+–
+regulatoryapproval.Hepatology2017;66:1296 1313. boards or speaker bureaus for BMS, Roche, Gilead, GSK, AbbVie, MSD,
+[4] YuenMF,LocarniniS,LimTH,etal.Combinationtreatmentsincludingthe Arrowhead,Alnylam,Janssen,SpringBank,MYR,Eiger Biopharmaceuticals,
+small-interferingRNAJNJ-3989inducerapidandsometimesprolongedviral Aligos Therapeutics,and Antios Therapeutics. EJ served as a consultant for
+responsesinpatientswithCHB.JHepatol2022;77:1287–1298. AbbVie,Gilead,andRoche;andreceivedspeakerfeesfromAbbVie,MSD,and
+[5] ZoulimF,ZlotnickA,BuchholzS,etal.NomenclatureofHBVcoreprotein- Roche.MBoservedasaconsultantforJanssen,Gilead,MBSPharma,MSD,
+targetingantivirals.NatRevGastroenterolHepatol2022;19:748–750. GSK, and AbbVie. TVa received grants from Gilead and BMS; served as a
+[6] JanssenHLA,HouJ,AsselahT,etal.RandomisedphaseIIstudy(JADE)of consultantforJanssen,Gilead,andAbbVie;andreceivedspeaker feesfrom
+the HBV capsid assembly modulator JNJ-56136379 with or without a Gilead.DMreportsrelationshipswithJanssenPharmaceuticalsandIQVIA.OL,
+nucleos(t)ide analogue in patients with chronic hepatitis B infection. Gut TVe,TNK,CM,JJ,MBe,RK,MBi,andILDareorwereJanssenemployeesat
+2023;72:1385–1398. thetimeofstudyconductandmayholdstockinJohnson&Johnson.
+[7] VerbinnenT,HodariM,TalloenW,etal.Virologyanalysisofchronichepatitis PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails.
+B virus-infected patients treated for 28 days with JNJ-56136379 monotherapy.JViralHepat2020;27:1127–1137.
+Authors’contributions [8] Verbinnen T, Tan Y, Wang G, et al. Anti-HBV activity of the HBV capsid
+Allauthorswereinvolvedinthecriticalrevisionsofthemanuscriptandthereview assemblymodulatorJNJ-56136379acrossfull-lengthgenotypeA-Hclinical
+ofimportantcontent,wereaccountableforallaspectsofthework(accuracyand isolates and core site-directed mutants in vitro. J Antimicrob Chemother
+integrity),andapprovedthefinalmanuscriptsubmitted.Atleastoneauthorhad 2020;75:2526–2534.
+accesstoallofthedataandcanvouchfortheintegrityofthedataanalyses.OL, [9] ZoulimF,LenzO,VandenbosscheJJ,etal.JNJ-56136379,anHBVcapsid
+TVe,TNK,CM,JJ,MBe,RK,MBi,andILDdesignedtheprotocolandanalyzed assemblymodulator,iswell-toleratedandhasantiviralactivityinaphase1
+thedata. study of patients with chronic infection. Gastroenterology 2020;159:521–
+533e529.
+[10] YuenMF,AsselahT,JacobsonIM,etal.EfficacyandsafetyofthesiRNA
+Dataavailabilitystatement JNJ-73763989and/orthecapsidassemblymodulatorJNJ-56136379(berThe data sharing policy of Janssen Pharmaceutical Companies of Johnson & sacapavir)forthetreatmentofchronichepatitisbvirusinfection:resultsfrom
+Johnsonisavailableathttps://www.janssen.com/clinical-trials/transparency.As thephaseIIbREEF-1study.LancetGastroenterolHepatol2023;8:790–802.
+[/TABLE]
+
+======================== PAGE 12 [text_layer] ========================
+JNJ-73763989 and bersacapavir treatment in CHB
+[11] van Bömmel F, Stein K, Heyne R, et al. A multicenter randomized-controlled [18] Sarin SK, Kumar M, Lau GK, et al. Asian-Paciﬁc clinical practice guidelines
+trial of nucleos(t)ide analogue cessation in HBeAg-negative chronic hepatitis on the management of hepatitis B: a 2015 update. Hepatol Int 2016;10:1–98.
+B. J Hepatol 2023;78:926–936. [19] Hirode G, Choi HSJ, Chen CH, et al. Off-therapy response after nucleos(t)ide
+[12] Hall SAL, Burns GS, Anagnostou D, et al. Stopping nucleot(s)ide analogues analogue withdrawal in patients with chronic hepatitis B: an international,
+in non-cirrhotic HBeAg-negative chronic hepatitis B patients: HBsAg loss at multicenter, multiethnic cohort (RETRACT-B Study). Gastroenterology
+96 weeks is associated with low baseline HBsAg levels. Aliment Pharmacol 2022;162:757–771 e754.
+Ther 2022;56:310–320. [20] Agarwal K, Lok J, Carey I, et al. A case of HBV-induced liver failure in the
+[13] Berg T, Simon KG, Mauss S, et al. Long-term response after stopping REEF-2 phase II trial: implications for ﬁnite treatment strategies in HBV
+tenofovir disoproxil fumarate in non-cirrhotic HBeAg-negative patients - ’cure’. J Hepatol 2022;77:245–248.
+FINITE study. J Hepatol 2017;67:918–924. [21] Ghany MG, Buti M, Lampertico P, et al. Guidance on treatment endpoints
+[14] van Bömmel F, Berg T. Risks and beneﬁts of discontinuation of nucleos(t)ide and study design for clinical trials aiming to achieve cure in chronic hepatitis
+analogue treatment: a treatment concept for patients with HBeAg-negative B and D: report from the 2022 AASLD-EASL HBV/HDV treatment endpoints
+chronic hepatitis B. Hepatol Commun 2021;5:1632–1648. conference. J Hepatol 2023;79(5):1254–1269.
+[15] European Association for the Study of the Liver. EASL 2017 Clinical Practice [22] Lampertico P, Berg T. Less can be more: a ﬁnite treatment approach for
+Guidelines on the management of hepatitis B virus infection. J Hepatol HBeAg-negative chronic hepatitis. B Hepatol 2018;68:397–400.
+2017;67:370–398. [23] vanBömmelF,Bartens A,MysickovaA,etal.SerumhepatitisB virusRNAlevels
+[16] Cornberg M, Wong VW, Locarnini S, et al. The role of quantitative hepatitis B as an early predictor of hepatitis B envelope antigen seroconversion during
+surface antigen revisited. J Hepatol 2017;66:398–411. treatment with polymerase inhibitors. Hepatology 2015;61:66–76.
+[17] Terrault NA, Lok ASF, McMahon BJ, et al. Update on prevention, diagnosis, [24] Dongelmans E, Hirode G, Hansen B, et al. Predictors of severe ﬂares after
+and treatment of chronic hepatitis B: AASLD 2018 hepatitis B guidance. nucleos (t)ide analogue cessation-results of a global cohort study (RETRACT-B
+Hepatology 2018;67:1560–1599. study). Presented at: EASL Congress; June 21-24, 2023; Vienna, Austria.
+414 Journal of Hepatology, September 2024. vol. 81 j 404–414
+[TABLE 1]
+[11] | vanBömmelF,SteinK,HeyneR,etal.Amulticenterrandomized-controlled | [18] | SarinSK,KumarM,LauGK,etal.Asian-Pacificclinicalpracticeguidelines
+| trialofnucleos(t)ideanaloguecessationinHBeAg-negativechronichepatitis | | onthemanagementofhepatitisB:a2015update.HepatolInt2016;10:1–98.
+| B.JHepatol2023;78:926–936. | [19] | HirodeG,ChoiHSJ,ChenCH,etal.Off-therapyresponseafternucleos(t)ide
+[12] | HallSAL,BurnsGS,AnagnostouD,etal.Stoppingnucleot(s)ideanalogues | | analoguewithdrawal in patients with chronic hepatitis B: aninternational,
+| innon-cirrhoticHBeAg-negativechronichepatitisBpatients:HBsAglossat | | multicenter, multiethnic cohort (RETRACT-B Study). Gastroenterology
+| 96weeksisassociatedwithlowbaselineHBsAglevels.AlimentPharmacol | | 2022;162:757–771e754.
+| Ther2022;56:310–320. | [20] | AgarwalK,LokJ,CareyI,etal.AcaseofHBV-inducedliverfailureinthe
+[13] | Berg T, Simon KG, Mauss S, et al. Long-term response after stopping | | REEF-2 phase II trial: implications for finite treatment strategies in HBV
+| tenofovir disoproxil fumarate in non-cirrhotic HBeAg-negative patients - | | ’cure’.JHepatol2022;77:245–248.
+| FINITEstudy.JHepatol2017;67:918–924. | [21] | GhanyMG,ButiM,LamperticoP,etal.Guidanceontreatmentendpoints
+[14] | vanBömmelF,BergT.Risksandbenefitsofdiscontinuationofnucleos(t)ide | | andstudydesignforclinicaltrialsaimingtoachievecureinchronichepatitis
+| analoguetreatment:atreatmentconceptforpatientswithHBeAg-negative | | BandD:reportfromthe2022AASLD-EASLHBV/HDVtreatmentendpoints
+| chronichepatitisB.HepatolCommun2021;5:1632–1648. | | conference.JHepatol2023;79(5):1254–1269.
+[15] | EuropeanAssociationfortheStudyoftheLiver.EASL2017ClinicalPractice | [22] | LamperticoP, BergT.Lesscanbe more:afinitetreatment approach for
+| Guidelines on the management of hepatitis B virus infection. J Hepatol | | HBeAg-negativechronichepatitis.BHepatol2018;68:397–400.
+| 2017;67:370–398. | [23] | vanBömmelF,BartensA,MysickovaA,etal.SerumhepatitisBvirusRNAlevels
+[16] | CornbergM,WongVW,LocarniniS,etal.TheroleofquantitativehepatitisB | | asanearlypredictorofhepatitisBenvelopeantigenseroconversionduring
+| surfaceantigenrevisited.JHepatol2017;66:398–411. | | treatmentwithpolymeraseinhibitors.Hepatology2015;61:66–76.
+[17] | TerraultNA,LokASF,McMahonBJ,etal.Updateonprevention,diagnosis, | [24] | DongelmansE,HirodeG,HansenB,etal.Predictorsofsevereflaresafter
+| and treatment of chronic hepatitis B: AASLD 2018 hepatitis B guidance. | | nucleos(t)ideanaloguecessation-resultsofaglobalcohortstudy(RETRACT-B
+| Hepatology2018;67:1560–1599. | | study).Presentedat:EASLCongress;June21-24,2023;Vienna,Austria.
+[/TABLE]

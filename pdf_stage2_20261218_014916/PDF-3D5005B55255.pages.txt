@@ -1,0 +1,210 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Editorial
+Improving HCC surveillance with abbreviated MRI: A call to
+integrate and innovate?
+Maxime Ronot1,2,*
+See Article, pages 461–470 Hepatocellular carcinoma (HCC) remains a weighted, and diffusion-weighted infusion seDOI of original article: https:// formidable challenge in oncology, largely due to quences, with or without contrast administration.6
+doi.org/10.1016/j.jhep.2024. its asymptomatic nature in early stages and poor Multiple published studies have reported
+03.048 prognosis once advanced. Despite limited evi- promising per-patient results with AMRI, but they
+dence, current recommendations for the surveil- should be interpreted with caution. Indeed, most
+lance of HCC are based on semiannual liver were not performed during surveillance but were
+ultrasound (with or without serum alpha fetopro- simulated retrospectively, considering a subset of
+tein) in patients at high risk of liver cancer, mostly sequences extracted from a complete MRI scan
+those with cirrhosis and subgroups with chronic performed in small cohorts. Data from prospective
+hepatitis B infection.1–3 However, the sensitivity actual surveillance cohorts are scarce.7–9 Thereof this strategy is suboptimal for the detection fore, current evidence is extrapolated from heavily
+of HCC at the earliest possible stage. The use of HCC-enriched cohorts that were not representaultrasound has been challenged by several meta- tive of surveillance populations. At best, these
+analyses4,5 or prospective follow-up studies studies can be seen as proof-of-concept research,
+reporting on a poor sensitivity for the detection of but their results cannot be extrapolated to real-life
+very early-stage HCC. Several factors have been prospective surveillance strategies. In addition,
+proposed to explain this suboptimal performance, most were published by Asian groups, with at-risk
+including the difﬁcult liver visualization in patients populations that were different from Western
+with obesity and/or MASLD, a nodular appear- populations. Finally, no existing longitudinal
+ance in a subset of cirrhotic livers, the skills and studies directly compare the different AMRI
+expertise of the operators, and poor adherence to acquisition protocols, or, more importantly, AMRI
+surveillance programs. to ultrasound, in particular in relation to the cost
+For all these reasons, many argue that other and availability of AMRI.
+imaging modalities, associated with better In this issue of the Journal of Hepatology, Kim,
+detection rates, should be favored and endorsed Yoon and colleagues present the MAGNUS-HCC
+by HCC guidelines. Based on excellent rates of study, which aims to tackle several of these limitadetection of focal liver lesions with MRI, it is tions and concerns.10 They conducted a prospecconsidered the best alternative candidate for tive multicenter observational study combining
+surveillance. However, a full liver MRI examination biannual ultrasound and annual non-contrast
+with dynamic multi-phase contrast-enhanced se- AMRI (NC-AMRI) for the detection of early-stage
+quences is time consuming and costly, and HCC. The population was selected to have an
+cannot be realistically and cost-effectively estimated annual risk of HCC greater than 5%. The
+repeated for HCC surveillance. Abbreviated MRI ﬁnal analysis included 208 participants with
+(AMRI) corresponds to the acquisition of a limited cirrhosis, mostly caused by chronic HBV infection.
+number of sequences with a high detection rate. After a median follow-up period of 30 months, 34
+The theoretical beneﬁts of AMRI over conven- HCCs were detected in 31 patients (annual incitional MRI are a reduced acquisition time (<−10 dence rate of 8%). The sensitivity of annual NCminutes) with improved time- and cost- AMRI was not signiﬁcantly higher than that of
+effectiveness, while maintaining a better perfor- biannual ultrasound (71.0% vs. 45.2%, p = 0.077).
+mance, especially a better negative predictive Nevertheless, 12 participants with 13 HCCs were
+value, than ultrasound. Numerous AMRI protocols exclusively detected by NC-AMRI, and when both
+may be performed, including T1-weighted, T2- NC-AMRI and ultrasound were utilized, no HCCs
+* Corresponding author. Address: Department of Radiology, Hopital Beaujon, APHP.Nord, Clichy, Université Paris Paris, CRI, INSERM 1149, Paris, France;
+Tel.: +33 1 4087 5566.
+E-mail address: maxime.ronot@aphp.fr (M. Ronot).
+Received 26 April 2024; accepted 29 April 2024; available online 9 May 2024
+https://doi.org/10.1016/j.jhep.2024.04.035
+Journal of Hepatology, September 2024. vol. 81 j 376–378
+[TABLE 1]
+Hepatocellular carcinoma (HCC) remains a | weighted, and diffusion-weighted infusion se-
+| 6
+formidable challenge in oncology, largely due to | quences,withorwithoutcontrastadministration.
+itsasymptomaticnatureinearlystagesandpoor | Multiple published studies have reported
+prognosis once advanced. Despite limited evi- | promisingper-patientresultswithAMRI,butthey
+dence, current recommendations for the surveil- | should beinterpreted with caution. Indeed, most
+lance of HCC are based on semiannual liver | were not performed during surveillance but were
+ultrasound (with or without serum alpha fetopro- | simulatedretrospectively,consideringasubsetof
+tein)inpatientsathighriskoflivercancer,mostly | sequences extracted from a complete MRI scan
+those with cirrhosis and subgroups with chronic | performedinsmallcohorts.Datafromprospective
+hepatitis B infection.1–3 However, the sensitivity | actual surveillance cohorts are scarce.7–9 Thereof this strategy is suboptimal for the detection | fore,currentevidenceisextrapolatedfromheavily
+ofHCCattheearliestpossiblestage.Theuseof | HCC-enriched cohorts that were not representaultrasoundhasbeenchallengedbyseveralmeta- | tive of surveillance populations. At best, these
+analyses4,5 or prospective follow-up studies | studiescanbeseenasproof-of-conceptresearch,
+reportingonapoorsensitivityforthedetectionof | buttheirresultscannotbeextrapolatedtoreal-life
+veryearly-stageHCC.Severalfactorshavebeen | prospective surveillance strategies. In addition,
+proposedtoexplainthissuboptimalperformance, | mostwerepublishedbyAsiangroups,withat-risk
+includingthedifficultlivervisualizationinpatients | populations that were different from Western
+with obesity and/or MASLD, a nodular appear- | populations. Finally, no existing longitudinal
+ance in a subset of cirrhotic livers, the skills and | studies directly compare the different AMRI
+expertiseoftheoperators,andpooradherenceto | acquisitionprotocols,or,moreimportantly,AMRI
+surveillance programs. | to ultrasound, in particular in relation to the cost
+For all these reasons, many argue that other | andavailabilityofAMRI.
+imaging modalities, associated with better | InthisissueoftheJournalofHepatology,Kim,
+detection rates, should be favored and endorsed | Yoon and colleagues present the MAGNUS-HCC
+by HCC guidelines. Based on excellent rates of | study,whichaimstotackleseveraloftheselimitadetection of focal liver lesions with MRI, it is | tionsandconcerns.10Theyconductedaprospecconsidered the best alternative candidate for | tive multicenter observational study combining
+surveillance.However,afullliverMRIexamination | biannual ultrasound and annual non-contrast
+with dynamic multi-phase contrast-enhanced se- | AMRI (NC-AMRI) for the detection of early-stage
+quences is time consuming and costly, and | HCC. The population was selected to have an
+cannot be realistically and cost-effectively | estimatedannualriskofHCCgreaterthan5%.The
+repeated for HCC surveillance. Abbreviated MRI | final analysis included 208 participants with
+(AMRI)correspondstotheacquisitionofalimited | cirrhosis,mostlycausedbychronicHBVinfection.
+number of sequences with a high detection rate. | Afteramedianfollow-upperiodof30months,34
+The theoretical benefits of AMRI over conven- | HCCs were detected in 31 patients (annual incitional MRI are a reduced acquisition time (< −10 | dence rate of 8%). The sensitivity of annual NCminutes) with improved time- and cost- | AMRI was not significantly higher than that of
+effectiveness, while maintaining a better perfor- | biannualultrasound(71.0%vs.45.2%,p=0.077).
+mance, especially a better negative predictive | Nevertheless, 12 participants with 13 HCCs were
+value,thanultrasound.NumerousAMRIprotocols | exclusivelydetectedbyNC-AMRI,andwhenboth
+may be performed, including T1-weighted, T2- | NC-AMRI and ultrasound were utilized, no HCCs
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Editorial
+Table 1. Ongoing trials testing abbreviated MRI for HCC surveillance.
+Trial Country Patients phenotype Planned Randomization Comparison Health HCC risk Completion
+identiﬁcation inclusion economic endpoint stratiﬁcation date
+USA High risk cirrhosis 4,700 Yes US + AFP No Yes 2031
+NCT03731923 South Korea High risk HBV or HCV 257 No (single arm US No No 2031
+NCT05095714 France High risk cirrhosis 944 Yes US Yes Yes 2028
+(non-viral, viral inactive)
+NCT05657249 South Korea High risk HBV or HCV 199 No (single arm US No Yes 2028
+NCT06312826 South Korea High risk cirrhosis 806 Yes US No Yes 2027
+NCT05828446 Switzerland Cirrhosis, high risk HBV 330 No (single arm) US No No 2027
+NCT04455932 Australia, Cirrhosis 476 No (single arm) US No No 2027
+New Zealand (and poor US visualization)
+NCT05429190 Netherlands Cirrhosis/ACLD 470 No (single arm) US Yes No 2026
+NCT04539717 USA Cirrhosis 820 No (single arm) US Yes No 2025
+NCT05716620 India High risk cirrhosis 320 No (single arm) US No No 2025
+NCT04288323 USA Cirrhosis 150 No (single arm) US No No 2023
+Search updated on April 26 2024.
+ACLD, advanced chronic liver disease; HCC, hepatocellular carcinoma; US, ultrasound.
+were detected solely by ultrasound. However, four participants The interpretation of AMRI in the setting of surveillance
+with four HCCs were identiﬁed only by ultrasound, which is sur- raises questions. The liver may be heterogeneous or nodular,
+prising given the size of said tumors (mean size of 27.3 ± 21.6 mm leading to the detection of non-HCC nodules. A recent study by
+[range, 12–59 mm]), larger than those detected by NC-AMRI alone Nahon and colleagues indicated a higher incidence of non-
+(mean 15.1 ± 8.1 mm [range, 6–36 mm]) or by both ultrasound and HCC nodules in cirrhosis compared to HCC.11 While these
+NC-AMRI (mean 17.6 ± 4.9 mm [range, 10–28 mm]). Additionally, non-HCC nodules do not impact patients’ prognosis, they
+NC-AMRI achieved a signiﬁcantly higher diagnostic yield (4.26% trigger substantial costs. The introduction of AMRI protocols
+vs. 1.43%) without increasing the false referral rate (2.91% vs. could increase the detection of HCC precursors (e.g., regen-
+3.06%). Finally, alternating between ultrasound and NC-AMRI erative or dysplastic nodules), leading to more recall examievery 6 months signiﬁcantly improved detection rates, suggest- nations, follow-up and biopsies, false positive results and
+ing this could be an optimal surveillance strategy for high- possible overdiagnoses. In the study by Kim, Yoon and colrisk patients. leagues, the positive predictive values of biannual ultrasound
+This study presents highly anticipated ﬁndings that pro- and annual AMRI were 31.8% and 59.5%, respectively, sugspectively outline the performance of HCC surveillance based gestive of a substantial number of false positives. After recall
+on liver AMRI examination in high-risk patients, mostly with dynamic liver CT or gadoxetic acid-enhanced MRI, the authors
+HBV-related cirrhosis. The ﬁndings are important for the hep- reported a false-positive rate of 16.8% comparable to the
+atology and radiology communities, and for patients undergo- 19.2% reported by Nahon and colleagues.11
+ing surveillance, but must be interpreted with appropriate Kim, Yoon and colleagues also discussed the results of a
+caution. This is an observational study (not a randomized trial) "simulated biannual alternation of US and NC-AMRI". The
+and therefore the ﬁndings can only be regarded as preliminary. sensitivity of this strategy was 83.9%, signiﬁcant higher
+The risk-based strategy makes sense in the era of personalized compared to biannual ultrasound alone, without a signiﬁcant
+medicine. The caveat is that the results, derived from a high- difference in the false referral rate. Such alternative straterisk cohort (estimated >−5% annual HCC risk), cannot be gies, including less frequent screening with AMRI or alterextrapolated to the general surveillance population. Indeed, the nating AMRI with ultrasound may be considered to “get the
+annual HCC risk in most modern cohorts is as low as 1%, best from both worlds”. There is increasing recognition
+questioning the cost-effectiveness of surveillance with AMRI, that the value of cancer screening programs must also
+even if the results of the study were to be conﬁrmed by ongoing consider the physical, ﬁnancial, and psychological harm of
+trials (Table 1). Furthermore, the study identiﬁed only BCLC 0 or these tests, and the extent of AMRI screening-related harms
+A stage cases, markedly different from European cohorts are currently unknown.
+where approximately one-third of patients are diagnosed at In conclusion, while this study marks a signiﬁcant step forstages beyond BCLC A, which may suggest a shortfall in ward in the quest for optimal HCC surveillance, it is merely the
+screening practices. However, the observed range in HCC beginning of what must be a sustained, collaborative effort to
+sizes show that tumors larger than 5 cm were detected. A reﬁne and implement strategies that will ultimately reduce the
+variety of factors could account for these differences compared burden of this deadly disease.
+to Western populations, such as the exclusion of non- Liver AMRI will undoubtedly be included in future surveilcompliant patients, the proﬁciency of Korean radiologists, lance strategies, but a thorough and accurate evaluation of its
+and differences in patient body types. Furthermore, as accessibility, acceptability and cost-beneﬁt ratio is needed
+mentioned by the authors, they did not blind radiologists to before considering its widespread implementation in clinical
+prior NC-AMRI results due to ethical issues, potentially aiding practice. The ongoing trial will further provide valuable and
+in the identiﬁcation of new lesions on ultrasound. much needed evidence.
+Journal of Hepatology, September 2024. vol. 81 j 376–378 377
+[TABLE 1]
+| | USA | | Highriskcirrhosis | | 4,700 | | Yes | US+AFP | | No | | Yes | 2031
+NCT03731923 | | SouthKorea | | HighriskHBVorHCV | | 257 | | No(singlearm | US | | No | | No | 2031
+NCT05095714 | | France | | Highriskcirrhosis (non-viral,viralinactive) | | 944 | | Yes | US | | Yes | | Yes | 2028
+NCT05657249 | | SouthKorea | | HighriskHBVorHCV | | 199 | | No(singlearm | US | | No | | Yes | 2028
+NCT06312826 | | SouthKorea | | Highriskcirrhosis | | 806 | | Yes | US | | No | | Yes | 2027
+NCT05828446 | | Switzerland | | Cirrhosis,highriskHBV | | 330 | | No(singlearm) | US | | No | | No | 2027
+NCT04455932 | | Australia, NewZealand | | Cirrhosis (andpoorUSvisualization) | | 476 | | No(singlearm) | US | | No | | No | 2027
+NCT05429190 | | Netherlands | | Cirrhosis/ACLD | | 470 | | No(singlearm) | US | | Yes | | No | 2026
+NCT04539717 | | USA | | Cirrhosis | | 820 | | No(singlearm) | US | | Yes | | No | 2025
+NCT05716620 | | India | | Highriskcirrhosis | | 320 | | No(singlearm) | US | | No | | No | 2025
+NCT04288323 | | USA | | Cirrhosis | | 150 | | No(singlearm) | US | | No | | No | 2023
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+Afﬁliations
+1Department of Radiology, Hopital Beaujon, APHP.Nord, Clichy; Université Paris Paris, CRI, INSERM 1149, Paris, France; 2AP-HP, Hôpitaux Universitaires Paris Seine
+Saint-Denis, APHP, Liver Unit, Bobigny; Université Sorbonne Paris Nord, F-93000 Bobigny; Inserm, UMR-1138 «Functional Genomics of solid tumors», Centre de
+recherche des Cordeliers, Université de Paris, Paris, France
+Financial support [5] Tzartzeva K, Obi J, Rich NE, et al. Surveillance imaging and alpha fetoprotein
+The author did not receive any ﬁnancial support to produce this manuscript. for early detection of hepatocellular carcinoma in patients with cirrhosis: a
+meta-analysis. Gastroenterology 2018;154:1706–1718 e1701.
+Conﬂict of interest [6] Ronot M, Nahon P, Rimola J. Screening of liver cancer with abbreviated MRI.
+The author of this study declares that they do not have any conﬂict of interest. Hepatology 2023 Aug 1;78(2):670–686.
+Please refer to the accompanying ICMJE disclosure forms for further details. [7] Pavlides M, Francis S, Barnes E. Abbreviated MRI to screen for HCC in
+patients with cirrhosis. A step forward but a long road ahead. J Hepatol 2022
+Supplementary data Apr;76(4):981–982.
+Supplementary data to this article can be found online at https://doi.org/10.1016/ [8] Ahmed NNA, El Gaafary SM, Elia RZ, et al. Role of abbreviated MRI protocol
+j.jhep.2024.04.035. for screening of HCC in HCV related cirrhotic patients prior to direct-acting
+antiviral treatment. Egypt J Radiol Nucl Med 2020;51:102.
+References [9] Sutherland T, Watts J, Ryan M, et al. Diffusion-weighted MRI for hepatocellular carcinoma screening in chronic liver disease: direct comparison [1] EASL clinical practice guidelines: management of hepatocellular carcinoma.
+with ultrasound screening. J Med Imaging Radiat Oncol 2017 Feb;61(1): J Hepatol 2018;69:182–236.
+34–39.
+[2] Heimbach JK, Kulik LM, Finn RS, et al. AASLD guidelines for the treatment of
+[10] Kim DH, Yoon JH, Choi MH. et. al. Comparison of non-contrast abbreviated hepatocellular carcinoma. Hepatology 2018;67:358–380.
+MRI and ultrasound as surveillance modalities for HCC. J Hepatol [3] Omata M, Cheng AL, Kokudo N, et al. Asia-Paciﬁc clinical practice guide-
+2024;81:461–470. https://doi.org/10.1016/j.jhep.2024.03.048. lines on the management of hepatocellular carcinoma: a 2017 update.
+[11] Nahon P, Layese R, Ganne-Carrié N, et al. The clinical and ﬁnancial Hepatol Int 2017;11:317–370.
+burden of nonhepatocellular carcinoma focal lesions detected during the [4] Singal A, Volk ML, Waljee A, et al. Meta-analysis: surveillance with ultrasurveillance of patients with cirrhosis. Hepatology 2024 Apr 1;79(4):
+sound for early-stage hepatocellular carcinoma in patients with cirrhosis.
+813–828. Aliment Pharmacol Ther 2009;30:37–47.
+378 Journal of Hepatology, September 2024. vol. 81 j 376–378
+[TABLE 1]
+Fina | ncialsupport | [5] | TzartzevaK,ObiJ,RichNE,etal.Surveillanceimagingandalphafetoprotein
+The | authordidnotreceiveanyfinancialsupporttoproducethismanuscript. | | forearlydetectionofhepatocellularcarcinomainpatientswithcirrhosis:a
+| | | meta-analysis.Gastroenterology2018;154:1706–1718e1701.
+Con | flictofinterest | [6] | RonotM,NahonP,RimolaJ.ScreeningoflivercancerwithabbreviatedMRI.
+The | authorofthisstudydeclaresthattheydonothaveanyconflictofinterest. | | Hepatology2023Aug1;78(2):670–686.
+P | leaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | [7] | Pavlides M, Francis S, Barnes E. Abbreviated MRI to screen for HCC in
+| | | patientswithcirrhosis.Astepforwardbutalongroadahead.JHepatol2022
+Sup | plementarydata | | Apr;76(4):981–982.
+Sup | plementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | [8] | AhmedNNA,ElGaafarySM,EliaRZ,etal.RoleofabbreviatedMRIprotocol
+j.jhe | p.2024.04.035. | | forscreeningofHCCinHCVrelatedcirrhoticpatientspriortodirect-acting
+| | | antiviraltreatment.EgyptJRadiolNuclMed2020;51:102.
+Ref | erences | [9] | SutherlandT,WattsJ,RyanM,etal.Diffusion-weightedMRIforhepato-
+[1] | EASLclinicalpracticeguidelines:managementofhepatocellularcarcinoma. | | cellular carcinoma screening in chronic liver disease: direct comparison
+| JHepatol2018;69:182–236. | | with ultrasound screening. J Med Imaging Radiat Oncol 2017 Feb;61(1):
+[2] | HeimbachJK,KulikLM,FinnRS,etal.AASLDguidelinesforthetreatmentof | | 34–39.
+| hepatocellularcarcinoma.Hepatology2018;67:358–380. | [10] | KimDH,YoonJH,ChoiMH.et.al.Comparisonofnon-contrastabbreviated
+[3] | OmataM,ChengAL,KokudoN,etal.Asia-Pacificclinicalpracticeguide- | | MRI and ultrasound as surveillance modalities for HCC. J Hepatol
+| lines on the management of hepatocellular carcinoma: a 2017 update. | | 2024;81:461–470.https://doi.org/10.1016/j.jhep.2024.03.048.
+| HepatolInt2017;11:317–370. | [11] | Nahon P, Layese R, Ganne-Carrié N, et al. The clinical and financial
+[4] | Singal A, Volk ML, Waljee A, et al. Meta-analysis: surveillance with ultra- | | burdenofnonhepatocellularcarcinomafocallesionsdetectedduringthe
+| sound for early-stage hepatocellular carcinoma in patients with cirrhosis. | | surveillance of patients with cirrhosis. Hepatology 2024 Apr 1;79(4):
+| – | | 813–828.
+| AlimentPharmacolTher2009;30:37 47. | |
+378 | JournalofHepatology,Septem | ber | 2024.vol.81j376–378
+[/TABLE]

@@ -1,0 +1,946 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Received: 25 September 2024 | Accepted: 25 September 2024
+DOI: 10.1097/HEP.0000000000001112
+Practice Guidance
+Resmetirom therapy for metabolic dysfunction-associated steatotic liver disease:
+October 2024 updates to AASLD Practice Guidance
+BACKGROUND for response and safety, the writing Vincent L. Chen1
+group (nominated by the AASLD Timothy R. Morgan2,3
+Resmetirom received accelerated governing board) assimilated data Yaron Rotman4
+approval from the United States from AASLD practice guidelines on Heather M. Patton5,6
+Food and Drug Administration noninvasive liver disease assess- Kenneth Cusi7
+(FDA) in March 2024 for the treat- ments (NILDA) of fibrosis and Fasiha Kanwal8,9,10 ment of metabolic dysfunction- steatosis,[5,6] published data regardW. Ray Kim11 associated steatohepatitis (MASH; ing resmetirom,[2,3,7] recently pubformerly known as nonalcoholic lished expert opinion,[7a] publicly 1Division of Gastroenterology and
+steatohepatitis or NASH) with mod- available FDA documents,[8] and Hepatology, Department of Internal
+Medicine, University of Michigan, Ann
+erate to advanced liver fibrosis selected unpublished data (Madrigal Arbor, MI, USA
+consistent with stages F2 to F3 Pharmaceuticals, unpublished data, 2Division of Gastroenterology, University
+fibrosis (F2-F3).[1] The approval 2024). While the resmetirom FDA of California Irvine, Irvine, CA, USA 3VA Long Beach Healthcare System,
+was based on findings from the prescribing information represents Long Beach, CA, USA
+MAESTRO-NASH clinical trial[2] the official regulatory document to 4Liver and Energy Metabolism Section,
+combined with safety data from be followed by practitioners, the Liver Diseases Branch, National Institute
+of Diabetes and Digestive and Kidney
+the MAESTRO-NAFLD-1 trial.[3] In guidance statements herein were Diseases, National Institutes of Health,
+the MAESTRO-NASH trial, treat- developed to provide timely, imple- Bethesda, MD, USA
+5Division of Gastroenterology and
+ment with resmetirom achieved the mentable recommendations for pracHepatology, University of California San
+2 primary endpoints of resolution of ticing clinicians. Additional clinical Diego, San Diego, CA, USA
+steatohepatitis without worsening of trial and real-world data may neces- 6VA San Diego Healthcare System, San
+fibrosis (26%-30% compared with sitate revision of these recommenda- Diego, CA, USA 7Division of Endocrinology, Diabetes, and
+10% for resmetirom and placebo, tions in the future. Metabolism, University of Florida,
+respectively) and improvement in Gainesville, FL, USA
+8Section of Gastroenterology and
+fibrosis without worsening of steaHepatology, Department of Medicine, Baylor
+tohepatitis at 52 weeks (24%-26% WHOM TO TREAT College of Medicine, Houston, TX, USA
+compared with 14% for resmetirom 9VA Health Services Research and
+and placebo, respectively).[2] The MAESTRO-NASH trial in- Development Service, Center for
+Innovations in Quality, Effectiveness, and
+This article serves as an update to cluded participants with metabolic Safety, Houston, TX, USA
+the 2023 AASLD practice guidance on syndrome ( ≥3 of 5 metabolic risk 10Michael E. DeBakey VA Medical
+the clinical assessment and manage- factors)[9] and stage 1b, 2, or 3 liver Center, Houston, TX, USA 11Division of Gastroenterology and
+ment of nonalcoholic fatty liver fibrosis, and biopsy-confirmed Hepatology, Mayo Clinic Arizona,
+disease.[4] Since the FDA-approved MASH. The resmetirom FDA app- Phoenix, AZ, USA
+resmetirom prescribing information[1] roval, however, includes only per- Correspondence:
+does not include implementable guid- sons with MASH and F2-F3.[1] W Ray Kim, Division of Gastroenterology
+ance for practicing clinicians about Notably, the FDA-approved label and Hepatology, Mayo Clinic Arizona, 5777
+E. Mayo Blvd, Phoenix, AZ 85054.
+whom to treat and how to monitor does not require liver biopsy to Email: kim.ray@mayo.edu
+Abbreviations: AASLD, American Association for the Study of Liver Diseases; ALT, alanine aminotransferase; AST, aspartate aminotransferase; F2-F3, stage 2 to 3
+liver fibrosis; FDA, United States Food and Drug Administration; GIP, glucose-dependent insulinotropic polypeptide; GLP-1, glucagon-like peptide 1; INR, international
+normalized ratio; LDL-C, low-density lipoprotein cholesterol; LSM, liver stiffness measurement; MASH, metabolic dysfunction-associated steatohepatitis; MASLD,
+metabolic dysfunction-associated steatotic liver disease; MRE, magnetic resonance elastography; MRI-PDFF, magnetic resonance imaging proton density fat fraction;
+NAFLD, nonalcoholic fatty liver disease; NASH, nonalcoholic steatohepatitis; NILDA, noninvasive liver disease assessment; T3, triiodothyronine; T4, thyroxine; TSH,
+thyrotropin (aka, thyroid stimulating hormone); VCTE, vibration-controlled transient elastography.
+Keywords: fatty liver disease, liver steatosis treatment, steatohepatitis, resmetirom, MASH, MASLD, NAFLD, NASH
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Copyright © 2024 American Association for the Study of Liver Diseases.
+312 | www.hepjournal.com Hepatology. 2025;81:312–320
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+| Received:25September2024 Accepted:25September2024
+DOI:10.1097/HEP.0000000000001112
+Practice Guidance
+Resmetirom therapy for metabolic dysfunction-associated steatotic liver disease:
+October 2024 updates to AASLD Practice Guidance
+BACKGROUND for response and safety, the writing Vincent L. Chen1
+group (nominated by the AASLD Timothy R. Morgan2,3
+Resmetirom received accelerated governing board) assimilated data Yaron Rotman4
+approval from the United States from AASLD practice guidelines on Heather M. Patton5,6
+Food and Drug Administration noninvasive liver disease assess- Kenneth Cusi7
+(FDA) in March 2024 for the treat- ments (NILDA) of fibrosis and 8,9,10
+Fasiha Kanwal ment of metabolic dysfunction- steatosis,[5,6] published data regard-
+11
+W. Ray Kim associated steatohepatitis (MASH; ing resmetirom,[2,3,7] recently pubformerly known as nonalcoholic lished expert opinion,[7a] publicly 1DivisionofGastroenterologyand
+steatohepatitis or NASH) with mod- available FDA documents,[8] and Hepatology,DepartmentofInternal
+Medicine,UniversityofMichigan,Ann
+erate to advanced liver fibrosis selected unpublished data (Madrigal Arbor,MI,USA
+consistent with stages F2 to F3 Pharmaceuticals, unpublished data, 2DivisionofGastroenterology,University
+fibrosis (F2-F3).[1] The approval 2024). While the resmetirom FDA ofCaliforniaIrvine,Irvine,CA,USA
+3VALongBeachHealthcareSystem,
+was based on findings from the prescribing information represents LongBeach,CA,USA
+MAESTRO-NASH clinical trial[2] the official regulatory document to 4LiverandEnergyMetabolismSection,
+combined with safety data from be followed by practitioners, the LiverDiseasesBranch,NationalInstitute
+ofDiabetesandDigestiveandKidney
+the MAESTRO-NAFLD-1 trial.[3] In guidance statements herein were Diseases,NationalInstitutesofHealth,
+the MAESTRO-NASH trial, treat- developed to provide timely, imple- Bethesda,MD,USA
+5DivisionofGastroenterologyand ment with resmetirom achieved the mentablerecommendationsforpracHepatology,UniversityofCaliforniaSan
+2 primary endpoints of resolution of ticing clinicians. Additional clinical Diego,SanDiego,CA,USA
+steatohepatitiswithoutworseningof trial and real-world data may neces- 6VASanDiegoHealthcareSystem,San
+fibrosis (26%-30% compared with sitaterevisionoftheserecommenda- Diego,CA,USA
+7DivisionofEndocrinology,Diabetes,and
+10% for resmetirom and placebo, tionsinthefuture. Metabolism,UniversityofFlorida,
+respectively) and improvement in Gainesville,FL,USA
+8SectionofGastroenterologyand fibrosis without worsening of steaHepatology,DepartmentofMedicine,Baylor
+tohepatitis at 52 weeks (24%-26% WHOM TO TREAT CollegeofMedicine,Houston,TX,USA
+compared with 14% for resmetirom 9VAHealthServicesResearchand
+and placebo, respectively).[2] The MAESTRO-NASH trial in- DevelopmentService,Centerfor
+InnovationsinQuality,Effectiveness,and
+Thisarticleservesasanupdateto cluded participants with metabolic Safety,Houston,TX,USA
+the2023AASLDpracticeguidanceon syndrome (≥3 of 5 metabolic risk 10MichaelE.DeBakeyVAMedical
+the clinical assessment and manage- factors)[9]andstage1b,2,or3liver Center,Houston,TX,USA
+11DivisionofGastroenterologyand
+ment of nonalcoholic fatty liver fibrosis, and biopsy-confirmed Hepatology,MayoClinicArizona,
+disease.[4] Since the FDA-approved MASH. The resmetirom FDA app- Phoenix,AZ,USA
+resmetirom prescribing information[1] roval, however, includes only perCorrespondence:
+does not include implementable guid- sons with MASH and F2-F3.[1] WRayKim,DivisionofGastroenterology
+ance for practicing clinicians about Notably, the FDA-approved label andHepatology,MayoClinicArizona,5777
+E.MayoBlvd,Phoenix,AZ85054.
+whom to treat and how to monitor does not require liver biopsy to Email:kim.ray@mayo.edu
+Abbreviations:AASLD,AmericanAssociationfortheStudyofLiverDiseases;ALT,alanineaminotransferase;AST,aspartateaminotransferase;F2-F3,stage2to3
+liverfibrosis;FDA,UnitedStatesFoodandDrugAdministration;GIP,glucose-dependentinsulinotropicpolypeptide;GLP-1,glucagon-likepeptide1;INR,international
+normalizedratio;LDL-C,low-densitylipoproteincholesterol;LSM,liverstiffnessmeasurement;MASH,metabolicdysfunction-associatedsteatohepatitis;MASLD,
+metabolicdysfunction-associatedsteatoticliverdisease;MRE,magneticresonanceelastography;MRI-PDFF,magneticresonanceimagingprotondensityfatfraction;
+NAFLD,nonalcoholicfattyliverdisease;NASH,nonalcoholicsteatohepatitis;NILDA,noninvasiveliverdiseaseassessment;T,triiodothyronine;T,thyroxine;TSH, 3 4
+thyrotropin(aka,thyroidstimulatinghormone);VCTE,vibration-controlledtransientelastography.
+Keywords: fattyliverdisease,liversteatosistreatment,steatohepatitis,resmetirom,MASH,MASLD,NAFLD,NASH
+-------------------------------------------------------------------------------------------------------
+Copyright©2024AmericanAssociationfortheStudyofLiverDiseases.
+|
+312 www.hepjournal.com Hepatology.2025;81:312–320
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+AASLD MASLD GUIDANCE UPDATE: RESMETIROM 313 |
+confirm the diagnosis of fibrotic MASH. While MASH box in Figure 1). For example, 50% of participants with
+can only be definitively diagnosed by histologic exami- biopsy-proven F2-F3 in the MAESTRO-NASH trial had
+nation, patient selection in practice is based on LSM by VCTE that was outside the interquartile range
+evidence of steatosis and fibrosis as determined by of 10 kPa to 15 kPa.[2] Thus, practitioners may consider
+NILDA methodologies among persons with cardiome- expanded noninvasive criteria in making treatment
+tabolic risk factors without other causes of steatosis, decisions (see the yellow box in Figure 1). Ultimately,
+notably alcohol consumption of more than 20 g/d for it is the prescriber’s prerogative and responsibility to
+women and more than 30 g/d for men.[10] adjudicate a patient’s fibrosis status. Utilizing a NILDA
+There are no FDA-approved noninvasive tests to test for patient selection at baseline provides the added
+diagnose MASH with F2-F3 or to monitor response to benefit of allowing for later retesting using the same
+pharmacotherapy. The aforementioned AASLD guide- assay to gauge therapeutic response during or after
+lines for the use of blood-based and image-based resmetirom treatment.
+NILDA tests[5,6] in the assessment of liver steatosis and While liver biopsy is not typically recommended for
+fibrosis were developed in recognition of the limitations fibrosis staging in current clinical practice, histologic
+of liver biopsy in practice settings. In general, imaging- examination remains the gold standard to quantify
+based NILDAs, such as liver stiffness measurement fibrosis if performed previously (historical biopsy
+(LSM) by vibration-controlled transient elastography obtained reasonably recently, eg, within 3 years) or for
+(VCTE) or magnetic resonance elastography other indications, including suspicion of concomitant
+(MRE),[4–6,11–13] yield better accuracy in gauging fibrosis liver disease (eg, autoimmune hepatitis). Since NILDA
+compared with blood-based NILDAs. Magnetic reso- is more readily available than liver biopsy, more current
+nance examination utilizing the LiverMultiScan image data (eg, within 6-12 months) should be utilized to
+acquisition protocol with corrected T1 imaging has determine resmetirom treatment candidacy.
+recently been shown to detect fibrotic MASH.[14]
+However, its utility to confidently rule out clinically
+inapparent stage 4 fibrosis has not been well demon- CONCOMITANT THERAPY
+strated, thereby limiting its usefulness in selecting
+candidates for resmetirom therapy.[14] Regardless of resmetirom treatment status, best pracA detailed discussion of NILDA methodologies to tices in metabolic dysfunction-associated steatotic liver
+diagnose and quantify hepatic steatosis is beyond the disease (MASLD) management should include comscope of this update. In general, magnetic resonance prehensive lifestyle modification (nutrition, exercise,
+spectroscopy and magnetic resonance imaging proton and behavior modification) and optimal control of
+density fat fraction (MRI-PDFF) are considered the most comorbid metabolic conditions.[4,15,16] AASLD guidance
+accurate quantitative measures of hepatic steatosis, previously recognized that in the absence of approved
+followed by VCTE-controlled attenuation parameter therapy, pharmacologic treatment with semaglutide,
+score and gray scale ultrasonography. However, for the pioglitazone, and vitamin E could be considered in
+purpose of selecting resmetirom treatment candidates, appropriate patients.[4]
+nonquantitative imaging evidence of hepatic steatosis Glucagon-like peptide 1 (GLP-1) and GLP-1/glucose-
+(eg, ultrasonographic evidence) in persons with at least 1 dependent insulinotropic polypeptide (GIP) receptor
+cardiometabolic risk factor and F2-F3 may be sufficient. agonists are FDA approved for the treatment of type 2
+In settings where imaging-based NILDA is unavail- diabetes and overweight/obesity. They reduce the risk
+able, blood-based NILDA may be utilized. Figure 1 of cardiorenal complications in addition to their effects
+describes the use of imaging-based or blood-based on glycemic control and weight loss.[17–25] While these
+NILDA for the selection of patients for whom resmetirom pharmaceutical agents are not currently approved for
+therapy is suitable. As NILDA research evolves, the the treatment of MASH, phase 2 randomized, placebomodalities and thresholds proposed herein to identify controlled clinical trials of liraglutide, semaglutide, and
+MASH with F2-F3 may change. tirzepatide have demonstrated their efficacy in reducing
+In the MAESTRO-NASH trial, participants were steatohepatitis without worsening fibrosis and, in the
+screened with VCTE and those with LSM > 8.5 kPa in case of tirzepatide, decreasing fibrosis without worsenwhom liver histology demonstrated MASH with F2-F3 ing of steatohepatitis as well.[26–28] Although not FDA
+were enrolled. Among enrolled participants, the median approved for the treatment of MASH, vitamin E and
+(interquartile range) LSM by VCTE was 12 kPa (10-15 pioglitazone may also improve steatohepatitis.[29–31]
+kPa) and the mean LSM by MRE was 3.5 kPa. The The MAESTRO-NASH trial notably excluded individmedian (interquartile range) of the enhanced liver uals who initiated or dose-modified drugs with GLP-1
+fibrosis score was 9.7 (9.2-10.4).[2] receptor agonist activity, thiazolidinediones, or vitamin
+These data indicate that there may be individuals E within 6 months of randomization.[2] Among persons
+who have MASH with F2-F3 who do not fit the criteria already taking any of these medications with potential
+for recommended resmetirom therapy (see the green efficacy for treating MASH, data are insufficient to guide
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+AASLDMASLDGUIDANCEUPDATE:RESMETIROM | 313
+confirm the diagnosis of fibrotic MASH. While MASH | box in Figure 1). For example, 50% of participants with
+can only be definitively diagnosed by histologic exami- | biopsy-proven F2-F3 in the MAESTRO-NASH trial had
+nation, patient selection in practice is based on | LSM by VCTE that was outside the interquartile range
+evidence of steatosis and fibrosis as determined by | of10kPato15kPa.[2]Thus,practitionersmayconsider
+NILDA methodologies among persons with cardiome- | expanded noninvasive criteria in making treatment
+tabolic risk factors without other causes of steatosis, | decisions (see the yellow box in Figure 1). Ultimately,
+notably alcohol consumption of more than 20 g/d for | it is the prescriber’s prerogative and responsibility to
+women and more than 30 g/d for men.[10] | adjudicate a patient’s fibrosis status. Utilizing a NILDA
+There are no FDA-approved noninvasive tests to | testforpatientselectionatbaselineprovidestheadded
+diagnose MASH with F2-F3 or to monitor response to | benefit of allowing for later retesting using the same
+pharmacotherapy. The aforementioned AASLD guide- | assay to gauge therapeutic response during or after
+lines for the use of blood-based and image-based | resmetirom treatment.
+NILDAtests[5,6]intheassessmentofliversteatosisand | While liver biopsy is not typically recommended for
+fibrosis were developed in recognition of the limitations | fibrosis staging in current clinical practice, histologic
+of liver biopsy in practice settings. In general, imaging- | examination remains the gold standard to quantify
+based NILDAs, such as liver stiffness measurement | fibrosis if performed previously (historical biopsy
+(LSM) by vibration-controlled transient elastography | obtained reasonably recently, eg, within 3 years) or for
+(VCTE) or magnetic resonance elastography | other indications, including suspicion of concomitant
+(MRE),[4–6,11–13]yieldbetteraccuracyingaugingfibrosis | liver disease (eg, autoimmune hepatitis). Since NILDA
+compared with blood-based NILDAs. Magnetic reso- | ismorereadilyavailablethanliverbiopsy,morecurrent
+nance examination utilizing the LiverMultiScan image | data (eg, within 6-12 months) should be utilized to
+acquisition protocol with corrected T1 imaging has | determine resmetirom treatment candidacy.
+recently been shown to detect fibrotic MASH.[14] |
+However, its utility to confidently rule out clinically |
+inapparent stage 4 fibrosis has not been well demon- | CONCOMITANT THERAPY
+strated, thereby limiting its usefulness in selecting |
+candidates for resmetirom therapy.[14] | Regardless of resmetirom treatment status, best pracA detailed discussion of NILDA methodologies to | tices in metabolic dysfunction-associated steatotic liver
+diagnose and quantify hepatic steatosis is beyond the | disease (MASLD) management should include comscope of this update. In general, magnetic resonance | prehensive lifestyle modification (nutrition, exercise,
+spectroscopy and magnetic resonance imaging proton | and behavior modification) and optimal control of
+densityfatfraction(MRI-PDFF)areconsideredthemost | comorbid metabolic conditions.[4,15,16] AASLD guidance
+accurate quantitative measures of hepatic steatosis, | previously recognized that in the absence of approved
+followed by VCTE-controlled attenuation parameter | therapy, pharmacologic treatment with semaglutide,
+score and grayscale ultrasonography. However,for the | pioglitazone, and vitamin E could be considered in
+purpose of selecting resmetirom treatment candidates, | appropriate patients.[4]
+nonquantitative imaging evidence of hepatic steatosis | Glucagon-likepeptide1(GLP-1)andGLP-1/glucose-
+(eg,ultrasonographicevidence)inpersonswithatleast1 | dependent insulinotropic polypeptide (GIP) receptor
+cardiometabolicriskfactorandF2-F3maybesufficient. | agonists are FDA approved for the treatment of type 2
+In settings where imaging-based NILDA is unavail- | diabetes and overweight/obesity. They reduce the risk
+able, blood-based NILDA may be utilized. Figure 1 | of cardiorenal complications in addition to their effects
+describes the use of imaging-based or blood-based | on glycemic control and weight loss.[17–25] While these
+NILDAfortheselectionofpatientsforwhomresmetirom | pharmaceutical agents are not currently approved for
+therapy is suitable. As NILDA research evolves, the | the treatment of MASH, phase 2 randomized, placebomodalities and thresholds proposed herein to identify | controlled clinical trials of liraglutide, semaglutide, and
+MASH with F2-F3 may change. | tirzepatidehavedemonstratedtheirefficacyinreducing
+In the MAESTRO-NASH trial, participants were | steatohepatitis without worsening fibrosis and, in the
+screened with VCTE and those with LSM >8.5 kPa in | case of tirzepatide, decreasing fibrosis without worsenwhom liver histology demonstrated MASH with F2-F3 | ing of steatohepatitis as well.[26–28] Although not FDA
+were enrolled.Amongenrolledparticipants, themedian | approved for the treatment of MASH, vitamin E and
+(interquartile range) LSM by VCTE was 12 kPa (10-15 | pioglitazone may also improve steatohepatitis.[29–31]
+kPa) and the mean LSM by MRE was 3.5 kPa. The | The MAESTRO-NASH trial notablyexcluded individmedian (interquartile range) of the enhanced liver | uals who initiated or dose-modified drugs with GLP-1
+fibrosis score was 9.7 (9.2-10.4).[2] | receptor agonist activity, thiazolidinediones, or vitamin
+These data indicate that there may be individuals | E within 6 months of randomization.[2] Among persons
+who have MASH with F2-F3 who do not fit the criteria | already taking any of these medications with potential
+for recommended resmetirom therapy (see the green | efficacyfortreatingMASH,dataareinsufficienttoguide
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+314 HEPATOLOGY |
+• Cirrhosis, including LSM via VCTE >20 kPa or MRE >5 kPa
+• Concomitant active liver disease
+ed • Excess alcohol use (>20/30 g/d in women/men) d • Active thyroid disease
+en m
+om
+trec No
+VCTE: LSM 8 kPa - 15 kPaa
+Metabolic dysfunction- Imaging-based NILDA
+MRE: LSM 3.1 kPa - 4.4 kPaa
+associated steatotic Recommended
+liver disease (MASLD) Liver histology MASH with F2-F3b
+May be
+used • Individualized decisions by a specialist experienced in liver
+fibrosis for:
+• LSM values outside the recommended ranges
+• Other NILDA data consistent with F2-F3c
+a Modified from the AASLD NILDA guidelines.5
+b Liver biopsy is not routinely recommended for staging of MASH.
+c Imaging-based NILDA is preferred, eg, shear wave elastography (applying local standards for F2-F3) versus enhanced liver fibrosis score (9.2-10.4).
+The latter range is based on the interquartile range from the MAESTRO trial data; no recommendations are available from the AASLD NILDA guidelines.6
+FIGURE 1 Selection of Patients for Resmetirom Therapy. Abbreviations: F2-F3, stage 2 to 3 liver fibrosis; LSM, liver stiffness
+measurement; MASH, metabolic dysfunction-associated steatohepatitis; MASLD, metabolic dysfunction-associated steatotic liver disease;
+MRE, magnetic resonance elastography; NILDA, noninvasive liver disease assessment; VCTE, vibration-controlled transient elastography.
+prescribers about whether or when to initiate resme- lipoprotein but its long-term effects on cardiovascular
+tirom therapy. Decisions may be made based on the disease risk remain to be determined.[2,3,21]
+patient’s comorbidity profile, response (if any) to the
+ongoing therapy, and the fibrosis stage and concern for
+further liver disease progression. Similarly, in the ADVERSE EVENTS AND SAFETY
+absence of data supporting specific guidance, among MONITORING
+persons receiving neither a GLP-1 or GLP-1/GIP
+receptor agonist nor resmetirom but who meet treat- Table 1 and Figure 2 summarize recommendations for
+ment criteria for both, clinical judgement may be safety and efficacy monitoring of persons receiving
+exercised weighing between concerns for progressive resmetirom. In both the MAESTRO-NASH and the
+liver fibrosis and the severity of extrahepatic comorbid- MAESTRO-NAFLD-1 trials, the most common treatity. This is not to be construed as an endorsement of off- ment-emergent adverse events were diarrhea and
+label therapy for MASH but rather an acknowledgement nausea, which developed in 24% to 34% and 12% to
+of uncertainty about comparative efficacy of these drugs 22% of resmetirom-treated participants, respectively.[2,3]
+in light of the MAESTRO-NASH exclusion criteria. Typical onset was less than 12 weeks after initiation of
+Resmetirom is a substrate for cytochrome P450 resmetirom therapy and often less than 4 weeks. While
+enzyme 2C8 and organic anion transporting polypeptides median duration of diarrhea was 15 days to 20 days and
+1B1 and 1B3, and a weak cytochrome P450 enzyme 2C8 there were no cases of severe diarrhea, the symptoms
+inhibitor.[1] If resmetirom is used concurrently with a lasted greater than 4 weeks in approximately half of the
+cytochrome P450 2C8 inhibitor (a common example participants who developed diarrhea. Resmetirom was
+being clopidogrel), a resmetirom dose reduction is associated with increased incidence of symptomatic
+recommended (80 mg/d for persons who weigh 100 kg gallstone disease, although the presence of gallstones
+or more; 60 mg/d for persons who weigh less than 100 kg). and/or a history of biliary colic are not contraindications
+Given the comorbidity profile of persons with MASLD, to resmetirom treatment.
+cardiovascular risk management is an important aspect of There was a sole case of severe hepatotoxicity in a
+medical management, including the use of statin pharma- participant receiving resmetirom. While on therapy, the
+cotherapy. Because resmetirom is a substrate for organic patient developed jaundice (bilirubin 15 times the upper
+anion transporting polypeptides 1B1 and 1B3, concomi- limit of normal)[1] and biopsy showed interface hepatitis
+tant administration of resmetirom and a statin may consistent with autoimmune hepatitis versus druginfluence statin metabolism. When taken concurrently induced autoimmune-like hepatitis. In retrospect, this
+with resmetirom, the recommended maximum dosage for patient met the criteria for primary biliary cholangitis and
+rosuvastatin and simvastatin is 20 mg/d; the recom- had strongly positive antimitochondrial and antinuclear
+mended maximum dosage for atorvastatin and pravasta- antibodies at baseline. The adjudication committee
+tin is 40 mg/d. Notably, resmetirom decreases low-density assessed a 25% to 50% likelihood that resmetirom
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+314 | | | | | | | | HEPATOLOGY
+| • | Cir | rh | osis, incl | uding | LSM via VCTE >20 | kPa or MRE >5 | kPa
+| • | Co | nc | omitant a | ctive | liver disease | |
+d | • | Ex | ce | ss alcoho | l use | (>20/30 g/d in wom | en/men) |
+nde | • | Act | iv | e thyroid | disea | se | |
+e | | | | | | | |
+m m re c o | | | | | | | |
+Not Metabolic dysfunction- | | | | Imag | ing-b | ased NILDA | VCTE: LSM 8 | kPa - 15 kPaa a
+associated steatotic Recommended | | | | | | | MRE: LSM 3.1 | kPa - 4.4 kPa
+liver disease (MASLD) | | | | Live | r histo | logy | MASH with F2 | -F3b
+May | | | | | | | |
+be | | | | | | | |
+us | | | | | | | |
+ed | • | Ind | iv | idualized | decisi | ons by a specialist | experienced in | liver
+| | fibr | o | sis for: | | | |
+| | | | • LSM va | lues o | utside the recomm | ended ranges |
+| | | | • Other N | ILDA | data consistent wit | h F2-F3c |
+a Modified from the AASLD NILDA guidelines.5 | | | | | | | |
+b | | | | | | | |
+Liver biopsy is not routinely recommended for staging of MASH. | | | | | | | |
+c | | | | | | | |
+Imaging-based NILDA is preferred, eg, shear wave elastography (applying | l | oca | l | standards | for F | 2-F3) versus enhan | ced liver fibrosi | s score (9.2-10.4).
+The latter range is based on the interquartile range from the MAESTRO tri | al | da | ta | ; no reco | mmen | dations are availab | le from the AAS | LD NILDA guidelines.6
+FIGURE 1 Selection of Patients for Resmetirom Therapy. A | b | bre | v | iations: | F2-F | 3, stage 2 to 3 | liver fibrosis | ; LSM, liver stiffness
+measurement;MASH,metabolicdysfunction-associatedsteatohepa | ti | tis; | | MASLD, | meta | bolicdysfunctio | n-associated | steatoticliverdisease;
+MRE,magneticresonanceelastography;NILDA,noninvasiveliver | di | sea | s | easses | smen | t;VCTE,vibratio | n-controlledt | ransientelastography.
+prescribers about whether or when to initiate resme- | | | li | poprot | ein | but its long-t | erm effects | on cardiovascular
+tirom therapy. Decisions may be made based on the | | | d | isease | risk | remaintobe | determined | .[2,3,21]
+patient’s comorbidity profile, response (if any) to the | | | | | | | |
+ongoingtherapy,andthefibrosisstageandconcernfor | | | | | | | |
+further liver disease progression. Similarly, in the | | | A | DVE | R | SE EVEN | TS AND | SAFETY
+absence of data supporting specific guidance, among | | | M | ONI | TO | RING | |
+persons receiving neither a GLP-1 or GLP-1/GIP | | | | | | | |
+receptor agonist nor resmetirom but who meet treat- | | | T | able 1 | and | Figure 2 su | mmarize re | commendations for
+ment criteria for both, clinical judgement may be | | | s | afety | and | efficacy mo | nitoring of | persons receiving
+exercised weighing between concerns for progressive | | | r | esmeti | rom. | In both th | e MAEST | RO-NASH and the
+liver fibrosis and the severity of extrahepatic comorbid- | | | M | AEST | RO- | NAFLD-1 tri | als, the m | ost common treatity.Thisisnottobeconstruedasanendorsementofoff- | | | m | ent-e | merg | ent adverse | events | were diarrhea and
+labeltherapyforMASHbutratheranacknowledgement | | | n | ausea | , wh | ich develope | d in 24% t | o 34% and 12% to
+ofuncertaintyaboutcomparativeefficacyofthesedrugs | | | 2 | 2%of | resm | etirom-treate | dparticipa | nts,respectively.[2,3]
+in light of the MAESTRO-NASH exclusion criteria. | | | T | ypical | ons | et was less th | an 12 wee | ks after initiation of
+Resmetirom is a substrate for cytochrome P450 | | | r | esmeti | rom | therapy and | often less t | han 4 weeks. While
+enzyme2C8andorganicaniontransportingpolypeptides | | | m | edian | dur | ationofdiarrh | eawas15 | daysto20daysand
+1B1and1B3,andaweakcytochromeP450enzyme2C8 | | | t | here w | ere | no cases of s | evere diarr | hea, the symptoms
+inhibitor.[1] If resmetirom is used concurrently with a | | | la | stedg | reat | erthan4wee | ksinappr | oximatelyhalfofthe
+cytochrome P450 2C8 inhibitor (a common example | | | p | articip | ants | who develop | ed diarrhe | a. Resmetirom was
+being clopidogrel), a resmetirom dose reduction is | | | a | ssocia | ted | with increas | ed inciden | ce of symptomatic
+recommended (80 mg/d for persons who weigh 100 kg | | | g | allston | e di | sease, althou | gh the pre | sence of gallstones
+ormore;60mg/dforpersonswhoweighlessthan100kg). | | | a | nd/or | a his | tory of biliary | colic are n | ot contraindications
+Given the comorbidity profile of persons with MASLD, | | | t | o resm | etiro | m treatment. | |
+cardiovascularriskmanagementisanimportantaspectof | | | | Ther | e wa | s a sole cas | e of severe | hepatotoxicity in a
+medicalmanagement,includingtheuseofstatinpharma- | | | p | articip | ant r | eceiving resm | etirom. W | hile on therapy, the
+cotherapy.Becauseresmetiromisasubstratefororganic | | | p | atient | deve | lopedjaundic | e(bilirubin | 15timestheupper
+anion transporting polypeptides 1B1 and 1B3, concomi- | | | li | mit of | norm | al)[1] and bio | psy showe | d interface hepatitis
+tant administration of resmetirom and a statin may | | | c | onsiste | nt | with autoim | mune hep | atitis versus druginfluence statin metabolism. When taken concurrently | | | in | duced | au | toimmune-like | hepatitis. | In retrospect, this
+withresmetirom,therecommendedmaximumdosagefor | | | p | atient | met | thecriteriafor | primarybi | liarycholangitisand
+rosuvastatin and simvastatin is 20 mg/d; the recom- | | | h | ad str | ongl | y positive ant | imitochond | rial and antinuclear
+mendedmaximumdosage foratorvastatinandpravasta- | | | a | ntibodi | es | at baseline. | The adju | dication committee
+tinis40mg/d.Notably,resmetiromdecreaseslow-density | | | a | ssess | ed a | 25% to 50 | % likeliho | od that resmetirom
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+AASLD MASLD GUIDANCE UPDATE: RESMETIROM 315 |
+TABLE 1 Safety and efficacy assessments at baseline and during 12 months of treatment with resmetirom
+Color Key Green: Recommended for all treated patients.
+Blue: Recommended for a subset of patients for whom testing is appropriate.
+Yellow: Optional assessments based on availability.
+aHepatic function panel (total protein, albumin, alkaline phosphatase, bilirubin (total and direct), ALT, and AST) should be monitored for safety. See Figure 2 for
+use of ALT as a response criterion.
+bResmetirom was associated with mild reductions in TSH and free T4, particularly in persons receiving levothyroxine replacement therapy. Monitoring thyroid
+function with TSH and free T4 testing is recommended for patients receiving thyroid hormone replacement therapy.
+cResmetirom treatment resulted in lower LDL-C levels than treatment with placebo. Titration of statins may be necessary, with or without additional lipid-lowering
+treatments, depending on individual cardiovascular risk and LDL-C targets.
+dIf available, image-based measurement of liver stiffness is strongly preferred at baseline. Repeat the same modality at 12 months.
+eLess than 30% improvement (ie, reduction) in MRI-PDFF from baseline at 12 months was strongly associated with lack of histologic response in the MAESTRONASH trial. Changes in controlled attenuation parameter as measured by VCTE are not associated with histologic treatment response and should not be used to
+assess futility of resmetirom treatment.
+Abbreviations: MRI-PDFF, magnetic resonance proton density fat fraction; NILDA, noninvasive liver disease assessment.
+contributed to this hepatoxicity (Madrigal Pharmaceut- example, 13% of participants in the MAESTRO-NASH
+icals, unpublished data, 2024). trial were receiving treatment for hypothyroidism at
+Regular hepatic function panel testing during resme- enrollment with thyroid hormone therapy dosages up to
+tirom therapy is recommended to screen for hepatotox- 75 ug/d. Persons with active hyperthyroidism or
+icity. Resmetirom should be discontinued if clinically- untreated hypothyroidism (ie, TSH > 10 mIU/L without
+significant hepatotoxicity develops as defined per the symptoms, or TSH > 7 mIU/L with symptoms) were
+AASLD drug-induced liver injury practice guidance, excluded from the MAESTRO-NASH study. In the trial,
+specifically: AST or ALT greater than 5 times the upper the mean plasma free T4 concentration decreased
+limit of normal or alkaline phosphatase greater than 2 approximately 16% to 21% (up to 24% in those
+times the upper limit of normal (or pretreatment baseline receiving levothyroxine), although rarely leading to
+if baseline is abnormal) on 2 occasions; or total serum abnormal levels.[2] TSH and T3 also changed slightly
+bilirubin greater than 2.5 mg/dL plus elevated AST, ALT, but consistently remained within the normal ranges.[3]
+or alkaline phosphatase; or INR greater than 1.5 plus Development of hypothyroidism requiring levothyroxine
+elevated AST, ALT, or alkaline phosphatase.[32] replacement occurred in 1.8% of participants receiving
+resmetirom.[2] The FDA integrated review of resmetirom
+concluded that thyroid axis function was maintained
+ENDOCRINOLOGIC during resmetirom therapy and recommended no
+CONSIDERATIONS thyroid-specific management.[8]
+These data indicate that abnormal thyroid function
+Hypothyroidism occurs commonly in persons with (hyperthyroidism or hypothyroidism) should be
+hepatic steatosis, although its relationship with steato- addressed before initiating resmetirom therapy, which
+hepatitis has been less consistent and confounded by necessitates thyroid function assessment with at least a
+insulin resistance, obesity, and type 2 diabetes.[33] For TSH level at baseline or up to 6 months prior. In
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+TABLE 1 Safetyandefficacyassessmentsatbaselineandduring12monthsoftreatmentwithresmetirom ColorKeyGreen:Recommendedforalltreatedpatients. Blue:Recommendedforasubsetofpatientsforwhomtestingisappropriate. Yellow:Optionalassessmentsbasedonavailability. aHepaticfunctionpanel(totalprotein,albumin,alkalinephosphatase,bilirubin(totalanddirect),ALT,andAST)shouldbemonitoredforsafety.SeeFigure2for useofALTasaresponsecriterion. bResmetiromwasassociatedwithmildreductionsinTSHandfreeT4,particularlyinpersonsreceivinglevothyroxinereplacementtherapy.Monitoringthyroid functionwithTSHandfreeT4testingisrecommendedforpatientsreceivingthyroidhormonereplacementtherapy. cResmetiromtreatmentresultedinlowerLDL-Clevelsthantreatmentwithplacebo.Titrationofstatinsmaybenecessary,withorwithoutadditionallipid-lowering treatments,dependingonindividualcardiovascularriskandLDL-Ctargets. dIfavailable,image-basedmeasurementofliverstiffnessisstronglypreferredatbaseline.Repeatthesamemodalityat12months. eLessthan30%improvement(ie,reduction)inMRI-PDFFfrombaselineat12monthswasstronglyassociatedwithlackofhistologicresponseintheMAESTRO- NASHtrial.ChangesincontrolledattenuationparameterasmeasuredbyVCTEarenotassociatedwithhistologictreatmentresponseandshouldnotbeusedto assessfutilityofresmetiromtreatment. Abbreviations:MRI-PDFF,magneticresonanceprotondensityfatfraction;NILDA,noninvasiveliverdiseaseassessment.
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+316 HEPATOLOGY |
+March April May
+February June
+Resmetirom January Monitor for safety July Treatment-related
+Treatment at 3, 6, and 12 months adverse events RX Initiation (Table 1)
+Response assessment
+at 12 months
+Stop
+• Worsening of NILDAa No response resmetirom
+• Consistent increase in ALT
+• Improvement in LSM (kPa) byb Continue
+VCTE ≥25% or MRE ≥20% from baseline Beneficial response resmetirom
+• Normalization or significant improvement in ALTc
+• Minor reduction in LSM (kPa)b
+VCTE <25% or MRE <20% from baseline
+• No significant improvement in ALTc Benefit uncertain Re-evaluate
+• <30% reduction in MRI-PDFFd strategye
+a Assess based on the same imaging-based or blood-based markers used to determine treatment eligibility.
+b LSM improvement thresholds of VCTE ≥25% or MRE ≥20% are based on assay characteristics and not specifically
+validated for clinical decisions in resmetirom treatment patients. There are currently no comparable data to determine
+response in blood-based NILDAs.
+c Applies to patients with elevated ALT at baseline. No specific ALT response cutoffs are available from the MAESTRO trial.
+d MRI-PDFF reduction by >30% does not necessarily correlate with histologic response.
+e Options may include re-optimizing lifestyle interventions and considering other therapy, with or without stopping resmetirom.
+FIGURE 2 Assessment for Treatment Outcome in Patients Receiving Resmetirom. Abbreviations: ALT, alanine aminotransferase; LSM,
+liver stiffness measure; MRE, magnetic resonance elastography; MRI-PDFF, magnetic resonance imaging proton density fat fraction; NILDA,
+noninvasive liver disease assessment; VCTE, vibration-controlled transient elastography.
+accordance with FDA guidance,[8] persons without the initiation of resmetirom therapy, care must be taken
+thyroid function abnormalities at baseline do not require to continue to meet cardiovascular risk management
+systematic monitoring of thyroid function tests while targets by monitoring the serum lipid profile (see
+receiving resmetirom—although clinical vigilance Table 1) and adjusting statin therapy accordingly during
+should be exercised to discern and address emergence resmetirom treatment.
+of adverse effects as with any pharmacologic therapy.
+Among persons with known thyroid disease, standard
+clinical monitoring (eg, TSH and free T4 at 3-month to 6- IDENTIFYING EFFICACY AND
+month intervals) should be followed at the discretion of FUTILITY OF RESMETIROM
+the treating clinician (see Table 1). TREATMENT
+Resmetirom increases sex hormone binding globulin
+as seen in the MAESTRO-NAFLD-1 and MAESTRO- Resmetirom received accelerated initial FDA approval with
+NASH trials.[2,3] As expected with an increase in sex final approval contingent upon verification and description
+hormone binding globulin, mean total testosterone in of long-term clinical benefit in the ongoing MAESTROmales increased approximately 50% to 100%; free NASH trial.[8] As of the time of writing this guidance update,
+testosterone, however, was unchanged overall. Signif- these long-term data are not yet available. The 52-week
+icant increases of total estradiol were observed in trial data documented MASH resolution and fibrosis
+females but data on free estradiol were not reported. improvement in 26% to 30% and 24% to 26% of treated
+The clinical significance of any possible effects of these participants, respectively.[2] Among the remaining greater
+hormonal changes remains to be established. than 70% of study participants, the primary treatment
+Management of dyslipidemia remains an essential endpoints were not reached as of week 52.[2]
+element in the holistic care of persons with MASH, Table 1 and Figure 2 summarize recommendations
+especially in the presence of type 2 diabetes and/or for safety and efficacy monitoring of persons receiving
+known atherosclerotic complications. Among persons in resmetirom. Data are limited from the MAESTROwhom a statin dosage is reduced as recommended at NASH trial regarding changes in specific NILDA tests
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+eb Monitor fo at 3, 6, and 1 (Table | une r safety 2 months 1)
+[/TABLE]
+[TABLE 2]
+Response assessment
+at 12 months
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+AASLD MASLD GUIDANCE UPDATE: RESMETIROM 317 |
+associated with histologic response. Similarly, reliable persons who do not achieve a 30% or greater reduction
+evidence to correlate LSM data with histologic changes in MRI-PDFF after 1 year of resmetirom therapy,
+in liver fibrosis is lacking. In general, the AASLD NILDA clinicians should take into account these data in
+practice guideline suggests against use of imaging- determining the utility of ongoing therapy and likelihood
+based NILDA as a standalone test to assess regression of success with continued treatment. In contrast, a 30%
+or progression of liver fibrosis.[5] With that caveat in or greater reduction (improvement) in steatosis as
+mind, some available data may be used to make determined by MRI-PDFF among MAESTRO-NASH
+tentative recommendations. participants was associated with improved histologic
+According to the Radiological Society of North America outcomes compared with placebo,[2] similar to findings
+Quantitative Imaging Biomarkers Alliance, a 19% reduc- from other studies.[39,40] Of note, among persons who
+tion in LSM by MRE is considered to reflect a true achieved this response on resmetirom, histologic
+reduction in liver fibrosis.[34] In the MAESTRO-NASH trial, response rates were still less than 50%, which the
+the secondary endpoint of a 20% or greater reduction in writing group considers a positive predictive value
+MRE-measured stiffness yielded response rates similar to insufficiently high to be used alone to predict histologic
+rates of improvement in histologic fibrosis,[2] suggesting a efficacy.[41]
+20% or greater change in kPa on MRE may be useful to Changes in the controlled attenuation parameter
+define a meaningful change for improvement and, by have not been directly tested as a predictor of histologic
+extension, for worsening (see Figure 2). response in clinical trials and was not predictive of
+A 20% reduction in VCTE LSM or a decrease in LSM to response in the MAESTRO-NASH trial.[2] Future analyless than 10 kPa has been proposed as a clinically ses of data from MAESTRO-NASH and other clinical
+meaningful decrease that is associated with a lower risk of trials may provide additional information on the value of
+complications,[35–37] although this has not been evaluated NILDA for treatment monitoring.
+in the context of drug trials. In the MAESTRO-NASH trial, Improvement in ALT was weakly correlated with rates
+a 25% decrease in VCTE LSM overestimated histologic of histologic response in the MAESTRO-NASH trial.[7] In
+response.[2] Forty-nine percent of participants treated with prior studies among persons with elevated baseline ALT
+resmetirom had at least a 25% decrease in VCTE LSM levels, ALT changes associated with MASH resolution
+compared with 26% to 30% and 24% to 26% who had without worsening of fibrosis included a 17 U/L or greater
+MASH resolution and fibrosis improvement, respectively. decrease in ALT,[39] or reduction of ALT to 40 U/L or less
+Notably, histologic response was also seen in some and by at least 30% from baseline.[42] Based on these
+people with no VCTE LSM improvement.[7] Hence, VCTE data, normalization or significant improvement in ALT
+LSM is not an ideal marker to monitor response to may be considered a favorable response, while resmeresmetirom. However, the writing group recognizes that tirom-treated persons whose ALT remains consistently
+many clinicians and patients might use VCTE LSM to elevated may be judged as nonresponders.
+make treatment decisions. In the absence of direct data to Figure 2 synthesizes these monitoring data. Using
+support a specific threshold and for the purposes of this the MRE and VCTE LSM thresholds defined above,
+guidance, the writing group suggests using a 25% persons with fibrosis improvement as well as those with
+decrease in VCTE LSM to assess for response to favorable ALT response should continue resmetirom
+resmetirom. By extension, a 25% increase in VCTE therapy. Among persons with significantly worsening
+LSM may define meaningful worsening. These thresholds NILDA for fibrosis or ALT level, discontinuation of
+may change as new evidence emerges. resmetirom should be considered.
+Improvement in the enhanced liver fibrosis score and Among persons who do not meet criteria for
+other blood-based NILDA has not correlated consistently continuation or discontinuation after 12 months of
+with resolution of MASH or regression of fibrosis in resmetirom therapy, available data are insufficient to
+clinical trials, whereas worsening of the biomarkers from make a firm recommendation regarding whether to
+baseline may be construed as evidence of futility.[38] continue resmetirom. An important consideration is that
+Given its limited availability in routine clinical prac- stabilization of fibrosis may portend important long-term
+tice, quantitative assessment of steatosis by MRI-PDFF benefits; for persons with advanced fibrosis, apparent
+should not be a requirement for initiating or continuing lack of fibrosis improvement should not mandate
+resmetirom therapy. Among persons who have access discontinuation of resmetirom therapy. Thus individualto this technology at baseline, a repeat test after 52 ized, shared decision-making with the patient is
+weeks of therapy may provide useful information to recommended, holistically incorporating baseline fibroassess the utility of continuing resmetirom therapy. In sis status; comorbidity profile associated with progresthe MAESTRO-NASH trial, participants treated with sive liver disease; concomitant therapy including
+resmetirom who did not have a 30% or greater adherence and response to lifestyle interventions;
+reduction in steatosis on MRI-PDFF by week 52 had a changes in liver biochemical and NILDA parameters;
+histologic response rate that did not differ from that of and adverse effects (if any) during resmetirom therapy.
+the placebo group (approximately 10%).[2] Thus, among The decision may include re-optimizing lifestyle
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+AASLDMASLDGUIDANCEUPDATE:RESMETIROM | 317
+associated with histologic response. Similarly, reliable | personswhodonotachievea30%orgreaterreduction
+evidencetocorrelateLSMdatawith histologicchanges | in MRI-PDFF after 1 year of resmetirom therapy,
+inliverfibrosisislacking.Ingeneral,theAASLDNILDA | clinicians should take into account these data in
+practice guideline suggests against use of imaging- | determining theutilityofongoingtherapyand likelihood
+basedNILDAasastandalonetesttoassessregression | ofsuccesswithcontinuedtreatment.Incontrast,a30%
+or progression of liver fibrosis.[5] With that caveat in | or greater reduction (improvement) in steatosis as
+mind, some available data may be used to make | determined by MRI-PDFF among MAESTRO-NASH
+tentative recommendations. | participants was associated with improved histologic
+AccordingtotheRadiologicalSocietyofNorthAmerica | outcomes compared with placebo,[2] similar to findings
+Quantitative Imaging Biomarkers Alliance, a 19% reduc- | from other studies.[39,40] Of note, among persons who
+tion in LSM by MRE is considered to reflect a true | achieved this response on resmetirom, histologic
+reductioninliverfibrosis.[34]IntheMAESTRO-NASHtrial, | response rates were still less than 50%, which the
+the secondary endpoint of a 20% or greater reduction in | writing group considers a positive predictive value
+MRE-measuredstiffnessyieldedresponseratessimilarto | insufficiently high to be used alone to predict histologic
+ratesofimprovementinhistologicfibrosis,[2]suggestinga | efficacy.[41]
+20%orgreaterchange inkPa on MRE may be usefulto | Changes in the controlled attenuation parameter
+define a meaningful change for improvement and, by | havenotbeendirectlytestedasapredictorofhistologic
+extension,forworsening(seeFigure2). | response in clinical trials and was not predictive of
+A20%reductioninVCTELSMoradecreaseinLSMto | response in the MAESTRO-NASH trial.[2] Future analyless than 10 kPa has been proposed as a clinically | ses of data from MAESTRO-NASH and other clinical
+meaningfuldecreasethatisassociatedwithalowerriskof | trialsmayprovideadditionalinformationonthevalueof
+complications,[35–37]althoughthishasnotbeenevaluated | NILDA for treatment monitoring.
+inthecontextofdrugtrials.IntheMAESTRO-NASHtrial, | ImprovementinALTwasweaklycorrelatedwithrates
+a 25% decrease in VCTE LSM overestimated histologic | ofhistologicresponseintheMAESTRO-NASHtrial.[7]In
+response.[2]Forty-ninepercentofparticipantstreatedwith | priorstudiesamongpersonswithelevatedbaselineALT
+resmetirom had at least a 25% decrease in VCTE LSM | levels, ALT changes associated with MASH resolution
+compared with 26% to 30% and 24% to 26% who had | withoutworseningoffibrosisincludeda17U/Lorgreater
+MASH resolution and fibrosis improvement, respectively. | decreaseinALT,[39]orreductionofALTto40U/Lorless
+Notably, histologic response was also seen in some | and by at least 30% from baseline.[42] Based on these
+peoplewithnoVCTELSMimprovement.[7]Hence,VCTE | data, normalization or significant improvement in ALT
+LSM is not an ideal marker to monitor response to | may be considered a favorable response, while resmeresmetirom. However, the writing group recognizes that | tirom-treated persons whose ALT remains consistently
+many clinicians and patients might use VCTE LSM to | elevatedmaybejudgedasnonresponders.
+maketreatmentdecisions.Intheabsenceofdirectdatato | Figure 2 synthesizes these monitoring data. Using
+support a specific threshold and for the purposes of this | the MRE and VCTE LSM thresholds defined above,
+guidance, the writing group suggests using a 25% | personswithfibrosisimprovementaswellasthosewith
+decrease in VCTE LSM to assess for response to | favorable ALT response should continue resmetirom
+resmetirom. By extension, a 25% increase in VCTE | therapy. Among persons with significantly worsening
+LSMmaydefinemeaningfulworsening.Thesethresholds | NILDA for fibrosis or ALT level, discontinuation of
+maychangeasnewevidenceemerges. | resmetirom should be considered.
+Improvementintheenhancedliverfibrosisscoreand | Among persons who do not meet criteria for
+otherblood-basedNILDAhasnotcorrelatedconsistently | continuation or discontinuation after 12 months of
+with resolution of MASH or regression of fibrosis in | resmetirom therapy, available data are insufficient to
+clinicaltrials,whereasworseningofthebiomarkersfrom | make a firm recommendation regarding whether to
+baselinemaybeconstruedasevidenceoffutility.[38] | continueresmetirom. Animportant consideration isthat
+Given its limited availability in routine clinical prac- | stabilizationoffibrosismayportendimportantlong-term
+tice,quantitativeassessmentofsteatosisbyMRI-PDFF | benefits; for persons with advanced fibrosis, apparent
+should not be a requirement for initiating or continuing | lack of fibrosis improvement should not mandate
+resmetirom therapy. Among persons who have access | discontinuation of resmetirom therapy. Thus individualto this technology at baseline, a repeat test after 52 | ized, shared decision-making with the patient is
+weeks of therapy may provide useful information to | recommended, holistically incorporating baseline fibroassess the utility of continuing resmetirom therapy. In | sis status; comorbidity profile associated with progresthe MAESTRO-NASH trial, participants treated with | sive liver disease; concomitant therapy including
+resmetirom who did not have a 30% or greater | adherence and response to lifestyle interventions;
+reduction in steatosis on MRI-PDFF by week 52 had a | changes in liver biochemical and NILDA parameters;
+histologic response rate that did not differ from that of | and adverse effects (if any) during resmetirom therapy.
+theplacebogroup(approximately10%).[2]Thus,among | The decision may include re-optimizing lifestyle
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+318 HEPATOLOGY |
+interventions and considering other therapy, with or make a recommendation on monitoring after
+without continuing resmetirom. 12 months of resmetirom treatment but continued
+monitoring with hepatic function panel testing every
+6 months is suggested.
+PRACTICE RECOMMENDATIONS Among persons with known thyroid disease, standard laboratory monitoring (eg, TSH and free T4) per
+Patient selection established guidelines is recommended while receiving resmetirom therapy.
+Resmetirom can be considered for treatment of Resmetirom can be used concurrently with statins;
+adults with MASH and moderate to advanced liver however, practitioners should be aware of the maxifibrosis (consistent with F2-F3). Criteria for treatment mum recommended daily dosages, including atorvaseligibility include: tatin 40 mg/d, pravastatin 40 mg/d, rosuvastatin
+20 mg/d, and simvastatin 20 mg/d. Continued attention
+Noninvasive liver disease assessment—preferably to comorbidity management including hyperlipidemia
+imaging-based test results—consistent with MASH is recommended, particularly if the statin dose is
+with F2-F3, or modified at the outset of resmetirom therapy.
+Historical liver biopsy demonstrating MASH with F2-F3
+(and without evidence of concomitant, histologically
+active autoimmune liver disease). Determination of efficacy and futility
+The recommended dosage of resmetirom is 100 mg/
+The following recommendations are based on data at d for persons who weigh 100 kg or more, or 80 mg/d
+52 weeks after resmetirom treatment initiation.[2] Since for persons who weigh less than 100 kg.
+the MAESTRO-NASH trial is ongoing, these recom- If resmetirom is used concurrently with a moderate
+mendations may change when longer-term data cytochrome P450 2C8 inhibitor (eg, clopidogrel), the
+become available. The decision to continue treatment recommended dosage is 80 mg/d for persons who
+beyond 12 months should be based on assessing weigh 100 kg or more or 60 mg/d for persons who
+whether a patient has evidence of improvement, weigh less than 100 kg.
+worsening or treatment failure, or disease stabilization.
+In persons whose treatment candidacy was deterPretreatment considerations mined by liver stiffness measurements (VCTE or
+MRE), a repeat measurement at 12 months of
+Resmetirom is not recommended for persons with therapy is recommended to assess for treatment
+compensated or decompensated cirrhosis, concom- response. In the absence of resmetirom-specific
+itant uncontrolled active liver diseases (such as data, the writing group suggests that improvement
+autoimmune hepatitis and primary biliary cholangitis), (or worsening) of VCTE of at least 25% or MRE of at
+or ongoing alcohol consumption greater than 20 g/d least 20% from baseline represents a significant (ie,
+for women or greater than 30 g/d for men. clinically meaningful) change beyond intraindividual
+Thyroid function assessment is recommended before measurement variability.
+initiating resmetirom treatment. For persons with Continuation of resmetirom treatment in persons with
+untreated hyperthyroidism or hypothyroidism, resme- significant fibrosis improvement is recommended.
+tirom initiation is not recommended until thyroid Among persons with evidence of worsening liver
+function is optimized. disease at 12 months of treatment, discontinuation
+Resmetirom initiation is not recommended for of resmetirom should be considered. These individpatients with symptomatic gallstone-related condi- uals can be identified by clinical data suggestive of
+tions such as acute cholecystitis. worsening liver disease including consistent
+increase in ALT or fibrosis progression as assessed
+by NILDA.
+On-treatment monitoring Among persons without clear evidence of liver
+disease improvement or worsening, the decision to
+Hepatic function panel testing should be obtained at continue therapy (pending longer-term data from
+baseline and at periodic intervals (eg, 3, 6, and ongoing studies) should be based on holistic assess-
+12 months) to determine response and adverse ment. Clinicians and patients should consider: the
+events while on resmetirom therapy. Resmetirom baseline fibrosis status and the potential benefit of
+should be discontinued if hepatotoxicity develops, as slowing or stabilizing liver fibrosis even if no
+defined by the AASLD drug-induced liver injury regression is noted; the individual comorbidity profile
+practice guidance.[32] There are insufficient data to associated with progressive liver disease;
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+318 | | | HEPATOLOGY
+int | erventions and considering other therapy, with or | | make a recommendation on monitoring after
+wit | hout continuing resmetirom. | | 12 months of resmetirom treatment but continued
+| | | monitoring with hepatic function panel testing every
+| | | 6 months is suggested.
+P | RACTICE RECOMMENDATIONS | (cid:1) | Among persons with known thyroid disease, stan-
+| | | dard laboratory monitoring (eg, TSH and free T ) per 4
+P | atient selection | | establishedguidelinesisrecommendedwhilereceiv-
+| | | ing resmetirom therapy.
+(cid:1) | Resmetirom can be considered for treatment of | (cid:1) | Resmetirom can be used concurrently with statins;
+| adults with MASH and moderate to advanced liver | | however, practitioners should be aware of the maxi-
+| fibrosis (consistent with F2-F3). Criteria for treatment | | mumrecommendeddailydosages,includingatorvas-
+| eligibility include: | | tatin 40 mg/d, pravastatin 40 mg/d, rosuvastatin
+| | | 20mg/d,andsimvastatin20mg/d.Continuedattention
+| (cid:1) Noninvasive liver disease assessment—preferably | | to comorbidity management including hyperlipidemia
+| imaging-based test results—consistent with MASH | | is recommended, particularly if the statin dose is
+| withF2-F3,or | | modifiedattheoutsetofresmetiromtherapy.
+| (cid:1) HistoricalliverbiopsydemonstratingMASHwithF2-F3 | |
+| (and without evidence of concomitant, histologically | |
+| activeautoimmuneliverdisease). | D | etermination of efficacy and futility
+(cid:1) | The recommended dosage of resmetirom is 100 mg/ | |
+| d for persons whoweigh 100 kg or more, or 80 mg/d | Th | e following recommendations are based on data at
+| for persons who weigh less than 100 kg. | 52 | weeks after resmetirom treatment initiation.[2] Since
+(cid:1) | If resmetirom is used concurrently with a moderate | the | MAESTRO-NASH trial is ongoing, these recom-
+| cytochrome P450 2C8 inhibitor (eg, clopidogrel), the | me | ndations may change when longer-term data
+| recommended dosage is 80 mg/d for persons who | be | come available. The decision to continue treatment
+| weigh 100 kg or more or 60 mg/d for persons who | be | yond 12 months should be based on assessing
+| weigh less than 100 kg. | wh | ether a patient has evidence of improvement,
+| | wo | rsening or treatment failure, or disease stabilization.
+| | (cid:1) | In persons whose treatment candidacy was deterPr | etreatment considerations | | mined by liver stiffness measurements (VCTE or
+| | | MRE), a repeat measurement at 12 months of
+(cid:1) | Resmetirom is not recommended for persons with | | therapy is recommended to assess for treatment
+| compensated or decompensated cirrhosis, concom- | | response. In the absence of resmetirom-specific
+| itant uncontrolled active liver diseases (such as | | data, the writing group suggests that improvement
+| autoimmunehepatitisandprimarybiliarycholangitis), | | (orworsening) ofVCTEofatleast 25%orMRE ofat
+| or ongoing alcohol consumption greater than 20 g/d | | least 20% from baseline represents a significant (ie,
+| for women or greater than 30 g/d for men. | | clinically meaningful) change beyond intraindividual
+(cid:1) | Thyroidfunctionassessmentisrecommendedbefore | | measurement variability.
+| initiating resmetirom treatment. For persons with | (cid:1) | Continuationofresmetiromtreatmentinpersonswith
+| untreated hyperthyroidism orhypothyroidism,resme- | | significant fibrosis improvement is recommended.
+| tirom initiation is not recommended until thyroid | (cid:1) | Among persons with evidence of worsening liver
+| function is optimized. | | disease at 12 months of treatment, discontinuation
+(cid:1) | Resmetirom initiation is not recommended for | | of resmetirom should be considered. These individ-
+| patients with symptomatic gallstone-related condi- | | uals can be identified by clinical data suggestive of
+| tions such as acute cholecystitis. | | worsening liver disease including consistent
+| | | increasein ALTorfibrosis progression asassessed
+| | | by NILDA.
+O | n-treatment monitoring | (cid:1) | Among persons without clear evidence of liver
+| | | disease improvement or worsening, the decision to
+(cid:1) | Hepatic function panel testing should be obtained at | | continue therapy (pending longer-term data from
+| baseline and at periodic intervals (eg, 3, 6, and | | ongoingstudies)shouldbebasedonholisticassess-
+| 12 months) to determine response and adverse | | ment. Clinicians and patients should consider: the
+| events while on resmetirom therapy. Resmetirom | | baseline fibrosis status and the potential benefit of
+| shouldbediscontinuedifhepatotoxicitydevelops,as | | slowing or stabilizing liver fibrosis even if no
+| defined by the AASLD drug-induced liver injury | | regression is noted; the individual comorbidity profile
+| practice guidance.[32] There are insufficient data to | | associated with progressive liver disease;
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+AASLD MASLD GUIDANCE UPDATE: RESMETIROM 319 |
+concomitant therapy including adherence and Kenneth Cusi https://orcid.org/0000–0002–8629–
+response to lifestyle interventions; changes in liver 418X
+biochemical and NILDA parameters; and adverse Fasiha Kanwal https://orcid.org/0000–0001–6715–
+effects (if any) during resmetirom therapy. 3966
+W. Ray Kim https://orcid.org/0000–0002–3030–860X
+AUTHOR CONTRIBUTIONS
+All authors contributed to the conceptualization, intel- REFERENCES
+lectual content, development of the original manuscript, 1. Rezdiffra. Prescribing information. Madrigal Pharmaceuticals;
+and critical revisions. All authors provided approval of 2024. Accessed June 17, 2024. https://www.madrigalpharma.
+the final manuscript for publication. com/wp-content/uploads/2024/06/NDA-217785_REZDIFFRAPI_14Mar2024_final-revised-clean-SPLPPI.pdf.
+2. Harrison SA, Bedossa P, Guy CD, Schattenberg JM, Loomba R,
+ACKNOWLEDGMENTS Taub R, et al. A phase 3, randomized, controlled trial of
+The authors appreciate the expert review by Drs resmetirom in NASH with liver fibrosis. N Engl J Med. 2024;
+Elizabeth Verna and Cynthia Levy, the Chair and Vice 390:497–509.
+Chair, respectively, of the Practice Guidelines Commit- 3. Harrison SA, Taub R, Neff GW, Lucas KJ, Labriola D, Moussa
+SE, et al. Resmetirom for nonalcoholic fatty liver disease: a
+tee of the American Association for the Study of Liver randomized, double-blind, placebo-controlled phase 3 trial. Nat
+Disease. The authors thank Madrigal Pharmaceuticals Med. 2023;29:2919–28.
+for providing unpublished data. Madrigal Pharmaceut- 4. Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, Abdelmalek
+icals and its staff did not provide funding support and MF, Caldwell S, Barb D, et al. AASLD practice guidance on the
+were not involved in the writing or approval of this clinical assessment and management of nonalcoholic fatty liver
+disease. Hepatology. 2023;77:1797–835.
+manuscript. 5. Sterling RK, Duarte-Rojo A, Patel K, Asrani SK, Alsawas M, Dranoff
+JA, et al. AASLD practice guideline on imaging-based non-invasive
+FUNDING INFORMATION liver disease assessments of hepatic fibrosis and steatosis.
+Funding for the development of this practice guidance Hepatology. 2024 Mar 15. doi: 10.1097/HEP.0000000000000843.
+update was provided exclusively by the American 6. Sterling RK, Patel K, Duarte-Rojo A, Asrani SK, Alsawas M,
+Dranoff JA, et al. AASLD Practice Guideline on blood-based
+Association for the Study of Liver Diseases. noninvasive liver disease assessment of hepatic fibrosis and
+steatosis. Hepatology. 2024. doi: 10.1097/HEP.000000000
+CONFLICTS OF INTEREST 0000845. Epub ahead of print.
+Vincent L. Chen was awarded research grants, paid to 7. Loomba R, Schattenberg J, Taub R, Labriola D, Noureddin M,
+his institution, from AstraZeneca, Kowa Pharmaceut- Ratziu V, et al. ALT, Fibroscan VCTE, and Fibroscan CAP as
+predictive markers of resmetirom biopsy response. Gastroentericals America, and Ipsen Biopharmaceuticals; his ology. 2024;166:S1550.
+spouse is employed by CVS Health. Timothy R. Morgan 7a. Noureddin M, Charlton MR, Harrison SA, Bansal MB, Alkhouri N,
+has no conflict to report. Yaron Rotman’s spouse is Loomba R, et al. Expert Panel Recommendations: Practical
+employed by AstraZeneca. Heather M. Patton has no Clinical Applications for Initiating and Monitoring Resmetirom in
+conflict to report. Kenneth Cusi is a consultant for Aligos Patients With MASH/NASH and Moderate to Noncirrhotic
+Advanced Fibrosis. Clin Gastroenterol Hepatol. 2024;22:
+Therapeutics, Arrowhead Pharmaceuticals, AstraZe- 2367–77.
+neca, 89Bio Inc, Bristol Myers Squibb, Boehringer 8. US Food and Drug Administration, Center for Drug Evaluation
+Ingelheim, Covance Laboratories Inc, Eli Lilly and and Research. Integrated Review: Rezdiffra (Resmetirom).
+Company, Novo Nordisk, ProSciento, Sagimet Bio- Published March 14, 2024. Accessed September 18, 2024.
+sciences, Siemens USA, and Terns Pharmaceuticals; https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/
+217785Orig1s000IntegratedR.pdf.
+he was awarded research grants, paid to his institution, 9. Alberti KGMM, Zimmet P, Shaw J. Metabolic syndrome–a new
+from Boehringer Ingelheim, Echosens, Inventiva world-wide definition. A consensus statement from the InternaPharma, Labcorp, and Perspectum. Fasiha Kanwal tional Diabetes Federation. Diabet Med. 2006;23:469–80.
+was awarded research grants, paid to her institution, 10. Rinella ME, Lazarus JV, Ratziu V, Francque SM, Sanyal AJ, Kanwal
+from Gilead Sciences Inc, and Merck and Company Inc. F, et al. A multisociety Delphi consensus statement on new fatty liver
+disease nomenclature. Hepatology. 2023;79:1966–86.
+W. Ray Kim has no conflict to report. 11. Hsu C, Caussy C, Imajo K, Chen J, Singh S, Kaulback K, et al.
+Magnetic resonance vs transient elastography analysis of
+ORCID patients with nonalcoholic fatty liver disease: a systematic review
+and pooled analysis of individual participants. Clin Gastroenterol
+Vincent L. Chen https://orcid.org/0000–0002–0157–
+Hepatol. 2019;17:630–37.e638.
+6066 12. Boursier J, Hagström H, Ekstedt M, Moreau C, Bonacci M, Cure
+Timothy R. Morgan https://orcid.org/0000–0003– S, et al. Non-invasive tests accurately stratify patients with
+1328–0307 NAFLD based on their risk of liver-related events. J Hepatol.
+Yaron Rotman https://orcid.org/0000–0002–7549– 2022;76:1013–20.
+13. Mózes FE, Lee JA, Selvaraj EA, Jayaswal ANA, Trauner M,
+8216
+Boursier J, et al. Diagnostic accuracy of non-invasive tests for
+Heather M. Patton https://orcid.org/0000–0003– advanced fibrosis in patients with NAFLD: an individual patient
+3581–5237 data meta-analysis. Gut. 2022;71:1006–19.
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+AASLDMASLDGUIDANCEUPDATE:RESMETIROM | | | 319
+concomitant therapy including adherence and | Ken | neth Cusi | https://orcid.org/0000–0002–8629–
+response to lifestyle interventions; changes in liver | 418 | X |
+biochemical and NILDA parameters; and adverse | Fasi | ha Kanwal | https://orcid.org/0000–0001–6715–
+effects (if any) during resmetirom therapy. | 396 | 6 |
+| W. | Ray Kim | https://orcid.org/0000–0002–3030–860X
+AUTHOR CONTRIBUTIONS | | |
+All authors contributed to the conceptualization, intel- | RE | FERENCE | S
+lectualcontent,developmentoftheoriginalmanuscript, | 1. | Rezdiffra. Pr | escribing information. Madrigal Pharmaceuticals;
+and critical revisions. All authors provided approval of | | 2024. Access | ed June 17, 2024. https://www.madrigalpharma.
+the final manuscript for publication. | | com/wp-cont | ent/uploads/2024/06/NDA-217785_REZDIFFRA-
+| | PI_14Mar202 | 4_final-revised-clean-SPLPPI.pdf.
+| 2. | HarrisonSA, | BedossaP,GuyCD,SchattenbergJM,LoombaR,
+ACKNOWLEDGMENTS | | Taub R, et | al. A phase 3, randomized, controlled trial of
+The authors appreciate the expert review by Drs | | resmetirom in | NASH with liver fibrosis. N Engl J Med. 2024;
+Elizabeth Verna and Cynthia Levy, the Chair and Vice | | 390:497–509. |
+Chair, respectively, of the Practice Guidelines Commit- | 3. | HarrisonSA, | TaubR, NeffGW, LucasKJ, LabriolaD, Moussa
+| | SE, et al. R | esmetirom for nonalcoholic fatty liver disease: a
+tee of the American Association for the Study of Liver | | randomized, | double-blind, placebo-controlled phase 3 trial. Nat
+Disease. The authors thank Madrigal Pharmaceuticals | | Med.2023;29 | :2919–28.
+for providing unpublished data. Madrigal Pharmaceut- | 4. | Rinella ME, N | euschwander-Tetri BA, Siddiqui MS, Abdelmalek
+icals and its staff did not provide funding support and | | MF,Caldwell | S,BarbD,etal.AASLDpracticeguidanceonthe
+were not involved in the writing or approval of this | | clinicalasses | smentandmanagementofnonalcoholicfattyliver
+| | | –
+| | disease.Hep | atology.2023;77:1797 835.
+manuscript. | 5. | SterlingRK,D | uarte-RojoA,PatelK,AsraniSK,AlsawasM,Dranoff
+| | JA,etal.AAS | LDpracticeguidelineonimaging-basednon-invasive
+FUNDING INFORMATION | | liver disease | assessments of hepatic fibrosis and steatosis.
+Funding for the development of this practice guidance | | Hepatology.2 | 024Mar15.doi:10.1097/HEP.0000000000000843.
+update was provided exclusively by the American | 6. | Sterling RK, | Patel K, Duarte-Rojo A, Asrani SK, Alsawas M,
+| | Dranoff JA, e | t al. AASLD Practice Guideline on blood-based
+Association for the Study of Liver Diseases. | | noninvasive l | iver disease assessment of hepatic fibrosis and
+| | steatosis. H | epatology. 2024. doi: 10.1097/HEP.000000000
+CONFLICTS OF INTEREST | | 0000845.Epu | baheadofprint.
+Vincent L. Chen was awarded research grants, paid to | 7. | Loomba R, S | chattenberg J, Taub R, Labriola D, Noureddin M,
+his institution, from AstraZeneca, Kowa Pharmaceut- | | Ratziu V, et | al. ALT, Fibroscan VCTE, and Fibroscan CAP as
+| | predictivema | rkersofresmetirombiopsyresponse.Gastroentericals America, and Ipsen Biopharmaceuticals; his | | ology.2024;1 | 66:S1550.
+spouseisemployedbyCVSHealth.TimothyR.Morgan | 7a. | NoureddinM, | CharltonMR,HarrisonSA,BansalMB,AlkhouriN,
+has no conflict to report. Yaron Rotman’s spouse is | | Loomba R, | et al. Expert Panel Recommendations: Practical
+employed by AstraZeneca. Heather M. Patton has no | | ClinicalAppli | cationsforInitiatingandMonitoringResmetiromin
+conflicttoreport.KennethCusiisaconsultantforAligos | | Patients Wit | h MASH/NASH and Moderate to Noncirrhotic
+| | Advanced F | ibrosis. Clin Gastroenterol Hepatol. 2024;22:
+Therapeutics, Arrowhead Pharmaceuticals, AstraZe- | | 2367–77. |
+neca, 89Bio Inc, Bristol Myers Squibb, Boehringer | 8. | US Food and | Drug Administration, Center for Drug Evaluation
+Ingelheim, Covance Laboratories Inc, Eli Lilly and | | and Researc | h. Integrated Review: Rezdiffra (Resmetirom).
+Company, Novo Nordisk, ProSciento, Sagimet Bio- | | Published M | arch 14, 2024. Accessed September 18, 2024.
+sciences, Siemens USA, and Terns Pharmaceuticals; | | https://www. | accessdata.fda.gov/drugsatfda_docs/nda/2024/
+| | 217785Orig1s | 000IntegratedR.pdf.
+hewas awarded researchgrants,paidtohisinstitution, | 9. | Alberti KGMM | , Zimmet P, Shaw J. Metabolic syndrome–a new
+from Boehringer Ingelheim, Echosens, Inventiva | | world-wide de | finition. A consensus statement from the InternaPharma, Labcorp, and Perspectum. Fasiha Kanwal | | tionalDiabete | sFederation.DiabetMed.2006;23:469–80.
+was awarded research grants, paid to her institution, | 10. | RinellaME,La | zarusJV,RatziuV,FrancqueSM,SanyalAJ,Kanwal
+fromGileadSciencesInc,andMerckandCompanyInc. | | F,etal.Amult | isocietyDelphiconsensusstatementonnewfattyliver
+| | | –
+| | diseasenome | nclature.Hepatology.2023;79:1966 86.
+W. Ray Kim has no conflict to report. | 11. | HsuC,Caus | syC,ImajoK,ChenJ,SinghS,KaulbackK,etal.
+| | Magnetic res | onance vs transient elastography analysis of
+ORCID | | patientswith | nonalcoholicfattyliverdisease:asystematicreview
+– – – | | andpooleda | nalysisofindividualparticipants.ClinGastroenterol
+Vincent L. Chen https://orcid.org/0000 0002 0157 | | Hepatol.2019 | ;17:630–37.e638.
+6066 | 12. | BoursierJ,H | agströmH,EkstedtM,MoreauC,BonacciM,Cure
+Timothy R. Morgan https://orcid.org/0000–0003– | | S, et al. No | n-invasive tests accurately stratify patients with
+1328–0307 | | NAFLD base | d on their risk of liver-related events. J Hepatol.
+Yaron Rotman https://orcid.org/0000–0002–7549– | | 2022;76:1013 | –20.
+8216 | 13. | Mózes FE, L | ee JA, Selvaraj EA, Jayaswal ANA, Trauner M,
+| | Boursier J, et | al. Diagnostic accuracy of non-invasive tests for
+Heather M. Patton https://orcid.org/0000–0003– | | advancedfibr | osisin patientswithNAFLD: anindividualpatient
+3581–5237 | | datameta-an | alysis.Gut.2022;71:1006–19.
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+320 HEPATOLOGY |
+14. Andersson A, Kelly M, Imajo K, Nakajima A, Fallowfield JA, comparative efficacy of pharmacologic therapies for fibrosis
+Hirschfield G, et al. Clinical utility of magnetic resonance improvement and resolution of NASH. Aliment Pharmacol Ther.
+imaging biomarkers for identifying nonalcoholic steatohepatitis 2021;54:880–9.
+patients at high risk of progression: a multicenter pooled data 31. Sanyal AJ, Chalasani N, Kowdley KV, McCullough A, Diehl AM,
+and meta-analysis. Clin Gastroenterol Hepatol. 2022;20: Bass NM, et al. Pioglitazone, vitamin E, or placebo for
+2451–2461e2453. nonalcoholic steatohepatitis. N Engl J Med. 2010;362:1675–85.
+15. US Centers for Disease Control and Prevention. Physical Activity 32. Fontana RJ, Liou I, Reuben A, Suzuki A, Fiel MI, Lee W, et al.
+Basics: Benefits of Physcial Activity. Accessed June 17, 2024. AASLD practice guidance on drug, herbal, and dietary supplehttps://www.cdc.gov/physical-activity-basics/benefits/index.html. ment-induced liver injury. Hepatology. 2023;77:1036–65.
+16. US Department of Health and Human Services. Healthy People 2030: 33. Cusi K, Isaacs S, Barb D, Basu R, Caprio S, Garvey WT, et al.
+Physical Activity. Accessed Jun 17, 2024. https://health.gov/healthy- American Association of Clinical Endocrinology clinical practice
+people/objectives-and-data/browse-objectives/physical-activity. guideline for the diagnosis and management of nonalcoholic fatty
+17. Colhoun HM, Lingvay I, Brown PM, Deanfield J, Brown-Frandsen liver disease in primary care and endocrinology clinical settings:
+K, Kahn SE, et al. Long-term kidney outcomes of semaglutide in co-sponsored by the American Association for the Study of Liver
+obesity and cardiovascular disease in the SELECT trial. Nat Diseases (AASLD). Endocr Pract. 2022;28:528–62.
+Med. 2024;30:2058–66. 34. Quantitative Imaging Biomarkers Alliance. QIBA profile: mag-
+18. Perkovic V, Tuttle KR, Rossing P, Mahaffey KW, Mann JFE, netic resonance elastography of the liver. Accessed June 17,
+Bakris G, et al. Effects of semaglutide on chronic kidney disease 2024. https://qibawiki.rsna.org/images/a/a5/MRE-QIBAProfilein patients with type 2 diabetes. N Engl J Med. 2024;391:109–21. 2018-05-02-CONSENSUS.pdf.
+19. Kosiborod MN, Abildstrøm SZ, Borlaug BA, Butler J, Rasmussen 35. Wong YJ, Chen VL, Abdulhamid A, Tosetti G, Navadurong H,
+S, Davies M, et al. Semaglutide in patients with heart failure with Kaewdech A, et al. Comparing serial and current liver stiffness
+preserved ejection fraction and obesity. N Engl J Med. 2023;389: measurements to predict decompensation in compensated
+1069–84. advanced chronic liver disease patients. Hepatology. 2024 Apr
+20. Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, 17. https://doi.org/10.1097/HEP.0000000000000891
+Emerson SS, Esbjerg S, et al. Semaglutide and cardiovascular 36. Semmler G, Yang Z, Fritz L, Köck F, Hofer BS, Balcar L, et al.
+outcomes in obesity without diabetes. N Engl J Med. 2023;389: Dynamics in liver stiffness measurements predict outcomes in
+2221–32. advanced chronic liver disease. Gastroenterology. 2023;165:
+21. Hovingh GK, Klausen IC, Heggen E, McCarty K, Zhou R, Isaac 1041–52.
+BF, et al. Resmetirom (MGL-3196) in patients with heterozygous 37. de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C,
+familial hypercholesterolemia. J Am Coll Cardiol. 2022;79: Abraldes JG, et al. Baveno VII - Renewing consensus in portal
+1220–2. hypertension. J Hepatol. 2022;76:959–74.
+22. Davies M, Færch L, Jeppesen OK, Pakseresht A, Pedersen SD, 38. Gawrieh S, Wilson LA, Yates KP, Cummings OW, Vilar‐Gomez
+Perreault L, et al. Semaglutide 2·4 mg once a week in adults with E, Ajmera V, et al. Relationship of ELF and PIIINP with liver
+overweight or obesity, and type 2 diabetes (STEP 2): a histology and response to vitamin E or pioglitazone in the
+randomised, double-blind, double-dummy, placebo-controlled, PIVENS trial. Hepatol Commun. 2021;5:786–97.
+phase 3 trial. Lancet. 2021;397:971–84. 39. Huang DQ, Sharpton SR, Amangurbanova M, Tamaki N, Sirlin CB,
+23. Wilding JPH, Batterham RL, Calanna S, Davies M, Van Gaal LF, Loomba R, et al. Clinical utility of combined MRI-PDFF and ALT
+Lingvay I, et al. Once-weekly semaglutide in adults with response in predicting histologic response in nonalcoholic fatty liver
+overweight or obesity. N Engl J Med. 2021;384:989–1002. disease. Clin Gastroenterol Hepatol. 2023;21:2682–85.e2684.
+24. Sorli C, Harashima S, Tsoukas GM, Unger J, Karsbøl JD, 40. Loomba R, Neuschwander‐Tetri BA, Sanyal A, Chalasani N,
+Hansen T, et al. Efficacy and safety of once-weekly semaglutide Diehl AM, Terrault N, et al. Multicenter validation of association
+monotherapy versus placebo in patients with type 2 diabetes between decline in MRI-PDFF and histologic response in NASH.
+(SUSTAIN 1): a double-blind, randomised, placebo-controlled, Hepatology. 2020;72:1219–29.
+parallel-group, multinational, multicentre phase 3a trial. Lancet 41. Mangia A, Loomba R, Schattenberg J, Taub R, Labriola D,
+Diabetes Endocrinol. 2017;5:251–60. Noureddin M, et al. Relationship of non-invasive measures with
+25. Marso SP, Bain SC, Consoli A, Eliaschewitz FG, Jódar E, Leiter histological response in patients with nonalcoholic steatohepaLA, et al. Semaglutide and cardiovascular outcomes in patients titis and fibrosis: 52-week data from the phase 3 MAESTROwith type 2 diabetes. N Engl J Med. 2016;375:1834–44. NASH trial. Dig Liver Dis. 2024;56:S14.
+26. Loomba R, Hartman ML, Lawitz EJ, Vuppalanchi R, Boursier J, 42. Hoofnagle JH, Van Natta ML, Kleiner DE, Clark JM, Kowdley KV,
+Bugianesi E, et al. Tirzepatide for metabolic dysfunction- Loomba R, et al. Vitamin E and changes in serum alanine
+associated steatohepatitis with liver fibrosis. N Engl J Med. aminotransferase levels in patients with non-alcoholic steatohe-
+2024;391:299–310. patitis. Aliment Pharmacol Ther. 2013;38:134–43.
+27. Newsome PN, Buchholtz K, Cusi K, Linder M, Okanoue T, Ratziu
+V, et al. A placebo-controlled trial of subcutaneous semaglutide in
+nonalcoholic steatohepatitis. N Engl J Med. 2021;384:1113–24. How to cite this article: Chen VL, Morgan TR,
+28. Armstrong MJ, Gaunt P, Aithal GP, Barton D, Hull D, Parker R, Rotman Y, Patton HM, Cusi K, Kanwal F, et al.
+et al. Liraglutide safety and efficacy in patients with non-alcoholic
+Resmetirom therapy for metabolic dysfunction- steatohepatitis (LEAN): a multicentre, double-blind, randomised,
+placebo-controlled phase 2 study. Lancet. 2016;387:679–90. associated steatotic liver disease: October 2024
+29. Kovalic AJ. Pharmacotherapeutic impact on nonalcoholic stea- updates to AASLD practice guidance. Hepatoltohepatitis histology: a systematic review and network meta- ogy. 2025;81:312–320. https://doi.org/10.1097/
+analysis. J Clin Exp Hepatol. 2022;12:1057–68. HEP.0000000000001112
+30. Majzoub AM, Nayfeh T, Barnard A, Munaganuru N, Dave S,
+Singh S, et al. Systematic review with network meta-analysis:
+© 2024 American Association for the Study of Liver Diseases. Published by Wolters Kluwer Health, Inc. Unauthorized reproduction of this article prohibited.
+[TABLE 1]
+320 | | | | | HEPATOLOGY
+14. | Andersson A, Kelly M, Imajo K, Nakajima A, Fallowfield JA, | | | comparative efficacy of pharmacologic | therapies for fibrosis
+| Hirschfield G, et al. Clinical utility of magnetic resonance | | | improvementandresolutionofNASH.Ali | mentPharmacolTher.
+| imagingbiomarkersforidentifyingnonalcoholicsteatohepatitis | | | 2021;54:880–9. |
+| patientsat high risk of progression: a multicenter pooleddata | 31. | | SanyalAJ,ChalasaniN,KowdleyKV,Mc | CulloughA,DiehlAM,
+| and meta-analysis. Clin Gastroenterol Hepatol. 2022;20: | | | Bass NM, et al. Pioglitazone, vitamin | E, or placebo for
+| 2451–2461e2453. | | | nonalcoholicsteatohepatitis.NEnglJMe | d.2010;362:1675–85.
+15. | USCentersforDiseaseControlandPrevention.PhysicalActivity | 32. | | FontanaRJ,LiouI,ReubenA,SuzukiA, | FielMI,LeeW,etal.
+| Basics: Benefits of Physcial Activity. Accessed June 17, 2024. | | | AASLD practice guidance on drug, herba | l, and dietary supple-
+| https://www.cdc.gov/physical-activity-basics/benefits/index.html. | | | ment-inducedliverinjury.Hepatology.202 | 3;77:1036–65.
+16. | USDepartmentofHealthandHumanServices.HealthyPeople2030: | 33. | | CusiK,IsaacsS,BarbD,BasuR,Caprio | S,GarveyWT,etal.
+| PhysicalActivity.AccessedJun17,2024.https://health.gov/healthy- | | | AmericanAssociationofClinicalEndocrin | ologyclinicalpractice
+| people/objectives-and-data/browse-objectives/physical-activity. | | | guidelineforthediagnosisandmanageme | ntofnonalcoholicfatty
+17. | ColhounHM,LingvayI,BrownPM,DeanfieldJ,Brown-Frandsen | | | liverdiseaseinprimarycareandendocrin | ologyclinicalsettings:
+| K,KahnSE,etal.Long-termkidneyoutcomesofsemaglutidein | | | co-sponsoredbytheAmericanAssociation | fortheStudyofLiver
+| obesity and cardiovascular disease in the SELECT trial. Nat | | | Diseases(AASLD).EndocrPract.2022;2 | 8:528–62.
+| Med.2024;30:2058–66. | 34. | | Quantitative Imaging Biomarkers Alliance | . QIBA profile: mag-
+18. | Perkovic V, Tuttle KR, Rossing P, Mahaffey KW, Mann JFE, | | | netic resonance elastography of the liver | . Accessed June 17,
+| BakrisG,etal.Effectsofsemaglutideonchronickidneydisease | | | 2024. https://qibawiki.rsna.org/images/a | /a5/MRE-QIBAProfile-
+| inpatientswithtype2diabetes.NEnglJMed.2024;391:109–21. | | | 2018-05-02-CONSENSUS.pdf. |
+19. | KosiborodMN,AbildstrømSZ,BorlaugBA,ButlerJ,Rasmussen | 35. | | Wong YJ, Chen VL, Abdulhamid A, Tose | tti G, Navadurong H,
+| S,DaviesM,etal.Semaglutideinpatientswithheartfailurewith | | | KaewdechA, etal.Comparingserialand | currentliverstiffness
+| preservedejectionfractionandobesity.NEnglJMed.2023;389: | | | measurements to predict decompensat | ion in compensated
+| 1069–84. | | | advancedchronicliver diseasepatients. | Hepatology.2024 Apr
+20. | Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, | | | 17.https://doi.org/10.1097/HEP.00000000 | 00000891
+| EmersonSS,EsbjergS,etal.Semaglutideandcardiovascular | 36. | | SemmlerG,YangZ,FritzL,KöckF,Hof | erBS,BalcarL,etal.
+| outcomesinobesitywithoutdiabetes.NEnglJMed.2023;389: | | | Dynamics in liver stiffness measurement | s predict outcomes in
+| 2221–32. | | | advanced chronic liver disease. Gastro | enterology. 2023;165:
+21. | HovinghGK,KlausenIC,HeggenE,McCartyK,ZhouR,Isaac | | | 1041–52. |
+| BF,etal.Resmetirom(MGL-3196)inpatientswithheterozygous | 37. | | deFranchisR,BoschJ,Garcia-TsaoG, | ReibergerT,RipollC,
+| familial hypercholesterolemia. J Am Coll Cardiol. 2022;79: | | | AbraldesJG,etal.BavenoVII-Renewin | gconsensusinportal
+| 1220–2. | | | hypertension.JHepatol.2022;76:959–74. |
+22. | DaviesM,FærchL,JeppesenOK,PaksereshtA,PedersenSD, | 38. | | GawriehS,WilsonLA,YatesKP,Cummi | ngsOW,Vilar‐Gomez
+| PerreaultL,etal.Semaglutide2·4mgonceaweekinadultswith | | | E, Ajmera V, et al. Relationship of ELF | and PIIINP with liver
+| overweight or obesity, and type 2 diabetes (STEP 2): a | | | histology and response to vitamin E o | r pioglitazone in the
+| randomised, double-blind, double-dummy, placebo-controlled, | | | PIVENStrial.HepatolCommun.2021;5:7 | 86–97.
+| phase3trial.Lancet.2021;397:971–84. | 39. | | HuangDQ,SharptonSR,Amangurbanova | M,TamakiN,SirlinCB,
+23. | WildingJPH,BatterhamRL,CalannaS,DaviesM,VanGaalLF, | | | LoombaR,etal.Clinicalutilityofcombine | dMRI-PDFFandALT
+| Lingvay I, et al. Once-weekly semaglutide in adults with | | | responseinpredictinghistologicresponsein | nonalcoholicfattyliver
+| overweightorobesity.NEnglJMed.2021;384:989–1002. | | | disease.ClinGastroenterolHepatol.2023;2 | 1:2682–85.e2684.
+24. | Sorli C, Harashima S, Tsoukas GM, Unger J, Karsbøl JD, | 40. | | Loomba R, Neuschwander‐Tetri BA, Sa | nyal A, Chalasani N,
+| HansenT,etal.Efficacyandsafetyofonce-weeklysemaglutide | | | DiehlAM,TerraultN,etal.Multicenterva | lidationofassociation
+| monotherapy versus placebo in patients with type 2 diabetes | | | betweendeclineinMRI-PDFFandhistolog | icresponseinNASH.
+| (SUSTAIN 1): a double-blind, randomised, placebo-controlled, | | | Hepatology.2020;72:1219–29. |
+| parallel-group, multinational, multicentre phase 3a trial. Lancet | 41. | | Mangia A, Loomba R, Schattenberg J, | Taub R, Labriola D,
+| DiabetesEndocrinol.2017;5:251–60. | | | NoureddinM,etal.Relationshipofnon-in | vasivemeasureswith
+25. | MarsoSP,BainSC,ConsoliA,EliaschewitzFG,JódarE,Leiter | | | histological response in patients with non | alcoholic steatohepa-
+| LA,etal.Semaglutideandcardiovascularoutcomesinpatients | | | titis and fibrosis: 52-week data from the | phase 3 MAESTRO-
+| withtype2diabetes.NEnglJMed.2016;375:1834–44. | | | NASHtrial.DigLiverDis.2024;56:S14. |
+26. | LoombaR,HartmanML,LawitzEJ,VuppalanchiR,BoursierJ, | 42. | | HoofnagleJH,VanNattaML,KleinerDE,C | larkJM,KowdleyKV,
+| Bugianesi E, et al. Tirzepatide for metabolic dysfunction- | | | Loomba R, et al. Vitamin E and chang | es in serum alanine
+| associated steatohepatitis with liver fibrosis. N Engl J Med. | | | aminotransferaselevelsinpatientswithn | on-alcoholicsteatohe-
+| 2024;391:299–310. | | | patitis.AlimentPharmacolTher.2013;38: | 134–43.
+27. | NewsomePN,BuchholtzK,CusiK,LinderM,OkanoueT,Ratziu | | | |
+| V,etal.Aplacebo-controlledtrialofsubcutaneoussemaglutidein | | | |
+| nonalcoholicsteatohepatitis.NEnglJMed.2021;384:1113–24. | | H | ow to cite this article: Chen VL | , Morgan TR,
+28. | ArmstrongMJ,GauntP,AithalGP,BartonD,HullD,ParkerR, | | R | otman Y, Patton HM, Cusi K, Ka | nwal F, et al.
+| etal.Liraglutidesafetyandefficacyinpatientswithnon-alcoholic | | | |
+| steatohepatitis(LEAN):amulticentre,double-blind,randomised, | | R | esmetirom therapy for metabolic | dysfunction-
+| placebo-controlledphase2study.Lancet.2016;387:679–90. | | a | ssociated steatotic liver disease: | October 2024
+29. | Kovalic AJ. Pharmacotherapeutic impact on nonalcoholic stea- | | u | pdates to AASLD practice guidan | ce. Hepatol-
+| tohepatitis histology: a systematic review and network meta- | | o | gy. 2025;81:312–320. https://doi. | org/10.1097/
+| analysis.JClinExpHepatol.2022;12:1057–68. | | H | EP.0000000000001112 |
+30. | Majzoub AM, Nayfeh T, Barnard A, Munaganuru N, Dave S, | | | |
+| Singh S, et al. Systematic review with network meta-analysis: | | | |
+[/TABLE]

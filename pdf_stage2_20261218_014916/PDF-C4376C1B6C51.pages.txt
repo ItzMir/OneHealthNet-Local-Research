@@ -1,0 +1,1643 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Thematic Miniseries
+FGF21 agonists: An emerging therapeutic for metabolic
+dysfunction-associated steatohepatitis and beyond
+Stephen A. Harrison1,2,†, Tim Rolph3, Madeline Knott2, Julie Dubourg4,*
+Summary
+The worldwide epidemics of obesity, hypertriglyceridemia, dyslipidaemia, type 2 diabetes, and metabolic dysfunctionassociated steatotic liver disease (MASLD)/metabolic dysfunction-associated steatohepatitis (MASH) represent a major
+economic burden on healthcare systems. Patients with at-risk MASH, deﬁned as MASH with moderate or signiﬁcant ﬁbrosis,
+are at higher risk of comorbidity/mortality, with a signiﬁcant risk of cardiovascular diseases and/or major adverse liver
+outcomes. Despite a high unmet medical need, there is only one drug approved for MASH. Several drug candidates have
+reached the phase III development stage and could lead to several potential conditional drug approvals in the coming years.
+Within the armamentarium of future treatment options, FGF21 analogues hold an interesting position thanks to their
+pleiotropic effects in addition to their signiﬁcant effect on both MASH resolution and ﬁbrosis improvement. In this review, we
+summarise preclinical and clinical data from FGF21 analogues for MASH and explore additional potential therapeutic indications.
+© 2024 European Association for the Study of the Liver. Published by Elsevier B.V. All rights reserved.
+Introduction efruxifermin and pegozafermin to conﬁrm the potential of FGF21
+analogues as treatments for patients with MASH and ﬁbrosis.
+Fibroblast growth factor (FGF) 21 is a stress-induced 181 amino
+This review covers the clinical rationale for therapies based on
+acid hormone produced in the liver and other metabolically
+FGF21, and the available clinical data for FGF21 analogues in
+active tissues. FGF21 is primarily secreted from the liver and
+different disease indications, with a particular focus on
+adipose tissue, which regulates energy homeostasis and has
+MASH (Fig. 1).
+pleiotropic metabolic effects. The secretion of FGF21 is induced
+by several extrinsic stressors such as exercise, fasting, protein
+deﬁciency, high fructose intake, cold exposure, and alcohol FGF-21 background
+consumption.1–6 FGF21’s biological actions are mediated by
+Introduction to FGF21binding to ﬁbroblast growth factor receptors (FGFRs) 1c, 2c and
+3c thereby eliciting multiple intracellular signalling pathways. FGF21 is a member of the endocrine sub-family of the FGF
+The coreceptor b-klotho, which serves as a high afﬁnity trap for super-family, closely related to FGF19 and FGF23.22 While
+FGF21, is essential since it forms a trimeric coreceptor-FGF21 members of this sub-family interact with the same FGFRs as
+complex necessary for signalling via FGFRs.7,8 Native FGF21 canonical FGFs, they are distinguished by depending on either
+notably targets adipose tissue to increase glucose uptake,9 a- (FGF23) or b-klotho (FGF19 and FGF21) as a coreceptor
+adiponectin secretion10 and regulate lipid metabolism.11 rather than hyaluronic acid. One of the purposes of the corSeveral FGF21 analogues are currently in development and eceptor is to serve as a trap for FGFs on the cell surface. By not
+have been studied in numerous metabolic disease indications binding to hyaluronic acid, the endocrine, unlike canonical
+such as obesity, hypertriglyceridemia, dyslipidaemia, type 2 FGFs, are able to escape from the immediate interstitial envidiabetes, and metabolic dysfunction-associated steatotic liver ronment they are secreted into, allowing them to enter the
+disease (MASLD) and its more advanced form, metabolic systemic circulation and act as endocrine hormones.23 Their
+dysfunction-associated steatohepatitis (MASH).12–21 No FGF21 target tissues are limited to those which express the coreceptor
+analogues have been approved yet by the US Food and Drug b-klotho. In humans, the major tissues or organs regulated by
+Administration (FDA) or the European Medicines Agency (EMA). the endocrine actions of FGF21 appear to be the liver, adipose
+The two most advanced drug candidates for this class of tissue (white and brown), pancreas, small-intestine and muscle
+therapeutics, efruxifermin and pegozafermin, have met their which all express b-klotho.24
+phase IIb primary and secondary endpoints in patients with Like canonical FGFs, FGF21 also exerts autocrine and
+MASH. Phase III programs have been initiated for both paracrine effects on cells in which b-klotho is expressed.
+Keywords: MASLD; MASH; liver ﬁbrosis; FGF21 analogs.
+Received 17 November 2023; received in revised form 26 March 2024; accepted 29 April 2024; available online 4 May 2024
+* Corresponding author. Address: Summit Clinical Research, San Antonio, Texas, USA; Tel.: (210) 580-0432.
+E-mail address: julie.dubourg@me.com (J. Dubourg).
+† Deceased
+https://doi.org/10.1016/j.jhep.2024.04.034
+Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+Thematic Miniseries
+FGF21 agonists: An emerging therapeutic for metabolic
+dysfunction-associated steatohepatitis and beyond
+StephenA.Harrison1,2,†,TimRolph3,Madeline Knott2,JulieDubourg4,*
+Summary
+The worldwide epidemics of obesity, hypertriglyceridemia, dyslipidaemia, type 2 diabetes, and metabolic dysfunctionassociated steatotic liver disease (MASLD)/metabolic dysfunction-associated steatohepatitis (MASH) represent a major
+economicburdenonhealthcaresystems.Patientswithat-riskMASH,definedasMASHwithmoderateorsignificantfibrosis,
+are at higher risk of comorbidity/mortality, with a significant risk of cardiovascular diseases and/or major adverse liver
+outcomes. Despite a high unmet medical need, there is only one drug approved for MASH. Several drug candidates have
+reachedthephaseIIIdevelopmentstageandcouldleadtoseveralpotentialconditionaldrugapprovalsinthecomingyears.
+Within the armamentarium of future treatment options, FGF21 analogues hold an interesting position thanks to their
+pleiotropiceffectsinadditiontotheirsignificanteffectonbothMASHresolutionandfibrosisimprovement.Inthisreview,we
+summarise preclinical and clinical data from FGF21 analogues for MASH and explore additional potential therapeutic indications.
+©2024EuropeanAssociationfortheStudyoftheLiver.PublishedbyElsevierB.V.Allrightsreserved.
+Introduction efruxiferminandpegozafermintoconfirmthepotentialofFGF21
+analogues as treatments for patients with MASH and fibrosis.
+Fibroblastgrowthfactor(FGF)21isastress-induced181amino
+This review covers the clinicalrationalefortherapiesbasedon acid hormone produced in the liver and other metabolically
+FGF21, and the available clinical data for FGF21 analogues in active tissues. FGF21 is primarily secreted from the liver and
+different disease indications, with a particular focus on adipose tissue, which regulates energy homeostasis and has
+MASH(Fig.1).
+pleiotropicmetaboliceffects.ThesecretionofFGF21isinduced
+byseveralextrinsicstressorssuchasexercise,fasting,protein
+deficiency, high fructose intake, cold exposure, and alcohol FGF-21 background
+consumption.1–6 FGF21’s biological actions are mediated by
+bindingtofibroblastgrowthfactorreceptors(FGFRs)1c,2cand Introduction toFGF21
+3c thereby eliciting multiple intracellular signalling pathways. FGF21 is a member of the endocrine sub-family of the FGF
+Thecoreceptorb-klotho,whichservesasahighaffinitytrapfor super-family, closely related to FGF19 and FGF23.22 While
+FGF21, isessential since it forms a trimericcoreceptor-FGF21 members of this sub-family interact with the same FGFRs as
+complex necessary for signalling via FGFRs.7,8 Native FGF21 canonicalFGFs,theyaredistinguishedbydependingoneither
+notably targets adipose tissue to increase glucose uptake,9 a - (FGF23) or b-klotho (FGF19 and FGF21) as a coreceptor
+adiponectin secretion10 and regulate lipid metabolism.11 rather than hyaluronic acid. One of the purposes of the corSeveral FGF21 analogues are currently in development and eceptoristoserveasatrapforFGFsonthecellsurface.Bynot
+have been studied in numerous metabolic disease indications binding to hyaluronic acid, the endocrine, unlike canonical
+such as obesity, hypertriglyceridemia, dyslipidaemia, type 2 FGFs, are able to escape from the immediate interstitial envidiabetes, and metabolic dysfunction-associated steatotic liver ronment they are secreted into, allowing them to enter the
+disease (MASLD) and its more advanced form, metabolic systemic circulation and act as endocrine hormones.23 Their
+dysfunction-associatedsteatohepatitis(MASH).12–21NoFGF21 targettissuesarelimitedtothosewhichexpressthecoreceptor
+analogues have been approved yet by the US Food and Drug b-klotho. In humans, the major tissues or organs regulated by
+Administration(FDA)ortheEuropeanMedicinesAgency(EMA). theendocrineactionsofFGF21appeartobetheliver,adipose
+The two most advanced drug candidates for this class of tissue(whiteandbrown),pancreas,small-intestineandmuscle
+therapeutics, efruxifermin and pegozafermin, have met their whichall expressb-klotho.24
+phase IIb primary and secondary endpoints in patients with Like canonical FGFs, FGF21 also exerts autocrine and
+MASH. Phase III programs have been initiated for both paracrine effectsoncellsinwhichb-klothoisexpressed.
+Keywords:MASLD;MASH;liverfibrosis;FGF21analogs.
+Received17November2023;receivedinrevisedform26March2024;accepted29April2024;availableonline4May2024
+* Correspondingauthor.Address:SummitClinicalResearch,SanAntonio,Texas,USA;Tel.:(210)580-0432.
+E-mailaddress:julie.dubourg@me.com(J.Dubourg).
+†Deceased
+https://doi.org/10.1016/j.jhep.2024.04.034
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Thematic Miniseries
+Keypoints
+FGF21 analogues possess a “directly” acting antiﬁbrotic mechanism of action, reducing ﬁbrogenesis rapidly after treatment starts, with
+signiﬁcant regression of ﬁbrosis after 24 weeks’ treatment.
+Concurrently FGF21 analogues reduce liver steatosis while activating intra-cellular pathways to protect hepatocytes against stress,
+thereby reducing the underlying driver of liver injury, which with longer-term treatment “indirectly” reduces ﬁbrogenesis.
+By also improving metabolic health of the whole body, increasing insulin sensitivity, and reducing dyslipidemia, FGF21 analogues are
+expected to sustainably improve liver health, resulting in further regression of ﬁbrosis with longer term treatment.
+Preliminary observations suggest that when used with GLP-1 receptor agonists, FGF21 analogues bring additional reductions in liver
+injury and ﬁbrogenesis, with their insulin-sensitizing property complementing the secretion of insulin by GLP-1 receptor agonists.
+FGF21 analogues appear generally well tolerated with the most frequent side effects being transient, mild or moderate and
+gastrointestinal in origin.
+Physiological role of FGF21 in the context of MASH There was a survival beneﬁt of being able to consume a large
+amount of energy quickly to avoid falling to predators, whileA major role of FGF21 during human evolution appears to have
+also sustaining life until the next meal of unpredictable avail-been to protect the livers of food gathering ancestors when
+ability. However, this placed major stress on the liver becausestressed by excessive ingestion of fructose and alcohol assothe metabolism of fructose is an essentially unlimited processciated with binge eating of (often partially fermented) fruit.25
+Brain
+↓ food intake
+↓ sweet & alcohol preference
+reverses effect of alcohol
+Liver
+(FGFR2c-3c)
+Glucose ↓ lipotoxicity β-klotho Fructose novo FGFR ↓ de lipogenesis
+↑ fatty acid oxidation
+↓ ER & oxidative stress
+↑ autophagy
+Atherosclerosis ↓ injury
+DNL ↓ inflammation Cardiac tissue and
+vasculature Lipotoxicity ↓ fibrosis
+↓ inflammation ↑ expression of master
+↓ fibrosis transcription factor (HNF-4a)
+↓ oxidative stress Apoptosis Mitochondrial ER stress ↓ cardiac hypertrophy
+↓ triglycerides synthesis Stellate stress
+↓ macrophage migration cell
+prevents angiotensin Hepatocyte
+Il-induced hypertension
+improves endothelial function
+Kidney
+↓ fibrosis Fibrosis
+FGF21 analog ↓ inflammation
+↓ oxidative stress
+preserve eGFR
+Inflammation
+Pancreas
+Muscle ↑ β-cell function
+↑ insulin sensitivity ↑ islet autophagy
+↑ fatty acid oxidation ↑ endocrine and
+exocrine function
+↓ inflammation
+↓ fibrosis
+Intestines
+↑ gut microbiotaderived butyrate
+↓ gut inflammation
+Lipolysis
+Adipose tissue
+(FGFR1c)
+↑ insulin sensitivity
+↑ adiponectin secretion
+↑ glucose uptake
+↓ lipolysis
+↓ inflammation
+Fig. 1. Mechanism of Action of FGF21 analogues. FGF, ﬁbroblast growth factor; FGFR, ﬁbroblast growth factor receptor.
+Journal of Hepatology, September 2024. vol. 81 j 562–576 563
+[TABLE 1]
+Keypoints
+(cid:2) FGF21analoguespossessa“directly”actingantifibroticmechanismofaction,reducingfibrogenesisrapidlyaftertreatmentstarts,with significantregressionoffibrosisafter24weeks’treatment. (cid:2) Concurrently FGF21 analogues reduce liver steatosis while activating intra-cellular pathways to protect hepatocytes against stress, therebyreducingtheunderlyingdriverofliverinjury,whichwithlonger-termtreatment“indirectly”reducesfibrogenesis. (cid:2) Byalsoimprovingmetabolichealthofthewholebody,increasinginsulinsensitivity,andreducingdyslipidemia,FGF21analoguesare expectedtosustainablyimproveliverhealth,resultinginfurtherregressionoffibrosiswithlongertermtreatment. (cid:2) PreliminaryobservationssuggestthatwhenusedwithGLP-1receptoragonists,FGF21analoguesbringadditionalreductionsinliver injuryandfibrogenesis,withtheirinsulin-sensitizingpropertycomplementingthesecretionofinsulinbyGLP-1receptoragonists. (cid:2) FGF21 analogues appear generally well tolerated with the most frequent side effects being transient, mild or moderate and gastrointestinalinorigin.
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+that rapidly consumes a lot of ATP.25 This stress is associated damaged or misfolded proteins underlying ER stress, and by
+with rapid induction of expression of FGF21 by hepatocytes.3 suppressing induction of pro-apoptotic pathways.
+FGF21 activates many pathways via its endocrine, autocrine Through its autocrine action, FGF21 may also more broadly
+and paracrine effects to alleviate this stress and pro- inﬂuence the phenotype of hepatocytes. It has been shown to
+tect hepatocytes. increase expression of the master transcription factor HNF-4a
+As a further aid to survival, FGF21 is also induced by uptake (hepatocyte nuclear factor-4a), which regulates the functional
+and metabolism of alcohol by hepatocytes.4 This serves not capacity of hepatocytes including albumin synthesis, glucoonly to increase the capacity to metabolise alcohol, but also neogenesis, lipid metabolism and cytochrome P450-mediated
+alleviates intoxication with excessive alcohol, by activating oxidative pathways.48 Expression of HNF4a is reduced in henoradrenergic centres in the brain via the dorsal vagal com- patocytes of patients with MASH.49
+plex.26 FGF21 also reduces the desire to ingest alcohol.4 Elevated levels of FGF21 associated with chronic metabolic
+stress or dysfunction in humans,35,50,51 including patients with
+Endocrine effects MASLD/MASH, has led to the hypothesis that resistance to
+endogenous FGF21 develops.36,52,53 It has been reported that
+FGF21 appears to play a major role in balancing the intake of
+levels of b-klotho expression are lower in tissues of individuals
+different classes of macronutrient. Levels of FGF21 increase
+with chronic metabolic dysfunction, which could underliewhen the content of protein in the diet is low,27,28 or when
+this resistance.54levels of fructose or carbohydrate are high.3 In the latter
+instance, reducing the desire to eat sweet-tasting foods.29–31
+Paracrine effects
+FGF21 is an important determinant of insulin sensitivity. By
+enhancing sensitivity to insulin under conditions of positive FGF21 released by stressed hepatocytes also appears to
+caloric balance,15,32 FGF21 promotes energy storage particu- modulate the activity and phenotype of adjacent Kupffer cells
+larly in peripheral adipose tissue and skeletal muscle. Under and hepatic stellate cells (HSCs) in the liver.
+conditions when caloric intake greatly exceeds demand, In vitro, FGF21 appears to shift the phenotype of macroFGF21 serves to redirect energy away from the liver, an phages from a pro-inﬂammatory to a pro-repair phenotype.55
+important aspect of FGF21’s endocrine effects which can be Treatment of non-human primates with an FGF21 analogue
+leveraged to treat MASLD/MASH. Indeed, FGF21 increases was associated with reduced expression of pro-inﬂammatory
+insulin sensitivity of peripheral tissues, notably adipose tissue. markers and increased expression of anti-inﬂammatory
+As a result, insulin is better able to inhibit the release of free markers.56
+fatty acids from adipose tissue into the circulation; these free In vitro, FGF21 has been shown to directly suppress diffatty acids are ultimately taken up by hepatocytes. Insulin is ferentiation of HSCs into myoﬁbroblasts.57,58 In preclinical
+also better able to promote uptake of chylomicrons containing in vivo models of ﬁbrosis induced by chemical agents or
+dietary fat from the gastrointestinal tract, and of very low- pathophysiological levels of stress, loss of FGF21 has been
+density lipoprotein secreted by hepatocytes containing tri- shown to exacerbate development of ﬁbrosis in the lungs,
+glycerides (TGs) synthesised de novo from carbohydrate pancreas, liver, kidney and heart, while its restoration or over-
+(fructose in particular) and branched-chain amino acid carbon. expression have been shown to mitigate ﬁbrosis.59–64 Human
+genotype-phenotype association studies have revealed that
+the loss of function of the FGF21 pathway appears to beAutocrine effects
+associated with increased potential for ﬁbrosis in the liver.65–67
+FGF21 expression appears to be induced by metabolic In conclusion, FGF21 analogues appear to act on all stages
+dysfunction in any organ or tissue. For example, systemic of the cascade of pathogenesis underlying MASH, clearing
+levels are higher in individuals with rare mitochondrial disorders lipids from and protecting hepatocytes from stress, supresulting in chronically high levels of oxidative and endoplasmic pressing apoptosis and pro-inﬂammatory signalling, and
+reticulum (ER) stress, both in muscle and the nervous sys- inhibiting differentiation of HSCs into collagen-secreting
+tem.33,34 Systemic levels are also elevated in patients who have myoﬁbroblasts.
+type 2 diabetes, MASH and obesity,35–37 and in patients with
+cardiovascular38 and renal disease. Oxidative stress induced
+Crosstalk with other hormonesby chemical injury (bleomycin in lung; dimethylnitrosamine,39
+thioacetamide,40 ethanol and acetaminophen in hepatocytes) In the context of MASH, FGF21 modulates the activity of
+also induces expression of FGF21. other hormones, besides insulin, involved in regulating whole
+FGF21 protects against ER stress e.g. induced in hepato- body and liver metabolism. It does this by acting at two levels:
+cytes by diets deﬁcient in methionine and choline41 or acute by altering expression of their receptors, or by changing
+episodes of viral hepatitis,42 or in pancreatic acinar cells by levels of the hormones themselves. For example, FGF21 has
+high rates of protein synthesis.43 been reported to reduce glucagon levels in non-human priFGF21 modulates a number of intracellular pathways to mates, although levels appeared unchanged or slightly
+protect hepatocytes against stress and ultimately cell death.44 increased in humans,68 while it appears to increase expresFor example, it increases the capacity of antioxidant pathways sion of the glucagon receptor in the liver. FGF21 appears to
+via activation of the transcription factor Nrf2.45 Likewise, it in- potentiate the actions of thyroid hormone in the liver by
+creases autophagy pathways, including lysosomal biogenesis, increasing the activity of deiodinase-1 and upregulating
+via activation of transcription factor EB,46,47 to degrade expression of thyroid hormone receptor b (THR-b). On
+564 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+thatrapidlyconsumesalotofATP.25Thisstressisassociated | damaged or misfolded proteins underlying ER stress, and by
+with rapid induction of expression of FGF21 by hepatocytes.3 | suppressinginduction ofpro-apoptotic pathways.
+FGF21 activates many pathways via its endocrine, autocrine | Throughitsautocrineaction,FGF21mayalsomorebroadly
+and paracrine effects to alleviate this stress and pro- | influencethephenotypeofhepatocytes.Ithasbeenshownto
+tecthepatocytes. | a increase expressionof the master transcription factor HNF-4
+Asafurtheraidtosurvival,FGF21isalsoinducedbyuptake | a (hepatocyte nuclear factor-4 ), which regulates the functional
+and metabolism of alcohol by hepatocytes.4 This serves not | capacity of hepatocytes including albumin synthesis, glucoonly to increase the capacity to metabolise alcohol, but also | neogenesis, lipid metabolism and cytochrome P450-mediated
+alleviates intoxication with excessive alcohol, by activating | oxidative pathways.48 Expression of HNF4a is reduced in henoradrenergic centres in the brain via the dorsal vagal com- | patocytesofpatients withMASH.49
+plex.26 FGF21also reducesthedesiretoingestalcohol.4 | ElevatedlevelsofFGF21associatedwithchronicmetabolic
+| stressordysfunctioninhumans,35,50,51includingpatientswith
+Endocrine effects | MASLD/MASH, has led to the hypothesis that resistance to
+| endogenousFGF21develops.36,52,53Ithasbeenreportedthat
+FGF21 appears to play a major role in balancing the intake of | b
+different classes of macronutrient. Levels of FGF21 increase | levelsof -klothoexpressionarelowerintissuesofindividuals
+27,28 | with chronic metabolic dysfunction, which could underlie
+when the content of protein in the diet is low, or when | 54
+3 | thisresistance.
+levels of fructose or carbohydrate are high. In the latter |
+instance, reducing the desire to eat sweet-tasting foods.29–31 |
+| Paracrine effects
+FGF21 is an important determinant of insulin sensitivity. By |
+enhancing sensitivity to insulin under conditions of positive | FGF21 released by stressed hepatocytes also appears to
+caloric balance,15,32 FGF21 promotes energy storage particu- | modulate the activity and phenotype of adjacent Kupffer cells
+larly in peripheral adipose tissue and skeletal muscle. Under | andhepaticstellatecells (HSCs)intheliver.
+conditions when caloric intake greatly exceeds demand, | In vitro, FGF21 appears to shift the phenotype of macroFGF21 serves to redirect energy away from the liver, an | phages from a pro-inflammatory to a pro-repair phenotype.55
+important aspect of FGF21’s endocrine effects which can be | Treatment of non-human primates with an FGF21 analogue
+leveraged to treat MASLD/MASH. Indeed, FGF21 increases | was associated with reduced expression of pro-inflammatory
+insulinsensitivityofperipheraltissues,notablyadiposetissue. | markers and increased expression of anti-inflammatory
+As a result, insulin is better able to inhibit the release of free | markers.56
+fatty acids from adipose tissue into the circulation; these free | In vitro, FGF21 has been shown to directly suppress diffatty acids are ultimately taken up by hepatocytes. Insulin is | ferentiation of HSCs into myofibroblasts.57,58 In preclinical
+alsobetterabletopromoteuptakeofchylomicronscontaining | in vivo models of fibrosis induced by chemical agents or
+dietary fat from the gastrointestinal tract, and of very low- | pathophysiological levels of stress, loss of FGF21 has been
+density lipoprotein secreted by hepatocytes containing tri- | shown to exacerbate development of fibrosis in the lungs,
+glycerides (TGs) synthesised de novo from carbohydrate | pancreas, liver, kidney andheart, while its restoration or over-
+(fructoseinparticular)andbranched-chainaminoacidcarbon. | expression have been shown to mitigate fibrosis.59–64 Human
+| genotype-phenotype association studies have revealed that
+Autocrineeffects | the loss of function of the FGF21 pathway appears to be
+| –
+| associatedwithincreasedpotentialforfibrosisintheliver.65 67
+FGF21 expression appears to be induced by metabolic | Inconclusion,FGF21analoguesappeartoactonallstages
+dysfunction in any organ or tissue. For example, systemic | of the cascade of pathogenesis underlying MASH, clearing
+levelsarehigherinindividualswithraremitochondrialdisorders | lipids from and protecting hepatocytes from stress, supresultinginchronicallyhighlevelsofoxidativeandendoplasmic | pressing apoptosis and pro-inflammatory signalling, and
+reticulum (ER) stress, both in muscle and the nervous sys- | inhibiting differentiation of HSCs into collagen-secreting
+33,34 |
+tem. Systemiclevelsarealsoelevatedinpatientswhohave | myofibroblasts.
+type 2 diabetes, MASH and obesity,35–37 and in patients with |
+cardiovascular38 and renal disease. Oxidative stress induced |
+by chemical injury (bleomycin in lung; dimethylnitrosamine,39 | Crosstalk withotherhormones
+thioacetamide,40 ethanol and acetaminophen in hepatocytes) | In the context of MASH, FGF21 modulates the activity of
+alsoinducesexpressionofFGF21. | other hormones,besides insulin, involved inregulating whole
+FGF21 protects against ER stress e.g. induced in hepato- | bodyandlivermetabolism.Itdoesthisbyactingattwolevels:
+cytes by diets deficient in methionine and choline41 or acute | by altering expression of their receptors, or by changing
+episodes of viral hepatitis,42 or in pancreatic acinar cells by | levels of the hormones themselves. For example, FGF21 has
+highratesofproteinsynthesis.43 | been reported to reduce glucagon levels in non-human priFGF21 modulates a number of intracellular pathways to | mates, although levels appeared unchanged or slightly
+protecthepatocytesagainststressandultimatelycelldeath.44 | increased in humans,68 while it appears to increase expresForexample,itincreasesthecapacityofantioxidantpathways | sion of the glucagon receptor in the liver. FGF21 appears to
+via activation of the transcription factor Nrf2.45 Likewise, it in- | potentiate the actions of thyroid hormone in the liver by
+creasesautophagypathways,includinglysosomalbiogenesis, | increasing the activity of deiodinase-1 and upregulating
+via activation of transcription factor EB,46,47 to degrade | expression of thyroid hormone receptor b (THR-b). On
+564 JournalofHepatology,Septem | ber2024.vol.81j562–576
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Thematic Miniseries
+balance, these changes to glucagon and thyroid hormone potential beneﬁts of FGF21 in various metabolic conditions
+signalling elicited by FGF21 would be expected to increase such as dyslipidaemia, obesity, type 2 diabetes, and MASLD.
+rates of fatty acid oxidation and reduce triglyceride synthesis
+and deposition in the liver.69 Comparative primary pharmacologyFGF21 also stimulates secretion of the adipokine adipopharmacokinetics
+nectin from adipose tissue, which may mediate or contribute to
+FGF21’s metabolic, anti-inﬂammatory and antiﬁbrotic effects. Pharmacodynamics of FGF21 analogues
+Interpretation of the biology of adiponectin is complicated by The potency of the various FGF21 analogues has been reits existence as four discrete forms: globular, or low (trimer), ported based on activation of intracellular signalling in
+medium (hexamer) or high molecular weight (multimer). For mammalian cells engineered to express human b-klotho or
+example, the high molecular weight form can be pro- FGFR1c and b-klotho. The in vitro potency of FGF21 analogues
+inﬂammatory, e.g. in rheumatoid arthritis, but anti- depends on levels of FGFR1c and b-klotho on the surface of
+inﬂammatory in other disease settings.70 On the other hand,
+the different cell lines. By comparing them with the potency of
+the low molecular weight form appears to be anti-inﬂamma- recombinant human FGF21 (rhFGF21) measured concurrently,
+tory.70 Clinical studies with FGF21 analogues have mostly the reported relative in vitro potency of FGF21 analogues apmeasured levels of high molecular weight adiponectin. In the pears to be comparable and in the low nanomolar range.83–85
+context of MASH, low levels of adiponectin are known to be The potency of efruxifermin and pegozafermin, as agonists of
+associated with insulin resistance, and with steatosis and FGFR 2c and 3c83,85 relative to rhFGF21, also appears to
+necroinﬂammation of the liver. Raised levels of adiponectin are be comparable.
+associated with increased responsiveness of adipose tissue to The binding kinetics of efruxifermin (with its divalent FGF21
+insulin and with whole body sensitivity to insulin. Whether this conﬁguration) to recombinant human b-klotho have been
+is a causal relationship remains controversial.9 In the liver, compared to matching single FGF21 chain conﬁgurations. The
+adiponectin appears to promote oxidation of fat and inhibition divalent conﬁguration is associated with 4-9-fold higher rate of
+of de novo lipogenesis via AMPK- and PPARa-dependent association, and 30-40-fold slower rate of dissociation
+signalling pathways, and exogenous adiponectin has been compared to single chain conﬁgurations. This translates into
+shown to alleviate steatohepatitis, hepatomegaly and ﬁbrosis in 150-300-fold higher binding afﬁnity.86
+rodent models of MASH.71 Loss of adiponectin function in- The different design strategies of pegylated, lipidated or Fccreases the susceptibility of mice to acetaminophen-induced fusion-based FGF21 analogues have extended half-life to
+hepatotoxicity.72 Adiponectin also appears to reduce ethanol- varying degrees. Critical to measuring half-life in serum is
+induced hepatocyte apoptosis in vitro.73 ensuring the immunoassay measures only biologically active
+Adiponectin has also been reported to modulate immune- drug. In practice this means either the capture or detection
+effector cell function. It suppresses lipopolysaccharide- antibody must be speciﬁc for an intact C-terminal FGF21. While
+induced activation of Kupffer cells in vitro via a pathway this has been conﬁrmed for the assays used to measure peginvolving IL-10,74 STAT-3, and heme oxygenase-1. It has been belfermin87 and efruxifermin,88 it has not been conﬁrmed for
+reported to shift differentiation of monocytes to the pro-repair, NN0499, pegozafermin and BOS-580. With this caveat in mind,
+anti-inﬂammatory phenotype of M2-like macrophages and
+the published half-lives for efruxifermin and pegozafermin are
+suppress pro-inﬂammatory M1-like macrophages,75 with inhi- approximately 3 days,68,85 and about 5 days for NN0499,89
+bition of MCP-1 expression and macrophage inﬁltration asso- supporting sustained pharmacodynamic activity during their
+ciated with diet-induced liver inﬂammation.76 Adiponectin has QW dosing regimens in phase II studies. The half-life of pegalso been reported to block activation of HSCs by leptin.77 belfermin was reported to be about 1 day, reﬂecting a less
+In summary, current knowledge is insufﬁcient to enable effective design for preventing cleavage of the C-terminus,
+estimation of the extent to which the therapeutic effects of which would not have sustained pharmacodynamic activity
+FGF21 analogues are mediated by adiponectin, despite several during the QW interval used for phase II. For BOS-580, the halfFGF21 analogues being associated with substantial increases life is reported to be 21 days,21 with dosing intervals of up to 1
+in high-molecular weight adiponectin in patients with type 2 month being evaluated currently.
+diabetes and/or MASH. A second pharmacokinetic characteristic potentially inﬂuencing the pharmacodynamic activity of FGF21 analogues is
+FGF21 analogues exposure in the liver and peripheral compartments. Reducing
+The main factor limiting the use of native FGF21 is its short ﬂux of fat in the liver depends not only on inhibiting de novo
+circulating half-life (30 min to 2 hours).78 This is partly due to lipogenesis, but also on inhibiting adipose tissue lipolysis.90
+renal clearance because of its moderate molecular size, but Adiponectin level in serum is a marker of activation of
+largely due to inactivation. FGF21 is susceptible to cleavage of FGFR1c, the predominantly expressed receptor of FGF21 in
+the C-terminal domain by an endopeptidase, FAP (ﬁbroblast adipose tissue,91 which is an indicator of peripheral exposure.
+activating protein), which removes the last 10 amino acids, The maximal increase for adiponectin over baseline with the
+drastically reducing binding to the coreceptor b-klotho.79,80 pegylated FGF21 analogue pegbelfermin was reported to be
+Notably, FAP is highly expressed in the livers of patients with about 40-50% after dosing 30 mg QD for 14 days.87 When
+MASH.81,82 As such, engineering of FGF21 analogues to in- dosed at 10-40 mg QW for up to 48 weeks, the maximal increase plasma half-life has been a prerequisite to study the crease ranged from 25% to 50%.17 The magnitude of these
+Journal of Hepatology, September 2024. vol. 81 j 562–576 565
+[TABLE 1]
+balance, these changes to glucagon and thyroid hormone | potential benefits of FGF21 in various metabolic conditions
+signalling elicited by FGF21 would be expected to increase | suchas dyslipidaemia,obesity,type2diabetes,andMASLD.
+ratesoffattyacidoxidationandreduce triglyceridesynthesis |
+and deposition in the liver.69 | Comparative primary pharmacologyFGF21 also stimulates secretion of the adipokine adipo- | pharmacokinetics
+nectinfromadiposetissue,whichmaymediateorcontributeto |
+FGF21’s metabolic, anti-inflammatory and antifibrotic effects. | Pharmacodynamics ofFGF21analogues
+Interpretation of the biology of adiponectin is complicated by | The potency of the various FGF21 analogues has been reits existence as four discrete forms: globular, or low (trimer), | ported based on activation of intracellular signalling in
+medium (hexamer) or high molecular weight (multimer). For | mammalian cells engineered to express human b-klotho or
+example, the high molecular weight form can be pro- | FGFR1candb-klotho.TheinvitropotencyofFGF21analogues
+inflammatory, e.g. in rheumatoid arthritis, but anti- | depends on levels of FGFR1c and b-klotho on the surface of
+inflammatory in other disease settings.70 On the other hand, | thedifferentcelllines.Bycomparingthemwiththepotencyof
+the low molecular weight form appears to be anti-inflamma- | recombinant humanFGF21(rhFGF21) measuredconcurrently,
+tory.70 Clinical studies with FGF21 analogues have mostly | the reported relative in vitro potency of FGF21 analogues apmeasured levels of high molecular weight adiponectin. In the | pears to be comparable and in the low nanomolar range.83–85
+context of MASH, low levels of adiponectin are known to be | The potency of efruxifermin and pegozafermin, as agonists of
+associated with insulin resistance, and with steatosis and | FGFR 2c and 3c83,85 relative to rhFGF21, also appears to
+fl |
+necroin ammationoftheliver.Raisedlevelsofadiponectinare | becomparable.
+associatedwithincreasedresponsivenessofadiposetissueto | Thebindingkineticsofefruxifermin(withitsdivalentFGF21
+insulinandwithwhole bodysensitivity toinsulin.Whetherthis | configuration) to recombinant human b-klotho have been
+is a causal relationship remains controversial.9 In the liver, | comparedtomatchingsingleFGF21chainconfigurations.The
+adiponectin appearstopromote oxidation offatandinhibition a of de novo lipogenesis via AMPK- and PPAR -dependent | divalentconfigurationisassociatedwith4-9-foldhigherrateof
+signalling pathways, and exogenous adiponectin has been | association, and 30-40-fold slower rate of dissociation compared to single chain configurations. This translates into
+fi |
+showntoalleviatesteatohepatitis,hepatomegalyand brosisin | 150-300-fold higherbindingaffinity.86
+rodent models of MASH.71 Loss of adiponectin function in- | Thedifferentdesignstrategiesofpegylated,lipidatedorFccreases the susceptibility of mice to acetaminophen-induced | fusion-based FGF21 analogues have extended half-life to
+hepatotoxicity.72 Adiponectin also appears to reduce ethanol- | varying degrees. Critical to measuring half-life in serum is
+73 |
+inducedhepatocyteapoptosisinvitro. | ensuring the immunoassay measures only biologically active
+Adiponectin has also been reported to modulate immune- | drug. In practice this means either the capture or detection
+effector cell function. It suppresses lipopolysaccharide- | antibodymustbespecificforanintactC-terminalFGF21.While
+induced activation of Kupffer cells in vitro via a pathway | this has been confirmed for the assays used to measure peg-
+74 |
+involvingIL-10, STAT-3,andhemeoxygenase-1.Ithasbeen | belfermin87 and efruxifermin,88 it has not been confirmed for
+reportedtoshiftdifferentiationofmonocytestothepro-repair, | NN0499,pegozaferminandBOS-580.Withthiscaveatinmind,
+anti-inflammatory phenotype of M2-like macrophages and | the published half-lives for efruxifermin and pegozafermin are
+suppress pro-inflammatory M1-like macrophages,75 with inhi- | approximately 3 days,68,85 and about 5 days for NN0499,89
+bition of MCP-1 expression and macrophage infiltration asso- | supporting sustained pharmacodynamic activity during their
+ciated with diet-induced liver inflammation.76 Adiponectin has | QW dosing regimens in phase II studies. The half-life of pegalsobeenreported toblock activationofHSCsbyleptin.77 | belfermin was reported to be about 1 day, reflecting a less
+In summary, current knowledge is insufficient to enable | effective design for preventing cleavage of the C-terminus,
+estimation of the extent to which the therapeutic effects of | which would not have sustained pharmacodynamic activity
+FGF21analoguesaremediatedbyadiponectin,despiteseveral | duringtheQWintervalusedforphaseII.ForBOS-580,thehalfFGF21 analogues being associated with substantial increases | lifeisreportedtobe21days,21withdosingintervalsofupto1
+in high-molecular weight adiponectin in patients with type 2 | month beingevaluatedcurrently.
+diabetesand/orMASH. | A second pharmacokinetic characteristic potentially influ-
+| encing the pharmacodynamic activity of FGF21 analogues is
+FGF21 analogues | exposure in the liver and peripheral compartments. Reducing
+The main factor limiting the use of native FGF21 is its short | flux of fat in the liver depends not only on inhibiting de novo
+circulating half-life (30 min to 2 hours).78 This is partly due to | lipogenesis, but also on inhibiting adipose tissue lipolysis.90
+renal clearance because of its moderate molecular size, but | Adiponectin level in serum is a marker of activation of
+largelyduetoinactivation.FGF21issusceptibletocleavageof | FGFR1c, the predominantly expressed receptor of FGF21 in
+the C-terminal domain by an endopeptidase, FAP (fibroblast | adipose tissue,91 which isanindicator ofperipheral exposure.
+activating protein), which removes the last 10 amino acids, | The maximal increase for adiponectin over baseline with the
+drastically reducing binding to the coreceptor b-klotho.79,80 | pegylated FGF21 analogue pegbelfermin was reported to be
+Notably, FAP is highly expressed in the livers of patients with | about 40-50% after dosing 30 mg QD for 14 days.87 When
+MASH.81,82 As such, engineering of FGF21 analogues to in- | dosed at 10-40 mg QW for up to 48 weeks, the maximal increase plasma half-life has been a prerequisite to study the | crease ranged from 25% to 50%.17 The magnitude of these
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+increases was smaller than reported for Fc-FGF21 analogues: with efruxifermin than with placebo: 25%, 53%, and 67% of
+efruxifermin (90-100% for 50 mg QW)13,15 and BOS-580 patients treated by efruxifermin 28 mg, 50 mg and 70 mg,
+(103%, 300 mg QM).21 The smaller increases in adiponectin respectively, vs. 5% in the placebo group.15 In the subsequent
+for pegbelfermin compared to Fc-FGF21 analogues suggest phase IIb study, efruxifermin demonstrated a comparable effect
+less peripheral exposure. This may be ascribed to the con- on liver fat reduction (Fig. 2). Efruxifermin also signiﬁcantly
+centration of pegbelfermin in the liver, a phenomenon observed improved liver histology and met its histological endpoints in
+with pegylated insulin.92 The reported increase in adiponectin phase IIb by reference to paired baseline biopsies (Fig. 2).13
+elicited by pegozafermin at the highest dose evaluated, 30 mg Both the phase IIa and IIb trials reported several additional
+QW, was approximately 30%,16 intermediate between peg- beneﬁts including improved lipid proﬁles and glycaemic control
+belfermin and the Fc-FGF21 analogues, suggesting some (Fig. 2) arising from increased sensitivity to insulin in patients
+concentration in the liver, but less than for pegbelfermin. with or without type 2 diabetes, as well as a trend to weight loss
+with 50 mg and unchanged weight with 28 mg efruxifermin.13
+Comparison of primary pharmacology and Efruxifermin (50 mg) has also been studied in 30 patients
+pharmacodynamics of FGF21 analogues with an FGF- with MASH and biopsy-conﬁrmed compensated cirrhosis.14
+After 16 weeks of treatment, improvements in serum bio-19 analogue
+markers of ﬁbrosis (ELF and Pro-C3) and liver injury (FAST)
+One recombinant human FGF19 (rhFGF19) analogue, NGM282, were noted compared to placebo. This pattern was consistent
+has been extensively evaluated in MASH. Native human FGF19 with histopathological results for a subset of patients who
+signals through a coreceptor complex of b-klotho with one of consented to end of treatment biopsies. Fifty eight percent of
+FGFR1c, 2c, 3c or 4. Because somatic mutations in FGFR4 are those treated with efruxifermin (7 of 12) had either an
+associated with hepatocellular cancer, FGF19 was engineered improvement of ﬁbrosis or resolution of MASH, vs. 0% in a
+to eliminate activation of the tumorigenic STAT3 signalling subset of the placebo group (0 of 5).14 A phase IIb trial
+pathway downstream of FGFR4,93–95 while retaining signalling (SYMMETRY) is currently ongoing and aims to conﬁrm the
+through FGFR4 which modulates bile acid metabolism. The ability of efruxifermin to reduce ﬁbrosis in patients with MASH
+resulting rhFGF19, aldafermin, appears to activate coreceptor and compensated cirrhosis (NCT05039450). Encouraging recomplexes of FGFR1c or 4 with b-klotho. Its potency against sults from the 36-week paired liver biopsy data have
+coreceptor complexes with FGFR2c and 3c has not been re- been reported.125
+ported. Aldafermin reduces insulin resistance and lowers blood Subsequently a phase III program has been initiated. It inglucose in preclinical models of type 2 diabetes, which has cludes three studies: 1) SYNCHRONY-HISTOLOGY to evaluate
+been ascribed to activation of FGFR1c.96 However, these ef- two doses of efruxifermin (28 mg and 50 mg) based on the prifects have not been observed in patients with type 2 diamary endpoint of >−1 stage improvement in ﬁbrosis AND resolu-betes.95 Activation of the coreceptor complex of b-klotho with tion of MASH in patients with MASH and ﬁbrosis stage F2 or F3;
+FGFR4 profoundly suppresses expression of cytochrome P450 2) SYNCHRONY-REAL-WORLD to assess the safety and toler-
+7A1,97 a key regulatory enzyme of the metabolism of choles- ability of efruxifermin based on non-invasive biomarkers in paterol to bile acids. Consequently, although aldafermin dosed at tients with MASLD/MASH; 3) SYNCHRONY-OUTCOMES to
+up to 6 mg QD to patients with MASH reduced liver steatosis assess the progression to liver-related and all cause outcomes in
+and resolved MASH,98 it was associated with substantial in- patients with compensated cirrhosis due to MASH.
+creases in low-density lipoprotein-cholesterol (LDL-c). This
+contrasts with FGF21 analogues which do not activate b-klo- Pegozafermin (formerly BIO89-100)
+tho/FGFR4 in humans and resolve MASH without increasing Pegozafermin is a long-acting glyco-pegylated recombinant
+LDL-c.13,16,21 FGF21 analogue, which is also being developed for MASH
+and ﬁbrosis.
+Evidence from clinical trials Pegozafermin has been associated with signiﬁcant liver fat
+content reduction, as assessed by MRI-PDFF, both in theLate development drug candidates
+phase Ib/IIa trial (81 patients with MASLD; 12-week treatment)
+Efruxifermin (formerly AKR-001, AMG 876) and phase IIb trial (ENLIVEN, 222 patients with MASH [F2/F3];
+Efruxifermin is a long-acting Fc-FGF21 fusion protein being 24-week treatment). In the phase Ib/IIa trial, the LS mean
+developed for MASH and ﬁbrosis. relative changes from baseline in liver fat content vs. placebo
+Efruxifermin substantially reduced liver fat content in clinical were -46.7% for 3 mg once weekly, -59.4% for 9 mg once
+trials, as assessed by MRI-proton density fat fraction (MRI- weekly, -45.9 for 18 mg once weekly, -70.2% for 27 mg once
+PDFF), both in the phase IIa BALANCED study (80 patients with weekly, -53.0% for 18 mg once every 2 weeks, and -60.2% for
+MASH [F1-F3]; 16-week treatment), and the phase IIb HAR- 36 mg once every 2 weeks.99 In the subsequent phase IIb trial,
+MONY study (128 patients with MASH [F2/F3]; 24-week treat- pegozafermin demonstrated a consistent effect on liver fat
+ment). In the phase IIa study, the least-square (LS) mean reduction (Fig. 2).16 Pegozafermin also met its histological
+relative percent changes from baseline to week 12 in liver fat endpoints in its phase IIb study with paired baseline liver bicontent were −63.2%, −70.9% and −72.3% in the 28 mg, opsies (Fig. 2).16
+50 mg and 70 mg groups dosed once weekly, respectively, and Given the positive phase IIb results, a registration phase III
+-0.3% in the placebo group.15 The percentage of patients with trial is underway to conﬁrm the efﬁcacy and safety of pegonormalisation of liver fat content (<−5%) was signiﬁcantly higher zafermin in patients with MASH and ﬁbrosis.
+566 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+increases was smaller than reported for Fc-FGF21 analogues: | with efruxifermin than with placebo: 25%, 53%, and 67% of
+efruxifermin (90-100% for 50 mg QW)13,15 and BOS-580 | patients treated by efruxifermin 28 mg, 50 mg and 70 mg,
+(103%, 300 mg QM).21 The smaller increases in adiponectin | respectively,vs.5%intheplacebogroup.15Inthesubsequent
+for pegbelfermin compared to Fc-FGF21 analogues suggest | phaseIIbstudy,efruxifermindemonstratedacomparableeffect
+less peripheral exposure. This may be ascribed to the con- | on liver fat reduction (Fig. 2). Efruxifermin also significantly
+centrationofpegbelferminintheliver,aphenomenonobserved | improved liver histology and met its histological endpoints in
+with pegylated insulin.92 The reported increase in adiponectin | phaseIIbbyreferencetopaired baselinebiopsies (Fig.2).13
+elicitedbypegozaferminatthehighestdoseevaluated,30mg | Both the phase IIa and IIb trials reported several additional
+QW, was approximately 30%,16 intermediate between peg- | benefitsincludingimprovedlipidprofilesandglycaemiccontrol
+belfermin and the Fc-FGF21 analogues, suggesting some | (Fig. 2) arising from increased sensitivity to insulin in patients
+concentration intheliver,butlessthanforpegbelfermin. | withorwithouttype2diabetes,aswellasatrendtoweightloss
+| with 50mg andunchangedweightwith28mgefruxifermin.13
+Comparisonofprimary pharmacologyand | Efruxifermin (50 mg) has also been studied in 30 patients
+pharmacodynamics ofFGF21analogueswithanFGF- | with MASH and biopsy-confirmed compensated cirrhosis.14
+19analogue | After 16 weeks of treatment, improvements in serum bio-
+| markers of fibrosis (ELF and Pro-C3) and liver injury (FAST)
+OnerecombinanthumanFGF19(rhFGF19)analogue,NGM282, | werenotedcomparedtoplacebo.Thispatternwasconsistent
+hasbeenextensivelyevaluatedinMASH.NativehumanFGF19 | with histopathological results for a subset of patients who
+signals through a coreceptor complex of b-klotho with one of | consented to end of treatment biopsies. Fifty eight percent of
+FGFR1c,2c,3cor4.BecausesomaticmutationsinFGFR4are | those treated with efruxifermin (7 of 12) had either an
+associatedwithhepatocellularcancer,FGF19wasengineered | improvement of fibrosis or resolution of MASH, vs. 0% in a
+to eliminate activation of the tumorigenic STAT3 signalling – | subset of the placebo group (0 of 5).14 A phase IIb trial
+pathwaydownstream ofFGFR4,93 95 while retainingsignalling | (SYMMETRY) is currently ongoing and aims to confirm the
+through FGFR4 which modulates bile acid metabolism. The | ability of efruxiferminto reducefibrosisinpatients withMASH
+resulting rhFGF19, aldafermin, appears to activate coreceptor | and compensated cirrhosis (NCT05039450). Encouraging recomplexes of FGFR1c or 4 with b-klotho. Its potency against | sults from the 36-week paired liver biopsy data have
+coreceptor complexes with FGFR2c and 3c has not been re- | beenreported.125
+ported.Aldaferminreducesinsulinresistanceandlowersblood | Subsequently a phase III program has been initiated. It inglucose in preclinical models of type 2 diabetes, which has | cludesthreestudies:1)SYNCHRONY-HISTOLOGYtoevaluate
+been ascribed to activation of FGFR1c.96 However, these ef- | twodosesofefruxifermin(28mgand50mg)basedontheprifects have not been observed in patients with type 2 dia- | maryendpointof>1stageimprovementinfibrosisANDresolu-
+95 | −
+betes. Activationofthecoreceptorcomplexofb-klothowith | tionofMASHinpatientswithMASHandfibrosisstageF2orF3;
+FGFR4profoundlysuppressesexpressionofcytochromeP450 | 2)SYNCHRONY-REAL-WORLDtoassessthesafetyandtoler-
+7A1,97 a key regulatory enzyme of the metabolism of choles- | abilityofefruxiferminbasedonnon-invasivebiomarkersinpateroltobileacids.Consequently,althoughaldafermindosedat | tients with MASLD/MASH; 3) SYNCHRONY-OUTCOMES to
+up to 6 mg QD to patients with MASH reduced liver steatosis | assesstheprogressiontoliver-relatedandallcauseoutcomesin
+and resolved MASH,98 it was associated with substantial in- | patientswithcompensatedcirrhosisduetoMASH.
+creases in low-density lipoprotein-cholesterol (LDL-c). This |
+b |
+contrasts with FGF21 analogues which do not activate -klo- | Pegozafermin (formerly BIO89-100)
+tho/FGFR4 in humans and resolve MASH without increasing | Pegozafermin is a long-acting glyco-pegylated recombinant
+13,16,21 |
+LDL-c. | FGF21 analogue, which is also being developed for MASH
+| andfibrosis.
+Evidence from clinical trials | Pegozafermin has been associated with significant liver fat
+Latedevelopmentdrugcandidates | content reduction, as assessed by MRI-PDFF, both in the
+| phaseIb/IIatrial(81patientswithMASLD;12-weektreatment)
+Efruxifermin (formerlyAKR-001,AMG876) | andphaseIIbtrial(ENLIVEN,222patientswithMASH[F2/F3];
+Efruxifermin is a long-acting Fc-FGF21 fusion protein being | 24-week treatment). In the phase Ib/IIa trial, the LS mean
+developedforMASHandfibrosis. | relative changes from baseline in liver fat content vs. placebo
+Efruxiferminsubstantiallyreducedliverfatcontentinclinical | were -46.7% for 3 mg once weekly, -59.4% for 9 mg once
+trials, as assessed by MRI-proton density fat fraction (MRI- | weekly, -45.9 for 18 mg once weekly, -70.2% for 27 mg once
+PDFF),bothinthephaseIIaBALANCEDstudy(80patientswith | weekly,-53.0%for18mgonceevery2weeks,and-60.2%for
+MASH [F1-F3]; 16-week treatment), and the phase IIb HAR- | 36mgonceevery2weeks.99InthesubsequentphaseIIbtrial,
+MONY study(128patients withMASH[F2/F3];24-week treat- | pegozafermin demonstrated a consistent effect on liver fat
+ment). In the phase IIa study, the least-square (LS) mean | reduction (Fig. 2).16 Pegozafermin also met its histological
+relative percent changes from baseline to week 12 in liver fat | endpoints in its phase IIb study with paired baseline liver bicontent were −63.2%, −70.9% and −72.3% in the 28 mg, | opsies(Fig.2).16
+50mgand70mggroupsdosedonceweekly,respectively,and | Given the positive phase IIb results, a registration phase III
+-0.3%intheplacebogroup.15Thepercentageofpatientswith | trial is underway to confirm the efficacy and safety of pegonormalisationofliverfatcontent(< −5%)wassignificantlyhigher | zafermin inpatientswithMASHandfibrosis.
+566 JournalofHepatology,Septem | ber2024.vol.81j562–576
+[/TABLE]
+
+======================== PAGE 6 [text_layer] ========================
+Thematic Miniseries
+EfruxiferminEfruxiferminEfruxifermin PegozaferminPegozaferminPegozafermin BOS-580BOS-580BOS-580
+(AKR-001)(AKR-001)(AKR-001) (BIO89-100)(BIO89-100)(BIO89-100) (LLF580)(LLF580)(LLF580)
+Structure
+Molecular weight (per mol FGF21) 92 kDa (4 kDa) 40 kDa (40 kDa) 90-95 kDa (45-48 kDa)
+In vitro FGFR agonism 1c/2c/3c 1c/2c/3c 1c/2c/3c
+Apparent target tissue(s) Liver, adipose, pancreas Liver, adipose, pancreas Liver, adipose, pancreas
+T1/2 anolog (intact C-term) * 3-3.5 days 2.5-4 days 21 days
+Pharmaceutical company Akero Therapeutics 89 Bio Boston Pharmaceuticals
+Clinical development status Phase 3 Phase 3 Phase 2
+Drug administration Subcutaneous injection Subcutaneous injection Subcutaneous injection
+Once weekly Once weekly or every 2 weeks Once monthly
+Latest study results Phase 2b-24 weeks of treatment Phase 2b-24 weeks of treatment Phase 2a-Part A-12 weeks of treatment
+Liver histology
+55 55
+45 45
+35 35 39%* 41%* responders
+of responders≥1 Stage improvement
+25 of 25 in fibrosis with no 26%* 27%* N/A
+worsening of MASH 22%
+15 15 20% Percentage Percentage
+5 5 7%
+15 mg Pego 30 mg Pego 44 mg
+QW QW Q2W -5 (NPlacebo= 41) EFX(N =2838)mg EFX(N =5034)mg -5 (NPlacebo= 61) Pego(N = 14) (N = 66) (N = 51)
+100 100
+90 90
+80 80
+70 76%* 70
+60 responders 60 responders
+MASH resolution of 50 of 50
+no worsening N/A
+47%* 40
+ﬁbrosis
+30 37%*
+30 Percentage 40 20 of Percentage 20 23%* 26%*
+10 15% 10 2%
+0
+0 Placebo Pego 15 mg Pego 30 mg Pego 44 mg Placebo EFX 28 mg EFX 50 mg
+(N = 61) QW QW Q2W (N = 41) (N = 38) (N = 34)
+(N = 14) (N = 66) (N = 51)
+55 55
+45 45
+41%* 35 35 responders
+of responders≥1 Stage Improvement
+of 25 29%*in Fibrosis AND MASH 25 N/A
+resolution 20%*
+15 15% 15 Percentage 14%* Percentage
+5 5 0%
+5%
+15 mg Pego 30 mg Pego 44 mg
+QW QW Q2W -5 (NPlacebo= 41) EFX(N =2838)mg EFX(N =5034)mg -5 (NPlacebo= 61) Pego(N = 14) (N = 66) (N = 51)
+MRI-PDFF
+Placebo EFX 28 mg EFX 50 mg Placebo Pego 15 mg Pego 30 mg Pego 44 mg
+(N = 42) (N = 38) (N = 35) (N = 61) QW QW Q2W
+(N = 14) (N = 66) (N = 51) 0
+-6% 0 -5%
+-10 change -10 LS mean percent change from baseline
+-20 -20 change -27% Placebo = -1.1% (n = 30)
+Relative liver fat BOS 75 mg Q4W = -20.2% (n = 8) * -30 percent -30
+content reduction BOS 75 mg Q2W = -62.4% (n = 12) * percent
+-40 -40 -42%* BOS 150 mg Q4W = -56.9% (n = 10) * relative -48%* BOS 150 mg Q2W = -61.0% (n = 12) * -50 -52%* Relative -50 BOS 300 mg Q4W = -59.6% (n = 11) mean *
+LS -60 -64%* -60
+-70 -70
+Placebo EFX 28 mg EFX 50 mg Placebo Pego 15 mg Pego 30 mg Pego 44 mg
+(N = 42) (N = 38) (N = 35) (N = 61) QW QW Q2W
+(N = 14) (N = 66) (N = 51)
+0 0
+-2 -2% -2 -2% LS mean change from baseline
+-4 -4 -5% Placebo = -1.1 (n = 30)
+(%) -6 Absolute liver fat (%) -6
+content reduction -8 -9%* -8 -8%* -8%* BOSBOS7575mgmgQ2WQ4W==-13.7-4.6 (n(n == 8)12)* * change -10 -11%* change -10 BOS 150 mg Q4W = -12.0 (n = 10) *
+Alsolute -12-14 Alsolute -12-14 BOSBOS 150300 mgmg Q2WQ4W == -13.0-13.6 (n(n == 12)11) **
+-16 -16
+-18 -18
+-20 -20
+Journal of Hepatology, September 2024. vol. 81 j 562–576 567
+[TABLE 1]
+EEEfffrrruuuxxxiiifffeeerrrmmmiiinnn PPPeeegggooozzzaaafffeeerrrmmmiiinnn BBBOOOSSS---555888000 (((AAAKKKRRR---000000111))) (((BBBIIIOOO888999---111000000))) (((LLLLLLFFF555888000)))
+Structure
+Molecular weight (per mol FGF21) 92 kDa (4 kDa) 40 kDa (40 kDa) 90-95 kDa (45-48 kDa)
+In vitro FGFR agonism 1c/2c/3c 1c/2c/3c 1c/2c/3c
+Apparent target tissue(s) Liver,adipose, pancreas Liver, adipose, pancreas Liver, adipose, pancreas
+T 1/2 anolog (intact C-term) * 3-3.5 days 2.5-4 days 21 days
+Pharmaceutical company AkeroTherapeutics 89 Bio Boston Pharmaceuticals
+Clinical development status Phase 3 Phase 3 Phase 2
+Drug administration Subcutaneous injection Subcutaneous injection Subcutaneous injection Once weekly Once weekly or every 2 weeks Once monthly
+Latest study results Phase 2b-24 weeks of treatment Phase 2b-24 weeks of treatment Phase 2a-Part A-12weeks of treatment
+Liver histology
+55 55 srednopser 45 45 srednopser 35 39%* 41%* 35 fo ≥1 Stage improvement 26%* 27%* 22% egatnecreP in fibrosis with no 25 25 N/A worsening of MASH fo egatnecreP 15 20% 15 7% 5 5 Placebo Pego 15 mg Pego 30 mg Pego 44 mg (N = 61) QW QW Q2W (N = 14) (N = 66) (N = 51) -5 (P Nla =c e 4b 1o ) EF (NX =2 8 3 8m )g EF (NX =5 0 3 4m )g -5
+100 100 90 90 80 srednopser srednopser 80 70 76%* 70 60 60 MASH resolution 50 no worsening of N/A fibrosis 40 47%* fo egatnecreP fo egatnecreP 50 40 30 37%* 30 20 23%* 26%* 20 10 15% 2% 10 0 Placebo EFX 28 mg EFX 50 mg (N = 41) (N = 38) (N = 34) 0 Placebo Pego 15 mg Pego 30 mg Pego 44 mg (N = 61) QW QW Q2W (N = 14) (N = 66) (N = 51)
+55 55 srednopser 45 45 srednopser 35 41%* 35 fo ≥1 Stage Improvement egatnecreP in Fibrosis AND MASH 25 29%* 25 N/A fo 20%* resolution egatnecreP 15% 15 15 14%* 5 5 5% 0% Placebo Pego 15 mg Pego 30 mg Pego 44 mg (N = 61) QW QW Q2W (N = 14) (N = 66) (N = 51) -5 -5 Placebo EFX 28 mg EFX 50 mg (N = 41) (N = 38) (N = 34)
+MRI-PDFF
+Placebo EFX 28 mg EFX 50 mg Placebo Pego 15 mg Pego 30 mg Pego 44 mg (N = 42) (N = 38) (N = 35) (N = 61) QW QW Q2W 0 -6% -10 egnahc (N = 14) (N = 66) (N = 51) -5% 0 -10 LS mean percent change from baseline egnahc -20 Placebo = -1.1% (n = 30) tnecrep -27% -20 -30 BOS 75 mg Q4W = -20.2% (n = 8) * BOS 75 mg Q2W = -62.4% (n = 12) * -40 BOS 150 mg Q4W = -56.9% (n = 10) * evitaler -42%* tnecrep evitaleR Relative liver fat content reduction -30 -40 -50 -52%* B BO OS S 1 35 00 0 m mg g Q Q2 4W W = = - -6 51 9. .0 6% % ( (n n = = 1 12 1) ) * * naem -48%* -50 -60 -64%* SL -60 -70 -70
+Placebo Placebo Pego 15 mg Pego 30 mg Pego 44 mg EFX 28 mg EFX 50 mg (N = 42) (N = 61) QW QW Q2W (N = 38) (N = 35) (N = 14) (N = 66) (N = 51) 0 0 -2 -2% LS mean change from baseline -2 -2% -4 -5% Placebo = -1.1 (n = 30) cA ob ns to el nu tt e re l div ue cr t if oa nt -- 86 -8%* BB OO SS 7 7 55 m m gg Q Q 24 WW = = - 1-4 3. .6 7 ( (n n = = 8 1) 2 )* * )%( egnahc -8%* )%( egnahc -4 -6 -8 -9%* -10 BOS 150 mg Q4W = -12.0 (n = 10) * -10 -11%* -12 BOS 150 mg Q2W = -13.0 (n = 12) * etuloslA etuloslA -12 -14 BOS 300 mg Q4W = -13.6 (n = 11) * -14 -16 -16 -18 -18 -20 -20
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+EfruxiferminEfruxifermin PegozaferminPegozafermin BOS-580BOS-580
+(AKR-001)(AKR-001) (BIO89-100)(BIO89-100) (LLF580)(LLF580)
+Structure
+60
+50 51%*
+40 responders
+Liver fat content of 30 34%*
+normalization N/A N/A
+20
+Percentage 10
+2%
+0
+Placebo EFX 28 mg EFX 50 mg
+(N = 42) (N = 38) (N = 35)
+Other imaging
+LS mean change from baseline versus placebo (n = 57)
+MRI-cT1 N/A Pego 15 mg QW = -41 (n = 14) N/A
+Pego 30 mg QW = -86 (n = 61) *
+Pego 44 mg Q2W = -64 (n = 49) *
+Other noninvasive parameters
+LS mean change from baseline versus placebo (n = 42) LS mean change from baseline versus placebo (n = 61)
+Pego 15 mg QW = +0.6 (n = 14) N/A EFX 28 mg QW = +0.4 (n = 37)
+Pego 30 mg QW = -0.6 (n = 66) Body Weight (kg) EFX 50 mg QW = -2.3 (n = 36)
+Pego 44 mg Q2W = +0.9 (n = 51)
+Subset of patients with HbA1c ≥6.5% LS mean change from baseline
+Subset of T2DM patients LS mean change from baseline Placebo = 0.0 (n = 30)
+LS mean change from baseline versus placebo (n = 27) Placebo = -0.0 (n = 61) BOS 75 mg Q4W = -0.0 (n = 8)
+HbA1c EFX 28 mgQW = -0.5 (n = 28) * Pego 15 mg QW = -0.2 (n = 14) BOS 75 mg Q2W = 0.0 (n = 12)
+EFX 50 mg QW = -0.6 (n = 27) * Pego 30 mg QW = -0.5 (n = 66) * BOS 150 mg Q4W = -0.2 (n = 8)
+Pego 44 mg Q2W = -0.4 (n = 51) BOS 150 mg Q2W = -0.3 (n = 12)
+BOS 300 mg Q4W = -0.4 (n = 10)
+LS mean percent change from baseline
+LS mean percent change from baseline versus placebo (n = 42) Median percent change from baseline versus placebo (n = 61) Placebo = +7.7% (n = 30)
+Pego 15 mg QW = -5.3% (n = 14) BOS 75 mg Q4W = -1% (n = 8)
+EFX 28 mg QW = -34% (n = 35) *
+75 mg Q2W = -33.5% (n = 12) * 30 mg QW = -21.7% (n = 66) * BOS TG EFX 50 mg QW = -37% (n = 35) BOS 150 mg Q4W = -4.1% (n = 10) * PegoPego 44 mg Q2W = -8.2% (n = 51)
+BOS 150 mg Q2W = -14.8% (n = 12) *
+BOS 300 mg Q4W = -23.2% (n = 11) *
+LS mean percent change from baseline
+LS mean change from baseline versus placebo (n = 42) LS mean percent change from baseline versus placebo (n = 61) Placebo = +14% (n = 30)
+Pego 15 mg QW = -34 % (n = 14) * BOS 75 mg Q4W = -16% (n = 8)
+EFX 28 mg QW = -37% (n =37) *
+BOS 75 mg Q2W = -25% (n = 12) * Pego 30 mg QW = -35 % (n = 66) * AST EFX 50 mg QW = -47% (n = 36) 150 mg Q4W = -31% (n = 10) * * Pego 44 mg Q2W = -29% (n = 51) * BOS
+BOS 150 mg Q2W = -42% (n = 12) *
+BOS 300 mg Q4W = -43% (n = 11) *
+LS mean percent change from baseline
+LS mean change from baseline versus placebo (n = 42) LS mean percent change from baseline versus placebo (n = 61) Placebo = +8%
+Pego 15 mg QW = -33 % (n = 14) * BOS 75 mg Q4W = -24% (n = 8) *
+EFX 28 mg QW = -34% (n = 35) *
+BOS 75 mg Q2W = -33% (n = 12) * Pego 30 mg QW = -37 % (n = 66) * ALT EFX 50 mg QW = -43% (n = 35) 150 mg Q4W = -25% (n = 10) * * Pego 44 mg Q2W = -27% (n = 51) * BOS
+BOS 150 mg Q2W = -46% (n = 12) *
+BOS 300 mg Q4W = -45% (n = 11) *
+LS mean change from baseline versus placebo (n = 42) LS mean change from baseline versus placebo (n = 61)
+FibroScan LSM EFX 28 mg QW = -1.9 (n = 38) * PegoPego3015mgmgQWQW==-3.9-2.2(n(n==66)14)* N/A
+EFX 50 mg QW = -3.6 (n = 36) * Pego 44 mg Q2W = -3.1 (n = 51) *
+LS mean percent change from baseline
+LS meanpercent change from baseline versus placebo (n = 40) LS mean percent change from baseline versus placebo (n = 61) Placebo = -5.2% (n = 29)
+BOS 75 mg Q4W = -15.8% (n = 7)
+EFX 28 mg QW = -27.1% (n = 37) * Pego 15 mg QW = -11.8% (n = 14)
+BOS 75 mg Q2W = -18.8% (n = 12) * Pro-C3
+EFX 50 mg QW = -27.4% (n = 35) * Pego 30 mg QW = -24.5% (n = 66) * BOS 150 mg Q4W = -11.2% (n = 10)
+Pego 44 mg Q2W = -23.7% (n = 51) * BOS 150 mg Q2W = -29.7% (n = 12) *
+BOS 300 mg Q4W = -31.0% (n = 10) *
+LS mean change from baseline versus placebo (n = 42) LS mean from baseline versus placebo (n = 61)
+EFX 28 mg QW = -0.7 (n = 37) * Pego 15 mg QW = -0.5 (n = 14) * N/A
+ELF EFX 50 mgQW = -0.8 (n = 34) * Pego 30 mg QW = -0.5 (n = 66) *
+Pego 44 mg Q2W = -0.5 (n = 51) *
+LS mean percent change from baseline versus placebo (n = 42) LS mean percent change from baseline versus placebo (n = 61)
+EFX 28 mg QW = +34.0% (n = 36) * Pego 15 mg QW = +27.8% (n = 14) N/A
+Adiponectin EFX 50 mg QW = +80.8% (n = 33) * Pego 30 mg QW = +3702 % (n = 66) *
+Pego 44 mg Q2W = +34.8% (n = 51) *
+*Statistically significant : p value <0.005
+*Efruxifermin half life: based on immunoassay which only recognizes intact C-terminal, Pegozafermin half life: species being measured has not been disclosed, BOS-580 half life: species being measured has not been disclosed.
+Fig. 2. Comparison of FGF21 analogues in advanced phase clinical trials. *Efruxifermin half-life: based on immunoassay which only recognises intact C-terminal,
+Pegozafermin half-life: species being measured has not been disclosed, BOS-580 half-life: species being measured has not been disclosed.
+In parallel, 89-BIO is developing pegozafermin for the signiﬁcant reductions in the primary endpoint of relative change
+treatment of severe hypertriglyceridemia. In a phase II trial in TG from baseline compared to placebo. A phase III trial
+(ENTRIGUE) including 85 patients with serum TG levels be- (ENTRUST) to conﬁrm the efﬁcacy of pegozafermin for TG
+tween 500–2,000 mg/dl, pegozafermin led to statistically reduction started in Q2 2023 (NCT05852431).
+568 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+60 srednopser 50 51%* 40 Liver fat content 30 34%* fo normalization N/A N/A egatnecreP 20 10 2% 0 Placebo EFX 28 mg EFX 50 mg (N = 42) (N = 38) (N = 35)
+Other imaging
+LS mean change from baseline versus placebo (n = 57) MRI-cT1 N/A Pego 15 mg QW = -41 (n = 14) N/A Pego 30 mg QW = -86 (n = 61) *
+[/TABLE]
+[TABLE 2]
+Other noninvasive parameters
+LS mean change from baseline versus placebo (n = 42) LS mean change from baseline versus placebo (n = 61) Body Weight (kg) E EF FX X 2 58 0 m mg g QQ WW == -+ 20 .3.4 ( n(n = = 3 3 67 )) PP P ee e gg g oo o 4 1 3 45 0 m m m gg g Q Q Q 2W W W = = = + - +00 0.. 6 .6 9 ( ( n (n n = = = 6 1 564 1)) ) N/A
+Subset of patients with HbA1c ≥6.5% LS mean change from baseline Subset of T2DM patients LS mean change from baseline Placebo = 0.0 (n = 30) LS mean change from baseline versus placebo (n = 27) Placebo = -0.0 (n = 61) BOS 75 mg Q4W = -0.0 (n = 8) HbA1c EFX 28 mgQW = -0.5 (n = 28) * Pego 15 mg QW = -0.2 (n = 14) BOS 75 mg Q2W = 0.0 (n = 12) EFX 50 mg QW = -0.6 (n = 27) * Pego 30 mg QW = -0.5 (n = 66) * BOS 150 mg Q4W = -0.2 (n = 8) Pego 44 mg Q2W = -0.4 (n = 51) BOS 150 mg Q2W = -0.3 (n = 12)
+[/TABLE]
+[TABLE 3]
+LS mean percent change from baseline LS mean percent change from baseline versus placebo (n = 42) Median percent change from baseline versus placebo (n = 61) Placebo = +7.7% (n = 30) TG E EF FX X 2 58 0 m mg g Q QW W = = - -3 34 7% % ( (n n = = 3 35 5) ) * * P PP e ege gog o o 3 4 01 4 5 m m m g g g Q Q Q W 2W W = = - =2 - 1 -5 8.. 73 .2%% % (( n (n n == = 61 564 1)) )* B BO OB S SO 7 1S 5 5 7 m 05 g m m Q gg 2 Q Q W 44 W =W - = 3= 3 - 4- .1 5 .1% % % ( ( n n (n = = = 8 1 1) 2 0) )* BOS 150 mg Q2W = -14.8% (n = 12) * BOS 300 mg Q4W = -23.2% (n = 11) *
+LS mean percent change from baseline LS mean change from baseline versus placebo (n = 42) LS mean percent change from baseline versus placebo (n = 61) Placebo = +14% (n = 30) AST EE FF XX 52 08 mm gg QQ WW == -- 43 77 %% (( nn == 3 37 6) ) * * PP P ee e gg g oo o 41 3 45 0 mm m gg g QQ Q 2W W W = = = - - 3 3 -24 5 9 % % % ( ( (n n n = = = 1 6 54 6 1) ) ) * * * BB OB O SO S S 17 5 57 0 5 m m m g g g Q Q Q 2 4W4 WW = = = - -2 3- 51 1%6 %% ( (n n( n = = = 1 1 28 0)) ) * * BOS 150 mg Q2W = -42% (n = 12) *
+[/TABLE]
+[TABLE 4]
+LS mean percent change from baseline LS mean change from baseline versus placebo (n = 42) LS mean percent change from baseline versus placebo (n = 61) Placebo = +8% ALT E EF FX X 2 58 0 m mg g Q QW W = = - -3 44 3% % ( (n n = = 3 35 5) ) * * PP P ee e gg g oo o 41 3 45 0 mm m gg g QQ Q 2W W W = = = - - 3 3 -23 7 7 % % % ( ( (n n n = = = 1 6 54 6 1) ) ) * * * BBB OOO SSS 17 57 5 05 m mm g gg Q QQ 2 44 W WW = == - -- 3 22 3 54 % %% ( (( n nn = == 1 18 2 0) ) ) * * * BOS 150 mg Q2W = -46% (n = 12) * BOS 300 mg Q4W = -45% (n = 11) *
+LS mean change from baseline versus placebo (n = 42) LS mean change from baseline versus placebo (n = 61) FibroScan LSM EFX 28 mg QW = -1.9 (n = 38) * PP ee gg oo 3 1 05 m m gg Q Q WW = = - 3-2 .9.2 ( n(n = = 6 1 64 ) ) * N/A EFX 50 mg QW = -3.6 (n = 36) * Pego 44 mg Q2W = -3.1 (n = 51) *
+LS mean percent change from baseline LS meanpercent change from baseline versus placebo (n = 40) LS mean percent change from baseline versus placebo (n = 61) Placebo = -5.2% (n = 29) Pro-C3 E EF FX X 2 58 0 m mg g Q QW W = = - -2 27 7. .1 4% % ( (n n = = 3 37 5) ) * * PP ee gg oo 3 1 05 m m gg Q Q WW = = - 2-1 41 .5.8 %% ( n(n = = 6 1 64 ) ) * B BB O OO S SS 7 1 5 57 05 m mm g gg Q QQ 2W 44 WW = == - 1 -- 8 11 . 15 8 .. % 28 %% ( n (( nn = == 1 2 17 ) 0) )* Pego 44 mg Q2W = -23.7% (n = 51) * BOS 150 mg Q2W = -29.7% (n = 12) * BOS 300 mg Q4W = -31.0% (n = 10) *
+LS mean change from baseline versus placebo (n = 42) LS mean from baseline versus placebo (n= 61) EFX 28 mg QW = -0.7 (n = 37) * Pego 15 mg QW = -0.5 (n = 14) * N/A ELF EFX 50 mgQW = -0.8 (n = 34) * Pego 30 mg QW = -0.5 (n = 66) *
+[/TABLE]
+
+======================== PAGE 8 [text_layer] ========================
+Thematic Miniseries
+Early development drug candidates A trend toward reduction of liver fat content was observed in
+both phase IIb trials after 48 weeks of treatment with once
+BOS-580 (formerly LLF580)
+weekly pegbelfermin (FALCON 1, 197 patients with MASH (F3),
+BOS-580 is a long-acting Fc-FGF21 fusion protein, developed
+and FALCON 2, 155 patients with MASH and compenby Boston Pharmaceuticals. A longer half-life has been re- sated cirrhosis).17,103
+ported for BOS-580 than for other FGF-21 analogues, potenPegbelfermin failed to demonstrate statistical signiﬁcance
+tially enabling up to once monthly subcutaneous dosing.21
+on histology endpoints in both phase IIb trials. In FALCON 1,
+However, it is not clear if this half-life refers to intact Cthe percentage of patients with an improvement in ﬁbrosis of at
+termini of the divalent FGF21 chains.
+least one stage without worsening of MASH was 14% to
+BOS-580 signiﬁcantly reduced liver fat content, as assessed
+16.3%, for those treated with 10–40 mg once weekly vs. 8.2%
+by MRI-PDFF, both in the phase I (64 obese patients with mild
+for placebo. The percentage of patients with MASH resolution
+hypertriglyceridemia – 12 weeks of treatment)21 and in part A of
+without worsening of ﬁbrosis was 2% to 8.2% for those treated
+an ongoing phase IIa trial (75 patients with MASLD; 12-week with 10–40 mg once weekly vs. 6.1% for placebo.17 In FALCON
+treatment).
+2, the proportion of patients with cirrhosis who achieved a >−1 In the part A of the phase IIa trial, the LS mean relative changes
+stage improvement in ﬁbrosis without MASH worsening was
+from baseline in liver fat content were -20.2%, -62.4%, -56.9%,
+24.3% to 28.2% for those treated with 10–40 mg once weekly,
+-61.0% and -59.6% in the groups of patients who received BOS- vs. 30.8% for placebo.103
+580 75 mg Q4W, 75 mg Q2W, 150 mg Q4W, 150 mg Q2W and
+In both FALCON 1 and 2 trials, the peak pharmacodynamic
+300 mg (Q4W), respectively, vs. -1.1% for placebo.
+response occurred within the ﬁrst 2-3 months of treatment, as
+In both trials, BOS-580 showed several additional beneﬁts
+indicated by change from baseline for non-invasive markers of
+compared to placebo including reductions in markers of liver
+liver injury and ﬁbrosis, and a marker of FGFR1c activation in
+injury and ﬁbrosis.21
+adipose tissue, adiponectin. After plateauing, the pharmacoPart B of this phase IIa in patients with MASH and ﬁbrosis
+dynamic responses waned such that by 48 weeks they were
+stages F2/F3 is currently ongoing to evaluate the efﬁcacy of
+unchanged relative to baseline. This observation has prompted
+BOS-580 on secondary histological endpoints after 24 weeks
+questions about the sustainability of responses to FGF21 anof treatment (NCT04880031).
+alogues. Tachyphylaxis of response to pegbelfermin did not
+appear to be related to presence of anti-pegbelfermin antiNNC0194 0499
+bodies. When dosed once weekly, the magnitude of peak
+NM0194 0499 is a lipidated FGF21 analogue, developed by
+response for non-invasive markers was markedly smaller for
+Novo Nordisk.
+pegbelfermin compared to either efruxifermin or pegozafermin.
+In a phase I trial (57 obese patients – 12 weeks of treatment),
+This is probably attributable to less effective agonism of
+NN0194 0499 demonstrated beneﬁts on serum lipid proﬁles
+FGF21’s receptors by pegbelfermin, since the pharmacokinetic
+after a 12-week double-blind treatment period.89 Placebohalf-life was approximately 1 day compared to about 3 days for
+adjusted reductions in TGs for the cohorts dosed once
+efruxifermin and pegozafermin. Recently published data for
+weekly with 3, 9, 27 and 60 mg were: 33%, 52%, 61% and
+time courses of non-invasive markers of liver injury and ﬁbrosis,
+48%, respectively. Corresponding placebo-adjusted reas well as adiponectin, appears to show no discernible waning
+ductions in LDL-c were: −7%, 1%, 13% and 20%, respectively. of response over 24 weeks of treatment with efruxifermin.13
+Nevertheless, the potential for tachyphylaxis of response to
+Terminated drug candidates FGF21 analogues should continue to be evaluated in longer
+LY2405319 term studies (>−52 weeks) as part of the phase III programmes.
+As the ﬁrst analogue to enter clinical development, LY2405319,
+developed by Lilly, was the starting point for development of
+FGF21-based drugs.100 However, despite signiﬁcant weight Potential for combination therapy
+loss and favourable changes in serum lipid proﬁles, particularly
+Glucagon-like peptide 1 receptor agonist
+a substantial decrease in TG, LY2405319 was discontinued,
+likely owing to the absence of a robust glycaemic effect and Glucagon-like peptide 1 (GLP1) is an incretin hormone secreted
+hypersensitivity reactions.101 during the postprandial phase by intestinal enterocytes. It
+regulates plasma glucose levels by stimulating pancreatic inPF-05231023 (CVX-343) sulin secretion in response to glucose, while simultaneously
+PF-05231023, developed by Pﬁzer, was the second clinical inhibiting glucagon secretion. Semaglutide is a subcutaneous
+experience for FGF21 analogue therapeutics. Early clinical trials GLP1 receptor agonist (GLP1-RA), developed by Novo Nordisk
+conﬁrmed beneﬁts of this therapeutic class on lipid proﬁles. and approved for the treatment of type 2 diabetes and obesity,
+However, the short half-life of the intact C-termini of the diva- which also reduces risk of cardiovascular disease and slows
+lent FGF21 chains of PF-05231023, resulting in high doses and progression of renal disease, frequent comorbidities of MASH.
+increases in blood pressure and heart rate, likely led to It is currently in clinical development for MASH. A phase IIb
+its discontinuation.56,102 trial, including 320 patients with F1-F3 MASH dosed daily with
+0.4 mg semaglutide subcutaneously for 72 weeks, achieved the
+Pegbelfermin (BMS-986036) primary endpoint of resolution of MASH with no worsening of
+The ﬁrst FGF21 analogue for which results on MASLD/MASH ﬁbrosis together with a positive impact on glycaemic control.104
+were reported was pegbelfermin, discovered by Ambryx and However, it did not signiﬁcantly reduce hepatic ﬁbrosis. Novo
+developed by Bristol Myers Squibb. Nordisk initiated its phase III registration trial (ESSENCE -
+Journal of Hepatology, September 2024. vol. 81 j 562–576 569
+[TABLE 1]
+| Thematic Miniseries
+Earlydevelopmentdrugcandidates | Atrendtowardreductionofliverfatcontentwasobservedin
+| both phase IIb trials after 48 weeks of treatment with once
+BOS-580(formerlyLLF580) | weeklypegbelfermin(FALCON1,197patientswithMASH(F3),
+BOS-580isalong-actingFc-FGF21fusionprotein,developed | and FALCON 2, 155 patients with MASH and compenby Boston Pharmaceuticals. A longer half-life has been re- | satedcirrhosis).17,103
+ported for BOS-580 than for other FGF-21 analogues, poten- | Pegbelfermin failed to demonstrate statistical significance
+tially enabling up to once monthly subcutaneous dosing.21 | on histology endpoints in both phase IIb trials. In FALCON 1,
+However, it is not clear if this half-life refers to intact C- | thepercentageofpatientswithanimprovementinfibrosisofat
+termini ofthedivalent FGF21chains. |
+fi | least one stage without worsening of MASH was 14% to
+BOS-580signi cantlyreducedliverfatcontent,asassessed | 16.3%,forthosetreatedwith10–40mgonceweeklyvs.8.2%
+byMRI-PDFF,bothinthephaseI(64obesepatientswithmild |
+– 21 | for placebo. Thepercentageofpatients withMASHresolution
+hypertriglyceridemia 12weeksoftreatment) andinpartAof | withoutworseningoffibrosiswas2%to8.2%forthosetreated
+an ongoing phase IIa trial (75 patients with MASLD; 12-week | with10–40mgonceweeklyvs.6.1%forplacebo.17InFALCON
+treatment). | 2, the proportion of patients with cirrhosis who achieved a > −1
+InthepartAofthephaseIIatrial,theLSmeanrelativechanges | stage improvement in fibrosis without MASH worsening was
+frombaselineinliverfatcontentwere-20.2%,-62.4%,-56.9%, | 24.3%to28.2%forthosetreatedwith10–40mgonceweekly,
+-61.0%and-59.6%inthegroupsofpatientswhoreceivedBOS- | vs.30.8%forplacebo.103
+58075mgQ4W,75mgQ2W,150mgQ4W,150mgQ2Wand | InbothFALCON1and2trials,thepeakpharmacodynamic
+300mg(Q4W),respectively,vs.-1.1%forplacebo. | responseoccurredwithinthefirst2-3monthsoftreatment,as
+In both trials, BOS-580 showed several additional benefits | indicatedbychangefrombaselinefornon-invasivemarkersof
+compared to placebo including reductions in markers of liver | fi
+fi 21 | liver injury and brosis, and a marker of FGFR1c activation in
+injuryand brosis. | adipose tissue, adiponectin. After plateauing, the pharmacoPart B of this phase IIa in patients with MASH and fibrosis | dynamic responses waned such that by 48 weeks they were
+fi |
+stages F2/F3 is currently ongoing to evaluate the ef cacy of | unchangedrelativetobaseline.Thisobservationhasprompted
+BOS-580 on secondary histological endpoints after 24 weeks | questions about the sustainability of responses to FGF21 anoftreatment(NCT04880031). |
+| alogues. Tachyphylaxis of response to pegbelfermin did not
+| appear to be related to presence of anti-pegbelfermin antiNNC01940499 | bodies. When dosed once weekly, the magnitude of peak
+NM0194 0499 is a lipidated FGF21 analogue, developed by | response for non-invasive markers was markedly smaller for
+NovoNordisk. |
+– | pegbelfermincomparedtoeitherefruxiferminorpegozafermin.
+InaphaseItrial(57obesepatients 12weeksoftreatment), | This is probably attributable to less effective agonism of
+fi fi |
+NN0194 0499 demonstrated bene ts on serum lipid pro les | FGF21’sreceptorsbypegbelfermin,sincethepharmacokinetic
+after a 12-week double-blind treatment period.89 Placebo- | half-lifewasapproximately1daycomparedtoabout3daysfor
+adjusted reductions in TGs for the cohorts dosed once | efruxifermin and pegozafermin. Recently published data for
+weekly with 3, 9, 27 and 60 mg were: 33%, 52%, 61% and | timecoursesofnon-invasivemarkersofliverinjuryandfibrosis,
+48%, respectively. Corresponding placebo-adjusted re- |
+− | aswellasadiponectin,appearstoshownodiscerniblewaning
+ductionsinLDL-cwere: 7%,1%,13%and20%,respectively. | 13
+| of response over 24 weeks of treatment with efruxifermin.
+| Nevertheless, the potential for tachyphylaxis of response to
+Terminated drugcandidates | FGF21 analogues should continue to be evaluated in longer
+LY2405319 | termstudies(> −52weeks)aspartofthephaseIIIprogrammes.
+Asthefirstanaloguetoenterclinicaldevelopment,LY2405319, |
+developed by Lilly, was the starting point for development of |
+FGF21-based drugs.100 However, despite significant weight | Potential for combination therapy
+lossandfavourablechangesinserumlipidprofiles,particularly |
+| Glucagon-like peptide1receptor agonist
+a substantial decrease in TG, LY2405319 was discontinued, |
+likely owing to the absence of a robust glycaemic effect and | Glucagon-likepeptide1(GLP1)isanincretinhormonesecreted
+hypersensitivityreactions.101 | during the postprandial phase by intestinal enterocytes. It
+| regulates plasma glucose levels by stimulating pancreatic inPF-05231023(CVX-343) | sulin secretion in response to glucose, while simultaneously
+PF-05231023, developed by Pfizer, was the second clinical | inhibiting glucagon secretion. Semaglutide is a subcutaneous
+experienceforFGF21analoguetherapeutics.Earlyclinicaltrials | GLP1receptoragonist(GLP1-RA),developedbyNovoNordisk
+confirmed benefits of this therapeutic class on lipid profiles. | andapprovedforthetreatmentoftype2diabetesandobesity,
+However, the short half-life of the intact C-termini of the diva- | which also reduces risk of cardiovascular disease and slows
+lentFGF21chainsofPF-05231023,resultinginhighdosesand | progressionofrenaldisease,frequentcomorbiditiesofMASH.
+increases in blood pressure and heart rate, likely led to | It is currently in clinical development for MASH. A phase IIb
+itsdiscontinuation.56,102 | trial,including320patientswithF1-F3MASHdoseddailywith
+| 0.4mgsemaglutidesubcutaneouslyfor72weeks,achievedthe
+Pegbelfermin(BMS-986036) | primary endpoint of resolution of MASH with no worsening of
+The first FGF21 analogue for which results on MASLD/MASH | fibrosistogetherwithapositiveimpactonglycaemiccontrol.104
+were reported was pegbelfermin, discovered by Ambryx and | However, it did not significantly reduce hepatic fibrosis. Novo
+developedbyBristolMyersSquibb. | Nordisk initiated its phase III registration trial (ESSENCE -
+JournalofHepatology,Septem | ber2024.vol.81j562–576 569
+[/TABLE]
+
+======================== PAGE 9 [text_layer] ========================
+NCT04822181) in 2021, and interim surrogate results are ex- Box 1. Potential alternative disease indications for FGF21 analogues.
+pected in Q2 2024.
+Combining treatment with an FGF21-analogue and GLP1- Other liver diseases:
+RA holds promise since they appear to possess complemenAlcohol-related steatohepatitis
+tary mechanisms, i.e. an insulin sensitiser vs. a secretagogue, Haemochromatosis
+while FGF21 exerts direct effects on hepatocytes and immuneeffector cells resident in the liver, including direct suppression Pulmonary, renal and myocardial ﬁbrosis
+Acute pancreatitis
+of collagen deposition and alleviation of hepatocyte stress. In a Addiction (alcohol, opiates)
+murine model, a novel brain GLP1-R-liver FGF21 axis medi- Chronic kidney diseases
+ating the weight-lowering effect of GLP1-RAs in the presence Lipodystrophies
+of high-carbohydrate diets has recently been described.105 In Myopathies and neuropathies caused by inherited mutations of
+mitochondrial proteins
+this animal study, the absence of liver FGF21 expression was Retinopathy of prematurity
+associated with resistance to liraglutide-induced weight loss, Traumatic brain injury
+despite food intake being reduced by an independent neuroFGF21, ﬁbroblast growth factor 21.
+nally mediated activation of GLP1-R.105
+Several companies have started clinical trials to explore
+the combination of these two therapeutics. Akero Therapeutics initiated a new cohort of patients with MASH, ﬁbrosis F1
+to F3, and type 2 diabetes, in the ongoing SYMMETRY trial to agonism is likely to stimulate hepatic glucose output, the
+assess the safety and efﬁcacy of efruxifermin as an add-on to combination with an FGF21 analogue would potentially inexisting GLP1-RA treatment (SYMMETRY Cohort D).106 After crease peripheral insulin sensitivity, which would result in
+12 weeks of dosing with 50 mg efruxifermin once weekly, as increased glucose uptake by adipose tissue for storage as fat,
+an add-on to GLP1-RA treatment (diabetes-related dosage), while simultaneously preventing its release via lipolysis.
+the LS mean relative percent change from baseline in liver fat
+content was -65% vs. -10% in the GLP1-RA alone group, Alternative disease indications for FGF21
+such that fat content was normalised (i.e. <−5%) in almost 88% analogues (Box 1)
+of efruxifermin+GLP1-RA-treated patients, compared to 10% The essential role of FGF21 in protecting cells against oxidative
+of patients receiving GLP1-RA alone. In addition, the non- and ER stress and suppressing pro-apoptotic signalling, as
+invasive marker of ﬁbrosis, ELF, was signiﬁcantly reduced in well as enabling cells to adapt to changing metabolic demands
+the combination group compared to the GLP1-RA alone by increasing capacity for mitochondrial oxidation and autogroup, suggesting the potential of efruxifermin to accelerate phagy highlights the potential of FGF21 analogues to treat a
+regression of ﬁbrosis when used in addition to a GLP1-RA in number of diseases or disorders associated with these unpatients with MASH. derlying cell stressors.
+Novo Nordisk also initiated a 52-week phase IIb trial to Oxidative stress is a pathogenic driver of diseases/inherited
+assess the efﬁcacy and safety of NNC0194 0499 as mono- disorders of the retina with its very high demand for energy and
+therapy or as combination therapy with semaglutide in patients near complete depletion of oxygen across the arteriovenous
+with MASH and ﬁbrosis stages F2 to F4 (NCT05016882). circulation. Administration of FGF21 has been reported to
+ameliorate retinopathy of prematurity, which is associated with
+Thyroid hormone receptor b agonist inherited mutations in the rhodopsin gene and is caused by
+In the setting of lipotoxicity, hepatic thyroid function, mediated excessive exposure of the developing eye of premature infants
+by THR-b, is disrupted, impacting lipoprotein metabolism and to oxygen. Myopathies caused by inherited mutations of
+fatty acid oxidation in the liver. Targeting hepatic THR-b mitochondrial proteins are associated with chronic oxidative
+selectively modulates metabolic pathways in the liver without stress, and carriers of such genetic variants characteristically
+cardiac side effects arising from agonism of THR-a. THR-b- have elevated circulating levels of FGF21, consistent with its
+dependent signalling regulates bile acid, triglyceride, and role in mitigating the effects of oxidative stress. Renal tubular
+cholesterol metabolism, reducing total cholesterol in serum and epithelial cells are another cell type particularly susceptible to
+liver fat content. Top line results for resmetirom (ﬁrst FDA oxidative stress. A common single nucleotide polymorphism
+conditionaly approved drug for MASH), an oral, liver-targeting, associated with gain of FGF21 function is associated with
+selective THR-b agonist developed by Madrigal Pharmaceuti- reduced risk of chronic kidney disease, and improved markers
+cals Inc for the treatment of MASH, have recently been pub- of renal function.65 A number of other liver diseases are assolished.107 An interim analysis of this trial (NCT03900429), ciated with chronic oxidative stress, including alcohol-related
+including 966 patients treated daily for 52 weeks, demonstrated steatohepatitis109 and haemochromatosis.110
+that both doses of resmetirom signiﬁcantly improved the dual Exocrine acinar cells of the pancreas synthesise and secrete
+primary surrogate histological endpoints after 52 weeks of digestive enzymes at very high rates. Consequently, the high
+treatment (MASH resolution and >−2-point NAS [NAFLD activity demands for protein translation, folding and packaging in
+score] reduction with no worsening of ﬁbrosis, or ﬁbrosis secretory vesicles render acinar cells susceptible to ER stress,
+improvement by >−1 stage with no worsening of NAS).107 potentially leading to a localised inﬂammatory response which
+It has been shown that thyroid hormone regulates hepatic may manifest as acute pancreatitis. Clinical studies have
+expression of FGF21.108 The activation of THR-b induces the shown that systemic FGF21 levels increase during episodes of
+secretion of FGF21 by hepatocytes. Considering that THR-b pancreatitis, following slightly behind peak levels of amylase
+570 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+NCT04822181) in 2021, and interim surrogate results are ex- | Box1.PotentialalternativediseaseindicationsforFGF21analogues.
+pectedinQ22024. |
+Combining treatment with an FGF21-analogue and GLP1- | Otherliverdiseases:
+RA holds promise since they appear to possess complemen- | (cid:2) Alcohol-relatedsteatohepatitis
+tary mechanisms, i.e. an insulin sensitiser vs. a secretagogue, | (cid:2) Haemochromatosis
+whileFGF21exertsdirecteffectsonhepatocytesandimmune- |
+effector cells resident in the liver, including direct suppression | Pulmonary,renalandmyocardialfibrosis Acutepancreatitis
+ofcollagendepositionandalleviationofhepatocytestress.Ina | Addiction(alcohol,opiates)
+murine model, a novel brain GLP1-R-liver FGF21 axis medi- | Chronickidneydiseases
+ating the weight-lowering effect of GLP1-RAs in the presence | Lipodystrophies
+of high-carbohydrate diets has recently been described.105 In | Myopathiesandneuropathiescausedbyinheritedmutationsof
+this animal study, the absence of liver FGF21 expression was | mitochondrialproteins
+| Retinopathyofprematurity
+associated with resistance to liraglutide-induced weight loss, | Traumaticbraininjury
+despite food intake being reduced by an independent neuro- |
+| FGF21,fibroblastgrowthfactor21.
+105 |
+nallymediatedactivationofGLP1-R. |
+Several companies have started clinical trials to explore |
+the combination of these two therapeutics. Akero Therapeu- |
+tics initiated a new cohort of patients with MASH, fibrosis F1 |
+toF3,andtype2diabetes,intheongoingSYMMETRYtrialto | agonism is likely to stimulate hepatic glucose output, the
+assessthesafetyandefficacyofefruxiferminasanadd-onto | combination with an FGF21 analogue would potentially inexisting GLP1-RA treatment (SYMMETRY Cohort D).106 After | crease peripheral insulin sensitivity, which would result in
+12 weeks of dosing with 50 mg efruxifermin once weekly, as | increasedglucoseuptakebyadiposetissueforstorageasfat,
+an add-on to GLP1-RA treatment (diabetes-related dosage), | while simultaneouslypreventing itsreleasevialipolysis.
+theLSmeanrelativepercentchangefrombaselineinliverfat |
+content was -65% vs. -10% in the GLP1-RA alone group, | Alternative disease indications for FGF21
+suchthatfatcontentwasnormalised(i.e.< −5%)inalmost88% | analogues (Box 1)
+of efruxifermin+GLP1-RA-treatedpatients,comparedto 10% | TheessentialroleofFGF21inprotectingcellsagainstoxidative
+of patients receiving GLP1-RA alone. In addition, the non- | and ER stress and suppressing pro-apoptotic signalling, as
+invasive marker of fibrosis, ELF, was significantly reduced in | wellasenablingcellstoadapttochangingmetabolicdemands
+the combination group compared to the GLP1-RA alone | by increasing capacity for mitochondrial oxidation and autogroup, suggesting the potential of efruxifermin to accelerate | phagy highlights the potential of FGF21 analogues to treat a
+regression of fibrosis when used in addition to a GLP1-RA in | number of diseases or disorders associated with these unpatients with MASH. | derlying cellstressors.
+Novo Nordisk also initiated a 52-week phase IIb trial to | Oxidativestressisapathogenicdriverofdiseases/inherited
+assess the efficacy and safety of NNC0194 0499 as mono- | disordersoftheretinawithitsveryhighdemandforenergyand
+therapyorascombinationtherapywithsemaglutideinpatients | near complete depletion of oxygen across the arteriovenous
+withMASHandfibrosisstagesF2 toF4(NCT05016882). | circulation. Administration of FGF21 has been reported to
+| ameliorateretinopathyofprematurity,whichisassociatedwith
+Thyroidhormonereceptorb agonist | inherited mutations in the rhodopsin gene and is caused by
+Inthesettingoflipotoxicity,hepaticthyroidfunction,mediated | excessiveexposureofthedevelopingeyeofprematureinfants
+by THR-b, is disrupted, impacting lipoprotein metabolism and | to oxygen. Myopathies caused by inherited mutations of
+fatty acid oxidation in the liver. Targeting hepatic THR-b | mitochondrial proteins are associated with chronic oxidative
+selectively modulates metabolic pathways in the liver without | stress, and carriers of such genetic variants characteristically
+cardiac side effects arising from agonism of THR-a . THR-b- | have elevated circulating levels of FGF21, consistent with its
+dependent signalling regulates bile acid, triglyceride, and | role in mitigating the effects of oxidative stress. Renal tubular
+cholesterolmetabolism,reducingtotalcholesterolinserumand | epithelial cells are another cell type particularly susceptible to
+liver fat content. Top line results for resmetirom (first FDA | oxidative stress. A common single nucleotide polymorphism
+conditionalyapproveddrugforMASH),anoral,liver-targeting, | associated with gain of FGF21 function is associated with
+selective THR-b agonist developed by Madrigal Pharmaceuti- | reducedriskofchronickidneydisease,andimprovedmarkers
+cals Inc for the treatment of MASH, have recently been pub- | of renal function.65 A number ofother liver diseasesare assolished.107 An interim analysis of this trial (NCT03900429), | ciated with chronic oxidative stress, including alcohol-related
+including966patientstreateddailyfor52weeks,demonstrated | steatohepatitis109andhaemochromatosis.110
+that both doses of resmetirom significantly improved the dual | Exocrineacinarcellsofthepancreassynthesiseandsecrete
+primary surrogate histological endpoints after 52 weeks of | digestive enzymes at very high rates. Consequently, the high
+treatment(MASHresolutionand> −2-pointNAS[NAFLDactivity | demands for protein translation, folding and packaging in
+score] reduction with no worsening of fibrosis, or fibrosis | secretoryvesiclesrenderacinarcellssusceptibletoERstress,
+improvementby> −1stagewith noworseningofNAS).107 | potentiallyleadingtoalocalisedinflammatoryresponsewhich
+It has been shown that thyroid hormone regulates hepatic | may manifest as acute pancreatitis. Clinical studies have
+expression of FGF21.108 The activation of THR-b induces the | shownthatsystemicFGF21levelsincreaseduringepisodesof
+secretion of FGF21 by hepatocytes. Considering that THR-b | pancreatitis, following slightly behind peak levels of amylase
+570 JournalofHepatology,Septem | ber2024.vol.81j562–576
+[/TABLE]
+
+======================== PAGE 10 [text_layer] ========================
+Thematic Miniseries
+and lipase. This has been interpreted as FGF21 being released blood-brain barrier. One exception is the lipidated analogue
+as a compensatory response. Studies in a mouse model of NNC0194 0499, with a molecular weight of approximately
+acute pancreatitis have shown that knockout of FGF21 exac- 21 kDa that is similar to native FGF21. Measurements of CNS
+erbates the inﬂammatory response and ﬁbrosis, whereas exposure in either preclinical species or humans have not been
+restoration of FGF21 reduces the extent of inﬂammation and reported for any of the FGF21 analogues currently in clinical
+ﬁbrosis. FGF21 appears to alleviate ER stress by improving development. Although in a cross-study comparison, the incisecretion of digestive enzymes without altering the rates of dence of gastrointestinal adverse events was higher for the
+transcription or translation. Rates of protein translation and smallest FGF21 analogue, NNC0194 0499, than for the larger
+processing are also high in hepatocytes. Diseases like alpha-1 pegylated FGF21 analogues and efruxifermin.
+antitrypsin deﬁciency in serum are associated with reduced Several preclinical and observational clinical studies have
+secretion by hepatocytes, arising from mutations preventing proposed that FGF21 plays a protective role in the cardiovasnormal folding of the protein during post-translational pro- cular system by reducing myocardial cell apoptosis, oxidative
+cessing with formation of insoluble intracellular aggregates and stress45 and ischaemia-reperfusion injury,114 as well as
+chronic ER stress. reducing myocardial hypertrophy and ﬁbrosis associated with
+Like MASH, many of the diseases associated with chronic chronic hypertension induced by overactive angiotensin-II
+inﬂammation lead to the development of ﬁbrosis, compro- pathway, DOCA-salt diet, high fructose intake or vascular
+mising the function of the affected tissue or organ. Fibrotic calciﬁcation. Despite this, a recently reported Mendelian randiseases that represent major healthcare burdens and a large domisation study based on a common human single nucleotide
+negative impact on quality of life include pulmonary, renal and polymorphism associated with gain of FGF21 function did not
+myocardial ﬁbrosis. In animal models, these ﬁbrotic diseases, appear to inﬂuence risk of coronary artery disease or heart
+induced by a variety of non-metabolic insults, are worsened by failure, although blood pressure was slightly reduced.65
+loss and reversed by gain of FGF21 function.
+Another group of diseases associated with profound insulin Safety of FGF-21 analogues (Table 1)
+resistance, for example lipodystrophies, represent another Considering the pleiotropic effects of FGF21 on various orpotential therapeutic target for the insulin-sensitising activity of gans/tissues, the potential side effects of long-term adminisFGF21 analogues. tration have been a focus of clinical development. A potentially
+Finally, based on animal models and human genotype- detrimental impact on bone turnover was raised as a result of
+phenotype associations and clinical observations, a number an animal model where inhibition of osteoblastogenesis and
+of diseases or disorders of the nervous system may be thera- stimulation of adipogenesis from bone marrow by FGF21
+peutic targets for FGF21 analogues, including those associated resulted in increased bone loss.115 However, this was not
+with impaired mitochondrial function, traumatic brain injury and replicated in another murine model under similar experimental
+addiction. FGF21 and its receptors FGFR1c and b-klotho are conditions.116 Inhibition of growth hormone-induced secretion
+expressed in several regions of the central nervous system of insulin growth factor-1 observed in mice overexpressing
+(CNS) including the cortex, hippocampus, substantia nigra, FGF21 in their livers has also been raised as another mechabasolateral amygdala and striatum.111 In addition, it has been nism which could shift the balance of bone metabolism toward
+demonstrated that native FGF21 can cross the blood-brain resorption. However, this was associated with substantially
+barrier in a non-saturable fashion and without alteration in ro- reduced growth resulting from the negative energy balance
+dents.112 Consistent with this, levels of FGF21 in human ce- induced by FGF21 and has not been observed consistently in
+rebrospinal ﬂuid correlate with those in serum.113 The chronic mice with elevated levels of FGF21. In this respect, serum
+metabolic effects of FGF21 in mice appear to be mediated levels of total or free insulin growth factor-1 appeared to be
+through the CNS as effects on body weight and glucose ho- unchanged or increased in several clinical studies with FGF21
+meostasis are lost when the coreceptor b-klotho is not analogues dosed up to 24 weeks.16,20,21,68 Among FGF21 anexpressed in the CNS. Several studies in animal models have alogues evaluated in clinical studies up to 48 weeks, bone
+demonstrated the potential effect of FGF21 in improving mineral density by dual-energy X-ray absorptiometry was not
+cognitive function, protecting against traumatic brain injuries, meaningfully changed.16,17 Moreover, in these studies the
+or reducing reward (opiate or alcohol)-seeking behaviour. incidence of bone fractures was comparable to placebo.103 On
+However, these studies did not determine whether FGF21 was the other hand, serum markers of bone accretion (procollagen
+acting directly within the CNS or whether it was eliciting a type 1 N-terminal propeptide [P1NP], osteocalcin) and resorpcentrally mediated response to afferent signals. tion (carboxy-terminal crosslinked telopeptide of type 1
+In this respect, mature native FGF21 has a molecular weight collagen [CTX-1]) present a somewhat confusing picture
+of approximately 20 kDa. In contrast, most FGF21 analogues following treatment with FGF21 analogues. Twelve-weeks
+are substantially larger, ranging from about 50 kDa for pegy- B0S-580 treatment was associated with reductions in mean
+lated analogues to 90 kDa for Fc-fusion constructs. The larger levels of P1NP and osteocalcin in patients with MAFLD, but
+molecular size would be expected to reduce transfer across the CTX-1 was unchanged.21 Mean levels of P1NP declined and
+Table 1. Current safety/tolerability proﬁle of FGF21 analogues.
+Tolerability Safety Additional questions
+Mild to moderate gastrointestinal disorders (diarrhoea [mainly Occasional hypoglycaemia Long-term consequences of
+loose stool], nausea, increased appetite and vomiting) Blood pressure ﬂuctuations ADA development?
+Injection-site reactions Bone health HPA axis activation?
+ADA, anti-drug antibody; FGF21, ﬁbroblast growth factor 21.
+Journal of Hepatology, September 2024. vol. 81 j 562–576 571
+[TABLE 1]
+Mildtomoderategastrointestinaldisorders(diarrhoea[mainly loosestool],nausea,increasedappetiteandvomiting) Injection-sitereactions | | Occasionalhypoglycaemia Bloodpressurefluctuations BonehealthHPAaxisactivation? | | Long-termconsequencesof ADAdevelopment?
+[/TABLE]
+
+======================== PAGE 11 [text_layer] ========================
+CTX-1 increased after 24 weeks of efruxifermin treatment in Lastly, based on pegbelfermin and efruxifermin dosed for up
+patients with MASH, although they remained within reference to 48 and 24 weeks, respectively, FGF21 analogues, whether
+ranges.13 Interpretation of changes in biomarkers of bone pegylated or Fc-fusion proteins, appear to elicit development
+turnover is complicated by potential confounding factors. of anti-drug antibodies (ADAs) at an incidence of 70–90%
+Levels of P1NP appear to increase with advanced ﬁbrosis of after 24 to 48 weeks treatment.12,14–17,103,120 The ADAs
+the liver.117 Consistent with this, baseline levels of P1NP before appear to develop slowly and are generally of low titre based
+being treated with efruxifermin correlated with levels of P3NP on assays which meet current regulatory requirements for
+(procollagen type 3 N-terminal peptide) a marker of soft tissue sensitivity of detection. The ADAs frequently cross-react with
+ﬁbrillar collagen deposition.13 This strong correlation persisted endogenous FGF21, but their presence does not appear to
+during treatment with efruxifermin, indicating that the decline in adversely affect pharmacodynamic response.13,17 Despite the
+P1NP paralleled that in P3NP. Another potential confounder is high level of immunogenicity induced by efruxifermin and
+the susceptibility of patients with MASH to bone loss. Post- pegozafermin, there was no discernible attenuation of assomenopausal females represent a substantial segment of the ciated drug responses or adverse events related to those
+population with MASH. In addition, many patients are taking ADAs. Further and longer studies are warranted to fully assess
+proton pump inhibitors, antidepressants118 and systemic glu- the safety proﬁle of the FGF21 analogues and their associcocorticoids,119 all of which have been reported to be associ- ated antibodies.
+ated with increased risk of osteoporosis or bone fracture. In this
+respect, there was a substantial unfavourable imbalance in use
+of these medications across the groups treated with efrux- Conclusions
+ifermin for 24 weeks relative to placebo, as there was in the use Promising results from two phase IIb trials of FGF21 analogues
+of vitamin D supplements.13 Data from longer term phase III in patients with F2-F3 MASH meeting liver histology endpoints
+clinical trials will be needed to draw a clearer picture of the have been reported, with indications of beneﬁt in more
+potential impact of FGF21 analogues on bone health. advanced ﬁbrosis (F4) in phase IIa. The signiﬁcant effect on
+Another preclinical safety concern identiﬁed in rodent both MASH resolution and ﬁbrosis improvement, if conﬁrmed in
+studies was a potential increase in tone of the hypothalamic- sub-part H registration trials, confers a key differentiation point
+pituitary-adrenal and sympathoadrenal axes which could lead for this class of therapeutics considering the worldwide market.
+to an increase in circulating levels of corticotropin-releasing Indeed, unlike the FDA, the EMA requires the use of a coprihormone, cortisol, vasopressin and sympathetic nerve activ- mary endpoint (MASH resolution AND improvement in ﬁbrosis).
+ity. It should be noted that an important biological role of Since there is no FDA- or EMA-approved therapy for MASH yet,
+FGF21 in rodents appears to be to augment non-shivering a strict control of comorbidities is recommended in addition to
+thermogenesis by both stimulating sympathetic innervation of lifestyle changes. For the many patients with MASH and cobrown adipose tissue, and to potentiate the activation of morbid type 2 diabetes this has meant treatment with piogliadrenoceptors on adipose tissue. The magnitude of such a role tazone or GLP1-RAs, or GLP1-RAs at a higher dose for those
+for FGF21 in humans appears to be lower, since hyperhidrosis with obesity.121 However, in practice the use of pioglitazone is
+(sweating) has been reported infrequently in human studies limited because of safety concerns due to oedema/volume
+with FGF21 analogues. With respect to markers of loading among a population in which heart failure as well as
+hypothalamic-pituitary-adrenal activity, urinary free or salivary weight gain are prevalent. Conversely, adoption of GLP1-RA
+cortisol was unchanged after treatment with B0S-580 and therapy is expanding quickly in the MASH population
+efruxifermin, respectively.15,21 Corresponding data has not because of their well-established efﬁcacy on type 2 diabetes,
+been reported for pegbelfermin or pegozafermin. Blood pres- weight management and improved cardiovascular and renal
+sure and heart rate have been reported to be unchanged after outcomes (SUSTAIN-6, PIONEER-6);122 all prevalent comortreatment with BOS-580, pegozafermin, pegbelfermin bidities in this population. However, GLP1-RAs do not appear
+or efruxifermin.13,16,21 to induce signiﬁcant regression of ﬁbrosis despite inducing
+The most frequent adverse events reported across trials of MASH resolution to a similar extent after 72 weeks as achieved
+FGF21 analogues are gastrointestinal disorders, including mild by FGF21 analogues after 24 weeks. The results presented at
+to moderate diarrhoea and nausea. As this gastrointestinal ef- EASL show an effect on ﬁbrosis.
+fect has not been observed in preclinical studies in rodents or If the lack of effect of semaglutide on ﬁbrosis is conﬁrmed
+non-human primates, the underlying mechanism is still un- during the ongoing registration trial to extend its label to include
+known. The generally mild to moderate tolerability observed the MASH indication, this would essentially limit its use to
+with FGF21 analogues may affect patient adherence; however, resolution of MASH in patients with F2-F3 ﬁbrosis in the US. A
+comparably severe gastrointestinal side effects are observed in claim to only resolve MASH would not meet the medical need
+several widely prescribed therapies for type 2 diabetes for patients with advanced ﬁbrosis or cirrhosis in the US, nor
+including metformin and GLP-1RAs. In addition, the gastroin- permit approval for F2-F4 ﬁbrosis in Europe. There is also an
+testinal side effects with FGF21 analogues tend to be transient, unresolved concern about potential loss of muscle that could
+occurring mainly during the ﬁrst weeks of treatment, and tend be problematic in patients with MASH, with advanced ﬁbrosis
+to resolve on-treatment with minimal intervention, only occa- or cirrhosis, who are at high risk of developing sarcopenia.123 In
+sionally resulting in discontinuation of treatment among this future scenario, should FGF21 analogues be approved,
+approximately 5% of patients with F2-F3 MASH.13,15,16 they would likely be adopted widely since they have been
+Injection-site reactions, including pain, induration, hyper- shown to offer additional beneﬁts on top of GLP1-RAs. Spesensitivity, rash and erythema of mainly mild to moderate ciﬁcally, they would likely accelerate resolution of MASH (vis a
+severity have also been reported for all FGF21 analogues. vis efﬁcacy of 24-week treatment with efruxifermin appears
+572 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+CTX-1 increased after 24 weeks of efruxifermin treatment in | Lastly, based on pegbelfermin and efruxifermin dosed for up
+patients with MASH, although they remained within reference | to48and24weeks,respectively,FGF21analogues,whether
+ranges.13 Interpretation of changes in biomarkers of bone | pegylatedorFc-fusionproteins,appeartoelicitdevelopment
+turnover is complicated by potential confounding factors. | of anti-drug antibodies (ADAs) at an incidence of 70–90%
+Levels of P1NP appear to increase with advanced fibrosis of | after 24 to 48 weeks treatment.12,14–17,103,120 The ADAs
+theliver.117Consistentwiththis,baselinelevelsofP1NPbefore | appeartodevelopslowlyandare generallyoflowtitre based
+being treated with efruxifermin correlated with levels of P3NP | on assays which meet current regulatory requirements for
+(procollagentype3N-terminalpeptide)amarkerofsofttissue | sensitivityofdetection.TheADAsfrequentlycross-reactwith
+fibrillarcollagendeposition.13Thisstrongcorrelationpersisted | endogenous FGF21, but their presence does not appear to
+duringtreatmentwithefruxifermin,indicatingthatthedeclinein | adverselyaffectpharmacodynamicresponse.13,17Despitethe
+P1NPparalleledthatinP3NP.Anotherpotentialconfounderis | high level of immunogenicity induced by efruxifermin and
+the susceptibility of patients with MASH to bone loss. Post- | pegozafermin, there was no discernible attenuation of assomenopausal females represent a substantial segment of the | ciated drug responses or adverse events related to those
+population with MASH. In addition, many patients are taking | ADAs.Furtherandlongerstudiesarewarrantedtofullyassess
+proton pump inhibitors, antidepressants118 and systemic glu- | the safety profile of the FGF21 analogues and their associcocorticoids,119 all of which have been reported to be associ- | ated antibodies.
+atedwithincreasedriskofosteoporosisorbonefracture.Inthis |
+respect,therewasasubstantialunfavourableimbalanceinuse |
+of these medications across the groups treated with efrux- | Conclusions
+iferminfor24weeksrelativetoplacebo,astherewasintheuse | PromisingresultsfromtwophaseIIbtrialsofFGF21analogues
+of vitamin D supplements.13 Data from longer term phase III | inpatientswithF2-F3MASHmeetingliverhistologyendpoints
+clinical trials will be needed to draw a clearer picture of the | have been reported, with indications of benefit in more
+potentialimpactofFGF21analoguesonbone health. | advanced fibrosis (F4) in phase IIa. The significant effect on
+Another preclinical safety concern identified in rodent | bothMASHresolutionandfibrosisimprovement,ifconfirmedin
+studies was a potential increase in tone of the hypothalamic- | sub-partHregistrationtrials,confersakeydifferentiationpoint
+pituitary-adrenal and sympathoadrenal axes which could lead | forthisclassoftherapeuticsconsideringtheworldwidemarket.
+to an increase in circulating levels of corticotropin-releasing | Indeed, unlike the FDA, the EMA requires the use of a coprihormone, cortisol, vasopressin and sympathetic nerve activ- | maryendpoint(MASHresolutionANDimprovementinfibrosis).
+ity. It should be noted that an important biological role of | SincethereisnoFDA-orEMA-approvedtherapyforMASHyet,
+FGF21 in rodents appears to be to augment non-shivering | astrictcontrolofcomorbiditiesisrecommendedinadditionto
+thermogenesis by both stimulating sympathetic innervation of | lifestyle changes. For the many patients with MASH and cobrown adipose tissue, and to potentiate the activation of | morbid type 2 diabetes this has meant treatment with piogliadrenoceptorsonadiposetissue.Themagnitudeofsucharole | tazone or GLP1-RAs, or GLP1-RAs ata higher dose for those
+forFGF21inhumansappearstobelower,sincehyperhidrosis | withobesity.121However,inpracticetheuseofpioglitazoneis
+(sweating) has been reported infrequently in human studies | limited because of safety concerns due to oedema/volume
+with FGF21 analogues. With respect to markers of | loading among a population in which heart failure as well as
+hypothalamic-pituitary-adrenal activity, urinary free or salivary | weight gain are prevalent. Conversely, adoption of GLP1-RA
+cortisol was unchanged after treatment with B0S-580 and | therapy is expanding quickly in the MASH population
+efruxifermin, respectively.15,21 Corresponding data has not | because of their well-established efficacy on type 2 diabetes,
+been reported for pegbelfermin or pegozafermin. Blood pres- | weight management and improved cardiovascular and renal
+sureandheartratehavebeenreportedtobeunchangedafter | outcomes (SUSTAIN-6, PIONEER-6);122 all prevalent comortreatment with BOS-580, pegozafermin, pegbelfermin | bidities in this population. However, GLP1-RAs do not appear
+orefruxifermin.13,16,21 | to induce significant regression of fibrosis despite inducing
+The most frequent adverse events reported across trials of | MASHresolutiontoasimilarextentafter72weeksasachieved
+FGF21analoguesaregastrointestinaldisorders,includingmild | by FGF21 analogues after 24 weeks. The results presented at
+to moderate diarrhoeaand nausea.Asthis gastrointestinal ef- | EASL showaneffectonfibrosis.
+fecthasnotbeenobserved inpreclinical studiesinrodentsor | If the lack of effect of semaglutide on fibrosis is confirmed
+non-human primates, the underlying mechanism is still un- | duringtheongoingregistrationtrialtoextenditslabeltoinclude
+known. The generally mild to moderate tolerability observed | the MASH indication, this would essentially limit its use to
+withFGF21analoguesmayaffectpatientadherence;however, | resolutionofMASHinpatientswithF2-F3fibrosisintheUS.A
+comparablyseveregastrointestinalsideeffectsareobservedin | claimtoonlyresolve MASHwouldnotmeetthemedicalneed
+several widely prescribed therapies for type 2 diabetes | for patients with advanced fibrosis or cirrhosis in the US, nor
+including metformin and GLP-1RAs. In addition, the gastroin- | permit approval for F2-F4 fibrosis in Europe. There is also an
+testinalsideeffectswithFGF21analoguestendtobetransient, | unresolved concern about potential loss of muscle that could
+occurring mainly during the first weeks of treatment, and tend | be problematic in patients with MASH, with advanced fibrosis
+to resolve on-treatment with minimal intervention, only occa- | orcirrhosis,whoareathighriskofdevelopingsarcopenia.123In
+sionally resulting in discontinuation of treatment among | this future scenario, should FGF21 analogues be approved,
+approximately5%ofpatientswithF2-F3MASH.13,15,16 | they would likely be adopted widely since they have been
+Injection-site reactions, including pain, induration, hyper- | shown to offer additional benefits on top of GLP1-RAs. Spesensitivity, rash and erythema of mainly mild to moderate | cifically,theywouldlikelyaccelerateresolutionofMASH(visa
+severity have also been reported for all FGF21 analogues. | vis efficacy of 24-week treatment with efruxifermin appears
+572 JournalofHepatology,Septem | ber2024.vol.81j562–576
+[/TABLE]
+
+======================== PAGE 12 [text_layer] ========================
+Thematic Miniseries
+comparable to 72-week treatment with semaglutide), and could denifanstat (FASN inhibitor). Both have shown promising phase
+lead to regression of ﬁbrosis in a substantial proportion of IIb results. Given the heterogeneity of MASH pathogenesis, it is
+patients, given the additional reductions of liver injury and likely that combination therapy will be needed to maximise
+ﬁbrosis evident with 12 weeks of efruxifermin treatment on top efﬁcacy in resolving steatohepatitis and inducing regression of
+of GLP1-RAs.106 Moreover, the insulin-sensitising action of ﬁbrosis in the majority of patients diagnosed with MASH (F2-
+FGF21 analogues would complement GLP1-RAs (as insulin F4). As such, for those F2-F3 patients at highest risk of prosecretagogues) to further improve glycaemic control and gression to cirrhosis, addition of an FGF21 analogue to other
+reduce dyslipidaemia, thereby establishing a whole body therapies approved for the treatment of MASH in the future
+metabolic environment conducive to enabling the liver to could increase response rates for resolution of steatohepatitis
+regenerate and to restore function. Resmetirom, a once-daily, and regression of ﬁbrosis, while concurrently improving the
+oral THR-b agonist, has shown efﬁcacy for MASH resolution underlying metabolic dysregulation.
+and ﬁbrosis improvement in a large phase III registration trial In conclusion, considering their pleiotropic effects, consisand has recently been approved by the FDA as the ﬁrst MASH tent with improved liver health and systemic metabolism, and a
+therapy in the US.124 Signiﬁcant improvement in LDL-c was strong anti-ﬁbrotic effect, FGF21 analogues are a promising
+also noted. Several additional oral drug candidates remain in emerging therapy and may become a treatment of choice in the
+development, including laniﬁbranor (pan-PPAR agonist) and potential future armamentarium of MASH treatments.
+Afﬁliations
+1Radcliffe Department of Medicine, University of Oxford, Oxford, OX3 9DU UK; 2Pinnacle Clinical Research, San Antonio, Texas, USA; 3Akero Therapeutics, South San
+Francisco, California, USA; 4Summit Clinical Research, San Antonio, Texas, USA
+Abbreviations Supplementary data
+ADAs, anti-drug antibodies; CNS, central nervous system; CTX-1, carboxy-ter- Supplementary data to this article can be found online at https://doi.org/10.1016/
+minal crosslinked telopeptide of type 1 collagen; EMA, European Medicines j.jhep.2024.04.034.
+Agency; ER, endoplasmic reticulum; FDA, Food and Drug Administration; FGF,
+ﬁbroblast growth factor; FGFRs, ﬁbroblast growth factor receptors; GLP1, References
+glucagon-like peptide 1; GLP1-RAs, GLP1 receptor agonists; HA, hyaluronic [1] Uebanso T, Taketani Y, Yamamoto H, et al. Paradoxical regulation of huacid; HSCs, hepatic stellate cells; LDL-c, low-density lipoprotein-cholesterol; LS, man FGF21 by both fasting and feeding signals: is FGF21 a nutritional
+least-square; MASH, metabolic dysfunction-associated steatohepatitis; MASLD,
+adaptation factor? PLoS One 2011;6:e22976.
+metabolic dysfunction-associated steatotic liver disease; P1NP, procollagen type [2] Kim KH, Jeong YT, Oh H, et al. Autophagy deﬁciency leads to protection
+1 N-terminal propeptide; P3NP, procollagen type 3 N-terminal peptide; rhFGF21,
+from obesity and insulin resistance by inducing Fgf21 as a mitokine. Nat
+recombinant human FGF21; THR, thyroid hormone receptor. Med 2013;19:83–92.
+[3] Dushay JR, Toschi E, Mitten EK, et al. Fructose ingestion acutely stimulates
+Financial support circulating FGF21 levels in humans. Mol Metab 2015;4:51–57.
+The authors did not receive any ﬁnancial support to produce this manuscript. [4] Søberg S, Andersen ES, Dalsgaard NB, et al. FGF21, a liver hormone that
+inhibits alcohol intake in mice, increases in human circulation after acute
+alcohol ingestion and sustained binge drinking at Oktoberfest. Mol Metab
+Conﬂict of interest
+2018;11:96–103.
+Stephen A Harrison: grant support for research (Akero Therapeutics, Axcella [5] Li X. The FGF metabolic axis. Front Med 2019;13:511–530.
+health, BMS, Civi Biopharma, Conatus, Enyo pharma, Galectin Therapeutics, [6] Fisher FM, Maratos-Flier E. Understanding the physiology of FGF21. Annu
+Genentech, Genﬁt, Gilead, Hepion pharmaceuticals, Hightide Therapeutics, Rev Physiol 2016;78:223–241.
+Immuron, Intercept Pharmaceuticals, Madrigal pharmaceuticals, NGM bio- [7] Ogawa Y, Kurosu H, Yamamoto M, et al. BetaKlotho is required for
+pharmaceuticals, Northsea therapeutics, Novo Nordisk, Pﬁzer, Poxel, Sagimet metabolic activity of ﬁbroblast growth factor 21. Proc Natl Acad Sci U S A
+Biosciences, Second genome, Viking therapeutics), Advisory board and/or 2007;104:7432–7437.
+consultant (89BIO, Akero Therapeutics, Aligos Therapeutics, Altimmune, Arrow- [8] Laschtowitz A, Tacke F. Many roads lead to Rome: the FGF4-AMP-actihead, Asteroid Therapeutics, Axcella Health, Bluejay Therapeutics, Boxer Capital, vated protein kinase-Caspase 6 signal axis in NAFLD and NASH. HepBoerhinger Ingelheim, BVF Partners, Civi Biopharma, Corcept, Chronwell, Dex- atology 2022;76:911–913.
+com, Eccogene, Echosens North America, Enyo Pharma S.A., Foresite Labs, [9] BonDurant LD, Ameka M, Naber MC, et al. FGF21 regulates metabolism
+Galectin Therapeutics, Galecto, Genﬁt Corp, Gilead Sciences, Glaxo Smith Kline, through adipose-dependent and -independent mechanisms. Cell Metab
+Hepagene Therapeutics, Hepion Pharmaceuticals, Hepta Bio, Hightide Thera- 2017;25:935–944.e934.
+peutics, Histoindex, Inipharm, Intercept Pharmaceuticals, Ionis, Inventiva, [10] Lin Z, Tian H, Lam KS, et al. Adiponectin mediates the metabolic effects of
+Madrigal Pharmaceuticals, Medpace, MGGM Therapeutics, Neurobo Pharma- FGF21 on glucose homeostasis and insulin sensitivity in mice. Cell Metab
+ceuticals, NGM Biopharmaceuticals, Northsea Therapeutics, Novo Nordisk, 2013;17:779–789.
+PathAI, Pﬁzer, Piper Sandler & Co, Poxel, Regeneron Pharmaceuticals, Sagimet [11] Schlein C, Talukdar S, Heine M, et al. FGF21 lowers plasma triglycerides by
+Biosciences, Sonic Incytes Medical Corp, Takeda, Terns, Tramontane Thera- accelerating lipoprotein catabolism in white and Brown adipose tissues.
+peutics Inc, Viking Therapeutics), stock and/or options (self-managed) (Akero Cell Metab 2016;23:441–453.
+Therapeutics, ChronWell, Galectin Therapeutics, Genﬁt, Hepion Pharmaceuticals, [12] Harrison S. Efruxifermin (EFX) in nonalcoholic steatohepatitis with ﬁbrosis:
+HeptaBio, HistoIndex, NGM Biopharmaceuticals, NorthSea Therapeutics, Sonic results from a randomized, double-blind, placebo-controlled, phase 2b trial
+Incytes Medical Corp). Julie Dubourg: shareholder in Poxel. Tim Rolph is an (HARMONY). Washington: AASLD; 2022. 2022.
+employee of Akero Therapeutics and shareholder in Akero Therapeutics. Made- [13] Harrison SA, Frias JP, Neff G, et al. Safety and efﬁcacy of once-weekly
+leine Knott: None. efruxifermin versus placebo in non-alcoholic steatohepatitis (HARMONY): a
+Please refer to the accompanying ICMJE disclosure forms for further details. multicentre, randomised, double-blind, placebo-controlled, phase 2b trial.
+Lancet Gastroenterol Hepatol 2023;8:1080–1093.
+Authors’ contributions [14] Harrison SA, Ruane PJ, Freilich B, et al. A randomized, double-blind, plaPreparation of the manuscript: All authors. Critical review of the manuscript: All cebo-controlled phase IIa trial of efruxifermin for patients with compenauthors. All authors approved the ﬁnal version of the manuscript. sated NASH cirrhosis. JHEP Rep 2023;5:100563.
+Journal of Hepatology, September 2024. vol. 81 j 562–576 573
+[TABLE 1]
+comparableto72-weektreatmentwithsemaglutide),andcould denifanstat(FASNinhibitor).Bothhaveshownpromisingphase
+lead to regression of fibrosis in a substantial proportion of IIbresults.GiventheheterogeneityofMASHpathogenesis,itis
+patients, given the additional reductions of liver injury and likely that combination therapy will be needed to maximise
+fibrosisevidentwith12weeksofefruxifermintreatmentontop efficacyinresolvingsteatohepatitisandinducingregressionof
+of GLP1-RAs.106 Moreover, the insulin-sensitising action of fibrosis in the majority of patients diagnosed with MASH (F2-
+FGF21 analogues would complement GLP1-RAs (as insulin F4). As such, for those F2-F3 patients at highest risk of prosecretagogues) to further improve glycaemic control and gression to cirrhosis, addition of an FGF21 analogue to other
+reduce dyslipidaemia, thereby establishing a whole body therapies approved for the treatment of MASH in the future
+metabolic environment conducive to enabling the liver to could increase response rates for resolution of steatohepatitis
+regenerate and to restore function. Resmetirom, a once-daily, and regression of fibrosis, while concurrently improving the
+oral THR-b agonist, has shown efficacy for MASH resolution underlying metabolicdysregulation.
+and fibrosis improvement in a large phase III registration trial In conclusion, considering their pleiotropic effects, consisandhasrecentlybeenapprovedbytheFDAasthefirstMASH tentwithimprovedliverhealthandsystemicmetabolism,anda
+therapy in the US.124 Significant improvement in LDL-c was strong anti-fibrotic effect, FGF21 analogues are a promising
+also noted. Several additional oral drug candidates remain in emergingtherapyandmaybecomeatreatmentofchoiceinthe
+development, including lanifibranor (pan-PPAR agonist) and potential futurearmamentariumofMASHtreatments.
+Affiliations
+1RadcliffeDepartmentofMedicine,UniversityofOxford,Oxford,OX39DUUK;2PinnacleClinicalResearch,SanAntonio,Texas,USA;3AkeroTherapeutics,SouthSan
+Francisco,California,USA;4SummitClinicalResearch,SanAntonio,Texas,USA
+Abbreviations Supplementarydata
+ADAs,anti-drugantibodies;CNS,centralnervoussystem;CTX-1,carboxy-ter- Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+minal crosslinked telopeptide of type 1 collagen; EMA, European Medicines j.jhep.2024.04.034.
+Agency;ER,endoplasmicreticulum;FDA,FoodandDrugAdministration;FGF,
+fibroblast growth factor; FGFRs, fibroblast growth factor receptors; GLP1, References
+glucagon-like peptide 1; GLP1-RAs, GLP1 receptor agonists; HA, hyaluronic [1] UebansoT,TaketaniY,YamamotoH,etal.Paradoxicalregulationofhuacid;HSCs,hepaticstellatecells;LDL-c,low-densitylipoprotein-cholesterol;LS, man FGF21 by both fasting and feeding signals: is FGF21 a nutritional
+least-square;MASH,metabolicdysfunction-associatedsteatohepatitis;MASLD, adaptationfactor?PLoSOne2011;6:e22976.
+metabolicdysfunction-associatedsteatoticliverdisease;P1NP,procollagentype [2] KimKH,JeongYT,OhH,etal.Autophagydeficiencyleadstoprotection
+1N-terminalpropeptide;P3NP,procollagentype3N-terminalpeptide;rhFGF21, fromobesityandinsulinresistancebyinducingFgf21asamitokine.Nat
+recombinanthumanFGF21;THR,thyroidhormonereceptor. Med2013;19:83–92.
+[3] DushayJR,ToschiE,MittenEK,etal.Fructoseingestionacutelystimulates
+Financialsupport circulatingFGF21levelsinhumans.MolMetab2015;4:51–57.
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. [4] SøbergS,AndersenES,DalsgaardNB,etal.FGF21,aliverhormonethat
+inhibitsalcoholintakeinmice,increasesinhumancirculationafteracute
+fl alcoholingestionandsustainedbingedrinkingatOktoberfest.MolMetab
+Con ictofinterest –
+2018;11:96 103.
+Stephen A Harrison: grant support for research (Akero Therapeutics, Axcella [5] LiX.TheFGFmetabolicaxis.FrontMed2019;13:511–530.
+health, BMS, Civi Biopharma, Conatus, Enyo pharma, Galectin Therapeutics, [6] FisherFM,Maratos-FlierE.UnderstandingthephysiologyofFGF21.Annu
+Genentech, Genfit, Gilead, Hepion pharmaceuticals, Hightide Therapeutics, RevPhysiol2016;78:223–241.
+Immuron, Intercept Pharmaceuticals, Madrigal pharmaceuticals, NGM bio- [7] Ogawa Y, Kurosu H, Yamamoto M, et al. BetaKlotho is required for
+pharmaceuticals, Northsea therapeutics, Novo Nordisk, Pfizer, Poxel, Sagimet metabolicactivityoffibroblastgrowthfactor21.ProcNatlAcadSciUSA
+Biosciences, Second genome, Viking therapeutics), Advisory board and/or 2007;104:7432–7437.
+consultant(89BIO,AkeroTherapeutics,AligosTherapeutics,Altimmune,Arrow- [8] LaschtowitzA,TackeF.ManyroadsleadtoRome:theFGF4-AMP-actihead,AsteroidTherapeutics,AxcellaHealth,BluejayTherapeutics,BoxerCapital, vated protein kinase-Caspase 6 signal axis in NAFLD and NASH. HepBoerhingerIngelheim,BVFPartners,CiviBiopharma,Corcept,Chronwell,Dex- atology2022;76:911–913.
+com, Eccogene, Echosens North America, Enyo Pharma S.A., Foresite Labs, [9] BonDurantLD,AmekaM,NaberMC,etal.FGF21regulatesmetabolism
+GalectinTherapeutics,Galecto,GenfitCorp,GileadSciences,GlaxoSmithKline, through adipose-dependent and -independent mechanisms. Cell Metab
+Hepagene Therapeutics, Hepion Pharmaceuticals, Hepta Bio, Hightide Thera- 2017;25:935–944.e934.
+peutics, Histoindex, Inipharm, Intercept Pharmaceuticals, Ionis, Inventiva, [10] LinZ,TianH,LamKS,etal.Adiponectinmediatesthemetaboliceffectsof
+Madrigal Pharmaceuticals, Medpace, MGGM Therapeutics, Neurobo Pharma- FGF21onglucosehomeostasisandinsulinsensitivityinmice.CellMetab
+ceuticals, NGM Biopharmaceuticals, Northsea Therapeutics, Novo Nordisk, 2013;17:779–789.
+PathAI,Pfizer,PiperSandler&Co,Poxel,RegeneronPharmaceuticals,Sagimet [11] SchleinC,TalukdarS,HeineM,etal.FGF21lowersplasmatriglyceridesby
+Biosciences, Sonic Incytes Medical Corp, Takeda, Terns, Tramontane Thera- accelerating lipoprotein catabolism in white and Brown adipose tissues.
+peutics Inc, Viking Therapeutics), stock and/or options (self-managed) (Akero CellMetab2016;23:441–453.
+Therapeutics,ChronWell,GalectinTherapeutics,Genfit,HepionPharmaceuticals, [12] HarrisonS.Efruxifermin(EFX)innonalcoholicsteatohepatitiswithfibrosis:
+HeptaBio,HistoIndex,NGMBiopharmaceuticals,NorthSeaTherapeutics,Sonic resultsfromarandomized,double-blind,placebo-controlled,phase2btrial
+Incytes Medical Corp). Julie Dubourg: shareholder in Poxel. Tim Rolph is an (HARMONY).Washington:AASLD;2022.2022.
+employeeofAkeroTherapeuticsandshareholderinAkeroTherapeutics.Made- [13] Harrison SA,FriasJP,NeffG,etal.Safety andefficacyofonce-weekly
+leineKnott:None. efruxiferminversusplaceboinnon-alcoholicsteatohepatitis(HARMONY):a
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. multicentre,randomised,double-blind,placebo-controlled,phase2btrial.
+LancetGastroenterolHepatol2023;8:1080–1093.
+Authors’contributions [14] HarrisonSA,RuanePJ,FreilichB,etal.Arandomized,double-blind,plaPreparationofthemanuscript:Allauthors.Criticalreviewofthemanuscript:All cebo-controlled phase IIa trial of efruxifermin for patients with compenauthors.Allauthorsapprovedthefinalversionofthemanuscript. satedNASHcirrhosis.JHEPRep2023;5:100563.
+[/TABLE]
+
+======================== PAGE 13 [text_layer] ========================
+[15] Harrison SA, Ruane PJ, Freilich BL, et al. Efruxifermin in non-alcoholic diseases: a systematic review and meta-analysis. Front Cardiovasc Med
+steatohepatitis: a randomized, double-blind, placebo-controlled, phase 2a 2021;8:705273.
+trial. Nat Med 2021;27:1262–1271. [39] Ahotupa M, Bussacchini-Griot V, Béréziat JC, et al. Rapid oxidative stress
+[16] Loomba R, Sanyal AJ, Kowdley KV, et al. Randomized, controlled trial of induced by N-nitrosamines. Biochem Biophys Res Commun
+the FGF21 analogue pegozafermin in NASH. N Engl J Med 1987;146:1047–1054.
+2023;389:998–1008. [40] Türkmen NB, Yüce H, Tas¸lıdere A, et al. The ameliorate effects of nerolidol
+[17] Loomba R, Sanyal AJ, Nakajima A, et al. Pegbelfermin in patients with on thioacetamide-induced oxidative damage in heart and kidney tissue.
+nonalcoholic steatohepatitis and stage 3 ﬁbrosis (FALCON 1): a random- Turk J Pharm Sci 2022;19:1–8.
+ized phase 2b study. Clin Gastroenterol Hepatol 2024;22:102–112.e9. [41] Tanaka N, Takahashi S, Zhang Y, et al. Role of ﬁbroblast growth factor 21 in
+[18] Sanyal A, Charles ED, Neuschwander-Tetri BA, et al. Pegbelfermin (BMS- the early stage of NASH induced by methionine- and choline-deﬁcient diet.
+986036), a PEGylated ﬁbroblast growth factor 21 analogue, in patients with Biochim Biophys Acta 2015;1852:1242–1252.
+non-alcoholic steatohepatitis: a randomised, double-blind, placebo- [42] Wu L, Pan Q, Wu G, et al. Diverse changes of circulating ﬁbroblast
+controlled, phase 2a trial. Lancet 2019;392:2705–2717. growth factor 21 levels in hepatitis B virus-related diseases. Sci Rep
+[19] Gaich G, Chien JY, Fu H, et al. The effects of LY2405319, an FGF21 analog, 2017;7:16482.
+in obese human subjects with type 2 diabetes. Cell Metab [43] Coate KC, Hernandez G, Thorne CA, et al. FGF21 is an exocrine pancreas
+2013;18:333–340. secretagogue. Cell Metab 2017;25:472–480.
+[20] Kim AM, Somayaji VR, Dong JQ, et al. Once-weekly administration of a [44] Wu A, Feng B, Yu J, et al. Fibroblast growth factor 21 attenuates iron
+long-acting ﬁbroblast growth factor 21 analogue modulates lipids, bone overload-induced liver injury and ﬁbrosis by inhibiting ferroptosis. Redox
+turnover markers, blood pressure and body weight differently in obese Biol 2021;46:102131.
+people with hypertriglyceridaemia and in non-human primates. Diabetes [45] Ye D, Wang Y, Li H, et al. Fibroblast growth factor 21 protects against
+Obes Metab 2017;19:1762–1772. acetaminophen-induced hepatotoxicity by potentiating peroxisome pro-
+[21] Rader DJ, Maratos-Flier E, Nguyen A, et al. LLF580, an FGF21 analog, liferator-activated receptor coactivator protein-1a-mediated antioxidant
+reduces triglycerides and hepatic fat in obese adults with modest hyper- capacity in mice. Hepatology 2014;60:977–989.
+triglyceridemia. J Clin Endocrinol Metab 2022;107:e57–e70. [46] Chen L, Wang K, Long A, et al. Fasting-induced hormonal regulation of
+[22] Ornitz DM, Itoh N. The ﬁbroblast growth factor signaling pathway. Wiley lysosomal function. Cell Res 2017;27:748–763.
+Interdiscip Rev Dev Biol 2015;4:215–266. [47] Rupérez C, Lerin C, Ferrer-Curriu G, et al. Autophagic control of cardiac
+[23] Wu X, Ge H, Lemon B, et al. Separating mitogenic and metabolic activities steatosis through FGF21 in obesity-associated cardiomyopathy. Int J
+of ﬁbroblast growth factor 19 (FGF19). Proc Natl Acad Sci U S A Cardiol 2018;260:163–170.
+2010;107:14158–14163. [48] Bolotin E, Liao H, Ta TC, et al. Integrated approach for the identiﬁcation of
+[24] The Human Protein Atlas. [cited]; Available from: https://www.proteinatlas. human hepatocyte nuclear factor 4alpha target genes using protein binding
+org/ENSG00000134962-KLB/tissue. microarrays. Hepatology 2010;51:642–653.
+[25] Johnson RJ, Stenvinkel P, Andrews P, et al. Fructose metabolism as a [49] Nishikawa T, Bell A, Brooks JM, et al. Resetting the transcription factor
+common evolutionary pathway of survival associated with climate change, network reverses terminal chronic hepatic failure. J Clin Invest
+food shortage and droughts. J Intern Med 2020;287:252–262. 2015;125:1533–1544.
+[26] Choi M, Schneeberger M, Fan W, et al. FGF21 counteracts alcohol intox- [50] Lehtonen JM, Auranen M, Darin N, et al. Diagnostic value of serum bioication by activating the noradrenergic nervous system. Cell Metab markers FGF21 and GDF15 compared to muscle sample in mitochondrial
+2023;35:429–437.e425. disease. J Inherit Metab Dis 2021;44:469–480.
+[27] Laeger T, Henagan TM, Albarado DC, et al. FGF21 is an endocrine signal of [51] Li G, Yin J, Fu J, et al. FGF21 deﬁciency is associated with childhood
+protein restriction. J Clin Invest 2014;124:3913–3922. obesity, insulin resistance and hypoadiponectinaemia: the BCAMS Study.
+[28] Harris LLS, Smith GI, Patterson BW, et al. Alterations in 3-hydrox- Diabetes Metab 2017;43:253–260.
+yisobutyrate and FGF21 metabolism are associated with protein ingestion- [52] Houshmand M, Zeinali V, Hosseini A, et al. Investigation of FGF21 mRNA
+induced insulin resistance. Diabetes 2017;66:1871–1878. levels and relative mitochondrial DNA copy number levels and their relation
+[29] Jensen-Cody SO, Flippo KH, Claﬂin KE, et al. FGF21 signals to gluta- in nonalcoholic fatty liver disease: a case-control study. Front Mol Biomatergic neurons in the ventromedial hypothalamus to suppress carbo- sciences 2023;10.
+hydrate intake. Cell Metab 2020;32:273–286.e276. [53] Markan KR. Deﬁning “FGF21 Resistance” during obesity: controversy,
+[30] Søberg S, Sandholt CH, Jespersen NZ, et al. FGF21 is a sugar-induced criteria and unresolved questions. F1000Res 2018;7:289.
+hormone associated with sweet intake and preference in humans. Cell [54] Zarei M, Barroso E, Palomer X, et al. Hepatic regulation of VLDL receptor by
+Metab 2017;25:1045–1053.e1046. PPARb/d and FGF21 modulates non-alcoholic fatty liver disease. Mol
+[31] von Holstein-Rathlou S, BonDurant LD, Peltekian L, et al. FGF21 mediates Metab 2018;8:117–131.
+endocrine control of simple sugar intake and sweet taste preference by the [55] Yu Y, He J, Li S, et al. Fibroblast growth factor 21 (FGF21) inhibits
+liver. Cell Metab 2016;23:335–343. macrophage-mediated inﬂammation by activating Nrf2 and suppressing
+[32] Xu C, Messina A, Somm E, et al. KLB, encoding b-Klotho, is mutated in the NF-jB signaling pathway. Int Immunopharmacol 2016;38:144–152.
+patients with congenital hypogonadotropic hypogonadism. EMBO Mol [56] Talukdar S, Zhou Y, Li D, et al. A long-acting FGF21 molecule, PFMed 2017;9:1379–1397. 05231023, decreases body weight and improves lipid proﬁle in non-human
+[33] Lehtonen JM, Forsström S, Bottani E, et al. FGF21 is a biomarker for primates and type 2 diabetic subjects. Cell Metab 2016;23:427–440.
+mitochondrial translation and mtDNA maintenance disorders. Neurology [57] Xu P, Zhang Y, Liu Y, et al. Fibroblast growth factor 21 attenuates hepatic
+2016;87:2290–2299. ﬁbrogenesis through TGF-b/smad2/3 and NF-jB signaling pathways.
+[34] Forsström S, Jackson CB, Carroll CJ, et al. Fibroblast growth factor Toxicol Appl Pharmacol 2016;290:43–53.
+21 drives dynamics of local and systemic stress responses in mito- [58] Le CT, Nguyen G, Park SY, et al. LY2405319, an analog of ﬁbroblast growth
+chondrial myopathy with mtDNA deletions. Cell Metab 2019;30:1040– factor 21 ameliorates a-smooth muscle actin production through inhibition
+1054.e1047. of the succinate-G-protein couple receptor 91 (GPR91) pathway in mice.
+[35] Semba RD, Sun K, Egan JM, et al. Relationship of serum ﬁbroblast growth PLoS One 2018;13:e0192146.
+factor 21 with abnormal glucose metabolism and insulin resistance: the [59] Desai BN, Singhal G, Watanabe M, et al. Fibroblast growth factor 21
+Baltimore Longitudinal Study of Aging. J Clin Endocrinol Metab (FGF21) is robustly induced by ethanol and has a protective role in ethanol
+2012;97:1375–1382. associated liver injury. Mol Metab 2017;6:1395–1406.
+[36] Koliaki C, Szendroedi J, Kaul K, et al. Adaptation of hepatic mitochondrial [60] Opoku YK, Liu Z, Afrifa J, et al. Fibroblast growth factor-21 ameliorates
+function in humans with non-alcoholic fatty liver is lost in steatohepatitis. hepatic encephalopathy by activating the STAT3-SOCS3 pathway to inhibit
+Cell Metab 2015;21:739–746. activated hepatic stellate cells. Excli J 2020;19:567–581.
+[37] Hong ES, Lim C, Choi HY, et al. Plasma ﬁbroblast growth factor 21 levels [61] Davidsohn N, Pezone M, Vernet A, et al. A single combination gene therapy
+increase with ectopic fat accumulation and its receptor levels are treats multiple age-related diseases. Proc Natl Acad Sci U S A
+decreased in the visceral fat of patients with type 2 diabetes. BMJ Open 2019;116:23505–23511.
+Diabetes Res Care 2019;7:e000776. [62] Zhang S, Yu D, Wang M, et al. FGF21 attenuates pulmonary ﬁbrogenesis
+[38] Zhang Y, Yan J, Yang N, et al. High-level serum ﬁbroblast growth factor 21 through ameliorating oxidative stress in vivo and in vitro. Biomed Pharconcentration is closely associated with an increased risk of cardiovascular macother 2018;103:1516–1525.
+574 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+[15] | Harrison SA, Ruane PJ, Freilich BL, et al. Efruxifermin in non-alcoholic | | diseases:asystematicreviewandmeta-analysis.FrontCardiovascMed
+| steatohepatitis:arandomized,double-blind,placebo-controlled,phase2a | | 2021;8:705273.
+| trial.NatMed2021;27:1262–1271. | [39] | AhotupaM,Bussacchini-GriotV,BéréziatJC,etal.Rapidoxidativestress
+[16] | LoombaR,SanyalAJ,KowdleyKV,etal.Randomized,controlledtrialof | | induced by N-nitrosamines. Biochem Biophys Res Commun
+| the FGF21 analogue pegozafermin in NASH. N Engl J Med | | 1987;146:1047–1054.
+| 2023;389:998–1008. | [40] | TürkmenNB,YüceH,Tas¸lıdereA,etal.Theameliorateeffectsofnerolidol
+[17] | Loomba R, Sanyal AJ, Nakajima A, et al. Pegbelfermin in patients with | | on thioacetamide-induced oxidative damage in heart and kidney tissue.
+| nonalcoholicsteatohepatitisandstage3fibrosis(FALCON1):arandom- | | TurkJPharmSci2022;19:1–8.
+| izedphase2bstudy.ClinGastroenterolHepatol2024;22:102–112.e9. | [41] | TanakaN,TakahashiS,ZhangY,etal.Roleoffibroblastgrowthfactor21in
+[18] | SanyalA,CharlesED,Neuschwander-TetriBA,etal.Pegbelfermin(BMS- | | theearlystageofNASHinducedbymethionine-andcholine-deficientdiet.
+| 986036),aPEGylatedfibroblastgrowthfactor21analogue,inpatientswith | | BiochimBiophysActa2015;1852:1242–1252.
+| non-alcoholic steatohepatitis: a randomised, double-blind, placebo- | [42] | Wu L, Pan Q, Wu G, et al. Diverse changes of circulating fibroblast
+| controlled,phase2atrial.Lancet2019;392:2705–2717. | | growth factor 21 levels in hepatitis B virus-related diseases. Sci Rep
+[19] | GaichG,ChienJY,FuH,etal.TheeffectsofLY2405319,anFGF21analog, | | 2017;7:16482.
+| in obese human subjects with type 2 diabetes. Cell Metab | [43] | CoateKC,HernandezG,ThorneCA,etal.FGF21isanexocrinepancreas
+| 2013;18:333–340. | | secretagogue.CellMetab2017;25:472–480.
+[20] | KimAM,SomayajiVR,Dong JQ,etal.Once-weeklyadministrationofa | [44] | Wu A, Feng B, Yu J, et al. Fibroblast growth factor 21 attenuates iron
+| long-acting fibroblast growth factor 21 analogue modulates lipids, bone | | overload-inducedliverinjuryandfibrosisbyinhibitingferroptosis.Redox
+| turnover markers, blood pressure and body weight differently in obese | | Biol2021;46:102131.
+| people with hypertriglyceridaemia and in non-human primates. Diabetes | [45] | Ye D, Wang Y, Li H, et al. Fibroblast growth factor 21 protects against
+| ObesMetab2017;19:1762–1772. | | acetaminophen-induced hepatotoxicity by potentiating peroxisome pro-
+[21] | Rader DJ, Maratos-Flier E, Nguyen A, et al. LLF580, an FGF21 analog, | | liferator-activated receptor coactivator protein-1a-mediated antioxidant
+| reducestriglyceridesandhepaticfatinobeseadultswithmodesthyper- | | capacityinmice.Hepatology2014;60:977–989.
+| triglyceridemia.JClinEndocrinolMetab2022;107:e57–e70. | [46] | Chen L,WangK,Long A,et al.Fasting-induced hormonal regulation of
+[22] | OrnitzDM,ItohN.Thefibroblastgrowthfactorsignalingpathway.Wiley | | lysosomalfunction.CellRes2017;27:748–763.
+| InterdiscipRevDevBiol2015;4:215–266. | [47] | RupérezC,LerinC,Ferrer-CurriuG,etal.Autophagiccontrolofcardiac
+[23] | WuX,GeH,LemonB,etal.Separatingmitogenicandmetabolicactivities | | steatosis through FGF21 in obesity-associated cardiomyopathy. Int J
+| of fibroblast growth factor 19 (FGF19). Proc Natl Acad Sci U S A | | Cardiol2018;260:163–170.
+| 2010;107:14158–14163. | [48] | BolotinE,LiaoH,TaTC,etal.Integratedapproachfortheidentificationof
+[24] | TheHumanProteinAtlas.[cited];Availablefrom:https://www.proteinatlas. | | humanhepatocytenuclearfactor4alphatargetgenesusingproteinbinding
+| org/ENSG00000134962-KLB/tissue. | | microarrays.Hepatology2010;51:642–653.
+[25] | Johnson RJ, Stenvinkel P, Andrews P, et al. Fructose metabolism as a | [49] | Nishikawa T, Bell A, Brooks JM, et al. Resetting the transcription factor
+| commonevolutionarypathwayofsurvivalassociatedwithclimatechange, | | network reverses terminal chronic hepatic failure. J Clin Invest
+| foodshortageanddroughts.JInternMed2020;287:252–262. | | 2015;125:1533–1544.
+[26] | ChoiM,SchneebergerM,FanW,etal.FGF21counteractsalcoholintox- | [50] | LehtonenJM,AuranenM,DarinN,etal.Diagnosticvalueofserumbio-
+| ication by activating the noradrenergic nervous system. Cell Metab | | markersFGF21andGDF15comparedtomusclesampleinmitochondrial
+| 2023;35:429–437.e425. | | disease.JInheritMetabDis2021;44:469–480.
+[27] | LaegerT,HenaganTM,AlbaradoDC,etal.FGF21isanendocrinesignalof | [51] | Li G, Yin J, Fu J, et al. FGF21 deficiency is associated with childhood
+| proteinrestriction.JClinInvest2014;124:3913–3922. | | obesity,insulinresistanceandhypoadiponectinaemia:theBCAMSStudy.
+[28] | Harris LLS, Smith GI, Patterson BW, et al. Alterations in 3-hydrox- | | DiabetesMetab2017;43:253–260.
+| yisobutyrateandFGF21metabolismareassociatedwithproteiningestion- | [52] | HoushmandM,ZeinaliV,HosseiniA,etal.InvestigationofFGF21mRNA
+| inducedinsulinresistance.Diabetes2017;66:1871–1878. | | levelsandrelativemitochondrialDNAcopynumberlevelsandtheirrelation
+[29] | Jensen-Cody SO, Flippo KH, Claflin KE, et al. FGF21 signals to gluta- | | in nonalcoholic fatty liver disease: a case-control study. Front Mol Bio-
+| matergic neurons in the ventromedial hypothalamus to suppress carbo- | | sciences2023;10.
+| hydrateintake.CellMetab2020;32:273–286.e276. | [53] | Markan KR. Defining “FGF21 Resistance” during obesity: controversy,
+[30] | SøbergS,SandholtCH,JespersenNZ,etal.FGF21isasugar-induced | | criteriaandunresolvedquestions.F1000Res2018;7:289.
+| hormone associated with sweet intake and preference in humans. Cell | [54] | ZareiM,BarrosoE,PalomerX,etal.HepaticregulationofVLDLreceptorby
+| Metab2017;25:1045–1053.e1046. | | PPARb/d and FGF21 modulates non-alcoholic fatty liver disease. Mol
+[31] | vonHolstein-RathlouS,BonDurantLD,PeltekianL,etal.FGF21mediates | | Metab2018;8:117–131.
+| endocrinecontrolofsimplesugarintakeandsweettastepreferencebythe | [55] | Yu Y, He J, Li S, et al. Fibroblast growth factor 21 (FGF21) inhibits
+| liver.CellMetab2016;23:335–343. | | macrophage-mediated inflammation by activating Nrf2 and suppressing
+[32] | XuC,MessinaA,SommE,etal.KLB,encodingb-Klotho,ismutatedin | | theNF-jBsignalingpathway.IntImmunopharmacol2016;38:144–152.
+| patients with congenital hypogonadotropic hypogonadism. EMBO Mol | [56] | Talukdar S, Zhou Y, Li D, et al. A long-acting FGF21 molecule, PF-
+| Med2017;9:1379–1397. | | 05231023,decreasesbodyweightandimproveslipidprofileinnon-human
+[33] | Lehtonen JM, Forsström S, Bottani E, et al. FGF21 is a biomarker for | | primatesandtype2diabeticsubjects.CellMetab2016;23:427–440.
+| mitochondrial translation and mtDNA maintenance disorders. Neurology | [57] | XuP,ZhangY,LiuY,etal.Fibroblastgrowthfactor21attenuateshepatic
+| 2016;87:2290–2299. | | fibrogenesis through TGF-b/smad2/3 and NF-jB signaling pathways.
+[34] | Forsström S, Jackson CB, Carroll CJ, et al. Fibroblast growth factor | | ToxicolApplPharmacol2016;290:43–53.
+| 21 drives dynamics of local and systemic stress responses in mito- | [58] | LeCT,NguyenG,ParkSY,etal.LY2405319,ananalogoffibroblastgrowth
+| chondrial myopathy with mtDNA deletions. Cell Metab 2019;30:1040– | | factor21amelioratesa-smoothmuscleactinproductionthroughinhibition
+| 1054.e1047. | | ofthesuccinate-G-proteincouplereceptor91(GPR91)pathwayinmice.
+[35] | SembaRD,SunK,EganJM,etal.Relationshipofserumfibroblastgrowth | | PLoSOne2018;13:e0192146.
+| factor 21 with abnormal glucose metabolism and insulin resistance: the | [59] | Desai BN, Singhal G, Watanabe M, et al. Fibroblast growth factor 21
+| Baltimore Longitudinal Study of Aging. J Clin Endocrinol Metab | | (FGF21)isrobustlyinducedbyethanolandhasaprotectiveroleinethanol
+| 2012;97:1375–1382. | | associatedliverinjury.MolMetab2017;6:1395–1406.
+[36] | KoliakiC,SzendroediJ,KaulK,etal.Adaptationofhepaticmitochondrial | [60] | Opoku YK,Liu Z,AfrifaJ, etal.Fibroblastgrowthfactor-21ameliorates
+| functioninhumanswithnon-alcoholicfattyliverislostinsteatohepatitis. | | hepaticencephalopathybyactivatingtheSTAT3-SOCS3pathwaytoinhibit
+| CellMetab2015;21:739–746. | | activatedhepaticstellatecells.ExcliJ2020;19:567–581.
+[37] | HongES,LimC,ChoiHY,etal.Plasmafibroblastgrowthfactor21levels | [61] | DavidsohnN,PezoneM,VernetA,etal.Asinglecombinationgenetherapy
+| increase with ectopic fat accumulation and its receptor levels are | | treats multiple age-related diseases. Proc Natl Acad Sci U S A
+| decreasedinthevisceralfatofpatientswithtype2diabetes.BMJOpen | | 2019;116:23505–23511.
+| DiabetesResCare2019;7:e000776. | [62] | ZhangS,YuD,WangM,etal.FGF21attenuatespulmonaryfibrogenesis
+[38] | ZhangY,YanJ,YangN,etal.High-levelserumfibroblastgrowthfactor21 | | through ameliorating oxidative stress in vivo and in vitro. Biomed Phar-
+| concentrationiscloselyassociatedwithanincreasedriskofcardiovascular | | macother2018;103:1516–1525.
+[/TABLE]
+
+======================== PAGE 14 [text_layer] ========================
+Thematic Miniseries
+[63] Planavila A, Redondo I, Hondares E, et al. Fibroblast growth factor 21 [88] Kinne AS, Tillman EJ, Abdeen SJ, et al. Noncompetitive immunoassay
+protects against cardiac hypertrophy in mice. Nat Commun 2013;4:2019. optimized for pharmacokinetic assessments of biologically active efrux-
+[64] Johnson CL, Weston JY, Chadi SA, et al. Fibroblast growth factor 21 re- ifermin. J Pharm Biomed Anal 2023;232:115402.
+duces the severity of cerulein-induced pancreatitis in mice. Gastroenter- [89] Dahl K, Schioler Hansen J, Clausen J, et al. Reduced triglycerides and LDL
+ology 2009;137:1795–1804. cholesterol from once-weekly administration of the well-tolerated novel
+[65] Giontella A, Zagkos L, Geybels M, et al. Renoprotective effects of geneti- FGF21 analogue 0499. London: EASL; 2022. 2022.
+cally proxied ﬁbroblast growth factor 21: Mendelian randomization, prote- [90] Lambert JE, Ramos-Roman MA, Browning JD, et al. Increased de novo
+ome-wide and metabolome-wide association study. Metabolism lipogenesis is a distinct characteristic of individuals with nonalcoholic fatty
+2023;145:155616. liver disease. Gastroenterology 2014;146:726–735.
+[66] Panera N, Meroni M, Longo M, et al. The KLB rs17618244 gene variant is [91] Gallego-Escuredo JM, Gómez-Ambrosi J, Catalan V, et al. Opposite alassociated with ﬁbrosing MAFLD by promoting hepatic stellate cell acti- terations in FGF21 and FGF19 levels and disturbed expression of the revation. EBioMedicine 2021;65:103249. ceptor machinery for endocrine FGFs in obese patients. Int J Obes (Lond)
+[67] Larsson SC, Michaëlsson K, Mola-Caminal M, et al. Genome-wide asso- 2015;39:121–129.
+ciation and Mendelian randomization study of ﬁbroblast growth factor 21 [92] Muñoz-Garach A, Molina-Vega M, Tinahones FJ. How can a good idea fail?
+reveals causal associations with hyperlipidemia and possibly NASH. Basal insulin peglispro [LY2605541] for the treatment of type 2 diabetes.
+Metabolism 2022;137:155329. Diabetes Ther 2017;8:9–22.
+[68] Kaufman A, Abuqayyas L, Denney WS, et al. AKR-001, an Fc-FGF21 [93] Zhou M, Wang X, Phung V, et al. Separating tumorigenicity from bile acid
+analog, showed sustained pharmacodynamic effects on insulin sensitivity regulatory activity for endocrine hormone FGF19. Cancer Res
+and lipid metabolism in type 2 diabetes patients. Cell Rep Med 2014;74:3306–3316.
+2020;1:100057. [94] Zhou M, Yang H, Learned RM, et al. Non-cell-autonomous activation of IL-
+[69] Bruinstroop E, van der Spek A, Boelen A. Role of hepatic deiodinases in 6/STAT3 signaling mediates FGF19-driven hepatocarcinogenesis. Nat
+thyroid hormone homeostasis and liver metabolism, inﬂammation and Commun 2017;8:15433.
+ﬁbrosis. Eur Thyroid J 2023;12. [95] DePaoli AM, Zhou M, Kaplan DD, et al. FGF19 analog as a surgical factor
+[70] Choi HM, Doss HM, Kim KS. Multifaceted physiological roles of adipo- mimetic that contributes to metabolic effects beyond glucose homeostasis.
+nectin in inﬂammation and diseases. Int J Mol Sci 2020;21. Diabetes 2019;68:1315–1328.
+[71] Gamberi T, Magherini F, Modesti A, et al. Adiponectin signaling pathways in [96] Ge H, Baribault H, Vonderfecht S, et al. Characterization of a FGF19 variant
+liver diseases. Biomedicines 2018;6. with altered receptor speciﬁcity revealed a central role for FGFR1c in the
+[72] Lin Z, Wu F, Lin S, et al. Adiponectin protects against acetaminophen- regulation of glucose metabolism. PLoS One 2012;7:e33603.
+induced mitochondrial dysfunction and acute liver injury by promoting [97] Song KH, Li T, Owsley E, et al. Bile acids activate ﬁbroblast growth factor
+autophagy in mice. J Hepatol 2014;61:825–831. 19 signaling in human hepatocytes to inhibit cholesterol 7alpha-hydroxy-
+[73] Nepal S, Park PH. Activation of autophagy by globular adiponectin atten- lase gene expression. Hepatology 2009;49:297–305.
+uates ethanol-induced apoptosis in HepG2 cells: involvement of AMPK/ [98] Harrison SA, Rinella ME, Abdelmalek MF, et al. NGM282 for treatment of
+FoxO3A axis. Biochim Biophys Acta 2013;1833:2111–2125. non-alcoholic steatohepatitis: a multicentre, randomised, double-blind,
+[74] Mandal P, Park PH, McMullen MR, et al. The anti-inﬂammatory effects of placebo-controlled, phase 2 trial. Lancet 2018;391:1174–1185.
+adiponectin are mediated via a heme oxygenase-1-dependent pathway in [99] Loomba R, Lawitz EJ, Frias JP, et al. Safety, pharmacokinetics, and
+rat Kupffer cells. Hepatology 2010;51:1420–1429. pharmacodynamics of pegozafermin in patients with non-alcoholic stea-
+[75] Luo Y, Liu M. Adiponectin: a versatile player of innate immunity. J Mol Cell tohepatitis: a randomised, double-blind, placebo-controlled, phase 1b/2a
+Biol 2016;8:120–128. multiple-ascending-dose study. Lancet Gastroenterol Hepatol
+[76] Ryu J, Hadley JT, Li Z, et al. Adiponectin alleviates diet-induced inﬂam- 2023;8:120–132.
+mation in the liver by suppressing MCP-1 expression and macrophage [100] Kharitonenkov A, Beals JM, Micanovic R, et al. Rational design of a
+inﬁltration. Diabetes 2021;70:1303–1316. ﬁbroblast growth factor 21-based clinical candidate, LY2405319. PLoS
+[77] Handy JA, Fu PP, Kumar P, et al. Adiponectin inhibits leptin signalling via One 2013;8:e58575.
+multiple mechanisms to exert protective effects against hepatic ﬁbrosis. [101] Talukdar S, Kharitonenkov A. FGF19 and FGF21: in NASH we trust. Mol
+Biochem J 2011;440:385–395. Metab 2021;46:101152.
+[78] Geng L, Lam KSL, Xu A. The therapeutic potential of FGF21 in metabolic [102] Weng Y, Chabot JR, Bernardo B, et al. Pharmacokineti
+diseases: from bench to clinic. Nat Rev Endocrinol 2020;16:654–667. cs (PK), pharmacodynamics (PD) and integrated PK/PD modeling of a novel
+[79] Dunshee DR, Bainbridge TW, Kljavin NM, et al. Fibroblast activation protein long acting FGF21 clinical candidate PF-05231023 in diet-induced obese
+cleaves and inactivates ﬁbroblast growth factor 21. J Biol Chem and leptin-deﬁcient obese mice. PLoS One 2015;10:
+2016;291:5986–5996. e0119104.
+[80] Lee S, Choi J, Mohanty J, et al. Structures of b-klotho reveal a ‘zip code’- [103] Abdelmalek MF, Sanyal AJ, Nakajima A, et al. Pegbelfermin in patients with
+like mechanism for endocrine FGF signalling. Nature 2018;553:501–505. nonalcoholic steatohepatitis and compensated cirrhosis (FALCON 2): a
+[81] Zhang J, Li Y. Fibroblast growth factor 21 analogs for treating metabolic randomized phase 2b study. Clin Gastroenterol Hepatol 2024;22:113–
+disorders. Front Endocrinol (Lausanne) 2015;6:168. 123.e9.
+[82] So WY, Leung PS. Fibroblast growth factor 21 as an emerging therapeutic [104] Newsome PN, Buchholtz K, Cusi K, et al. A placebo-controlled trial of
+target for type 2 diabetes mellitus. Med Res Rev 2016;36:672–704. subcutaneous semaglutide in nonalcoholic steatohepatitis. N Engl J Med
+[83] Stanislaus S, Hecht R, Yie J, et al. A novel Fc-FGF21 with improved 2021;384:1113–1124.
+resistance to proteolysis, increased afﬁnity toward b-klotho, and enhanced [105] Le TDV, Fathi P, Watters AB, et al. Fibroblast growth factor-21 is required
+efﬁcacy in mice and cynomolgus monkeys. Endocrinology for weight loss induced by the glucagon-like peptide-1 receptor agonist
+2017;158:1314–1327. liraglutide in male mice fed high carbohydrate diets. Mol Metab
+[84] Mu J, Pinkstaff J, Li Z, et al. FGF21 analogs of sustained action enabled by 2023;72:101718.
+orthogonal biosynthesis demonstrate enhanced antidiabetic pharmacology [106] Harrison SA, Frias JP, Lucas KJ, et al. Safety and efﬁcacy of efruxifermin in
+in rodents. Diabetes 2012;61:505–512. combination with a GLP-1 receptor agonist in patients with NASH/MASH
+[85] Rosenstock M, Tseng L, Pierce AA, et al. The novel GlycoPEGylated FGF21 and type 2 diabetes in a randomized phase 2 study. Clin Gastroenterol
+analog pegozafermin activates human FGF receptors and improves Hepatol 2024. Published ahead of print.
+metabolic and liver outcomes in diabetic monkeys and healthy human [107] Harrison S. Resmetirom: all things 2022 and beyond. Park City: NASHvolunteers. J Pharmacol Exp Ther 2023;387:204–213. TAG; 2023. 2023.
+[86] Tillman EJ. Efruxifermin (EFX), a bivalent Fc-FGF21 analog, demonstrates [108] Adams AC, Astapova I, Fisher FM, et al. Thyroid hormone regulates hepatic
+improved biophysical and pharmacological engagement with live cells expression of ﬁbroblast growth factor 21 in a PPARalpha-dependent
+compared to monovalent FGF21 analogs. Washington, USA: AASLD; manner. J Biol Chem 2010;285:14078–14082.
+2022. 2022. [109] Fernández-Checa JC, Kaplowitz N, Colell A, et al. Oxidative stress and
+[87] Charles ED, Morrow L, Hompesch M, et al. A phase 1 study of BMS- alcoholic liver disease. Alcohol Health Res World 1997;21:321–324.
+986036 (pegylated FGF21) in healthy obese subjects. Hepatology 2016. [110] Pelusi S, Valenti L, Fargion S. Oxidative stress and hepatic iron overload. In:
+WILEY-BLACKWELL 111 RIVER ST, HOBOKEN 07030-5774, NJ USA; Albano E, Parola M, editors. Studies on hepatic disorders. Cham: Springer
+2016. p. 546A-546A. International Publishing; 2015. p. 345–356.
+Journal of Hepatology, September 2024. vol. 81 j 562–576 575
+[TABLE 1]
+[63] | Planavila A, Redondo I, Hondares E, et al. Fibroblast growth factor 21 | [88] | Kinne AS, Tillman EJ, Abdeen SJ, et al. Noncompetitive immunoassay
+| protectsagainstcardiachypertrophyinmice.NatCommun2013;4:2019. | | optimized for pharmacokinetic assessments of biologically active efrux-
+[64] | JohnsonCL,WestonJY,ChadiSA,etal.Fibroblastgrowthfactor21re- | | ifermin.JPharmBiomedAnal2023;232:115402.
+| ducestheseverityofcerulein-inducedpancreatitisinmice.Gastroenter- | [89] | DahlK,SchiolerHansenJ,ClausenJ,etal.ReducedtriglyceridesandLDL
+| ology2009;137:1795–1804. | | cholesterol from once-weekly administration of the well-tolerated novel
+[65] | GiontellaA,ZagkosL,GeybelsM,etal.Renoprotectiveeffectsofgeneti- | | FGF21analogue0499.London:EASL;2022.2022.
+| callyproxiedfibroblastgrowthfactor21:Mendelianrandomization,prote- | [90] | LambertJE,Ramos-Roman MA, Browning JD, et al.Increased de novo
+| ome-wide and metabolome-wide association study. Metabolism | | lipogenesisisadistinctcharacteristicofindividualswithnonalcoholicfatty
+| 2023;145:155616. | | liverdisease.Gastroenterology2014;146:726–735.
+[66] | PaneraN,MeroniM,LongoM,etal.TheKLBrs17618244genevariantis | [91] | Gallego-Escuredo JM, Gómez-Ambrosi J, Catalan V, et al. Opposite al-
+| associatedwithfibrosingMAFLDbypromotinghepaticstellatecellacti- | | terationsinFGF21andFGF19levelsanddisturbedexpressionofthere-
+| vation.EBioMedicine2021;65:103249. | | ceptormachineryforendocrineFGFsinobesepatients.IntJObes(Lond)
+[67] | LarssonSC,MichaëlssonK,Mola-CaminalM,etal.Genome-wideasso- | | 2015;39:121–129.
+| ciationandMendelianrandomizationstudyoffibroblastgrowthfactor21 | [92] | Muñoz-GarachA,Molina-VegaM,TinahonesFJ.Howcanagoodideafail?
+| reveals causal associations with hyperlipidemia and possibly NASH. | | Basalinsulinpeglispro[LY2605541]forthetreatmentoftype2diabetes.
+| Metabolism2022;137:155329. | | DiabetesTher2017;8:9–22.
+[68] | Kaufman A, Abuqayyas L, Denney WS, et al. AKR-001, an Fc-FGF21 | [93] | ZhouM,WangX,PhungV,etal.Separatingtumorigenicityfrombileacid
+| analog,showedsustainedpharmacodynamiceffectsoninsulinsensitivity | | regulatory activity for endocrine hormone FGF19. Cancer Res
+| and lipid metabolism in type 2 diabetes patients. Cell Rep Med | | 2014;74:3306–3316.
+| 2020;1:100057. | [94] | ZhouM,YangH,LearnedRM,etal.Non-cell-autonomousactivationofIL-
+[69] | BruinstroopE,vanderSpekA,BoelenA.Roleofhepaticdeiodinasesin | | 6/STAT3 signaling mediates FGF19-driven hepatocarcinogenesis. Nat
+| thyroid hormone homeostasis and liver metabolism, inflammation and | | Commun2017;8:15433.
+| fibrosis.EurThyroidJ2023;12. | [95] | DePaoliAM,ZhouM,KaplanDD,etal.FGF19analogasasurgicalfactor
+[70] | Choi HM, Doss HM, Kim KS. Multifaceted physiological roles of adipo- | | mimeticthatcontributestometaboliceffectsbeyondglucosehomeostasis.
+| nectinininflammationanddiseases.IntJMolSci2020;21. | | Diabetes2019;68:1315–1328.
+[71] | GamberiT,MagheriniF,ModestiA,etal.Adiponectinsignalingpathwaysin | [96] | GeH,BaribaultH,VonderfechtS,etal.CharacterizationofaFGF19variant
+| liverdiseases.Biomedicines2018;6. | | withalteredreceptorspecificityrevealedacentralroleforFGFR1cinthe
+[72] | Lin Z, Wu F, Lin S, et al. Adiponectin protects against acetaminophen- | | regulationofglucosemetabolism.PLoSOne2012;7:e33603.
+| induced mitochondrial dysfunction and acute liver injury by promoting | [97] | SongKH,LiT,OwsleyE,etal.Bileacidsactivatefibroblastgrowthfactor
+| autophagyinmice.JHepatol2014;61:825–831. | | 19signalinginhumanhepatocytestoinhibitcholesterol7alpha-hydroxy-
+[73] | NepalS,ParkPH.Activationofautophagybyglobularadiponectinatten- | | lasegeneexpression.Hepatology2009;49:297–305.
+| uates ethanol-induced apoptosis in HepG2 cells: involvement of AMPK/ | [98] | HarrisonSA,RinellaME,AbdelmalekMF,etal.NGM282fortreatmentof
+| FoxO3Aaxis.BiochimBiophysActa2013;1833:2111–2125. | | non-alcoholic steatohepatitis: a multicentre, randomised, double-blind,
+[74] | MandalP,ParkPH,McMullenMR,etal.Theanti-inflammatoryeffectsof | | placebo-controlled,phase2trial.Lancet2018;391:1174–1185.
+| adiponectinaremediatedviaahemeoxygenase-1-dependentpathwayin | [99] | Loomba R, Lawitz EJ, Frias JP, et al. Safety, pharmacokinetics, and
+| ratKupffercells.Hepatology2010;51:1420–1429. | | pharmacodynamics ofpegozafermin inpatients withnon-alcoholic stea-
+[75] | LuoY,LiuM.Adiponectin:aversatileplayerofinnateimmunity.JMolCell | | tohepatitis:arandomised,double-blind,placebo-controlled,phase1b/2a
+| Biol2016;8:120–128. | | multiple-ascending-dose study. Lancet Gastroenterol Hepatol
+[76] | RyuJ,HadleyJT,LiZ,etal.Adiponectinalleviatesdiet-inducedinflam- | | 2023;8:120–132.
+| mation in the liver by suppressing MCP-1 expression and macrophage | [100] | Kharitonenkov A, Beals JM, Micanovic R, et al. Rational design of a
+| infiltration.Diabetes2021;70:1303–1316. | | fibroblast growth factor 21-based clinical candidate, LY2405319. PLoS
+[77] | HandyJA,FuPP,KumarP,etal.Adiponectininhibitsleptinsignallingvia | | One2013;8:e58575.
+| multiple mechanisms to exert protective effects against hepatic fibrosis. | [101] | TalukdarS,KharitonenkovA.FGF19andFGF21:inNASHwetrust.Mol
+| BiochemJ2011;440:385–395. | | Metab2021;46:101152.
+[78] | GengL,LamKSL,XuA.ThetherapeuticpotentialofFGF21inmetabolic | [102] | Weng Y, Chabot JR, Bernardo B, et al. Pharmacokineti
+| diseases:frombenchtoclinic.NatRevEndocrinol2020;16:654–667. | | cs(PK),pharmacodynamics(PD)andintegratedPK/PDmodelingofanovel
+[79] | DunsheeDR,BainbridgeTW,KljavinNM,etal.Fibroblastactivationprotein | | longactingFGF21clinicalcandidatePF-05231023indiet-inducedobese
+| cleaves and inactivates fibroblast growth factor 21. J Biol Chem | | and leptin-deficient obese mice. PLoS One 2015;10:
+| 2016;291:5986–5996. | | e0119104.
+[80] | LeeS,ChoiJ,MohantyJ,etal.Structuresofb-klothoreveala‘zipcode’- | [103] | AbdelmalekMF,SanyalAJ,NakajimaA,etal.Pegbelfermininpatientswith
+| likemechanismforendocrineFGFsignalling.Nature2018;553:501–505. | | nonalcoholic steatohepatitis and compensated cirrhosis (FALCON 2): a
+[81] | ZhangJ,LiY.Fibroblastgrowthfactor21analogsfortreatingmetabolic | | randomized phase 2b study. Clin Gastroenterol Hepatol 2024;22:113–
+| disorders.FrontEndocrinol(Lausanne)2015;6:168. | | 123.e9.
+[82] | SoWY,LeungPS.Fibroblastgrowthfactor21asanemergingtherapeutic | [104] | Newsome PN, Buchholtz K, Cusi K, et al. A placebo-controlled trial of
+| targetfortype2diabetesmellitus.MedResRev2016;36:672–704. | | subcutaneoussemaglutideinnonalcoholicsteatohepatitis.NEnglJMed
+[83] | Stanislaus S, Hecht R, Yie J, et al. A novel Fc-FGF21 with improved | | 2021;384:1113–1124.
+| resistancetoproteolysis,increasedaffinitytowardb-klotho,andenhanced | [105] | LeTDV,FathiP,WattersAB,etal.Fibroblastgrowthfactor-21isrequired
+| efficacy in mice and cynomolgus monkeys. Endocrinology | | for weight loss induced bythe glucagon-likepeptide-1 receptor agonist
+| 2017;158:1314–1327. | | liraglutide in male mice fed high carbohydrate diets. Mol Metab
+[84] | MuJ,PinkstaffJ,LiZ,etal.FGF21analogsofsustainedactionenabledby | | 2023;72:101718.
+| orthogonalbiosynthesisdemonstrateenhancedantidiabeticpharmacology | [106] | HarrisonSA,FriasJP,LucasKJ,etal.Safetyandefficacyofefruxiferminin
+| inrodents.Diabetes2012;61:505–512. | | combinationwithaGLP-1receptoragonistinpatientswithNASH/MASH
+[85] | RosenstockM,TsengL,PierceAA,etal.ThenovelGlycoPEGylatedFGF21 | | and type 2 diabetes in a randomized phase 2 study. Clin Gastroenterol
+| analog pegozafermin activates human FGF receptors and improves | | Hepatol2024.Publishedaheadofprint.
+| metabolic and liver outcomes in diabetic monkeys and healthy human | [107] | Harrison S. Resmetirom: all things 2022 and beyond. Park City: NASH-
+| volunteers.JPharmacolExpTher2023;387:204–213. | | TAG;2023.2023.
+[86] | TillmanEJ.Efruxifermin(EFX),abivalentFc-FGF21analog,demonstrates | [108] | AdamsAC,AstapovaI,FisherFM,etal.Thyroidhormoneregulateshepatic
+| improved biophysical and pharmacological engagement with live cells | | expression of fibroblast growth factor 21 in a PPARalpha-dependent
+| compared to monovalent FGF21 analogs. Washington, USA: AASLD; | | manner.JBiolChem2010;285:14078–14082.
+| 2022.2022. | [109] | Fernández-Checa JC, Kaplowitz N, Colell A, et al. Oxidative stress and
+[87] | Charles ED, Morrow L, Hompesch M, et al. A phase 1 study of BMS- | | alcoholicliverdisease.AlcoholHealthResWorld1997;21:321–324.
+| 986036 (pegylated FGF21) in healthy obese subjects. Hepatology 2016. | [110] | PelusiS,ValentiL,FargionS.Oxidativestressandhepaticironoverload.In:
+| WILEY-BLACKWELL 111 RIVER ST, HOBOKEN 07030-5774, NJ USA; | | AlbanoE,ParolaM,editors.Studiesonhepaticdisorders.Cham:Springer
+| 2016.p.546A-546A. | | InternationalPublishing;2015.p.345–356.
+[/TABLE]
+
+======================== PAGE 15 [text_layer] ========================
+[111] Mäkelä J, Tselykh TV, Maiorana F, et al. Fibroblast growth factor-21 en- [120] 89bio’s phase 2b ENLIVEN trial of pegozafermin in nonalcholic steatohehances mitochondrial functions and increases the activity of PGC-1a in patitis (NASH) achieved high statistical signiﬁcance on both primary hishuman dopaminergic neurons via Sirtuin-1. Springerplus 2014;3:2. tology endpoints with weekly (QW) and every-two-week (Q2W) dosing at 24
+[112] Hsuchou H, Pan W, Kastin AJ. The fasting polypeptide FGF21 can enter weeks. 89 BIO. 2023.
+brain from blood. Peptides 2007;28:2382–2386. [121] Cusi K, Isaacs S, Barb D, et al. American association of clinical
+[113] Tan BK, Hallschmid M, Adya R, et al. Fibroblast growth factor 21 (FGF21) in endocrinology clinical practice guideline for the diagnosis and
+human cerebrospinal ﬂuid: relationship with plasma FGF21 and body management of nonalcoholic fatty liver disease in primary care and
+adiposity. Diabetes 2011;60:2758–2762. endocrinology clinical settings: Co-sponsored by the American associ-
+[114] Zhang W, Chu S, Ding W, et al. Serum level of ﬁbroblast growth factor 21 is ation for the study of liver diseases (AASLD). Endocr Pract
+independently associated with acute myocardial infarction. PLoS One 2022;28:528–562.
+2015;10:e0129791. [122] Husain M, Bain SC, Jeppesen OK, et al. Semaglutide (SUSTAIN and
+[115] Wei W, Dutchak PA, Wang X, et al. Fibroblast growth factor 21 promotes PIONEER) reduces cardiovascular events in type 2 diabetes across varying
+bone loss by potentiating the effects of peroxisome proliferator-activated cardiovascular risk. Diabetes Obes Metab 2020;22:442–451.
+receptor c. Proc Natl Acad Sci U S A 2012;109:3143–3148. [123] Dhaliwal A, Armstrong MJ. Sarcopenia in cirrhosis: a practical overview.
+[116] Li X, Stanislaus S, Asuncion F, et al. FGF21 is not a major mediator for bone Clin Med (Lond) 2020;20:489–492.
+homeostasis or metabolic actions of PPARa and PPARc agonists. J Bone [124] Madrigal. Madrigal pharmaceuticals announces FDA approval of
+Miner Res 2017;32:834–845. RezdiffraTM (resmetirom) for the treatment of patients with noncirrhotic
+[117] Szulc P. Bone turnover: biology and assessment tools. Best Pract Res Clin nonalcoholic steatohepatitis (NASH) with moderate to advanced liver
+Endocrinol Metab 2018;32:725–738. ﬁbrosis. 2023.
+[118] Panday K, Gona A, Humphrey MB. Medication-induced osteoporosis: [125] Harrison SA, Neff GW, Lucas KJ. Efruxifermin in Compensated Cirrhosis
+screening and treatment strategies. Ther Adv Musculoskelet Dis 2014;6: due to NASH/MASH: Results from a Randomized, Double-blind, Placebo-
+185–202. controlled, Phase 2b Trial (Symmetry), AASLD 2023/Boston oral presen-
+[119] Mazziotti G, Angeli A, Bilezikian JP, et al. Glucocorticoid-induced osteo- tation. 2023.
+porosis: an update. Trends Endocrinol Metab 2006;17:144–149.
+576 Journal of Hepatology, September 2024. vol. 81 j 562–576
+[TABLE 1]
+[111] | MäkeläJ,TselykhTV,MaioranaF,etal.Fibroblastgrowthfactor-21en- | [120] | 89bio’sphase2bENLIVENtrialofpegozafermininnonalcholicsteatohe-
+| hances mitochondrial functions and increases the activity of PGC-1a in | | patitis(NASH)achievedhighstatisticalsignificanceonbothprimaryhis-
+| humandopaminergicneuronsviaSirtuin-1.Springerplus2014;3:2. | | tologyendpointswithweekly(QW)andevery-two-week(Q2W)dosingat24
+[112] | HsuchouH,PanW,KastinAJ.ThefastingpolypeptideFGF21canenter | | weeks.89BIO.2023.
+| brainfromblood.Peptides2007;28:2382–2386. | [121] | Cusi K, Isaacs S, Barb D, et al. American association of clinical
+[113] | TanBK,HallschmidM,AdyaR,etal.Fibroblastgrowthfactor21(FGF21)in | | endocrinology clinical practice guideline for the diagnosis and
+| human cerebrospinal fluid: relationship with plasma FGF21 and body | | management of nonalcoholic fatty liver disease in primary care and
+| adiposity.Diabetes2011;60:2758–2762. | | endocrinologyclinicalsettings:Co-sponsoredbytheAmericanassoci-
+[114] | ZhangW,ChuS,DingW,etal.Serumleveloffibroblastgrowthfactor21is | | ation for the study of liver diseases (AASLD). Endocr Pract
+| independently associated with acute myocardial infarction. PLoS One | | 2022;28:528–562.
+| 2015;10:e0129791. | [122] | Husain M, Bain SC, Jeppesen OK, et al. Semaglutide (SUSTAIN and
+[115] | WeiW,DutchakPA,WangX,etal.Fibroblastgrowthfactor21promotes | | PIONEER)reducescardiovasculareventsintype2diabetesacrossvarying
+| bonelossbypotentiatingtheeffectsofperoxisomeproliferator-activated | | cardiovascularrisk.DiabetesObesMetab2020;22:442–451.
+| receptorc.ProcNatlAcadSciUSA2012;109:3143–3148. | [123] | DhaliwalA,Armstrong MJ.Sarcopenia incirrhosis:apracticaloverview.
+[116] | LiX,StanislausS,AsuncionF,etal.FGF21isnotamajormediatorforbone | | ClinMed(Lond)2020;20:489–492.
+| homeostasisormetabolicactionsofPPARaandPPARcagonists.JBone | [124] | Madrigal. Madrigal pharmaceuticals announces FDA approval of
+| MinerRes2017;32:834–845. | | RezdiffraTM (resmetirom) for the treatment of patients with noncirrhotic
+[117] | SzulcP.Boneturnover:biologyandassessmenttools.BestPractResClin | | nonalcoholic steatohepatitis (NASH) with moderate to advanced liver
+| EndocrinolMetab2018;32:725–738. | | fibrosis.2023.
+[118] | Panday K, Gona A, Humphrey MB. Medication-induced osteoporosis: | [125] | HarrisonSA,NeffGW,LucasKJ.EfruxifermininCompensatedCirrhosis
+| screening andtreatment strategies.TherAdvMusculoskeletDis 2014;6: | | duetoNASH/MASH:ResultsfromaRandomized,Double-blind,Placebo-
+| 185–202. | | controlled,Phase2bTrial(Symmetry),AASLD2023/Bostonoralpresen-
+[119] | MazziottiG,AngeliA,BilezikianJP,etal.Glucocorticoid-inducedosteo- | | tation.2023.
+| porosis:anupdate.TrendsEndocrinolMetab2006;17:144–149. | |
+576 | JournalofHepatology,Septem | ber2 | 024.vol.81j562–576
+[/TABLE]

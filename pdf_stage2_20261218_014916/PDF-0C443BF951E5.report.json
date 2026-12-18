@@ -1,0 +1,51 @@
+{
+  "file_name": "An-overweight-female-with-a-history-of-allergies-a.pdf",
+  "file_sha256": "0c443bf951e54b849b199b24f716a8a875fdb24276a2859a1a64fa575a866078",
+  "file_size_bytes": 2698063,
+  "page_count": 3,
+  "pages_with_extractable_text": 3,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [
+    1,
+    2
+  ],
+  "pages_with_embedded_images": [
+    1,
+    2
+  ],
+  "total_extracted_characters": 20993,
+  "excerpt_count": 21,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 5613,
+      "table_count": 1,
+      "embedded_image_count": 2,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 5359,
+      "table_count": 1,
+      "embedded_image_count": 4,
+      "needs_visual_review": true,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "text_layer",
+      "character_count": 10021,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

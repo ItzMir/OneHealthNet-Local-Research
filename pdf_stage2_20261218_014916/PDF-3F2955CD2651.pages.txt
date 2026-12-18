@@ -1,0 +1,1091 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Research Article
+Experimental and Translational Hepatology
+EMC10 modulates hepatic ER stress and steatosis in an isoformspeciﬁc manner
+Authors
+Kuangyang Chen, Yahao Wang, Jia Yang, ., Arne Dietrich, Matthias Blüher, Xuanchun Wang
+Correspondence
+wangxch@fudan.edu.cn (X. Wang).
+Graphical abstract
+1 2 3
+HepG2 cells AAV8-scEMC10
+HFD/MCD
+scEMC10
+Emc 10 KO scEMC10
+ER stressmEMC10 scEMC10 Exacerbated steatosis
+neutralizing antibody ER stress EMC1
+EMC7
+EMC5 ER membrane P PERK EMC6 EMC4
+EMC2
+EMC3 HFD/MCD
+Physiological Non-physiological mEMC10 lentivirus P
+Mild ER stress Severe ER stress eIF2α Mitigated steatosis
+(HFD) (MCD/Tunicamycin)
+AAV8-mEMC10
+ATF4
+TM
+Mitigated steatosis Exacerbated steatosis
+CHOP
+Mitigated steatosis
+Human cohort
+4
+p mEMC10/18S * <0.05 Serum scEMC10
+*** * ** *** ** *** *** *** *** rRNA SerumscEMC10
+p ** <0.01
+scEMC10 p = 0.0006 * *** p <0.0001 10 8 p <0.001 p = 0.0130 mEMC10 ** *** *** ** ** ** *** p <0.0001
+CHOP p = 0.0011 *** *** *** ** * 8 (ng/ml) ** Cor 1.0 p = 0.0008 6
+0.5 ATF4 ** *** ** * expression
+0.0 6 Histopathology CD36 ** ***
+-0.5 Caucasian 4
+Liver fat Analysis -1.0 *** *** *** * *** *** *** *** 4
+ALT mRNA *** ** ** *** *** *** *** scEMC10
+2
+AST *** ** * *** *** *** *** 2 Serum MRI-PDFF Biopsy
+GGT *** ** ** *** *** *** ***
+0 Control MASLD qPCR Serum 0 <5 5-10 10-25 >25 Relative <5 5-10 10-25 >25 scEMC10scEMC10mEMC10CHOPATF4CD36Liverfat ALT AST GGT
+Liver fat (%) Liver fat (%) Serum
+GLP-1RA GLP-1RA treatment treatment 30 r = 0.328, p = 0.0337
+p = 0.0251 20 40
+p <0.0001
+30 15 (%) 20 (ng/ml) fat 10
+10 Chinese GLP-1RAs treatment Analysis (%)fat 20
+3 months 0 ΔLiver
+5 Serum MRI-PDFF Liver 10 MASLD scEMC10 -10
+0 -0.6 -0.3 0.0 0.3 0.6 0.9 1.2
+Baseline 3 months later Δlg -scEMC10 (ng/ml)
+Highlights Impact and implications
+scEMC10 promotes, while mEMC10 suppresses, hepatic We have shown the role of EMC10 in the regulation of energy
+ER stress and steatosis in mice. homeostasis and obesity. In this study, we determine the distinct
+roles of the two isoforms of EMC10 in the regulation of hepatic
+scEMC10-neutralizing antibody ameliorates hependoplasmic reticulum stress and steatosis in mice, and report on
+atosteatosis in mice with fatty liver.
+the associations of the different EMC10 isoforms with metabolic
+Serum scEMC10 positively, while hepatic mEMC10 nega- dysfunction-associated steatotic liver disease in humans. Our
+tively, correlates with MASLD in humans. ﬁndings delineate a novel regulatory axis for hepatosteatosis and
+identify EMC10 as a modulator of the PERK-eIF2a-ATF4 signaling
+GLP-1RAs decrease both serum scEMC10 and liver fat cascade that may be of broad physiological signiﬁcance. Morecontent in participants with MASLD. over, our pre-clinical and clinical studies provide evidence of the
+therapeutic potential of targeting scEMC10 in MASLD.
+https://doi.org/10.1016/j.jhep.2024.03.047
+© 2024 The Author(s). Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under the CC BY-NC-ND
+license (http://creativecommons.org/licenses/by-nc-nd/4.0/). J. Hepatol. 2024, 81, 479–491
+[TABLE 1]
+** ********* | ***
+******* ****** ****** ***** | ** **
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Research Article
+Experimental and Translational Hepatology
+EMC10 modulates hepatic ER stress and steatosis in an
+isoform-speciﬁc manner
+Kuangyang Chen1,7,†, Yahao Wang1,†, Jia Yang1,†, Nora Klöting2,3, Chuanfeng Liu4, Jiarong Dai1, Shuoshuo Jin1, Lijiao Chen1, Shan Liu1,
+Yuzhao Liu4, Yongzhuo Yu4, Xiaoxia Liu1, Qing Miao1, Chong Wee Liew5, Yangang Wang4, Arne Dietrich6, Matthias Blüher2,3, Xuanchun Wang1,*
+Journal of Hepatology 2024. vol. 81 j 479–491
+Background & Aims: Endoplasmic reticulum (ER) membrane protein complex subunit 10 (EMC10) has been implicated in obesity.
+Here we investigated the roles of the two isoforms of EMC10, including a secreted isoform (scEMC10) and an ER membranebound isoform (mEMC10), in metabolic dysfunction-associated steatotic liver disease (MASLD).
+Methods: Manifold steatotic mouse models and HepG2 cells were employed to investigate the role of EMC10 in the regulation of
+hepatic PERK-eIF2a-ATF4 signaling and hepatosteatosis. The therapeutic effect of scEMC10-neutralizing antibody on mouse
+hepatosteatosis was explored. Associations of MASLD with serum scEMC10 and hepatic mEMC10 were determined in two
+cohorts of participants with MASLD.
+Results: scEMC10 promoted, while mEMC10 suppressed, the activation of hepatic PERK-eIF2a-ATF4 signaling. Emc10 gene
+knockout exacerbated, while hepatic overexpression of mEMC10 ameliorated, hepatic ER stress and steatosis in mice challenged
+with either a methionine- and choline-deﬁcient diet or tunicamycin, highlighting a direct, suppressive role of mEMC10 in MASLD
+via modulation of hepatic ER stress. Overexpression of scEMC10 promoted, whereas neutralization of circulating scEMC10
+prevented, hepatosteatosis in mice with fatty liver, suggesting a role of scEMC10 in MASLD development. Clinically, serum
+scEMC10 was increased, while hepatic mEMC10 was decreased, in participants with MASLD. Correlative analysis indicated that
+serum scEMC10 positively, whereas hepatic mEMC10 negatively, correlated with liver fat content and serum ALT, AST, and GGT.
+Conclusions: These ﬁndings demonstrate a novel isoform-speciﬁc role for EMC10 in the pathogenesis of MASLD and identify the
+secreted isoform as a tractable therapeutic target for MASLD via antibody-based neutralization.
+© 2024 The Author(s). Published by Elsevier B.V. on behalf of European Association for the Study of the Liver. This is an open access article under
+the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction ablation prevents, while its overexpression promotes, hepatosteatosis in mice and zebraﬁsh, respectively.8–10
+Endoplasmic reticulum (ER) stress has been implicated in
+ER membrane protein complex (EMC) has regulatory roles in
+manifold metabolic diseases including metabolic dysfunctionseveral cellular processes, including ER stress, aberrantassociated steatotic liver disease (MASLD).1 In the context of
+membrane protein trafﬁcking and degradation.11–13 EMC10,
+ER stress, an adaptive mechanism known as the unfolded
+one subunit of EMC, consists of two isoforms in humans
+protein response (UPR) is activated and exerts protective efand rodents, including a secreted isoform (scEMC10) and an
+fects on the hepatocyte if operating moderately and
+ER membrane-bound isoform (mEMC10).14 Previously we
+adequately. However, prolonged or severe UPR leads to the
+demonstrated that the two isoforms of EMC10 play distinctdevelopment of hepatosteatosis, the primary stage of MASLD.2
+roles in male fertility.15,16 In addition, our recent work revealed
+Steatosis in turn exacerbates ER stress, constituting a vicious
+that scEMC10 overexpression promoted, while antibodycycle between hepatosteatosis and ER stress.2 The PERKneutralization of circulating scEMC10 or Emc10 gene knockouteIF2a-ATF4 pathway, one arm of the UPR, has been widely
+(Emc10 KO), prevented diet-induced obesity, insulin resistance,implicated in hepatosteatosis. In humans, eIF2a phosphorylaglucose intolerance, and fatty liver in mice.17 Clinically, serum
+tion is increased in fatty liver and reduced with the resolution of
+scEMC10 was increased in obesity and positively associatedsteatosis achieved by weight loss.3,4 In mice, heightened hewith insulin resistance and BMI, whereas it was negativelypatic eIF2a phosphorylation has also been observed in fatty
+correlated with resting metabolic rate in humans.17,18liver,5,6 and sustained dephosphorylation of hepatic eIF2a atIn this study, we used multiple mouse models of hep-tenuates high-fat diet (HFD)-induced hepatosteatosis.7 ATF4
+atosteatosis, in combination with cell culture experiments, to
+Keywords: secreted EMC10; membrane-bound EMC10; MASLD; hepatosteatosis; ER stress; PERK-eIF2a-ATF4 signaling.
+Received 30 January 2024; received in revised form 26 March 2024; accepted 27 March 2024; available online 8 April 2024
+* Corresponding author. Address: Department of Endocrinology, Huashan Hospital, 12 Wulumuqi Road (Middle), Shanghai 200040, China; Tel.: 86-21-
+52888286, fax: 86-21-62495490.
+E-mail address: wangxch@fudan.edu.cn (X. Wang).
+† Equal contribution
+https://doi.org/10.1016/j.jhep.2024.03.047
+Journal of Hepatology, September 2024. vol. 81 j 479–491
+[TABLE 1]
+Research Article
+ExperimentalandTranslationalHepatology
+EMC10 modulates hepatic ER stress and steatosis in an
+isoform-specific manner
+Kuangyang Chen1,7,†, Yahao Wang1,†, Jia Yang1,†, Nora Klöting2,3, Chuanfeng Liu4, Jiarong Dai1, Shuoshuo Jin1, Lijiao Chen1, Shan Liu1,
+YuzhaoLiu4,YongzhuoYu4,XiaoxiaLiu1,QingMiao1,ChongWeeLiew5,YangangWang4,ArneDietrich6,MatthiasBlüher2,3,XuanchunWang1,*
+JournalofHepatology 2024.vol.81j479–491
+Background&Aims:Endoplasmicreticulum(ER)membraneproteincomplexsubunit10(EMC10)hasbeenimplicatedinobesity.
+Here we investigated the roles of the two isoforms of EMC10, including a secreted isoform (scEMC10) and an ER membraneboundisoform(mEMC10),in metabolicdysfunction-associated steatoticliver disease(MASLD).
+Methods:ManifoldsteatoticmousemodelsandHepG2cellswereemployedtoinvestigatetheroleofEMC10intheregulationof
+a hepatic PERK-eIF2 -ATF4 signaling and hepatosteatosis. The therapeutic effect of scEMC10-neutralizing antibody on mouse
+hepatosteatosis was explored. Associations of MASLD with serum scEMC10 and hepatic mEMC10 were determined in two
+cohortsofparticipantswithMASLD.
+a Results: scEMC10 promoted, while mEMC10 suppressed, the activation of hepatic PERK-eIF2 -ATF4 signaling. Emc10 gene
+knockoutexacerbated,whilehepaticoverexpressionofmEMC10ameliorated,hepaticERstressandsteatosisinmicechallenged
+witheitheramethionine-andcholine-deficientdietortunicamycin,highlightingadirect,suppressiveroleofmEMC10inMASLD
+via modulation of hepatic ER stress. Overexpression of scEMC10 promoted, whereas neutralization of circulating scEMC10
+prevented, hepatosteatosis in mice with fatty liver, suggesting a role of scEMC10 in MASLD development. Clinically, serum
+scEMC10wasincreased,whilehepaticmEMC10wasdecreased,inparticipantswithMASLD.Correlativeanalysisindicatedthat
+serumscEMC10positively,whereashepaticmEMC10negatively,correlatedwithliverfatcontentandserumALT,AST,andGGT.
+Conclusions:Thesefindingsdemonstrateanovelisoform-specificroleforEMC10inthepathogenesisofMASLDandidentifythe
+secretedisoform asatractabletherapeutic targetforMASLDviaantibody-basedneutralization.
+©2024TheAuthor(s).PublishedbyElsevierB.V.onbehalfofEuropeanAssociationfortheStudyoftheLiver.Thisisanopenaccessarticleunder
+theCCBY-NC-NDlicense(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Introduction ablation prevents, while its overexpression promotes, hepatosteatosisinmice andzebrafish,respectively.8–10
+Endoplasmic reticulum (ER) stress has been implicated in
+ERmembraneproteincomplex(EMC)hasregulatoryrolesin manifold metabolic diseases including metabolic dysfunctionseveral cellular processes, including ER stress, aberrant 1
+associated steatotic liver disease (MASLD). In the context of fi 11–13
+membrane protein traf cking and degradation. EMC10, ER stress, an adaptive mechanism known as the unfolded
+one subunit of EMC, consists of two isoforms in humans protein response (UPR) is activated and exerts protective efand rodents, including a secreted isoform (scEMC10) and an fects on the hepatocyte if operating moderately and
+ER membrane-bound isoform (mEMC10).14 Previously we adequately. However, prolonged or severe UPR leads to the
+demonstrated that the two isoforms of EMC10 play distinct 2
+developmentofhepatosteatosis,theprimarystageofMASLD. 15,16
+rolesinmalefertility. Inaddition,ourrecentworkrevealed Steatosis in turn exacerbates ER stress, constituting a vicious
+that scEMC10 overexpression promoted, while antibody cycle between hepatosteatosis and ER stress.2 The PERKa neutralizationofcirculatingscEMC10orEmc10geneknockout eIF2 -ATF4 pathway, one arm of the UPR, has been widely
+a (Emc10KO),preventeddiet-inducedobesity,insulinresistance, implicated in hepatosteatosis. In humans, eIF2 phosphorylaglucose intolerance, and fatty liver in mice.17 Clinically, serum tionisincreasedinfattyliverandreducedwiththeresolutionof
+scEMC10 was increased in obesity and positively associated steatosis achieved by weight loss.3,4 In mice, heightened hea with insulin resistance and BMI, whereas it was negatively patic eIF2 phosphorylation has also been observed in fatty
+liver,5,6 and sustained dephosphorylation of hepatic eIF2a at- correlatedwithrestingmetabolic rateinhumans.17,18
+In this study, we used multiple mouse models of hep- tenuates high-fat diet (HFD)-induced hepatosteatosis.7 ATF4
+atosteatosis, in combination with cell culture experiments, to
+Keywords:secretedEMC10;membrane-boundEMC10;MASLD;hepatosteatosis;ERstress;PERK-eIF2a-ATF4signaling.
+Received30January2024;receivedinrevisedform26March2024;accepted27March2024;availableonline8April2024
+* Correspondingauthor.Address:DepartmentofEndocrinology,HuashanHospital,12WulumuqiRoad(Middle),Shanghai200040,China;Tel.:86-21-
+52888286,fax:86-21-62495490.
+E-mailaddress:wangxch@fudan.edu.cn(X.Wang).
+† Equalcontribution
+https://doi.org/10.1016/j.jhep.2024.03.047
+[/TABLE]
+
+======================== PAGE 3 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+investigate the roles of the two isoforms of EMC10 in hepatic extensively characterized Caucasian men (n = 37) and women
+PERK-eIF2a-ATF4 signaling and steatosis, and determined the (n = 29) with a wide range of BMI (22.7-45.6 kg/m2) who unassociations of the two isoforms with MASLD in humans. derwent open abdominal surgery (Roux en Y bypass, sleeve
+gastrectomy, elective cholecystectomy or explorative laparotMaterials and methods omy). All study protocols have been approved by the Ethics
+committee of the University of Leipzig (363-10-13122010 and
+Animals 017-12-230112). All participants gave written informed consent
+To establish mouse models with fatty liver, male mice at 7-8 before taking part in the study.
+weeks old were maintained on a HFD (Research Diets, D12492)
+for 12 or 20 weeks, or a methionine- and choline-deﬁcient Cohort 2
+(MCD) diet (Research Diets, A02082002BR) for 3 or 6 weeks. A total of 45 participants with MASLD were recruited in the
+To establish mouse models with acute ER stress, male mice observational study. These participants were treated with GLPaged 7-8 weeks were injected intraperitoneally with tunicamy- 1 receptor agonists (GLP-1RAs), including liraglutide, dulaglucin (1 mg per kg body weight) for 24 or 48 hours. tide, exenatide or polyethylene glycol loxenatide for 3 months.
+To overexpress different isoforms of EMC10 in vivo, adeno- This study was approved by the ethics committee of the Afﬁlassociated virus 8 (AAV8), encoding human scEMC10 (AAV8- iated Hospital of Qingdao University (approval number:
+scEMC10), or mouse mEMC10 (AAV8-mEMC10), or control QYFYWZLL15560) following the principles of the Declaration of
+virus (AAV8-null) (Hanbio, Shanghai, China) were injected into Helsinki. All participants gave written informed consent before
+the tail vein of mice aged 4-5 weeks. taking part in the study.
+To investigate the role of scEMC10 in the regulation of hepatic PERK-eIF2a signaling in vivo, 7-8-week-old male C57BL/ Measurement of scEMC10 in human serum
+6J mice were injected intraperitoneally with recombinant Serum scEMC10 was measured using a double sandwich
+mouse scEMC10 (PZ0104, Phrenzer Biotechnology, Shanghai, ELISA kit (PZ0101, Phrenzer Biotechnology, Shanghai, China)
+China) (6 mg per kg body weight) or vehicle PBS for 30 minutes. following the manufacturer’s instructions.
+To neutralize circulating scEMC10, male C57BL/6J mice at
+the age of 7-8 weeks were intraperitoneally injected with mouse Gene expression in human liver tissue
+monoclonal antibodies against human scEMC10 (PZ0103, Human scEMC10, mEMC10, CHOP, CD36, ATF4 mRNA
+Phrenzer Biotechnology, Shanghai, China) (4C2 Ab, 10 mg per expression was measured by quantitative real-time reversekg body weight) or control mouse IgG twice weekly. transcription PCR in a ﬂuorescent temperature cycler using the
+All animal studies were conducted with the approval of the TaqMan assay, and ﬂuorescence was detected on an ABI
+Animal Experimentation Ethics Committee of Huashan hospital, PRISM 7000 sequence detector (Applied Biosystems, DarmShanghai, China. stadt, Germany).
+Cell culture Statistical analyses
+HepG2 cells were kindly gifted by Dr. Junli Liu at Shanghai For mouse models and in vitro studies, all statistical analyses
+Sixth People’s Hospital. Cells were cultivated in DMEM (Bioind, were carried out using GraphPad Prism 8.4.3. Data were preIsrael) supplemented with 10% fetal bovine serum (Gibco, sented as the means ± SEM. Statistical signiﬁcance was
+Waltham, USA) and 1% streptomycin/penicillin (Gibco, Wal- calculated using Student’s t test for comparison of two groups
+tham, USA) at 37 C and 5% CO2. and one-way ANOVA followed by Tukey’s multiplecomparisons test for comparison among multiple groups. p
+Lentivirus packaging and cell transfection <0.05 was considered statistically signiﬁcant.
+For anthropometric and metabolic characteristics, serumA full-length cDNA encoding human mEMC10 was constructed
+scEMC10 concentration, and human hepatic mRNA levels, allin the pLEX plasmid by Genomeditech (Shanghai, China).
+analyses were performed with Statistical Package for SocialpMD$2G and psPAX2 plasmids as well as 293T cells were
+Sciences version 22.0 (SPSS, Chicago, IL, USA) and ﬁgureskindly gifted by Dr. Daming Gao at Shanghai Institute of
+were graphed with GraphPad Prism 8.4.3 (La Jolla, CA, USA).Biochemistry and Cell Biology, Chinese Academy of Sciences.
+Normally distributed data were expressed as means ± SD. DataLentivirus was produced in 293T cells by co-transfecting the
+that were not normally distributed, as determined usingthree plasmids mentioned above. 48 h post transfection, virusKolmogorov-Smirnov test, were expressed as median withcontaining supernatant was collected and ﬁltered through
+interquartile range. Student’s paired t test or Wilcoxon signed-0.45 lm ﬁlters. HepG2 cells were transfected with mEMC10-
+rank test was used for comparison before and 3 months afterexpressing lentivirus in aid of polybrene (40804ES, Yeasen,
+GLP-1RA treatment. Pearson’s correlation was used to evaluateShanghai, China) and then selected using 2 lg/ml puromycin
+the correlations among liver fat content, serum scEMC10 levels,(A1113803, Gibco, Waltham, USA).
+hepatic mRNA levels of scEMC10, mEMC10, CHOP, CD36,
+ATF4, and serum alanine aminotransferase (ALT), aspartate
+Human studies
+aminotransferase (AST), and gamma-glutamyltransferase (GGT).
+Cohort 1 p <0.05 was considered statistically signiﬁcant.
+We investigated scEMC10, mEMC10, CHOP, CD36, ATF4 Details on the materials and methods are provided in the
+mRNA expression in liver tissue samples obtained from 66 supplementary information and Supplementary CTAT Table.
+480 Journal of Hepatology, September 2024. vol. 81 j 479–491
+[TABLE 1]
+EMC10 modulates hepatic steatosis |
+investigate the roles of the two isoforms of EMC10 in hepatic | extensively characterized Caucasian men (n =37) andwomen
+a PERK-eIF2 -ATF4signalingandsteatosis,anddeterminedthe | (n = 29) with a wide range of BMI (22.7-45.6 kg/m2) who unassociationsofthetwoisoforms withMASLDinhumans. | derwent open abdominal surgery (Roux en Y bypass, sleeve
+| gastrectomy, elective cholecystectomy or explorative laparotMaterials and methods | omy). All study protocols have been approved by the Ethics
+| committee of the University of Leipzig (363-10-13122010 and
+Animals | 017-12-230112).Allparticipantsgavewritteninformedconsent
+To establish mouse models with fatty liver, male mice at 7-8 | beforetakingpartinthestudy.
+weeksoldweremaintainedonaHFD(ResearchDiets,D12492) |
+for 12 or 20 weeks, or a methionine- and choline-deficient | Cohort 2
+(MCD)diet(Research Diets,A02082002BR)for3or6weeks. | A total of 45 participants with MASLD were recruited in the
+ToestablishmousemodelswithacuteERstress,malemice | observationalstudy.TheseparticipantsweretreatedwithGLPaged 7-8 weeks were injected intraperitoneally with tunicamy- | 1 receptor agonists (GLP-1RAs), including liraglutide, dulaglucin(1mgperkgbody weight)for24or48hours. | tide,exenatideorpolyethyleneglycolloxenatidefor3months.
+TooverexpressdifferentisoformsofEMC10invivo,adeno- | This study was approved by the ethics committee of the Affilassociated virus 8 (AAV8), encoding human scEMC10 (AAV8- | iated Hospital of Qingdao University (approval number:
+scEMC10), or mouse mEMC10 (AAV8-mEMC10), or control | QYFYWZLL15560)followingtheprinciplesoftheDeclarationof
+virus (AAV8-null) (Hanbio, Shanghai, China) were injected into | Helsinki. All participants gave written informed consent before
+thetailveinofmiceaged4-5weeks. | takingpartinthestudy.
+To investigate the role of scEMC10 in the regulation of he- |
+a paticPERK-eIF2 signalinginvivo,7-8-week-oldmaleC57BL/ | MeasurementofscEMC10inhuman serum
+6J mice were injected intraperitoneally with recombinant | Serum scEMC10 was measured using a double sandwich
+mousescEMC10(PZ0104,PhrenzerBiotechnology,Shanghai, | ELISA kit (PZ0101, Phrenzer Biotechnology, Shanghai, China)
+China)(6mgperkgbodyweight)orvehiclePBSfor30minutes. | following themanufacturer’s instructions.
+To neutralize circulating scEMC10, male C57BL/6J mice at |
+theageof7-8weekswereintraperitoneallyinjectedwithmouse | Geneexpressioninhuman livertissue
+monoclonal antibodies against human scEMC10 (PZ0103, | Human scEMC10, mEMC10, CHOP, CD36, ATF4 mRNA
+PhrenzerBiotechnology,Shanghai,China)(4C2Ab,10mgper | expression was measured by quantitative real-time reversekgbody weight)orcontrol mouseIgGtwiceweekly. | transcriptionPCRinafluorescenttemperaturecyclerusingthe
+All animal studies were conducted with the approval of the | TaqMan assay, and fluorescence was detected on an ABI
+AnimalExperimentationEthicsCommitteeofHuashanhospital, | PRISM 7000 sequence detector (Applied Biosystems, DarmShanghai,China. | stadt,Germany).
+Cellculture | Statistical analyses
+HepG2 cells were kindly gifted by Dr. Junli Liu at Shanghai | For mouse models and in vitro studies, all statistical analyses
+SixthPeople’sHospital.CellswerecultivatedinDMEM(Bioind, | were carried out using GraphPad Prism 8.4.3. Data were preIsrael) supplemented with 10% fetal bovine serum (Gibco, | sented as the means ± SEM. Statistical significance was
+Waltham, USA) and 1% streptomycin/penicillin (Gibco, Wal- | calculatedusingStudent’sttestforcomparisonoftwogroups
+tham,USA)at37(cid:2)Cand5%CO2. | and one-way ANOVA followed by Tukey’s multiple-
+| comparisons test for comparison among multiple groups. p
+Lentivirus packagingandcelltransfection | <0.05wasconsidered statisticallysignificant.
+Afull-lengthcDNAencodinghumanmEMC10wasconstructed | For anthropometric and metabolic characteristics, serum
+in the pLEX plasmid by Genomeditech (Shanghai, China). | scEMC10 concentration, and human hepatic mRNA levels, all
+pMD$2G and psPAX2 plasmids as well as 293T cells were | analyses were performed with Statistical Package for Social
+kindly gifted by Dr. Daming Gao at Shanghai Institute of | Sciences version 22.0 (SPSS, Chicago, IL, USA) and figures
+BiochemistryandCellBiology,ChineseAcademyofSciences. | were graphed with GraphPad Prism 8.4.3 (La Jolla, CA, USA).
+Lentivirus was produced in 293T cells by co-transfecting the | Normallydistributeddatawereexpressedasmeans±SD.Data
+threeplasmidsmentionedabove.48hposttransfection,virus- | that were not normally distributed, as determined using
+containing supernatant was collected and filtered through | Kolmogorov-Smirnov test, were expressed as median with
+0.45 l m filters. HepG2 cells were transfected with mEMC10- | interquartile range. Student’s paired t test or Wilcoxon signedexpressing lentivirus in aid of polybrene (40804ES, Yeasen, | rank test was used for comparison before and 3 months after
+l Shanghai, China) and then selected using 2 g/ml puromycin | GLP-1RAtreatment.Pearson’scorrelationwasusedtoevaluate
+(A1113803,Gibco,Waltham, USA). | thecorrelationsamongliverfatcontent,serumscEMC10levels,
+| hepatic mRNA levels of scEMC10, mEMC10, CHOP, CD36,
+| ATF4, and serum alanine aminotransferase (ALT), aspartate
+Humanstudies |
+| aminotransferase(AST),andgamma-glutamyltransferase(GGT).
+Cohort 1 | p<0.05wasconsideredstatisticallysignificant.
+We investigated scEMC10, mEMC10, CHOP, CD36, ATF4 | Details on the materials and methods are provided in the
+mRNA expression in liver tissue samples obtained from 66 | supplementaryinformationandSupplementaryCTATTable.
+480 JournalofHepatology,Septem | ber2024.vol.81j479–491
+[/TABLE]
+
+======================== PAGE 4 [text_layer] ========================
+Research Article
+Results KO mice. A previous study revealed that the MCD diet
+increased FA uptake in mouse livers by inducing FA uptake
+Ablation of EMC10 ameliorates hepatosteatosis in mice fed genes, suggesting upregulation of FA uptake as a mechanism
+a HFD underlying MCD diet-induced hepatosteatosis.21 In this study,
+In our previous study, we demonstrated that ablation of EMC10 we observed greater expression of FA-uptake genes in Emc10
+decreased hepatic lipid content in HFD-fed mice.17 To further KO than WT livers (Fig. 1I). The signiﬁcant reduction in
+characterize the role of EMC10 in steatotic liver disease, we expression of beta-oxidation genes was also congruent with
+conducted a detailed phenotypic assessment of liver health in the enhanced steatosis in KO mice compared with WT controls
+HFD-fed Emc10 KO mice. As expected, Emc10 KO mice were (Fig. 1J). Consistent with exacerbated hepatosteatosis, Emc10
+signiﬁcantly leaner than wild-type (WT) controls in the context KO mice displayed increased hepatic inﬂammation, ﬁbrosis,
+of HFD (Fig. S1A). There was no difference in liver index, a ratio and ER stress compared with WT animals (Fig. 1K–M).
+of liver mass to body weight, between Emc10 KO and WT mice, Extended feeding of a MCD diet further exacerbated body
+which can be accounted for by the reduced body weights of KO weight loss and hepatosteatosis in both Emc10 KO and WT
+mice (Fig. S1B). Hepatosteatosis, however, was signiﬁcantly mice (Fig. S2). When compared with WT controls, Emc10 KO
+reduced in Emc10 KO vs. WT mice, as evidenced by signiﬁ- mice still displayed greater steatosis, as evidenced by signiﬁ-
+cantly lower levels of liver fat content (LFC) and plasma lipids cant increases of liver index and LFC (Fig. S2B–E). Surprisingly,
+and AST (Fig. S1C–F). Steatosis develops as a result of dys- plasma lipids were signiﬁcantly decreased in KO mice
+regulation of liver lipid metabolism where the rate of fatty acid compared with controls (Fig. S2F), probably due to greater
+(FA) accumulation including FA uptake and lipogenesis is mobilization of lipids in KO livers. Extended MCD diet feeding
+greater than that of FA catabolism mainly achieved by FA beta also resulted in greater FA uptake, lesser beta oxidation, and
+oxidation.19 Three categories of genes involved in lipid meta- higher levels of inﬂammation, ER stress and ﬁbrosis in KO livers
+bolism were investigated in livers from Emc10 KO and WT compared with WT ones, as indicated by gene expression
+mice, including genes related to lipogenesis, FA uptake, and proﬁles and Sirus Red staining for ﬁbrosis (Fig. S2G–M).
+beta oxidation. We observed the mRNA levels of both lipogenic In summary, contrary to the HFD paradigm, MCD diet-fed
+and FA-uptake genes were signiﬁcantly lower in KO livers than Emc10 KO mice develop exacerbated hepatic steatosis, sugWT ones (Fig. S1G,H), which accounts for the attenuated gesting EMC10 modulates hepatosteatosis in a contextsteatosis in KO mice. Unexpectedly, expression of beta- dependent manner.
+oxidation genes was also signiﬁcantly downregulated in KO
+livers compared with WT ones (Fig. S1I), which is likely a
+Ablation of EMC10 exacerbates hepatosteatosis in a mouseconsequence of reduced LFC. Hepatosteatosis is often
+accompanied by hepatic inﬂammation and ﬁbrosis.20 As ex- model of acute ER stress
+pected, inﬂammation was lower in KO compared to WT livers The differential effects of EMC10 KO in two different experi-
+(Fig. S1J). Hepatic ﬁbrosis, however, remained unchanged mental paradigms of mouse hepatosteatosis prompted us to
+between KO and WT mice (Fig. S1K). We also observed that explore the mechanism underlying EMC10-modulated hepsome genes involved in ER stress were altered in KO mice, atosteatosis. It has been demonstrated that both HFD and
+hepatic expression of both Atf4 and Chop signiﬁcantly MCD diet feeding activate PERK-eIF2a signaling in mouse
+decreased, whereas that of Grp78, Xbp1, and Atf6, remained liver.5,23 We next employed a mouse model of acute ER stress
+unchanged in KO livers compared with WT controls (Fig. S1L). to investigate whether the PERK-eIF2a pathway is involved in
+Taken together, these data indicate that ablation of EMC10 EMC10-regulated hepatosteatosis. Short-term administration
+prevents HFD-induced hepatosteatosis. of tunicamycin dramatically induces an acute ER stress
+response and hepatosteatosis caused by impaired FA beta
+oxidation.24,25 We observed that tunicamycin administration
+Ablation of EMC10 exacerbates hepatosteatosis in mice
+apparently increased lipid accumulation in WT mouse livers
+fed a MCD diet without changes in body weight and liver index (Fig. S3A–C),
+To further explore the impact of EMC10 on hepatosteatosis, we which we attribute to increased FA uptake and decreased beta
+proceeded with another steatotic animal model. A MCD diet is oxidation in the livers (Fig. S3D–F). Meanwhile, hepatic PERKfrequently used as a model of steatosis with hepatic inﬂam- eIF2a signaling was signiﬁcantly activated by tunicamycin
+mation and ﬁbrosis.21 In contrast to our observations in the (Fig. S3G). EMC10 ablation signiﬁcantly increased tunicamycincontext of HFD feeding, MCD diet feeding resulted in marked induced hepatosteatosis, as evidenced by greater levels of liver
+weight losses in both groups (Fig. 1A). MCD diet-fed Emc10 KO index, LFC, and serum ALT and AST in KO mice than WT
+mice, compared to WT controls, displayed increased liver index controls (Fig. 2A–G). Emc10 KO livers exhibited signiﬁcantly
+and exacerbated hepatosteatosis, as evidenced by greater increased FA uptake, decreased beta oxidation, and heightLFC, NAFLD activity score (NAS), and levels of plasma lipids ened ﬁbrosis compared with WT controls (Fig. 2H–K). Emc10
+and ALT (Fig. 1B–G). Emc10 KO mice exhibited a signiﬁcant KO mice, compared to WT ones, also exhibited signiﬁcant inreduction in expression of lipogenic genes in livers compared creases in expression of hepatic Grp78, Atf4 and Chop, while
+with WT mice, seemingly inconsistent with the greater degree expression of Xbp1 and Atf6 were unchanged, suggesting
+of steatosis (Fig. 1H). Inhibition of hepatic lipogenesis has been activation of the PERK-eIF2a arm of the UPR (Fig. 2L). These
+regarded as a negative feedback mechanism in response to data, in combination with observations on MCD diet-fed mice,
+excessive LFC caused by the inability to secrete triglycerides in indicate EMC10 ablation failed to cope with ER stress, in turn
+MCD diet-fed mice.21,22 Therefore, the inhibition of lipogenesis exacerbating hepatosteatosis via activation of hepatic PERKis likely a compensatory response to increased LFC in Emc10 eIF2a-ATF4 signaling.
+Journal of Hepatology, September 2024. vol. 81 j 479–491 481
+[TABLE 1]
+Results | KO mice. A previous study revealed that the MCD diet
+| increased FA uptake in mouse livers by inducing FA uptake
+AblationofEMC10ameliorateshepatosteatosisinmicefed | genes, suggesting upregulation of FA uptakeas a mechanism
+aHFD | underlying MCD diet-induced hepatosteatosis.21 In this study,
+Inourpreviousstudy,wedemonstratedthatablationofEMC10 | weobservedgreaterexpressionofFA-uptakegenesinEmc10
+decreased hepatic lipid content in HFD-fed mice.17 To further | KO than WT livers (Fig. 1I). The significant reduction in
+characterize the role of EMC10 in steatotic liver disease, we | expression of beta-oxidation genes was also congruent with
+conducted a detailedphenotypic assessmentof liver healthin | theenhancedsteatosisinKOmicecomparedwithWTcontrols
+HFD-fedEmc10KOmice.Asexpected,Emc10KOmicewere | (Fig.1J).Consistentwithexacerbatedhepatosteatosis,Emc10
+significantly leaner than wild-type (WT) controls in the context | KO mice displayed increased hepatic inflammation, fibrosis,
+ofHFD(Fig.S1A).Therewasnodifferenceinliverindex,aratio | andERstresscomparedwithWTanimals(Fig.1K–M).
+oflivermasstobodyweight,betweenEmc10KOandWTmice, | Extended feeding of a MCD diet further exacerbated body
+whichcanbeaccountedforbythereducedbodyweightsofKO | weight loss and hepatosteatosis in both Emc10 KO and WT
+mice (Fig. S1B). Hepatosteatosis, however, was significantly | mice (Fig. S2). When compared with WT controls, Emc10 KO
+reduced in Emc10 KO vs. WT mice, as evidenced by signifi- | mice still displayed greater steatosis, as evidenced by significantly lower levels of liver fat content (LFC) and plasma lipids | cantincreasesofliverindexandLFC(Fig.S2B–E).Surprisingly,
+and AST (Fig. S1C–F). Steatosis develops as a result of dys- | plasma lipids were significantly decreased in KO mice
+regulation of liver lipid metabolism where therate offatty acid | compared with controls (Fig. S2F), probably due to greater
+(FA) accumulation including FA uptake and lipogenesis is | mobilization of lipids in KO livers. Extended MCD diet feeding
+greaterthanthatofFAcatabolismmainlyachievedbyFAbeta | also resulted in greater FA uptake, lesser beta oxidation, and
+oxidation.19 Three categories of genes involved in lipid meta- | higherlevelsofinflammation,ERstressandfibrosisinKOlivers
+bolism were investigated in livers from Emc10 KO and WT | compared with WT ones, as indicated by gene expression
+mice, including genes related to lipogenesis, FA uptake, and | profilesandSirus Redstainingforfibrosis(Fig.S2G–M).
+betaoxidation.WeobservedthemRNAlevelsofbothlipogenic | In summary, contrary to the HFD paradigm, MCD diet-fed
+andFA-uptakegenesweresignificantlylowerinKOliversthan | Emc10 KO mice develop exacerbated hepatic steatosis, sugWT ones (Fig. S1G,H), which accounts for the attenuated | gesting EMC10 modulates hepatosteatosis in a contextsteatosis in KO mice. Unexpectedly, expression of beta- | dependentmanner.
+oxidation genes was also significantly downregulated in KO |
+livers compared with WT ones (Fig. S1I), which is likely a |
+consequence of reduced LFC. Hepatosteatosis is often | AblationofEMC10exacerbateshepatosteatosisinamouse
+accompanied by hepatic inflammation and fibrosis.20 As ex- | modelofacuteERstress
+pected, inflammation was lower in KO compared to WT livers | The differential effects of EMC10 KO in two different experi-
+(Fig. S1J). Hepatic fibrosis, however, remained unchanged | mental paradigms of mouse hepatosteatosis prompted us to
+between KO and WT mice (Fig. S1K). We also observed that | explore the mechanism underlying EMC10-modulated hepsome genes involved in ER stress were altered in KO mice, | atosteatosis. It has been demonstrated that both HFD and
+hepatic expression of both Atf4 and Chop significantly | a MCD diet feeding activate PERK-eIF2 signaling in mouse
+decreased, whereas that of Grp78, Xbp1, and Atf6, remained | liver.5,23WenextemployedamousemodelofacuteERstress
+unchangedinKOliverscomparedwithWTcontrols(Fig.S1L). | a to investigate whether the PERK-eIF2 pathway is involved in
+Taken together, these data indicate that ablation of EMC10 | EMC10-regulated hepatosteatosis. Short-term administration
+preventsHFD-induced hepatosteatosis. | of tunicamycin dramatically induces an acute ER stress
+| response and hepatosteatosis caused by impaired FA beta
+| oxidation.24,25 We observed that tunicamycin administration
+AblationofEMC10 exacerbateshepatosteatosis inmice | apparently increased lipid accumulation in WT mouse livers
+fedaMCD diet | without changes in body weight and liver index (Fig. S3A–C),
+TofurtherexploretheimpactofEMC10onhepatosteatosis,we | whichweattributetoincreasedFAuptakeanddecreasedbeta
+proceededwithanothersteatoticanimalmodel.AMCDdietis | oxidation inthelivers (Fig.S3D–F).Meanwhile, hepaticPERKfrequently used as a model of steatosis with hepatic inflam- | eIF2a signaling was significantly activated by tunicamycin
+mation and fibrosis.21 In contrast to our observations in the | (Fig.S3G).EMC10ablationsignificantlyincreasedtunicamycincontext of HFD feeding, MCD diet feeding resulted in marked | inducedhepatosteatosis,asevidencedbygreaterlevelsofliver
+weightlossesinbothgroups(Fig.1A).MCDdiet-fedEmc10KO | index, LFC, and serum ALT and AST in KO mice than WT
+mice,comparedtoWTcontrols,displayedincreasedliverindex | controls (Fig. 2A–G). Emc10 KO livers exhibited significantly
+and exacerbated hepatosteatosis, as evidenced by greater | increased FA uptake, decreased beta oxidation, and heightLFC, NAFLD activity score (NAS), and levels of plasma lipids | ened fibrosis compared with WT controls (Fig. 2H–K). Emc10
+and ALT (Fig. 1B–G). Emc10 KO mice exhibited a significant | KO mice, compared to WT ones, also exhibited significant inreduction in expression of lipogenic genes in livers compared | creases in expression of hepatic Grp78, Atf4 and Chop, while
+with WT mice, seemingly inconsistent with the greater degree | expression of Xbp1 and Atf6 were unchanged, suggesting
+ofsteatosis(Fig.1H).Inhibitionofhepaticlipogenesishasbeen | a activation of the PERK-eIF2 arm of the UPR (Fig. 2L). These
+regarded as a negative feedback mechanism in response to | data,incombinationwithobservationsonMCDdiet-fedmice,
+excessiveLFCcausedbytheinabilitytosecretetriglyceridesin | indicate EMC10 ablation failed to cope with ER stress, in turn
+MCDdiet-fedmice.21,22Therefore,theinhibitionoflipogenesis | exacerbating hepatosteatosis via activation of hepatic PERKis likely a compensatory response to increased LFC in Emc10 | a eIF2 -ATF4signaling.
+[/TABLE]
+
+======================== PAGE 5 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+A 30 WT MCD diet B 5.5 p = 0.0023 C 0.4 p = 0.0303 D WT KO KO MCD diet 5.0 protein) (g) 0.3 (%) H&E 4.5 25
+0.2 4.0 weight index (mmol/g
+0.1 red Body 20 Liver 3.53.0 liver O
+in
+Oil 15 2.5 TG 0.0
+0 1 2 3 WT KO WT KO
+Week on diet MCD diet
+p = 0.0070 F GE
+2.0 p = 0.0432 2.0 p = 0.0003 150 p = 0.0485 80 10 p = 0.0001 30
+(%) score 8 1.8 1.5 60
+area 20 100 6 1.6 1.0 (U/L) (U/L) 40 per activity 4 (mmol/L) 1.4 (mmol/L) O 10 ALT 50 AST TC TG 0.5 20 red 2 1.2 Oil NAFLD
+0 0 1.0 0.0 0 0
+WT KO WT KO WT KO WT KO WT KO WT KO
+H Lipogenic genes I Fatty acid uptake genes J Beta-oxidation genes
+4 WT MCD diet 4 p = 0.0372 3
+p = 0.0002
+KO MCD diet
+3 3 p = 0.0030 expression p = 0.0029 p = 0.0002 expression expression 2 p <0.0001
+p = 0.0011
+mRNA 2 mRNA 2 mRNA 1
+Relative 10 Relative 10 Relative 0
+Srebp1c Acc1 Fasn Scd1 Fatp1 Fatp2 Fatp3 Fatp4 Fatp5 Cd36 Pparα Cpt1 Cpt2 Aox Lcad L-fabp
+K Inflammation genes L Fibrosis genes M ERS genes
+6 5 6 p = 0.0076
+p = 0.0016
+4
+4
+p = 0.0022 expression 4 p = 0.0065 expression 3 expression
+2 mRNA 2 mRNA 2 mRNA
+0 Relative 0 Relative 0 Relative 1
+Tnfα F4/80 Mcp1 Cd68 Il1β Il6 Col1a1 Col3a1 Col4a1 αSma Tgfβ Grp78 Atf4 Chop Xbp1 Atf6
+Fig. 1. Emc10 KO mice develop exacerbated hepatosteatosis under the condition of 3-week MCD diet feeding. WT (n = 9) and Emc10 KO (n = 10) male mice
+were fed with a MCD diet for 3 weeks. (A) Body weights. (B) Liver index assessed as a ratio of liver mass to body weight. (C) Liver triglyceride content. (D) Representative images of H&E and Oil red O staining of liver sections. Scale bars, 100 lm. (E) Liver Oil red O staining area. (F) NAFLD activity score. (G) Serum levels of TC,
+TG, ALT, and AST. (H-M) Relative hepatic expression of genes as indicated, linked to lipogenesis (H), fatty acid uptake (I), beta oxidation (J), inﬂammation (K), ﬁbrosis
+(L), and ER stress (M). All data are presented as mean ± SEM. Statistical analyses were performed using Student’s t test. ALT, alanine aminotransferase; AST, aspartate
+aminotransferase; ERS, endoplasmic reticulum stress; KO, knockout; MCD, methionine- and choline-deﬁcient; TC, total cholesterol; TG, triglyceride; WT, wild-type.
+(This ﬁgure appears in color on the web.)
+EMC10-regulated PERK-eIF2a signaling in mouse liver WT controls, as determined by the levels of both phosphorylated PERK and eIF2a, as well as the abundance of GRP78To clarify the role of the UPR in EMC10-regulated hepand CHOP protein in the livers (Fig. 3A). Steatosis, however,atosteatosis, we determined hepatic activities of the PERKeIF2a pathway in livers of Emc10 KO mice vs. WT controls. was not different between KO and WT mice in the context of
+chow diet feeding (Fig. S4). When fed a HFD, Emc10 KO miceThe reason we choose this pathway, but not the other two
+exhibited signiﬁcantly decreased levels of eIF2a phosphory-pathways, i.e. IRE1a-XBP1 and ATF6 pathways, is based on
+lation (Fig. 3A) and improved steatosis (Fig. S1) compared withthe observation that hepatic gene expression of Atf4 and
+WT mice. However, when challenged with either a MCD diet orChop, the key components of PERK-eIF2a signaling, was
+tunicamycin, Emc10 KO mice displayed signiﬁcantlysigniﬁcantly changed in Emc10 KO mice, whereas gene
+increased activity of hepatic PERK-eIF2a-ATF4 signalingexpression of both Xbp1 and Atf6, the markers of the other
+compared with WT controls (Fig. 3B,C), congruent with theirtwo UPR arms, remained unaffected (Figs 1M, Fig. 2L, and
+exacerbated hepatosteatosis (Figs 1 and 2). Collectively,Fig. S1L). We ﬁrstly evaluated activity of PERK-eIF2a signaling
+these data suggest EMC10 is required for the maintenance ofin livers of mice fed a chow diet. Of note, the signaling was
+hepatic UPR homeostasis.dramatically suppressed in Emc10 KO mice compared with
+482 Journal of Hepatology, September 2024. vol. 81 j 479–491
+
+======================== PAGE 6 [text_layer] ========================
+Research Article
+A 30 B 5.5 p = 0.0014 C 0.6 p = 0.0082 D E F 20
+(%) p = 0.0014 protein) WT WT
+15 (g) (%) 5.0 0.4 area
+per 10 weight 25 index (mmol/g
+5 Body Liver 4.5 liver 0.2 KO KO Ored
+in Oil
+20 4.0 TG 0.0 0
+WT KO WT KO WT KO Tunicamycin Tunicamycin WT KO
+Lipogenic genes Fatty acid uptake genes H IG
+15 4 100 p = 0.0068 200 p = 0.0130 WT tunicamycin
+KO tunicamycin
+80 p = 0.0059
+150 3 expression expression 10
+60 (U/L) (U/L) 100 2
+ALT 40 AST mRNA mRNA 5
+50 1
+20
+0 0 Relative 0 Relative 0
+WT KO WT KO Srebp1c Acc1 Fasn Scd1 Fatp1 Fatp2 Fatp3 Fatp4 Fatp5 Cd36
+J Beta-oxidation genes K Fibrosis genes L ERSp = 0.0401genes
+2.5 15 p = 0.0024 8 p = 0.0084
+p = 0.0391
+2.0 6 expression p = 0.0366 expression 10 expression
+1.5
+1.0 mRNA 4 mRNA 5 p = 0.0015 mRNA
+2
+Relative 0.50.0 Relative 0 Relative 0
+Pparα Cpt1 Cpt2 Aox Lcad L-fabp Col1a1 Col3a1 Col4a1 αSma Tgfβ Grp78 Atf4 Chop Xbp1 Atf6
+Fig. 2. Emc10 KO mice exhibited exacerbated hepatosteatosis invoked by tunicamycin. WT (n = 5) and Emc10 KO (n = 3) male mice were intraperitoneally
+injected with tunicamycin for 24 hours. (A) Body weights. (B) Liver index. (C) Liver triglyceride content. (D) Representative livers were visualized in situ. (E) Representative images of Oil red O staining of liver sections. Scale bars, 100 lm. (F) Liver Oil red O staining area. (G) Serum levels of ALT and AST. (H-L) Relative hepatic
+expression of genes as indicated, linked to lipogenesis (H), fatty acid uptake (I), beta oxidation (J), ﬁbrosis (K), and ER stress (L). All data are presented as mean ± SEM.
+Statistical analyses were performed using Student’s t test. ALT, alanine aminotransferase; AST, aspartate aminotransferase; ERS, endoplasmic reticulum stress; KO,
+knockout; TG, triglyceride; WT, wild-type. (This ﬁgure appears in color on the web.)
+The two isoforms of EMC10 differ in the regulation of either a chemical inhibitor GSK2606414 or a small-interfering
+hepatic PERK-eIF2a signaling RNA, the heightened eIF2a phosphorylation induced by
+scEMC10 was totally impaired (Fig. 4F,G), suggestingWe have previously revealed that the two isoforms of EMC10
+scEMC10-elicited eIF2a activation is dependent on PERK.function differently in the regulation of sperm motility.15 Here we
+To further explore the molecular mechanism of EMC10-explored whether the two isoforms differently modulated hepatic
+regulated eIF2a activity, we determined whether the otherPERK-eIF2a signaling. Thapsigargin markedly activated eIF2a
+three well-known kinases upstream of eIF2a including PKR,signaling in HepG2 cells (Fig. S5), which was signiﬁcantly
+GCN2, and HRI, were involved in the EMC10-regulated eIF2ablunted by overexpression of mEMC10 (Fig. 4A,B). Coincidently,
+phosphorylation.27 We observed under the stimulation of re-overexpression of mEMC10 signiﬁcantly decreased lipid accucombinant scEMC10 protein, HepG2 cells exhibited elevatedmulation in HepG2 cells challenged with thapsigargin (Fig. S6A).
+eIF2a phosphorylation, but unchanged phosphorylation ofGiven thapsigargin is not a potent inducer of lipid accumulation,
+either PKR or GCN2, and total HRI (Fig. S7A, B). We alsopalmitic acid, in combination with oleic acid, was used to invoke
+identiﬁed that neither phosphorylation of PKR and GCN2 normore hepatocytic steatosis.26 Overexpression of mEMC10 also
+total HRI was changed in livers of either chow diet-fed Emc10resulted in a signiﬁcant reduction in cellular lipid accumulation
+KO, HFD-fed scEMC10-overexpressing, or tunicamycin-under the stimulation of the lipid mixture (Fig. S6B). Taken
+treated mEMC10-overexpressing mice, compared with theirtogether, these data suggest that mEMC10 has a suppressive
+corresponding control mice (Fig. S7C–E). These observations
+role in hepatocytic ER stress and steatosis.
+suggest EMC10-modulated hepatic eIF2a signaling is exclu- We next examined the impact of the secreted isoform in the
+sively dependent on PERK.regulation of hepatic PERK-eIF2a signaling. In HepG2 cells,
+recombinant scEMC10 signiﬁcantly heightened PERK-eIF2a
+The secreted isoform of EMC10 promotes the development
+signaling activity compared with vehicle (Fig. 4C,D). In mouse
+of hepatosteatosis in micelivers, exogenous recombinant scEMC10 also signiﬁcantly
+enhanced PERK-eIF2a signaling (Fig. 4E). These data indicate We presented evidence Emc10 KO mice lacked the two isothat the scEMC10, contrary to mEMC10, promotes hepatic forms at both the mRNA and protein levels (Fig. 3).17 To
+UPR activation. When the activation of PERK was restrained by distinguish their in vivo roles in hepatosteatosis, we ﬁrstly
+Journal of Hepatology, September 2024. vol. 81 j 479–491 483
+[TABLE 1]
+T
+[/TABLE]
+
+======================== PAGE 7 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+A WT KO WT KO B WT KO C WT KO
+GRP78 GRP78 GRP78
+p-PERK p-PERK p-PERK
+PERK
+PERK PERK
+p-eIF2α
+p-eIF2α p-eIF2α
+eIF2α
+eIF2α eIF2α
+ATF4
+CHOP ATF4 ATF4
+CHOP CHOP
+EMC10 EMC10 EMC10
+β-Actin β-Actin β-Actin
+Chow diet HFD MCD diet Tunicamycin
+WT p = 0.0197 8 2.0 WTKO ChowChow dietdiet 2.5 WTKO HFDHFD 8 WTKO MCDMCD dietdiet KO Tunicamycin 7
+p <0.0001
+6 2.0 6 2.5 p = 0.0018 p = 0.0006 p = 0.0411 expression p <0.0001 expression 1.5 p = 0.0320p = 0.0414 p = 0.0036 p = 0.0211 expression expression Tunicamycin
+p = 0.0135 1.5 2.0
+p = 0.0126 p = 0.0500
+1.5 p = 0.0484 1.0 protein 4 protein protein protein 1.0 1.0 2 0.5 0.5
+0.5 Relative 0.0 Relative 0.0 Relative 0 Relative 0.0
+GRP78/β-Actinp-PERK/PERKp-eIF2α/eIF2αATF4/β-ActinCHOP/β-Actin GRP78/β-Actinp-PERK/PERKp-eIF2α/eIF2αATF4/β-ActinCHOP/β-Actin GRP78/β-Actinp-PERK/PERKp-eIF2α/eIF2αATF4/β-ActinCHOP/β-Actin GRP78/β-Actinp-PERK/PERKPERK/β-Actinp-eIF2α/eIF2αeIF2α/β-ActinATF4/β-ActinCHOP/β-Actin
+Fig. 3. EMC10 regulates hepatic PERK-eIF2a signaling in Emc10 KO mouse models. (A-C) Hepatic levels of proteins as indicated in Emc10 KO or WT mice fed
+with either chow diet (A, left), HFD (12 weeks) (A, right), MCD diet (3 weeks) (B), or tunicamycin (24 hours) (C). Quantitative analysis of these western blotting results
+based on densitometry were listed below. All data are presented as mean ± SEM. Statistical analyses were performed using Student’s t test. HFD, high-fat diet; KO,
+knockout; MCD, methionine- and choline-deﬁcient; WT, wild-type.
+overexpressed scEMC10 in mouse using an AAV8-mediated difference in either body weight or liver index between
+delivery system.17 scEMC10 overexpression resulted in a scEMC10-overexpressing and control mice (Fig. 6C,D). Of
+robust increase of scEmc10 mRNA, while mEmc10 mRNA in note, hepatic overexpression of mEMC10 signiﬁcantly ameliomouse livers was unchanged (Fig. 5A,B). Phenotypic analysis rated tunicamycin-induced mouse hepatosteatosis, evidenced
+demonstrated that overexpression of scEMC10 exacerbated by signiﬁcant lower levels of LFC and serum ALT and AST
+hepatoteatosis in wild-type mice fed a HFD, as supported by compared with control (Fig. 6E–I). Gene expression analysis
+greater levels of liver index, LFC, NAS, and serum ALT identiﬁed increased lipogenesis, unchanged FA uptake,
+compared with controls (Fig. 5C–H), concordant with greater enhanced beta oxidation, and decreased ﬁbrosis and ER stress
+hepatic expression of genes involved in lipogenesis, FA uptake, in mEMC10-overexpressing livers compared to control ones
+inﬂammation, ﬁbrosis, and ER stress as well as reduced beta- (Fig. 6J–N), with the latter three – but not lipogenesis – supoxidation gene expression in the mice overexpressing porting the observed steatotic phenotype. Protein analysis
+scEMC10 (Fig. 5I–N). Immunoblot analysis indicated enhanced indicated a signiﬁcantly suppressive impact of mEMC10 on
+eIF2a signaling in scEMC10-overexpressing livers (Fig. 5O,P). hepatic ER stress (Fig. 6O).
+Similar to the ﬁndings in wild-type mice, overexpression of Collectively, these data suggest mEMC10 exerts a direct
+scEMC10 exacerbated hepatosteatosis in Emc10 KO mice fed role in hepatocytes decreasing ER stress and ATF4 activation
+either a HFD or a MCD diet (Figs S8 and S9). in hepatosteatosis.
+Taken together, these observations indicate scEMC10 promotes the development of hepatosteatosis in mouse. Neutralization of circulating scEMC10 ameliorates
+hepatosteatosis in mice fed a MCD diet
+The membrane-bound isoform of EMC10 ameliorates
+We have shown that a scEMC10-neutralizing antibody, termed
+hepatosteatosis induced by tunicamycin in mouse 4C2, dramatically reduced hepatic lipid accumulation and
+To explore the hepatic role of EMC10 in the context of MASLD, serum ALT levels in HFD-fed mice.17 The effect of 4C2 antibody
+it is preferable to use liver-speciﬁc EMC10 mouse models. (Ab) on hepatosteatosis was further validated in MCD diet-fed
+Although AAV8 is a hepatotropic virus, as a circulating factor, mice. 4C2 Ab did not alter body weight, but resulted in a
+scEMC10 overexpressed in the liver will target other tissues, signiﬁcantly smaller liver index, as compared to control IgG
+which raises a possibility that scEMC10-modulated hep- (Fig. 7A, B). 4C2 Ab signiﬁcantly decreased LFC and tended to
+atosteatosis is indirect and liver independent. To this end, we lower NAS (Fig. 7C–F). qPCR analysis revealed hepatic levels of
+overexpressed mEMC10 speciﬁcally in the livers of mice using lipogenesis, FA uptake, inﬂammation, and ER stress were all
+the hepatotropic AAV8. mEMC10 overexpression signiﬁcantly signiﬁcantly reduced, whereas beta oxidation remained unincreased hepatic mEmc10 gene expression but did not affect changed and aSma mRNA was unexpectedly increased, in 4C2
+scEmc10 gene expression (Fig. 6A,B). There was no signiﬁcant Ab-treated mice compared with control animals (Fig. 7G–L). It
+484 Journal of Hepatology, September 2024. vol. 81 j 479–491
+
+======================== PAGE 8 [text_layer] ========================
+Research Article
+GRP78 GRP78/β-Actin ATF4/β-Actin CHOP/β-ActinA p-PERK p-PERK/PERK p-eIF2α/eIF2α B
+PERK 2 p = 0.0261 2 p = 0.0074 p = 0.0485 ATF4 3 p = 0.0004 3 p = 0.0014p = 0.018 5 p = 0.0162p = 0.0285
+p-eIF2α p = 0.0357 4
+CHOP 2 p = 0.0357 2 p = 0.0006
+eIF2α 1 1 3
+EMC10 1 1 2 EMC10
+1
+β-Actin β-Actin 0 0 0 0 0 - - + + - - + + - - + + - - + + - - + + plex-hmEMC10 - - + + - - + + - + - + - + - + plex-hmEMC10 - + - + - + - + - + - + Thapsigargin - + - + Thapsigargin - + - +
+C p-PERK p-PERK/PERK p-eIF2α/eIF2α D GRP78/β-Actin ATF4/β-Actin CHOP/β-Actin
+p = 0.0022 GRP78 2 p = 0.0196 2 PERK 3 p = 0.0438 2 3 p = 0.0032 p = 0.0055
+ATF4 p = 0.0030 p = 0.0420 p-eIF2α 2 2
+1 1 CHOP 1 eIF2α
+1 1
+β-Actin β-Actin
+0 0
+scEMC10 - 6 12 24 h 0 0 0 scEMC10 - 15 30 60 120 min 0 15 30 60 120 min 0 15 30 60 120 min
+0 6 12 24 h 0 6 12 24 h 0 6 12 24 h
+p-eIF2α/eIF2α p = 0.0022 Vehicle p-PERK p-PERK/PERK F p = 0.0135 p = 0.0056E p-PERK 4 p = 0.0097 scEMC10 3 p = 0.0025 p = 0.0002 2 PERK 2
+PERK
+2 p-eIF2α
+p-eIF2α p = 0.0474
+1 eIF2α 1 1
+eIF2α 0
+β-Actin
+β-Actin 0 0
+GSK2606414 - + - + - + - + - + - +
+Vehicle scEMC10 scEMC10 - - + + - - + + - - + + p-PERK/PERK p-eIF2α/eIF2α
+siNC siPERKG
+p-PERK p-PERK/PERK p-eIF2α/eIF2α
+2 p = 0.0090 2 p = 0.0148
+PERK p = 0.0099 p = 0.0025
+p-eIF2α
+1 1
+eIF2α
+β-Actin
+0 0
+scEMC10 - + - + - + - + - + - +
+Fig. 4. Different roles of mEMC10 and scEMC10 in the regulation of hepatic PERK-eIF2a signaling. The activity of PERK-eIF2a signaling in human mEMC10-
+overexpressed (pLEX-hmEMC10) HepG2 cells either 15 minutes (A) or 12 hours (B) post 0.2 lM thapsigargin treatment, HepG2 cells treated with 1 lg/ml recombinant scEMC10 for various time (C,D), livers of C57BL/6J male mice intraperitoneally injected with vehicle PBS or recombinant scEMC10 (6 mg per kg body weight) for
+30 minutes (E), or HepG2 cells treated with recombinant scEMC10 in combination with PERK inhibitor GSK2606414 (F) or siRNA (G). Quantitative analysis of western
+blotting data based on densitometry are shown on the right in each panel. All cell culture experiments were repeated 3-4 times. All data are presented as mean ± SEM.
+Statistical analyses were performed using Student’s t test. hmEMC10, human membrane-bound isoform of EMC10; scEMC10, secreted isoform of EMC10; siNC, nontarget control siRNA; siPERK, PERK siRNA.
+has been shown that phosphorylated eIF2a and CHOP were of scEMC10, mEMC10, and PERK-eIF2a signaling downstream
+increased in livers of MCD diet-fed mice.23 We observed 4C2 targets (including ATF4, CHOP, and CD36) were measured in a
+Ab signiﬁcantly decreased hepatic eIF2a phosphorylation and Caucasian cohort of participants with MASLD vs. non-MASLD
+CHOP compared with control IgG (Fig. 7M). Short-term 4C2 Ab controls (Table S1). We observed serum scEMC10 levels were
+treatment, compared with control IgG, did not alter the steatotic signiﬁcantly elevated in MASLD participants with the changes
+phenotype in MCD diet-fed mice (Fig. S10A–F), but signiﬁcantly of LFC, NAS, and ﬁbrosis score (Fig. 8A–C). Hepatic mEMC10
+changed hepatic expression of most of the examined genes, transcript levels were signiﬁcantly reduced in participants with
+especially genes involved in ER stress with dramatic reductions MASLD compared with non-MASLD controls, but exhibited no
+in expression (Fig. S10G–L), and signiﬁcantly suppressed he- difference in MASLD participants with different stratiﬁcations of
+patic eIF2a phosphorylation and CHOP (Fig. S10M). The either LFC, NAS, or ﬁbrosis score (Fig. 8D–F). Correlative
+change in UPR activity prior to the change in steatosis sug- analysis indicated serum scEMC10 levels were positively
+gests suppression of the UPR as a cause for 4C2 Ab-mitigated associated with LFC, hepatic mRNA levels of scEMC10, ATF4,
+hepatosteatosis, rather than a consequence. and CHOP as well as serum ALT, AST, and GGT, while being
+Collectively, these ﬁndings suggest inhibition of scEMC10 negatively associated with hepatic mEMC10 transcript
+as a promising therapeutic target for MASLD. (Fig. 8G), and hepatic mEMC10 mRNA levels were negatively
+associated with LFC, and serum scEMC10, ALT, AST, and
+GGT (Fig. 8G).
+Serum scEMC10 positively, while hepatic mEMC10 Regarding downstream targets of PERK-eIF2a signaling, we
+negatively, correlated with MASLD in humans observed higher levels of hepatic CHOP transcript were
+To explore the role of scEMC10 and mEMC10 in human signiﬁcantly associated with higher levels of LFC, NAS, and
+MASLD, serum scEMC10 levels, LFC and hepatic mRNA levels ﬁbrosis (Fig. S11A–C). Hepatic ATF4 transcript levels were
+Journal of Hepatology, September 2024. vol. 81 j 479–491 485
+
+======================== PAGE 9 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+A B C D E AAV8-Null AAV8-scEMC10 F p = 0.0022
+25 1.5 6 p = 0.0306 0.5 p = 0.0018 (%) 50 p = 0.0005
+20
+(%) 5 0.4 H&E area 40 1.0
+30 15 liver protein) 0.3
+per in scEmc10 expression mEmc10 expression index 4
+10 0.2 O O 20 0.5 TG 3 5 Liver (mmol/g 0.1 red red 10 Relative mRNA Relative mRNA
+0 0.0 2 0.0 Oil Oil 0
+WT + HFD
+WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10
+Lipogenic genes Fatty acid uptake genesG H I J
+4 8 p = 0.0040 150 p = 0.0463 200 p = 0.0646 4 WT-AAV8-Null HFD p = 0.0110
+p = 0.0135
+WT-AAV8-scEMC10 HFD 180
+3 3 score 6 100 160 expression expression
+4 (U/L) (U/L) 140 2 2 activity ALT 50 AST 120 mRNA 1 mRNA 1 2
+100 NAFLD 0 0 80 0 0 Relative Relative
+WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10 WT-AAV8-NullWT-AAV8-scEMC10 Srebp1c Acc1 Fasn Scd1 Fatp1Fatp2 Fatp3Fatp4Fatp5 Cd36
+K L M N
+Beta-oxidation genes Inflammation genes Fibrosis genes ERS genes
+3 3 10 3
+p = 0.0006
+p = 0.0329
+p = 0.0172 8 p = 0.0336
+2 expression 2 p = 0.0022 p = 0.0295 expression 2 p = 0.0093 expression 6 expression
+p = 0.0042
+4 mRNA 1 mRNA 1 mRNA mRNA 1
+2
+0 0 0 0 Relative Relative Relative Relative
+Pparα Cpt1 Cpt2 Aox LcadL-fabp Tnfα F4/80Mcp1 Cd68 Il1β Il6 Col1a1 Col3a1 Col4a1 αSma Tgfβ Grp78 Atf4 Chop Xbp1 Atf6
+O AAV8-Null AAV8-scEMC10 P
+GRP78
+p-PERK 3
+PERK p = 0.0016 p = 0.0348 p <0.0001
+p = 0.0001 expression 2
+p-eIF2α
+eIF2α protein 1
+ATF4
+CHOP Relative 0
+Serum scEMC10
+Liver EMC10 GRP78/Actinp-PERK/PERKPERK/Actinp-elF2α/elF2αelF2α/ActinATF4/ActinCHOP/Actin
+β-Actin
+WT + HFD
+Fig. 5. scEMC10 overexpression promotes hepatosteatosis in wild-type mice fed a HFD. AAV8-encoding human scEMC10 (AAV8-scEMC10) or control virus
+(AAV8-null) were administrated to male C57BL/6J WT mice via tail vein injection. Five weeks post AAV8 injection, these mice were fed a HFD for 20 weeks. (A-B)
+Hepatic mRNA levels of scEmc10 (A) and mEmc10 (B). (C) Liver index. (D) Liver triglyceride content. (E) Representative images of H&E and Oil red O staining of liver
+sections. Scale bars, 100 lm. (F) Liver Oil red O staining area. (G) NAFLD activity score. (H) Serum levels of ALT and AST. (I–N) Relative hepatic expression of genes as
+indicated, linked to lipogenesis (I), fatty acid uptake (J), beta oxidation (K), inﬂammation (L), ﬁbrosis (M), and ER stress (N). (O–P) Hepatic PERK-eIF2a signaling was
+determined using western blotting and its associated quantitative analysis. n = 5 for each animal group. All data are presented as mean ± SEM. Statistical analyses
+were performed using Student’s t test. AAV8, adeno-associated virus 8; ALT, alanine aminotransferase; AST, aspartate aminotransferase; ERS, endoplasmic reticulum
+stress; HFD, high-fat diet; mEMC10, membrane-bound isoform of EMC10; scEMC10, secreted isoform of EMC10; TG, triglyceride; WT, wild-type. (This ﬁgure appears
+in color on the web.)
+486 Journal of Hepatology, September 2024. vol. 81 j 479–491
+
+======================== PAGE 10 [text_layer] ========================
+Research Article
+A 15 p <0.0001 B 2 C 30 D 5 E 0.6 p = 0.0015 F
+protein)
+(%)
+10 (g) 25 0.4 AAV8-Null mEmc10 expression scEmc10 expression 1 index 4 (mmol/g 5 Weight 20 0.2 Liver liver Relative mRNA Relative mRNA in
+0 0 15 3 TG 0.0
+10 AAV8-mEMC10
+Tunicamycin WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10
+Lipogenic genes
+p = 0.0476G H 25 I 80 150 J 20
+(%) p = 0.0341 p = 0.0004 p = 0.0012 WT-AAV8-Null Tunicamycin
+20 area 60 100 expression 15 WT-AAV8-mEMC10 Tunicamycin
+15 AAV8-Null (U/L) (U/L) p = 0.0485 per 40 10
+O 10 ALT AST 50 mRNA
+red 5 20 5
+Oil 0 0 0 Relative 0
+Fasn Scd1 AAV8-mEMC10 Acc1 Tunicamycin WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10 WT-AAV8-NullWT-AAV8-mEMC10 Srebp1c
+K Fatty acid uptake genes L Beta-oxidation genes M Fibrosis genes
+4 6 4
+3 p = 0.0095 3 p = 0.0414 expression expression 4 expression p = 0.0415
+2 2 p = 0.0267
+p = 0.0471 mRNA mRNA 2 mRNA
+Relative 10 Relative 0 Relative 10
+Fatp1 Fatp2 Fatp3 Fatp4 Fatp5 Cd36 Pparα Cpt1 Cpt2 Aox Lcad L-fabp Col1a1 Col3a1 Col4a1 αSma Tgfβ
+N ERS genes O
+3 AAV8-Null AAV8-mEMC10 2.0 p = 0.0474
+p = 0.0020
+GRP78 1.5
+p <0.0001 expression 2 p = 0.0019 expression
+p = 0.0040 ATF4
+1.0
+CHOP mRNA 1 protein
+0.5
+Relative 0 EMC10β-Actin Relative 0.0
+Grp78 Atf4 Chop Xbp1 Atf6 Tunicamycin GRP78 ATF4 CHOP
+Fig. 6. Hepatic overexpression of mEMC10 ameliorated tunicamycin-induced hepatosteatosis in mouse. AAV8-encoding mouse mEMC10 (AAV8-mEMC10) or
+control virus (AAV8-null) were administrated to male C57BL/6J WT mice via tail vein injection. Six weeks post AAV8 injection, these mice were intraperitoneally injected
+with tunicamycin for 48 hours. (A-B) Hepatic mRNA levels of mEmc10 (A) and scEmc10 (B). (C) Body weights. (D) Liver index. (E) Liver triglyceride content. (F)
+Representative livers were visualized in situ. (G) Representative images of Oil red O staining of liver sections. Scale bars, 100 lm. (H) Liver Oil red O staining area. (I)
+Serum levels of ALT and AST. (J-N), Relative hepatic expression of genes as indicated, linked to lipogenesis (J), fatty acid uptake (K), beta oxidation (L), ﬁbrosis (M), and
+ER stress (N). (O) Hepatic GRP78, ATF4, and CHOP were determined using western blotting. Quantitative analysis of western blotting results (left) based on densitometry were shown right. n = 5 for each animal group. All data are presented as mean ± SEM. Statistical analyses were performed using Student’s t test. AAV8, adenoassociated virus 8; ALT, alanine aminotransferase; AST, aspartate aminotransferase; ERS, endoplasmic reticulum stress; mEMC10, membrane-bound isoform of
+EMC10; scEMC10, secreted isoform of EMC10; TG, triglyceride; WT, wild-type. (This ﬁgure appears in color on the web.)
+signiﬁcantly higher in participants with LFC of >25% and with expression in HFD-fed mouse livers and a slight reduction in
+NAS of >−5 than controls (Fig. S11D–F). Both hepatic scEMC10 tunicamycin-treated mouse livers (Fig. S12).
+and CD36 transcripts remained unchanged in the Caucasian In another cohort of Chinese participants with MASLD who
+cohort regardless of being stratiﬁed by either LFC, NAS, or underwent GLP-1RA treatment (Table S2), GLP-1RAs signiﬁcantly
+ﬁbrosis score (Fig. S11G–L). reduced both LFC and serum scEMC10 by 27.4% and 31.3%,
+Concordant with reduced expression in livers of participants respectively, at 3 months (Fig. 8H, I). The reduction of LFC was
+with MASLD, there was a striking reduction in mEmc10 gene positively associated with the change of serum scEMC10 (Fig. 8J).
+Journal of Hepatology, September 2024. vol. 81 j 479–491 487
+
+======================== PAGE 11 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+p = 0.0162 IgG 4C2 p = 0.0232 D C 0.3A 35 MCD diet IgG 2 weeks B 4.5
+MCD diet 4C2 2 weeks protein) (g) 30 (%) 4.0 0.2 H&E
+weight 25 index (mmol/g
+Body 20 IgG or 4C2 (10 mg/kg body weight) Liver 3.5 liver 0.1 O
+in red
+15 Oil 3.0 TG 0.0
+IgG 4C2 IgG 4C2 0 7 14 21
+Days on MCD diet MCD diet
+Lipogenic genes Fatty acid uptake genes F G HE
+25 p = 0.0294 3 2 8 p = 0.0549 MCD diet IgG 2 weeks
+(%) MCD diet 4C2 2 weeks p = 0.0073
+p = 0.0072 20 score 6 p = 0.0154 area expression 2 p = 0.0156 expression p = 0.0152 p = 0.0148
+15 p = 0.0003
+per 4 1 activity O 10 mRNA 1 mRNA
+red 5 2 Oil NAFLD 0 0 Relative 0 Relative 0
+IgG 4C2 IgG 4C2 Srebp1c Acc1 Fasn Scd1 Fatp1 Fatp2 Fatp3 Fatp4 Fatp5 Cd36
+I Beta-oxidation genes J Inflammation genes K Fibrosis genes
+2 3 5 p = 0.0017
+4
+p = 0.0313 expression expression 2 expression
+p = 0.0296 3
+1
+2 mRNA mRNA 1 mRNA
+Relative 0 Relative 0 Relative 10
+Pparα Cpt1 Cpt2 Aox Lcad L-fabp Tnfα F4/80 Mcp1 Cd68 Il1β Il6 Col1a1 Col3a1 Col4a1 αSma Tgfβ
+ERS genesL M
+IgG 4C2 2 p = 0.0224 2 p = 0.0137
+p = 0.0051 p-eIF2α p = 0.0200 expression expression eIF2α
+1 1
+CHOP mRNA protein
+β-Actin
+Relative 0 MCD diet Relative 0
+Grp78 Atf4 Chop Xbp1 Atf6 p-eIF2α/eIF2α CHOP/β-Actin
+Fig. 7. scEMC10 neutralization ameliorates hepatosteatosis in mice fed a MCD diet. C57BL/6J male mice were fed with a MCD diet for 1 week prior to intraperitoneal injection with scEMC10-neutralizing antibody (4C2) (10 mg per kg body weight) or equivalent control IgG for 2 weeks, twice a week. (A) Body weights. (B)
+Liver index. (C) Liver triglyceride content. (D) Representative images of H&E and Oil red O staining of liver sections. Scale bars, 50 lm. (E) Liver Oil red O staining area.
+(F) NAFLD activity score. (G-L) Relative hepatic expression of genes as indicated, linked to lipogenesis (G), fatty acid uptake (H), beta oxidation (I), inﬂammation (J),
+ﬁbrosis (K), and ER stress (L). (M) Hepatic eIF2a signaling was determined using western blotting. Quantitative analysis of western blotting results (left) based on
+densitometry were shown right. n = 6-7 for each animal group. All data are presented as mean ± SEM. Statistical analyses were performed using Student’s t test. 4C2,
+scEMC10-neutralizing antibody; ERS, endoplasmic reticulum stress; MCD, methionine- and choline-deﬁcient; TG, triglyceride. (This ﬁgure appears in color on the web.)
+Collectively, these clinical data indicate scEMC10 positively, mouse models, highlight a direct role of mEMC10 in MASLD via
+while hepatic mEMC10 negatively, correlates with MASLD, as decreasing hepatic ER stress and ATF4 activation. Meanwhile,
+well as implying that mEMC10 exerts a direct role in sup- scEMC10 has been positively associated with obesity and insulin
+pressing MASLD. resistance in both humans and mice,17,18 which are sufﬁcient to
+induce MASLD.19 Given HFD-fed Emc10 KO or scEMC10-
+overexpressing mice exhibit changes in body fat mass and
+Discussion insulin sensitivity, it is most likely that scEMC10 largely exerts
+The ﬁndings of this study suggest the two isoforms of EMC10 play an indirect role in MASLD via modulation of the systemic fat load
+different roles in MASLD. The inverse association of hepatic to liver, rather than directly acting on hepatocytes. The observamEMC10withhumanMASLD,incombinationwithitssuppressive tion that overexpression of scEMC10 exacerbated, while
+impacts on hepatic ERstress and steatosis in both cell culture and antibody neutralization of circulating scEMC10 ameliorated,
+488 Journal of Hepatology, September 2024. vol. 81 j 479–491
+
+======================== PAGE 12 [text_layer] ========================
+Research Article
+A Serum scEMC10 B Serump <0.0001scEMC10 C Serum scEMC10 G
+p = 0.0001
+10 p <0.0001 8
+p <0.0001 p = 0.0004
+scEMC10 * *** ** p <0.01 (ng/ml) 8 p = 0.0008 (ng/ml) 6 p = 0.0097 (ng/ml) 86 p <0.0001 SerumscEMC10 *** * ** *** ** *** *** *** *** * p <0.05
+6 mEMC10 ** *** *** ** ** ** *** p <0.001
+4 4 CHOP *** *** *** ** * ** Cor 1.0 4 scEMC10 scEMC10 scEMC10 2 2 ATF4 ** *** ** * 0.5
+2 0.0
+CD36 ** *** -0.5 Serum 0 Serum 0 Serum 0
+<5 5-10 10-25 >25 0 1-4 ≥5 0 1 2 Liver fat *** *** *** * *** *** *** *** -1.0
+Liver fat (%) NAFLD activity score Fibrosis score ALT *** ** ** *** *** *** ***
+D mEMC10/18S rRNA E mEMC10/18S rRNA F mEMC10/18S rRNA AST *** ** * *** *** *** ***
+p = 0.0006 GGT *** ** ** *** *** *** ***
+8 p = 0.0130 8 p <0.0001 8 p = 0.0010 fat
+p = 0.0032 p = 0.0006 p = 0.0011
+6 6 6 scEMC10scEMC10mEMC10CHOPATF4CD36Liver ALT AST GGT expression expression expression Serum
+mRNA 4 mRNA 4 mRNA 4
+2 2 2
+K
+0 0 0 Relative <5 5-10 10-25 >25 Relative 0 1-4 ≥5 Relative 0 1 2
+Liver fat (%) NAFLD activity score Fibrosis score scEMC10
+H I J Blood vessel scEMC10 Steatosis mEMC10 Blood vessel
+GLP-1RA treatment GLP-1RA treatment
+40 p <0.0001 20 p = 0.0251 30 r = 0.328, p = 0.0337 scEMC10 neutralizing antibody
+Hepatocyte
+ER stress mEMC10 15 20 30
+EMC1 (%) EMC7 (%) (ng/ml) EMC5
+EMC4 ER membrane P PERK EMC6EMC2 fat fat EMC3 10 10 20
+P Increase
+elF2α EMC Decrease Liver 10 5 ΔLiver 0 β oxidation Promote scEMC10 ATF4 Fatty acid uptake Inhibit
+0 0 -10 Fibrosis
+Nucleus CHOP later later -0.6 -0.3 0.0 0.3 0.6 0.9 1.2
+Δlg -scEMC10 (ng/ml) Baseline Baseline months months
+3 3
+Fig. 8. The association of EMC10 with human MASLD. Levels of serum scEMC10 (A-C) and hepatic mEMC10 transcript (D-F) in participants with varying LFC (<5%,
+n = 16; 5%-10%, n = 11; 10%-25%, n = 22; >25%, n = 17) (A, D), different NAFLD activity score (0, n = 15; 1-4, n = 25; >−5, n = 26) (B, E), and different ﬁbrosis score (0,
+n = 20; 1, n = 37; 2, n = 9) (C, F) from a Caucasian cohort. (G) Correlations among EMC10 and other associated parameters in the Caucasian cohort. (H & I) LFC (H) and
+serum scEMC10 concentration (I) before and 3 months after GLP-1RA treatment (n = 45). (J) Correlation between the change of serum scEMC10 concentration and the
+change of LFC after GLP-1RA treatment. (K) A schematic diagram depicting the roles of the two isoforms of EMC10 in the pathogenesis of hepatosteatosis. All data are
+presented as mean ± SEM or median with interquartile range. Statistical analyses were performed using Student’s t test, Pearson correlation’s test, or Wilcoxon
+signed-rank test. GLP-1RA, GLP-1 receptor agonist; LFC, liver fat content; MASLD, metabolic dysfunction-associated steatotic liver disease; mEMC10, membranebound isoform of EMC10; scEMC10, secreted isoform of EMC10. (This ﬁgure appears in color on the web.)
+hepatosteatosis in MCD diet mouse models, together with in vitro uptake was consistent with both hepatic PERK-eIF2a-ATF4
+data showing recombinant scEMC10 protein activated PERK- signaling and steatosis, while lipogenic genes were not,
+eIF2a-ATF4 signaling, also suggest scEMC10 directly contributes suggesting modulation of both hepatic beta oxidation and FA
+to MASLD via activation of hepatic ER stress. uptake, rather than de novo lipogenesis, as a causative
+The UPR cannot be simply deﬁned as an adaptive mecha- mechanism underlying EMC10-impacted hepatosteatosis.
+nism to cope with misfolded proteins, and thereby exert cyto- The reduction of serum scEMC10 accompanied by the
+protective effects. It has been implicated in the regulation of decrease of LFC evoked by GLP-1RAs in humans with MASLD
+hepatic lipid homeostasis through various metabolic pathways, and the mitigation of mouse hepatosteatosis by scEMC10
+including lipogenesis, FA uptake, and beta oxidation.2 The neutralization, indicate that scEMC10 is a promising theratranscriptional factor ATF4 is translationally upregulated upon peutic target for the treatment of MASLD. Given that mEMC10
+phosphorylation of eIF2a and activates the expression of is localized in the ER lumen,14 targeting scEMC10 via either a
+multiple genes involved in hepatic lipid metabolism.8,28 CD36, neutralizing antibody or a receptor antagonist will avoid inhibwhich is a key player in FA uptake and strikingly regulated by iting mEMC10, which is required for the maintenance of male
+EMC10, has been shown to be upregulated by ATF4 in the fertility, neuronal development, and hepatic UPR homeostacontext of palmitate or tunicamycin treatment, which in turn led sis,15,16,29–31 thus avoiding unfavorable effects.
+to heightened intracellular triacylglycerol accumulation and cell Our discovery of a regulatory action of mEMC10 on UPR
+death in hepatocytes.28 It has been reported that ATF4 posi- homeostasis may inform the pathogenesis of a newly identiﬁed
+tively regulates hepatic expression of lipogenic genes, but did neurodevelopmental disorder caused by mEMC10 disruption,
+not regulate beta-oxidation genes.8 In this work, we observed including intellectual disability, language impairment, variable
+that expression of genes involved in either beta oxidation or FA seizures and dysmorphic features.29–31 The disruption arises
+Journal of Hepatology, September 2024. vol. 81 j 479–491 489
+[TABLE 1]
+*** * ** *** | * *** | ** *** | *** *** | ** | | *** *** *** | *** ** ** | *** ** * | *** ** ** |
+** *** | | *** | *** | *** ** * | ** *** | * *** | *** | *** | *** |
+*** | | ** | ** | | | *** | *** | *** | *** |
+*** | | ** | * | | | *** | *** | *** | *** |
+*** | | ** | ** | | | *** | *** | *** | *** |
+[/TABLE]
+[TABLE 2]
+p= 0.0130 0.0011
+0.0011
+[/TABLE]
+
+======================== PAGE 13 [text_layer] ========================
+EMC10 modulates hepatic steatosis
+from EMC10 gene variants, which destroy the C-terminal trans- overexpression of one isoform did not alter expression of the
+membrane domain of mEMC10 or result in a truncation abol- other one excludes the possibility that one isoform can be
+ishing the C-terminal region.29–31 PERK-eIF2a signaling has transformed to the other. Currently we do not have antibodies to
+been implicated in neurodegenerative diseases. Severe or speciﬁcally recognize the two isoforms individually in the liver or
+chronic ER stress leads to sustained phosphorylation of eIF2a, in an ELISA kit to detect scEMC10 in mouse serum, meaning the
+turn repressing the synthesis of synaptic proteins, eventually exact protein levels of the two isoforms are unknown. Furthereliciting a proapoptotic program of neurons.32 Antagonists of more, whether and how much the hepatoprotective effects of
+PERK-eIF2a signaling have been reported to reduce neuro- scEMC10 ablation are dependent on the changes of body fat
+degeneration and exert neuroprotective effects.33 In this sce- mass and insulin sensitivity need to be clariﬁed by suppressing
+nario, reconstitution of mEMC10 via gene therapy or the increases in thermogenesis in brown adipose tissue of
+administration of antagonists of PERK-eIF2a signaling could be Emc10 KO mice and then testing the effects on steatosis.
+promising therapeutics for neurodevelopmental disorders in As summarized in Fig. 8K, we present evidence that
+patients carrying EMC10 gene variants. scEMC10 promotes, while mEMC10 suppresses, the activation
+There are limitations in this study. The two isoforms of of hepatocytic PERK-eIF2a-ATF4 signaling and associated
+EMC10 are transcribed from one single gene in both mice and hepatosteatosis in mice. These results are further supported by
+humans.15 We observed the regulation on gene expression of the clinical ﬁndings that serum scEMC10 positively, while hepatic
+two isoforms was distinct in steatotic livers, suggesting a mEMC10 inversely, correlates with MASLD in humans. This
+post-transcriptional mechanism underlying the regulation of work distinguishes the roles of the two isoforms of EMC10 in
+the two isoforms. The underlying mechanism, however, re- MASLD and identiﬁes scEMC10 as a promising therapeutic
+mains unidentiﬁed. The observation, in mouse models, that target for MASLD.
+Afﬁliations
+1Department of Endocrinology, Huashan Hospital, Shanghai Medical College, Fudan University, Shanghai, China; 2Helmholtz Institute for Metabolic, Obesity and
+Vascular Research (HI-MAG) of the Helmholtz Zentrum München at the University of Leipzig and University Hospital Leipzig, Leipzig, Germany; 3Medical
+Department III – Endocrinology, Nephrology, Rheumatology, University of Leipzig Medical Center, Leipzig, Germany; 4Department of Endocrinology and
+Metabolism, The Afﬁliated Hospital of Qingdao University, Qingdao, China; 5Department of Physiology & Biophysics, University of Illinois at Chicago, Chicago, IL,
+USA; 6Department of Visceral, Transplant, Thoracic and Vascular Surgery, University Hospital Leipzig, Leipzig, Germany; 7Department of Endocrinology, The
+Second Afﬁliated Hospital, School of Medicine, Zhejiang University, Hangzhou, China
+Abbreviations mouse models; Y. L. blood samples & clinical work on the Chinese cohort; Y. Y.
+clinical work on the Chinese cohort; X. L. experimental work, histological analysis
+Ab, antibody; AAV, adeno-associated virus; ALT, alanine aminotransferase; AST,
+of mouse tissue; Q. M. mouse experimental work in vivo with antibody interaspartate aminotransferase; ATF4, activating transcription factor 4; ATF6, activention; C. W. L. conceptual input & discussion on the data; Y. W. supervised the
+vating transcription factor 6; CHOP, C/EBP homologous protein; EMC, endostudy on the Chinese cohort; A. D. surgical expertise & provision of human liver
+plasmic reticulum membrane protein complex; EMC10, endoplasmic reticulum
+biopsy samples; M. B. supervised the study on the Caucasian cohort; X. W. wrote
+membrane protein complex subunit 10; ER, endoplasmic reticulum; eIF2a,
+the paper, conceived the project & supervised the study.eukaryotic translation initiation factor 2a; FA, fatty acid; GCN2 (EIF2AK4),
+eukaryotic translation initiation factor 2 alpha kinase 4; GGT, gammaglutamyltransferase; GLP-1RA, GLP-1 receptor agonist; GRP78, glucose-regu- Data availability statement
+lated protein 78; HFD, high-fat diet; HRI (EIF2AK1), eukaryotic translation initiation
+factor 2 alpha kinase 1; IRE1a, inositol-requiring enzyme 1a; ISR, integrated The data supporting the ﬁndings from this study are available within the manustress response; KO, knockout; LFC, liver fat content; MASLD, metabolic script and its supplementary information. Further information and requests for
+dysfunction-associated steatotic liver disease; MCD, methionine- and choline- resources and reagents should be directed to and will be fulﬁlled by the Corredeﬁcient; mEMC10, membrane-bound isoform of endoplasmic reticulum mem- sponding Author, Prof. X. Wang.
+brane protein complex subunit 10; NAS, NAFLD activity score; PERK, protein
+kinase RNA-like endoplasmic reticulum kinase; PKR (EIF2AK2), eukaryotic
+translation initiation factor 2 alpha kinase 2; scEMC10, secreted isoform of Acknowledgements
+endoplasmic reticulum membrane protein complex subunit 10; SNP, single- We thank Samuel M. Lockhart for his help in discussing the data and preparing
+nucleotide polymorphism; UPR, unfolded protein response; WT, wild-type; the manuscript. We also thank Dr. Junli Liu for providing HepG2 cells and Dr.
+XBP1, X-box binding protein 1. Daming Gao for providing pMD$2G and psPAX2 plasmids as well as 293T cells.
+The graphical abstract and the schematic diagram in Fig. 8K were created with
+BioRender.com.
+Financial support
+The work was supported by National Natural Science Foundation of China (No.
+81873645) and Science and Technology Commission of Shanghai Municipality Supplementary data
+(No. 22140902700) to X. W., and Shandong Provincial Health Commission (No. Supplementary data to this article can be found online at https://doi.org/10.1016/
+S190009280000) to Y. W. j.jhep.2024.03.047.
+Conﬂict of interest References
+M.B. received honoraria as a consultant and speaker from Amgen, AstraZeneca,
+Author names in bold designate shared co-ﬁrst authorship
+Bayer, Boehringer-Ingelheim, Lilly, Novo Nordisk, Novartis, Pﬁzer and Sanoﬁ.
+Please refer to the accompanying ICMJE disclosure forms for further details.
+[1] Hotamisligil GS. Endoplasmic reticulum stress and the inﬂammatory basis of
+metabolic disease. Cell 2010;140:900–917.
+Authors’ contributions [2] Lebeaupin C, Vallee D, Hazari Y, et al. Endoplasmic reticulum stress sigK. C., Y. W. & J. Y. wrote the manuscript, experimental design & work; N. K. nalling and the pathogenesis of non-alcoholic fatty liver disease. J Hepatol
+transcriptional analysis of human liver samples & determination of serum 2018;69:927–947.
+scEMC10 in the Caucasian cohort; C.L. clinical work & determination of serum [3] Puri P, Mirshahi F, Cheung O, et al. Activation and dysregulation of the
+scEMC10 in the Chinese cohort; J. D. statistical analysis of the data; S. J. cell unfolded protein response in nonalcoholic fatty liver disease. Gastroenterculture experiments; L. C. animal work & qPCR analysis; S. L. establishment of ology 2008;134:568–576.
+490 Journal of Hepatology, September 2024. vol. 81 j 479–491
+[TABLE 1]
+EMC10 modulates hepatic steatosis
+fromEMC10genevariants,whichdestroytheC-terminaltrans- overexpression of one isoform did not alter expression of the
+membrane domain of mEMC10 or result in a truncation abol- other one excludes the possibility that one isoform can be
+ishing the C-terminal region.29–31 PERK-eIF2a signaling has transformedtotheother.Currentlywedonothaveantibodiesto
+been implicated in neurodegenerative diseases. Severe or specificallyrecognizethetwoisoformsindividuallyintheliveror
+a chronicERstressleadstosustainedphosphorylationofeIF2 ,in anELISAkittodetectscEMC10inmouseserum,meaningthe
+turn repressing the synthesis of synaptic proteins, eventually exactproteinlevelsofthetwoisoformsareunknown.Furthereliciting a proapoptotic program of neurons.32 Antagonists of more, whether and how much the hepatoprotective effects of
+a PERK-eIF2 signaling have been reported to reduce neuro- scEMC10 ablation are dependent on the changes of body fat
+degeneration and exert neuroprotective effects.33 In this sce- massandinsulinsensitivityneedtobeclarifiedbysuppressing
+nario, reconstitution of mEMC10 via gene therapy or the increases in thermogenesis in brown adipose tissue of
+a administrationofantagonistsofPERK-eIF2 signalingcouldbe Emc10KOmiceandthentestingtheeffectsonsteatosis.
+promising therapeutics for neurodevelopmental disorders in As summarized in Fig. 8K, we present evidence that
+patientscarryingEMC10genevariants. scEMC10promotes,whilemEMC10suppresses,theactivation
+a There are limitations in this study. The two isoforms of of hepatocytic PERK-eIF2 -ATF4 signaling and associated
+EMC10aretranscribedfromonesinglegeneinbothmiceand hepatosteatosisinmice.Theseresultsarefurthersupportedby
+humans.15Weobservedtheregulationongeneexpressionofthe clinical findings that serum scEMC10 positively, while hepatic
+two isoforms was distinct in steatotic livers, suggesting a mEMC10 inversely, correlates with MASLD in humans. This
+post-transcriptional mechanism underlying the regulation of work distinguishes the roles of the two isoforms of EMC10 in
+the two isoforms. The underlying mechanism, however, re- MASLD and identifies scEMC10 as a promising therapeutic
+mains unidentified. The observation, in mouse models, that target forMASLD.
+Affiliations
+1DepartmentofEndocrinology, HuashanHospital, Shanghai MedicalCollege,Fudan University, Shanghai, China;2Helmholtz Institute for Metabolic, Obesity and
+Vascular Research (HI-MAG) of the Helmholtz Zentrum München at the University of Leipzig and University Hospital Leipzig, Leipzig, Germany; 3Medical
+Department III – Endocrinology, Nephrology, Rheumatology, University of Leipzig Medical Center, Leipzig, Germany; 4Department of Endocrinology and
+Metabolism,TheAffiliatedHospitalofQingdaoUniversity,Qingdao,China;5DepartmentofPhysiology&Biophysics,UniversityofIllinoisatChicago,Chicago,IL,
+USA; 6Department of Visceral, Transplant, Thoracic and Vascular Surgery, University Hospital Leipzig, Leipzig, Germany; 7Department of Endocrinology, The
+SecondAffiliatedHospital,SchoolofMedicine,ZhejiangUniversity,Hangzhou,China
+Abbreviations mousemodels;Y.L.bloodsamples&clinicalworkontheChinesecohort;Y.Y.
+clinicalworkontheChinesecohort;X.L.experimentalwork,histologicalanalysis
+Ab,antibody;AAV,adeno-associatedvirus;ALT,alanineaminotransferase;AST,
+of mouse tissue; Q. M. mouse experimental work in vivo with antibody inter- aspartateaminotransferase;ATF4,activatingtranscriptionfactor4;ATF6,activention;C.W.L.conceptualinput&discussiononthedata;Y.W.supervisedthe vating transcription factor 6; CHOP, C/EBP homologous protein; EMC, endo- studyontheChinesecohort;A.D.surgicalexpertise&provisionofhumanliver plasmic reticulum membrane proteincomplex; EMC10,endoplasmicreticulum
+membrane protein complex subunit 10; ER, endoplasmic reticulum; eIF2a, biopsysamples;M.B.supervisedthestudyontheCaucasiancohort;X.W.wrote a thepaper,conceivedtheproject&supervisedthestudy.
+eukaryotic translation initiation factor 2 ; FA, fatty acid; GCN2 (EIF2AK4),
+eukaryotic translation initiation factor 2 alpha kinase 4; GGT, gammaglutamyltransferase;GLP-1RA,GLP-1receptoragonist;GRP78,glucose-regu- Dataavailabilitystatement
+latedprotein78;HFD,high-fatdiet;HRI(EIF2AK1),eukaryotictranslationinitiation
+factor 2 alpha kinase 1; IRE1a, inositol-requiring enzyme 1a; ISR, integrated Thedatasupportingthefindingsfromthisstudyareavailablewithinthemanustress response; KO, knockout; LFC, liver fat content; MASLD, metabolic script and its supplementary information. Further information and requests for
+resourcesandreagentsshouldbedirectedtoandwillbefulfilledbytheCorre- dysfunction-associated steatoticliver disease; MCD, methionine- and cholinedeficient;mEMC10,membrane-boundisoformofendoplasmicreticulummem- spondingAuthor,Prof.X.Wang.
+brane protein complex subunit 10; NAS, NAFLD activity score; PERK, protein
+kinase RNA-like endoplasmic reticulum kinase; PKR (EIF2AK2), eukaryotic
+translation initiation factor 2 alpha kinase 2; scEMC10, secreted isoform of Acknowledgements
+endoplasmic reticulum membrane protein complex subunit 10; SNP, single- WethankSamuelM.Lockhartforhishelpindiscussingthedataandpreparing
+nucleotide polymorphism; UPR, unfolded protein response; WT, wild-type; themanuscript.WealsothankDr.JunliLiuforprovidingHepG2cellsandDr.
+XBP1,X-boxbindingprotein1. DamingGaoforprovidingpMD$2GandpsPAX2plasmidsaswellas293Tcells.
+ThegraphicalabstractandtheschematicdiagraminFig.8Kwerecreatedwith
+BioRender.com.
+Financialsupport
+TheworkwassupportedbyNationalNaturalScienceFoundationofChina(No.
+81873645)andScienceandTechnologyCommissionofShanghaiMunicipality Supplementarydata
+(No.22140902700)toX.W.,andShandongProvincialHealthCommission(No. Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+S190009280000)toY.W. j.jhep.2024.03.047.
+Conflictofinterest References
+M.B.receivedhonorariaasaconsultantandspeakerfromAmgen,AstraZeneca, fi
+Authornamesinbolddesignatesharedco- rstauthorship fi fi
+Bayer,Boehringer-Ingelheim,Lilly,NovoNordisk,Novartis,P zerandSano .
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails.
+[1] HotamisligilGS.Endoplasmicreticulumstressandtheinflammatorybasisof
+metabolicdisease.Cell2010;140:900–917.
+’
+Authors contributions [2] Lebeaupin C,ValleeD, Hazari Y,etal. Endoplasmic reticulum stresssigK.C.,Y.W. &J. Y.wrote themanuscript,experimentaldesign&work;N.K. nallingandthepathogenesisofnon-alcoholicfattyliverdisease.JHepatol
+transcriptional analysis of human liver samples & determination of serum 2018;69:927–947.
+scEMC10intheCaucasiancohort;C.L.clinicalwork&determinationofserum [3] Puri P, Mirshahi F, Cheung O, et al. Activation and dysregulation of the
+scEMC10intheChinesecohort;J.D.statisticalanalysisofthedata;S.J.cell unfoldedproteinresponseinnonalcoholicfattyliverdisease.Gastroentercultureexperiments;L.C.animalwork&qPCRanalysis;S.L.establishmentof ology2008;134:568–576.
+490 JournalofHepatology,September2024.vol.81j479–491
+[/TABLE]
+
+======================== PAGE 14 [text_layer] ========================
+Research Article
+[4] Gregor MF, Yang L, Fabbrini E, et al. Endoplasmic reticulum stress is [19] Fabbrini E, Sullivan S, Klein S. Obesity and nonalcoholic fatty liver disease:
+reduced in tissues of obese subjects after weight loss. Diabetes biochemical, metabolic, and clinical implications. Hepatology
+2009;58:693–700. 2010;51:679–689.
+[5] Ozcan U, Cao Q, Yilmaz E, et al. Endoplasmic reticulum stress links obesity, [20] Loomba R, Friedman SL, Shulman GI. Mechanisms and disease conseinsulin action, and type 2 diabetes. Science 2004;306:457–461. quences of nonalcoholic fatty liver disease. Cell 2021;184:2537–2564.
+[6] Henkel AS, Dewey AM, Anderson KA, et al. Reducing endoplasmic reticulum [21] Rinella ME, Elias MS, Smolak RR, et al. Mechanisms of hepatic steatosis in
+stress does not improve steatohepatitis in mice fed a methionine- and choline- mice fed a lipogenic methionine choline-deﬁcient diet. J Lipid Res
+deﬁcient diet. Am J Physiol Gastrointest Liver Physiol 2012;303:G54–G59. 2008;49:1068–1076.
+[7] Oyadomari S, Harding HP, Zhang Y, et al. Dephosphorylation of translation [22] Rizki G, Arnaboldi L, Gabrielli B, et al. Mice fed a lipogenic methionineinitiation factor 2alpha enhances glucose tolerance and attenuates hep- choline-deﬁcient diet develop hypermetabolism coincident with hepatic
+atosteatosis in mice. Cell Metab 2008;7:520–532. suppression of SCD-1. J Lipid Res 2006;47:2280–2290.
+[8] Xiao G, Zhang T, Yu S, et al. ATF4 protein deﬁciency protects against high [23] Rahman SM, Schroeder-Gloeckler JM, Janssen RC, et al. CCAAT/enhancing
+fructose-induced hypertriglyceridemia in mice. J Biol Chem binding protein beta deletion in mice attenuates inﬂammation, endoplasmic
+2013;288:25350–25361. reticulum stress, and lipid accumulation in diet-induced nonalcoholic stea-
+[9] Seo J, Fortuno 3rd ES, Suh JM, et al. Atf4 regulates obesity, glucose ho- tohepatitis. Hepatology 2007;45:1108–1117.
+meostasis, and energy expenditure. Diabetes 2009;58:2565–2573. [24] Luo L, Jiang W, Liu H, et al. De-silencing Grb10 contributes to acute ER
+[10] Yeh KY, Lai CY, Lin CY, et al. ATF4 overexpression induces early onset of stress-induced steatosis in mouse liver. J Mol Endocrinol 2018;60:285–297.
+hyperlipidaemia and hepatic steatosis and enhances adipogenesis in [25] DeZwaan-McCabe D, Sheldon RD, Gorecki MC, et al. ER stress inhibits liver
+zebraﬁsh. Sci Rep 2017;7:16362. fatty acid oxidation while unmitigated stress leads to anorexia-induced
+[11] Satoh T, Ohba A, Liu Z, et al. dPob/EMC is essential for biosynthesis of lipolysis and both liver and kidney steatosis. Cell Rep 2017;19:1794–1806.
+rhodopsin and other multi-pass membrane proteins in Drosophila photore- [26] Feldstein AE, Canbay A, Guicciardi ME, et al. Diet associated hepatic
+ceptors. Elife 2015;4:e06306. steatosis sensitizes to Fas mediated liver injury in mice. J Hepatol
+[12] Jonikas MC, Collins SR, Denic V, et al. Comprehensive characterization of 2003;39:978–983.
+genes required for protein folding in the endoplasmic reticulum. Science [27] Ron D, Walter P. Signal integration in the endoplasmic reticulum unfolded
+2009;323:1693–1697. protein response. Nat Rev Mol Cell Biol 2007;8:519–529.
+[13] Richard M, Boulin T, Robert VJ, et al. Biosynthesis of ionotropic acetyl- [28] Grifﬁths A, Wang J, Song Q, et al. ATF4-mediated CD36 upregulation
+choline receptors requires the evolutionarily conserved ER membrane contributes to palmitate-induced lipotoxicity in hepatocytes. Am J Physiol
+complex. Proc Natl Acad Sci U S A 2013;110:E1055–E1063. Gastrointest Liver Physiol 2023;324:G341–G353.
+[14] Bai L, You Q, Feng X, et al. Structure of the ER membrane complex, a [29] Umair M, Ballow M, Asiri A, et al. EMC10 homozygous variant identiﬁed in a
+transmembrane-domain insertase. Nature 2020;584:475–478. family with global developmental delay, mild intellectual disability, and
+[15] Liu L, Mao S, Chen K, et al. Membrane-bound EMC10 is required for sperm speech delay. Clin Genet 2020;98:555–561.
+motility via maintaining the homeostasis of cytoplasm sodium in sperm. Int J [30] Shao DD, Straussberg R, Ahmed H, et al. A recurrent, homozygous
+Mol Sci 2022;23:10069. EMC10 frameshift variant is associated with a syndrome of developmental
+[16] Zhou Y, Wu F, Zhang M, et al. EMC10 governs male fertility via maintaining delay with variable seizures and dysmorphic features. Genet Med
+sperm ion balance. J Mol Cell Biol 2018;10:503–514. 2021;23:1158–1162.
+[17] Wang X, Li Y, Qiang G, et al. Secreted EMC10 is upregulated in human [31] Kaiyrzhanov R, Rocca C, Suri M, et al. Biallelic loss of EMC10 leads to mild
+obesity and its neutralizing antibody prevents diet-induced obesity in mice. to severe intellectual disability. Ann Clin Transl Neurol 2022;9:1080–1089.
+Nat Commun 2022;13:7323. [32] Hetz C, Zhang K, Kaufman RJ. Mechanisms, regulation and functions of the
+[18] Chen K, Dai J, Kloting N, et al. Serum scEMC10 levels are negatively unfolded protein response. Nat Rev Mol Cell Biol 2020;21:421–438.
+associated with resting metabolic rate and age in humans. J Clin Endocrinol [33] Marciniak SJ, Chambers JE, Ron D. Pharmacological targeting of endoMetab 2023;108:e1074–e1081. plasmic reticulum stress in disease. Nat Rev Drug Discov 2022;21:115–140.
+Journal of Hepatology, September 2024. vol. 81 j 479–491 491
+[TABLE 1]
+[4] | Gregor MF, Yang L, Fabbrini E, et al. Endoplasmic reticulum stress is | [19] | FabbriniE,SullivanS,KleinS.Obesityandnonalcoholicfattyliverdisease:
+| reduced in tissues of obese subjects after weight loss. Diabetes | | biochemical, metabolic, and clinical implications. Hepatology
+| 2009;58:693–700. | | 2010;51:679–689.
+[5] | OzcanU,CaoQ,YilmazE,etal.Endoplasmicreticulumstresslinksobesity, | [20] | Loomba R, Friedman SL, Shulman GI. Mechanisms and disease conse-
+| insulinaction,andtype2diabetes.Science2004;306:457–461. | | quencesofnonalcoholicfattyliverdisease.Cell2021;184:2537–2564.
+[6] | HenkelAS,DeweyAM,AndersonKA,etal.Reducingendoplasmicreticulum | [21] | RinellaME,EliasMS,SmolakRR,etal.Mechanismsofhepaticsteatosisin
+| stressdoesnotimprovesteatohepatitisinmicefedamethionine-andcholine- | | mice fed a lipogenic methionine choline-deficient diet. J Lipid Res
+| deficientdiet.AmJPhysiolGastrointestLiverPhysiol2012;303:G54–G59. | | 2008;49:1068–1076.
+[7] | OyadomariS,HardingHP,ZhangY,etal.Dephosphorylationoftranslation | [22] | Rizki G, Arnaboldi L, Gabrielli B, et al. Mice fed a lipogenic methionine-
+| initiation factor 2alpha enhances glucose tolerance and attenuates hep- | | choline-deficient diet develop hypermetabolism coincident with hepatic
+| atosteatosisinmice.CellMetab2008;7:520–532. | | suppressionofSCD-1.JLipidRes2006;47:2280–2290.
+[8] | XiaoG,ZhangT,YuS,etal.ATF4proteindeficiencyprotectsagainsthigh | [23] | RahmanSM,Schroeder-GloecklerJM,JanssenRC,etal.CCAAT/enhancing
+| fructose-induced hypertriglyceridemia in mice. J Biol Chem | | bindingproteinbetadeletioninmiceattenuatesinflammation,endoplasmic
+| 2013;288:25350–25361. | | reticulumstress,andlipidaccumulationindiet-inducednonalcoholicstea-
+[9] | SeoJ,Fortuno3rdES,SuhJM,etal.Atf4regulatesobesity,glucoseho- | | tohepatitis.Hepatology2007;45:1108–1117.
+| meostasis,andenergyexpenditure.Diabetes2009;58:2565–2573. | [24] | LuoL,JiangW,LiuH,etal.De-silencing Grb10contributestoacuteER
+[10] | YehKY,LaiCY,LinCY,etal.ATF4overexpressioninducesearlyonsetof | | stress-inducedsteatosisinmouseliver.JMolEndocrinol2018;60:285–297.
+| hyperlipidaemia and hepatic steatosis and enhances adipogenesis in | [25] | DeZwaan-McCabeD,SheldonRD,GoreckiMC,etal.ERstressinhibitsliver
+| zebrafish.SciRep2017;7:16362. | | fatty acid oxidation while unmitigated stress leads to anorexia-induced
+[11] | Satoh T, Ohba A, Liu Z, et al. dPob/EMC is essential for biosynthesis of | | lipolysisandbothliverandkidneysteatosis.CellRep2017;19:1794–1806.
+| rhodopsinandothermulti-passmembraneproteinsinDrosophilaphotore- | [26] | Feldstein AE, Canbay A, Guicciardi ME, et al. Diet associated hepatic
+| ceptors.Elife2015;4:e06306. | | steatosis sensitizes to Fas mediated liver injury in mice. J Hepatol
+[12] | JonikasMC,CollinsSR,DenicV,etal.Comprehensivecharacterizationof | | 2003;39:978–983.
+| genes required for protein folding in the endoplasmic reticulum. Science | [27] | RonD,WalterP.Signalintegrationintheendoplasmicreticulumunfolded
+| 2009;323:1693–1697. | | proteinresponse.NatRevMolCellBiol2007;8:519–529.
+[13] | Richard M, Boulin T, Robert VJ, et al. Biosynthesis of ionotropic acetyl- | [28] | Griffiths A, Wang J, Song Q, et al. ATF4-mediated CD36 upregulation
+| choline receptors requires the evolutionarily conserved ER membrane | | contributestopalmitate-inducedlipotoxicityinhepatocytes.AmJPhysiol
+| complex.ProcNatlAcadSciUSA2013;110:E1055–E1063. | | GastrointestLiverPhysiol2023;324:G341–G353.
+[14] | Bai L, You Q, Feng X, et al. Structure of the ER membrane complex, a | [29] | UmairM,BallowM,AsiriA,etal.EMC10homozygousvariantidentifiedina
+| transmembrane-domaininsertase.Nature2020;584:475–478. | | family with global developmental delay, mild intellectual disability, and
+[15] | LiuL,MaoS,ChenK,etal.Membrane-boundEMC10isrequiredforsperm | | speechdelay.ClinGenet2020;98:555–561.
+| motilityviamaintainingthehomeostasisofcytoplasmsodiuminsperm.IntJ | [30] | Shao DD, Straussberg R, Ahmed H, et al. A recurrent, homozygous
+| MolSci2022;23:10069. | | EMC10frameshiftvariantisassociatedwithasyndromeofdevelopmental
+[16] | ZhouY,WuF,ZhangM,etal.EMC10governsmalefertilityviamaintaining | | delay with variable seizures and dysmorphic features. Genet Med
+| spermionbalance.JMolCellBiol2018;10:503–514. | | 2021;23:1158–1162.
+[17] | WangX,LiY,QiangG,etal.SecretedEMC10isupregulatedinhuman | [31] | KaiyrzhanovR,RoccaC,SuriM,etal.BialleliclossofEMC10leadstomild
+| obesityanditsneutralizingantibodypreventsdiet-inducedobesityinmice. | | tosevereintellectualdisability.AnnClinTranslNeurol2022;9:1080–1089.
+| NatCommun2022;13:7323. | [32] | HetzC,ZhangK,KaufmanRJ.Mechanisms,regulationandfunctionsofthe
+[18] | Chen K, Dai J, Kloting N, et al. Serum scEMC10 levels are negatively | | unfoldedproteinresponse.NatRevMolCellBiol2020;21:421–438.
+| associatedwithrestingmetabolicrateandageinhumans.JClinEndocrinol | [33] | Marciniak SJ, Chambers JE, Ron D. Pharmacological targeting of endo-
+| Metab2023;108:e1074–e1081. | | plasmicreticulumstressindisease.NatRevDrugDiscov2022;21:115–140.
+[/TABLE]

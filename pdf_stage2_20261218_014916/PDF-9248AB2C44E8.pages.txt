@@ -1,0 +1,242 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Reply to: “Tailoring allocation policies and improving access
+to pediatric liver transplantation in Italy: Outframing
+and concluding”
+To the Editor: system cannot receive a primary LT from a deceased donor,
+We thank Jean de Ville de Goyet1 for his interest in our work except in the presence of speciﬁc agreements between states.
+recently published in the Journal of Hepatology.2 The objective These patients can receive a transplant from a living donor and
+of our study was to deﬁne the outcome of patients <18 years can only beneﬁt from a graft from a deceased donor in case of
+old listed in Italy for liver transplantation (LT) from deceased urgent need for retransplantation. For this reason, patients are
+donors in an intention-to-treat (ITT) survival analysis and to placed on the WL a few days before the living-donor transplant
+identify the factors that inﬂuence the possibility of being is scheduled. Eleven of the 92 (12%) LDLTs carried out during
+transplanted and leaving the waiting list (WL) due to death or the period analyzed in our study were performed in children not
+clinical deterioration. The results of our study showed that registered within the Italian healthcare system; therefore, 81
+children on the Italian deceased-donor LT (DDLT) WL are (6.3%) patients receiving LDLT inﬂuenced the DDLT activity.
+transplanted within 44 days (IQR 15–120) in case of status 3 Indeed, in Era 3, 36 (13.1%) patients received LDLT. Between
+(non-urgent transplantation) and within 2 days (IQR 1–5) for 2019 and 2022, of 75 LDLTs, 18 (16.6%) were performed in
+status 1 (urgent transplantation). The continuous adaption of children not registered with the national health system.
+liver allocation policies for pediatric LT led to satisfactory out- For all the above reasons, the author cannot conclude that
+comes, with ITT survival rates of 90.5% at 1 year and 87.5% at the satisfactory outcomes observed for the pediatric LT WL are
+5 years, remaining stable across Eras. a direct consequence of increased LDLT activity in Italy, as this
+In our analysis, children who were listed for a DDLT but subgroup of patients would not use the Italian graft resource.
+eventually received a living-donor LT (LDLT) were included in Rather, we believe that because of the relatively small number
+the description of the pediatric WL dynamics, but they were of pediatric LTs performed each year, fundamentally based on
+censored for the outcome analysis as the investigation of LDLT pediatric liver demand, LT dynamics are subject to rapid
+was not the objective of the current study. In the analysis of the changes in accordance with the policies adopted by a single
+organ allocation process, these LT candidates had to be transplant center. Further study and ongoing analysis of the
+considered, as well as patients dropped from the LT WL for Italian experience in pediatric LDLT will better clarify the role of
+clinical improvement, because they actively competed for the living donation in LT.
+assignment of an organ until they were removed from the WL. In our study, we also identiﬁed the categories of LT candiClearly, the fact that they were transplanted using a living- dates at higher risk of not receiving LT (including recipient’s
+related liver graft increased the availability of deceased- weight >25 kg, blood group 0 or awaiting LT combined with
+related organs for the other LT candidates, but this is only a other organs) and mortality in an ITT analysis (re-transconsideration which can be made in hindsight. Hence, the plantation (HR 5.83, p <0.001), Status 1 (HR 2.28, p = 0.006),
+conclusion and statistics presented in De Ville de Goyet’s letter Status 1B (HR 2.90, p = 0.014), Status 2A (HR 9.12, p <0.001),
+are not evidence based: the numbers are not real, and an recipient weight <6 kg (HR 4.53, p <0.001) and low-volume
+assumption shouldn’t be based on an approximate estimation. activity (HR 4.38, p = 0.001). Among the combination of risk
+In our paper, we also strongly stated that living-related LT is factors, we observed that WL mortality occurred mainly in very
+a complementary resource to DDLT for pediatric candidates sick patients listed as status 3 with a high PELD/MELD score,
+and that it should be encouraged even in effective deceased- such as children with acute-on-chronic liver failure or requiring
+donor allocation systems like the Italian transplant organiza- re-transplantation. Therefore, as discussed in our paper and
+tion. In our country, during the study period (2002-2018), the known to the entire Italian transplant community, since the 25th
+proportion of LDLT increased from 0.9% in Era 1 to 11.8% in June 2020, the College of Italian Pediatric Transplant Programs
+Era 3, and up to 23.3% in the last observed year (2018). Thus, in collaboration with the National Transplant Center have
+contrary to the expectation, after the initial increase in the introduced several modiﬁcations3 of the pediatric liver allocaproportion of LDLTs between 2019-2022, the proportion (75 tion policies in order to improve outcomes of such frail children
+LDLTs/344 total LTs) didn’t increase further, being steady at and reduce the number of “authorized urgency”:
+21.8% of total pediatric LTs performed every year, while in the Pediatric LT candidates with PELD/MELD scores >−35 are priorsame period 52% (179 split LT/344 total LT) of children were itized to status 2A (instead of status 3) in the pediatric national
+transplanted with deceased-donor split grafts. WL, as in the macro-area adult allocation. In the macro-area
+As the author of the letter is aware, in Italy, children who are allocation, children receive organ offers from a) adult donor
+not resident in Italy and not registered in the Italian healthcare potentially splittable (<−50 years at standard risk) not only as
+Journal of Hepatology, September 2024. vol. 81 j e122–e123
+[TABLE 1]
+Letter to the Editor |
+Reply to: “Tailoring allocation p | olicies and improving access
+to pediatric liver transplan | tation in Italy: Outframing
+and conc | luding”
+TotheEditor: | system cannot receive a primary LT from a deceased donor,
+We thank Jean de Ville de Goyet1 for his interest in our work | exceptinthepresenceofspecificagreementsbetweenstates.
+recentlypublishedintheJournalofHepatology.2Theobjective | Thesepatientscanreceiveatransplantfromalivingdonorand
+of our study was to define the outcome of patients <18 years | canonlybenefitfromagraftfromadeceaseddonorincaseof
+old listed in Italy for liver transplantation (LT) from deceased | urgentneedforretransplantation.Forthisreason,patientsare
+donors in an intention-to-treat (ITT) survival analysis and to | placedontheWLafewdaysbeforetheliving-donortransplant
+identify the factors that influence the possibility of being | isscheduled.Elevenofthe92(12%)LDLTscarriedoutduring
+transplanted and leaving the waiting list (WL) due to death or | theperiodanalyzedinourstudywereperformedinchildrennot
+clinical deterioration. The results of our study showed that | registered within the Italian healthcare system; therefore, 81
+children on the Italian deceased-donor LT (DDLT) WL are | (6.3%) patients receiving LDLT influenced the DDLT activity.
+transplanted within 44 days (IQR 15–120) in case of status 3 | Indeed, in Era 3, 36 (13.1%) patients received LDLT. Between
+(non-urgent transplantation) and within 2 days (IQR 1–5) for | 2019 and 2022, of 75 LDLTs, 18 (16.6%) were performed in
+status 1 (urgent transplantation). The continuous adaption of | childrennotregisteredwiththenationalhealthsystem.
+liver allocation policies for pediatric LT led to satisfactory out- | For all the above reasons, the author cannot conclude that
+comes,withITTsurvivalratesof90.5%at1yearand87.5%at | thesatisfactoryoutcomesobservedforthepediatricLTWLare
+5years, remainingstableacrossEras. | adirectconsequenceofincreasedLDLTactivityinItaly,asthis
+In our analysis, children who were listed for a DDLT but | subgroup of patients would not use the Italian graft resource.
+eventually received a living-donor LT (LDLT) were included in | Rather,webelievethatbecauseoftherelativelysmallnumber
+the description of the pediatric WL dynamics, but they were | ofpediatricLTsperformedeachyear,fundamentallybasedon
+censoredfortheoutcomeanalysisastheinvestigationofLDLT | pediatric liver demand, LT dynamics are subject to rapid
+wasnottheobjectiveofthecurrentstudy.Intheanalysisofthe | changes in accordance with the policies adopted by a single
+organ allocation process, these LT candidates had to be | transplant center. Further study and ongoing analysis of the
+considered, as well as patients dropped from the LT WL for | ItalianexperienceinpediatricLDLTwillbetterclarifytheroleof
+clinical improvement, because they actively competed for the | livingdonationinLT.
+assignmentofanorganuntiltheywereremoved fromtheWL. | In our study, we also identified the categories of LT candiClearly, the fact that they were transplanted using a living- | dates at higher risk of not receiving LT (including recipient’s
+related liver graft increased the availability of deceased- | weight >25 kg, blood group 0 or awaiting LT combined with
+related organs for the other LT candidates, but this is only a | other organs) and mortality in an ITT analysis (re-transconsideration which can be made in hindsight. Hence, the | plantation (HR 5.83, p <0.001), Status 1 (HR 2.28, p = 0.006),
+conclusionandstatisticspresentedinDeVilledeGoyet’sletter | Status1B(HR2.90,p=0.014),Status2A(HR9.12,p<0.001),
+are not evidence based: the numbers are not real, and an | recipient weight <6 kg (HR 4.53, p <0.001) and low-volume
+assumptionshouldn’tbebasedonanapproximateestimation. | activity (HR 4.38, p = 0.001). Among the combination of risk
+Inourpaper,wealsostronglystatedthatliving-relatedLTis | factors,weobservedthatWLmortalityoccurredmainlyinvery
+a complementary resource to DDLT for pediatric candidates | sickpatients listed asstatus3with a highPELD/MELD score,
+and that it should be encouraged even in effective deceased- | suchaschildrenwithacute-on-chronicliverfailureorrequiring
+donor allocation systems like the Italian transplant organiza- | re-transplantation. Therefore, as discussed in our paper and
+tion. In our country, during the study period (2002-2018), the | knowntotheentireItaliantransplantcommunity,sincethe25th
+proportion of LDLT increased from 0.9% in Era 1 to 11.8% in | June2020,theCollegeofItalianPediatricTransplantPrograms
+Era3,andupto23.3%inthelastobservedyear(2018).Thus, | in collaboration with the National Transplant Center have
+contrary to the expectation, after the initial increase in the | introduced several modifications3 of the pediatric liver allocaproportion of LDLTs between 2019-2022, the proportion (75 | tionpoliciesinordertoimproveoutcomesofsuchfrailchildren
+LDLTs/344 total LTs) didn’t increase further, being steady at | andreducethenumber of“authorizedurgency”:
+21.8%oftotalpediatricLTsperformedeveryyear,whileinthe | (cid:1) PediatricLTcandidateswithPELD/MELDscores> −35arepriorsame period 52% (179 split LT/344 total LT) of children were | itizedtostatus2A(insteadofstatus3)inthepediatricnational
+transplantedwithdeceased-donorsplitgrafts. | WL, as in the macro-area adult allocation. In the macro-area
+Astheauthoroftheletterisaware,inItaly,childrenwhoare | allocation, children receive organ offers from a) adult donor
+notresidentin Italyandnotregisteredin theItalianhealthcare | potentially splittable (< −50 years at standard risk) not only as
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Letter to the Editor
+left-lateral split graft but also as extended-right graft or whole Marco Spada1,*
+liver graft, and b) from donors older than 50 years and/or at Roberta Angelico2
+non-standard risk (which they would not otherwise receive). Silvia Trapani3
+Status-2A patients receive graft offers also from donors with Lucia Masiero3
+compatible and (if needed) incompatible blood groups, as Francesca Puoti3
+occurs in status-1 candidates, because status-2A is consid- Michele Colledan4,5
+ered urgent transplantation. Hence, we believe that this cate- Davide Cintorino6
+gory should be considered as status-1 patients in terms of Renato Romagnoli7
+allocation priorities, as already proposed in our paper. Umberto Cillo8
+Pediatric candidates for late (>1 year) re-LT with PELD/MELD Massimo Cardillo3
+scores >20 are prioritized to status 2B. 1Divison of Hepatobiliopancreatic Surgery, Liver and Kidney
+Transplantation, Research Unit of Clinical Hepatogastroenterology and
+These corrections also aimed to give priority to more pedi- Transplantation, Bambino Gesù Children’s Hospital, IRCCS, Rome, Italy
+atric candidates over those with stable metabolic diseases; 2HPB and Transplant Unit, Department of Surgical Sciences, University
+moreover, rules and strategies to promote the full-left/full-right of Rome Tor Vergata, Rome, Italy
+split in favor of recipients weighing more than 25 kg are under 3Italian National Transplant Center, National Institute of Health,
+discussion. The effectiveness of these measures is currently Rome, Italy
+being analyzed. Therefore, most of the suggested improve- 4Department of Organ Failure and Transplantation - ASST Papa
+ments have already been implemented thanks to the data Giovanni XXIII, Bergamo, Italy
+analysis and the constant adaptation process, which continu- 5Università Milano-Bicocca, Milan, Italy
+ously involves all Italian pediatric transplant programs, 6Department of Pediatrics for the Study of Abdominal Diseases and
+including the author of the letter. Nonetheless, as part of the Abdominal Transplantation, ISMETT (Istituto Mediterraneo per i
+ongoing review of allocative policies promoted by the National Trapianti e Terapie ad Alta Specializzazione), IRCCS -UPMC (University
+Transplant Center, the results of our study, as well as those of of Pittsburgh Medical Center), Palermo, Italy
+other recent Italian multicenter studies,4 will be used to intro- 7General Surgery 2U, Liver Transplant Unit, A.O.U. Città della Salute e
+duce further improvements to the Italian pediatric trans- della Scienza di Torino, University of Torino, Torino, Italy
+8Hepatobiliary Surgery and Liver Transplantation Unit, University ofplant program.
+Padova, Padova, Italy In conclusion, we believe that analyses of LT WL dynamics,
+*Corresponding author. Address: Division of Abdominal Transplantation
+like the one performed in our study, are performed with the sole
+and Hepatobiliopancreatic Surgery, Bambino Gesu`, Children’s
+intention of improving outcomes for disadvantaged pediatric LT
+Research Hospital IRCCS, Piazza Sant’Onofrio 4, 00165 Rome, Italy;
+candidates. We thank the author for his comments which
+Tel.: 0039 06 68591, fax: 0039 06 68591.
+conﬁrmed our conclusions, bringing to light that, as in the past
+E-mail address: marco.spada@opbg.net (M. Spada)
+and also in the future, the Italian pediatric transplant community
+must work together to minimize to almost zero pediatric WL Received 1 May 2024; Accepted 7 May 2024; Available online 15 May
+mortality. The Italian experience suggests that the pediatric 2024
+liver graft allocation is a dynamic process inﬂuenced not only https://doi.org/10.1016/j.jhep.2024.05.011
+by donor and recipient features, but also by centers’ choices, © 2024 European Association for the Study of the Liver. Published by
+and it requires continuous adaption to optimize outcomes of Elsevier B.V. All rights are reserved, including those for text and data
+pediatric LT candidates. mining, AI training, and similar technologies.
+Financial support Supplementary data
+The authors did not receive any ﬁnancial support to produce this manuscript. Supplementary data to this article can be found online at https://doi.org/10.1016/
+j.jhep.2024.05.011.
+Conﬂict of interest References
+The authors of this study declare that they do not have any conﬂict of interest. Author names in bold designate shared co-ﬁrst authorship
+Please refer to the accompanying ICMJE disclosure forms for further details.
+[1] de Ville de Goyet J, Spada M, et al. Tailoring allocation policies and improving
+access to pediatric liver transplantation in Italy: outframing and concluding:
+Authors’ contributions comment on: tailoring allocation policies and improving access to pediatric
+liver transplantation over a 16-year period. J Hepatol 2024 Feb 12;81:e120–Conceptualization, M.S., R.A., S.T.; methodology, M.S, R.A., L.M., F.P.; validae121. S0168–8278(24)00126-0.tion, L.M., F.P., S.T.; formal analysis, L.M., F.P.; investigation, R.A., S.T.; data
+[2] Spada M, Angelico R, Trapani S, et al. Tailoring allocation policies andcuration, L.M., F.P., S.T.; writing—original draft preparation, M.S., R.A.; writing—
+improving access to paediatric liver transplantation over a 16-year period. J
+review and editing, M.C., D.C., R.R., U.C.; supervision, M.C.. All authors have
+Hepatol 2024 Mar;80(3):505–514.read and agreed to the published version of the manuscript.
+[3] https://www.trapianti.salute.gov.it/trapianti/archivioProtocolliCnt.jsp?lingua=i
+taliano&anno=2021&anno=2020&btnCerca=cerca. Accessed on April 30th,
+2024.
+Data availability statement
+[4] Lauterio A, Cillo U, Spada M, et al. Improving outcomes of in situ split liver
+The datasets generated and analysed during the current study are available from transplantation in Italy over the last 25 years. J Hepatol 2023 Dec;79(6):
+the corresponding author on reasonable request. 1459–1468.
+Journal of Hepatology, September 2024. vol. 81 j e122–e123 e123
+[TABLE 1]
+| Letter to the Editor
+left-lateralsplitgraftbutalsoasextended-rightgraftorwhole | Marco Spada1,*
+liver graft, and b) from donors older than 50 years and/or at | Roberta Angelico2
+non-standardrisk(whichtheywouldnototherwisereceive). | Silvia Trapani3
+(cid:1) Status-2A patients receive graft offers also from donors with | LuciaMasiero3
+compatible and (if needed) incompatible blood groups, as | FrancescaPuoti3
+occurs in status-1 candidates, because status-2A is consid- | Michele Colledan4,5
+ered urgent transplantation. Hence, webelieve that this cate- | DavideCintorino6
+gory should be considered as status-1 patients in terms of | RenatoRomagnoli7
+allocationpriorities,asalreadyproposedinourpaper. | UmbertoCillo8
+(cid:1) Pediatric candidates for late (>1 year) re-LT with PELD/MELD | 3
+> | Massimo Cardillo
+scores 20areprioritizedtostatus2B. | 1
+| DivisonofHepatobiliopancreaticSurgery,LiverandKidney
+| Transplantation,ResearchUnitofClinicalHepatogastroenterologyand
+These corrections also aimed to give priority to more pedi- | Transplantation,BambinoGesùChildren’sHospital,IRCCS,Rome,Italy
+atric candidates over those with stable metabolic diseases; | 2HPBandTransplantUnit,DepartmentofSurgicalSciences,University
+moreover,rulesandstrategiestopromotethefull-left/full-right | ofRomeTorVergata,Rome,Italy
+splitinfavorofrecipientsweighingmorethan25kgareunder | 3ItalianNationalTransplantCenter,NationalInstituteofHealth,
+discussion. The effectiveness of these measures is currently | Rome,Italy
+being analyzed. Therefore, most of the suggested improve- | 4DepartmentofOrganFailureandTransplantation-ASSTPapa
+ments have already been implemented thanks to the data | GiovanniXXIII,Bergamo,Italy
+analysis and the constant adaptation process, which continu- | 5UniversitàMilano-Bicocca,Milan,Italy
+ously involves all Italian pediatric transplant programs, | 6DepartmentofPediatricsfortheStudyofAbdominalDiseasesand
+including the author of the letter. Nonetheless, as part of the | AbdominalTransplantation,ISMETT(IstitutoMediterraneoperi
+ongoingreviewofallocativepoliciespromotedbytheNational | TrapiantieTerapieadAltaSpecializzazione),IRCCS-UPMC(University
+TransplantCenter,theresultsofourstudy,aswellasthoseof | ofPittsburghMedicalCenter),Palermo,Italy
+other recent Italian multicenter studies,4 will be used to intro- | 7GeneralSurgery2U,LiverTransplantUnit,A.O.U.CittàdellaSalutee
+duce further improvements to the Italian pediatric trans- | dellaScienzadiTorino,UniversityofTorino,Torino,Italy
+plantprogram. | 8HepatobiliarySurgeryandLiverTransplantationUnit,Universityof
+Inconclusion,webelievethatanalysesofLTWLdynamics, | Padova,Padova,Italy
+| *
+liketheoneperformedinourstudy,areperformedwiththesole | Correspondingauthor.Address:DivisionofAbdominalTransplantation
+| ’
+| andHepatobiliopancreaticSurgery,BambinoGesu`,Childrens
+intentionofimprovingoutcomesfordisadvantagedpediatricLT | ’
+| ResearchHospitalIRCCS,PiazzaSantOnofrio4,00165Rome,Italy;
+candidates. We thank the author for his comments which |
+fi | Tel.:00390668591,fax:00390668591.
+con rmedourconclusions,bringingtolightthat,asinthepast | E-mailaddress:marco.spada@opbg.net(M.Spada)
+andalsointhefuture,theItalianpediatrictransplantcommunity |
+must work together to minimize to almost zero pediatric WL | Received1May2024;Accepted7May2024;Availableonline15May
+mortality. The Italian experience suggests that the pediatric | 2024
+liver graft allocation is a dynamic process influenced not only | https://doi.org/10.1016/j.jhep.2024.05.011
+’ |
+by donor and recipient features, but also by centers choices, | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+and it requires continuous adaption to optimize outcomes of | ElsevierB.V.Allrightsarereserved,includingthosefortextanddata
+pediatricLTcandidates. | mining,AItraining,andsimilartechnologies.
+Financialsupport | Supplementarydata
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | Supplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/
+| j.jhep.2024.05.011.
+Conflictofinterest | References
+Theauthorsofthisstudydeclarethattheydonothaveanyconflictofinterest. | Authornamesinbolddesignatesharedco-firstauthorship
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. |
+| [1] deVilledeGoyetJ,SpadaM,etal.Tailoringallocationpoliciesandimproving
+| accesstopediatriclivertransplantationinItaly:outframingandconcluding:
+Authors’contributions | commenton:tailoringallocationpoliciesandimprovingaccesstopediatric
+| –
+Conceptualization,M.S.,R.A.,S.T.;methodology,M.S,R.A.,L.M.,F.P.;valida- | livertransplantationovera16-yearperiod.JHepatol2024Feb12;81:e120
+tion,L.M.,F.P.,S.T.;formalanalysis,L.M., F.P.;investigation,R.A.,S.T.; data | e121.S0168–8278(24)00126-0.
+curation,L.M.,F.P.,S.T.;writing—originaldraftpreparation,M.S.,R.A.;writing— | [2] Spada M, Angelico R, Trapani S, et al. Tailoring allocation policies and
+review andediting,M.C.,D.C.,R.R.,U.C.;supervision,M.C..All authorshave | improvingaccesstopaediatriclivertransplantationovera16-yearperiod.J
+readandagreedtothepublishedversionofthemanuscript. | Hepatol2024Mar;80(3):505–514.
+| [3] https://www.trapianti.salute.gov.it/trapianti/archivioProtocolliCnt.jsp?lingua=i
+| taliano&anno=2021&anno=2020&btnCerca=cerca. Accessed on April 30th,
+| 2024.
+Dataavailabilitystatement |
+| [4] LauterioA,CilloU,SpadaM,etal.Improvingoutcomesofinsitusplitliver
+Thedatasetsgeneratedandanalysedduringthecurrentstudyareavailablefrom | transplantation in Italy over the last 25 years. J Hepatol 2023 Dec;79(6):
+thecorrespondingauthoronreasonablerequest. | 1459–1468.
+JournalofHepatology,Septemb | er2024.vol.81je122–e123 e123
+[/TABLE]

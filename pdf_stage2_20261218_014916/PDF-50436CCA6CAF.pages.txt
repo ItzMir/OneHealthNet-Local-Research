@@ -1,0 +1,143 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Letter to the Editor
+Expanding the dialogue: A closer look at AIH management and
+HCC risk
+To the Editor: probability). The original authors argued that due to the very low
+I am writing to share my reﬂections on the recent publication in HCC risk among patients with AIH without other advanced liver
+your prestigious journal titled “Incidence and predictors of he- disease, routine surveillance for this subgroup may not be
+patocellular carcinoma in patients with autoimmune hepatitis”,1 justiﬁed.1 However, from a patient-centered view, it seems
+which discussed autoimmune hepatitis (AIH) and its progres- prudent to focus attention on those at greater HCC risk, while
+sion to hepatocellular carcinoma (HCC). This study notably advocating for lifestyle modiﬁcations (e.g., minimizing obesity,
+bridges a signiﬁcant knowledge gap in our understanding of the healthy eating, avoiding tobacco and alcohol, increasing
+progression from AIH to HCC, leveraging the largest multi- physical activity) that could mitigate modiﬁable HCC risks
+centric AIH cohort to date. This letter aims to contribute without inducing potential harm. Such approaches, along with
+constructive perspectives that might enrich the authors’ ﬁnd- promoting hepatitis B vaccination, might be more beneﬁcial
+ings for the readership, while also encouraging further explo- than routine HCC surveillance alone,5 as they could minimize
+ration in this pivotal domain. the already low HCC risk among patients with AIH, eliminating
+Firstly, Colapietro et al. observed in their study that individuals the need for frequent monitoring and thus reducing both psywho did not respond to immunosuppressive therapy, predomi- chological stress and the likelihood of false-positive results
+nantly prednisolone, faced an elevated risk of cirrhosis, yet no during routine screening.6
+discernible difference in HCC development between responders Lastly, given the rarity of HCC among patients with AIH and
+and non-responders was reported.1 This unexpected result was the logistical and costly challenges of long-term prospective
+attributed to the limited number of tumours in their cohort.1 In clinical follow-up, considering the cost-effectiveness of
+fact, the duration of immunosuppressive treatment might play a continuous routine HCC surveillance, the psychological impact
+role, as highlighted by previous research. Speciﬁcally, the syn- on patients, and the risk of false-positive results,4,6 leveraging
+ergistic effect of oral corticosteroid use alongside traditional risk deep-learning-based risk modelling to predict AIH progression
+factors for HCC (such as alcohol-related disease, chronic liver to HCC represents a promising avenue.7 This innovative
+disease, and diabetes mellitus) has been documented, with an approach, albeit not yet widely adopted in clinical practice,
+adjusted odds ratio (OR) of 33.7.2 Lai et al. also demonstrated a could offer valuable insights into disease patterns and produration-dependent relationship between oral corticosteroid use gression risks, marking a crucial area for future research. For
+and HCC risk, showcasing an adjusted OR of 1.03 for every instance, Liang et al. have underscored the potential of a deep
+additional year of corticosteroid use among patients with any of learning model to predict HCC risk a year in advance using
+the mentioned comorbidities, compared to non-use; this OR minimal features (entirely based on patients’ age, gender, disincreases to 1.11 among patients without these comorbidities.2 eases, and drug data) from electronic health records, achieving
+Moreover, Oh et al. found that the risk of liver cancer was 1.46- high sensitivity and speciﬁcity in prediction outcomes.8
+fold higher among individuals prescribed oral glucocorticoids for
+>−30 days continuously compared to those not or minimally Dan Shan1,2,*
+exposed to glucocorticoids.3 While these studies did not exclu- 1Department of Biobehavioural Sciences, Columbia University, New
+sively focus on patients with AIH, there is no reason to exclude York, USA
+similar effects of long-term corticosteroids use on HCC risk 2Faculty of Health and Medicine, Lancaster University, Lancaster, UK
+among patients with AIH. Thus, I encourage the original authors *Corresponding author. Address: Department of Biobehavioural
+to review patients’ immunosuppressive therapy records and Sciences, Columbia University, Building 528, 525 W 120th St Suite
+perform subgroup analysesto elucidate the relationship between 1159, New York, NY 10027, United States; Tel.: (212) 555-1229.
+treatment duration and HCC risk. Identifying a link between cu- E-mail address: ds3806@tc.columbia.edu
+mulative duration of corticosteroid use and HCC in patients with Received 28 February 2024; Accepted 7 March 2024; Available online
+AIH could signiﬁcantly impact their clinical management, espe- 13 March 2024
+cially considering the potential necessity for long-term treatment https://doi.org/10.1016/j.jhep.2024.03.009
+in managing AIH and concurrent HCC risk factors.2
+© 2024 European Association for the Study of the Liver. Published by Secondly, although AIH is relatively uncommon,4 from a
+Elsevier B.V. All rights reserved.
+clinical standpoint, a patient with AIH essentially faces two
+outcomes: developing HCC (100% probability) or not (0%
+Financial support Conﬂict of interest
+The authors did not receive any ﬁnancial support to produce this manuscript. The author of this study declares that they do not have any conﬂict of interest.
+Journal of Hepatology, September 2024. vol. 81 j e129–e130
+[TABLE 1]
+Letter to the Editor |
+Expanding the dialogue: A close | r look at AIH management and
+HCC | risk
+TotheEditor: | probability).Theoriginalauthorsarguedthatduetotheverylow
+Iamwritingtosharemyreflectionsontherecentpublicationin | HCCriskamongpatientswithAIHwithoutotheradvancedliver
+your prestigious journal titled “Incidence andpredictors of he- | disease, routine surveillance for this subgroup may not be
+patocellularcarcinomainpatientswithautoimmunehepatitis”,1 | justified.1 However, from a patient-centered view, it seems
+which discussed autoimmune hepatitis (AIH) and its progres- | prudentto focus attention on thoseat greater HCC risk, while
+sion to hepatocellular carcinoma (HCC). This study notably | advocating for lifestyle modifications (e.g., minimizing obesity,
+bridgesasignificantknowledgegapinourunderstandingofthe | healthy eating, avoiding tobacco and alcohol, increasing
+progression from AIH to HCC, leveraging the largest multi- | physical activity) that could mitigate modifiable HCC risks
+centric AIH cohort to date. This letter aims to contribute | without inducing potential harm. Such approaches, along with
+constructive perspectives that might enrich the authors’ find- | promoting hepatitis B vaccination, might be more beneficial
+ings for the readership, while also encouraging further explo- | than routine HCC surveillance alone,5 as they could minimize
+rationinthispivotaldomain. | thealreadylowHCCriskamongpatientswithAIH,eliminating
+Firstly,Colapietroetal.observedintheirstudythatindividuals | the need for frequent monitoring and thus reducing both psywhodidnotrespondtoimmunosuppressivetherapy,predomi- | chological stress and the likelihood of false-positive results
+nantlyprednisolone,facedanelevatedriskofcirrhosis, yetno | duringroutine screening.6
+discernibledifferenceinHCCdevelopmentbetweenresponders | Lastly,giventherarityofHCCamongpatientswithAIHand
+andnon-responderswasreported.1Thisunexpectedresultwas | the logistical and costly challenges of long-term prospective
+attributed to the limited number of tumours in their cohort.1 In | clinical follow-up, considering the cost-effectiveness of
+fact,thedurationofimmunosuppressivetreatmentmightplaya | continuousroutineHCCsurveillance,thepsychologicalimpact
+role,ashighlightedbypreviousresearch.Specifically,thesyn- | on patients, and the risk of false-positive results,4,6 leveraging
+ergisticeffectoforalcorticosteroidusealongsidetraditionalrisk | deep-learning-basedriskmodellingtopredictAIHprogression
+factors forHCC(suchasalcohol-related disease,chronic liver | to HCC represents a promising avenue.7 This innovative
+disease,anddiabetesmellitus)hasbeendocumented,withan | approach, albeit not yet widely adopted in clinical practice,
+adjustedoddsratio(OR)of33.7.2Laietal.alsodemonstrateda | could offer valuable insights into disease patterns and produration-dependentrelationshipbetweenoralcorticosteroiduse | gression risks, marking a crucial area for future research. For
+and HCC risk, showcasing an adjusted OR of 1.03 for every | instance,Liangetal.haveunderscoredthepotentialofadeep
+additionalyearofcorticosteroiduseamongpatientswithanyof | learning model to predict HCC risk a year in advance using
+the mentioned comorbidities, compared to non-use; this OR | minimal features (entirely based on patients’ age, gender, disincreasesto1.11amongpatientswithoutthesecomorbidities.2 | eases,anddrugdata)fromelectronichealthrecords,achieving
+Moreover,Ohetal.foundthattheriskoflivercancerwas1.46- | highsensitivityandspecificityinpredictionoutcomes.8
+foldhigheramongindividualsprescribedoralglucocorticoidsfor |
+> −30 days continuously compared to those not or minimally | DanShan1,2,*
+exposedtoglucocorticoids.3Whilethesestudiesdidnotexclu- | 1DepartmentofBiobehaviouralSciences,ColumbiaUniversity,New
+sivelyfocusonpatientswithAIH,thereisnoreasontoexclude | York,USA
+similar effects of long-term corticosteroids use on HCC risk | 2FacultyofHealthandMedicine,LancasterUniversity,Lancaster,UK
+amongpatientswithAIH.Thus,Iencouragetheoriginalauthors | *Correspondingauthor.Address:DepartmentofBiobehavioural
+to review patients’ immunosuppressive therapy records and | Sciences,ColumbiaUniversity,Building528,525W120thStSuite
+performsubgroupanalysestoelucidatetherelationshipbetween | 1159,NewYork,NY10027,UnitedStates;Tel.:(212)555-1229.
+treatmentdurationandHCCrisk.Identifyingalinkbetweencu- | E-mailaddress:ds3806@tc.columbia.edu
+mulativedurationofcorticosteroiduseandHCCinpatientswith | Received28February2024;Accepted7March2024;Availableonline
+AIHcouldsignificantlyimpacttheirclinicalmanagement,espe- | 13March2024
+ciallyconsideringthepotentialnecessityforlong-termtreatment | https://doi.org/10.1016/j.jhep.2024.03.009
+inmanagingAIHandconcurrentHCCriskfactors.2 |
+Secondly, although AIH is relatively uncommon,4 from a | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby
+| ElsevierB.V.Allrightsreserved.
+clinical standpoint, a patient with AIH essentially faces two |
+outcomes: developing HCC (100% probability) or not (0% |
+Financialsupport | Conflictofinterest
+Theauthorsdidnotreceiveanyfinancialsupporttoproducethismanuscript. | Theauthorofthisstudydeclaresthattheydonothaveanyconflictofinterest.
+[/TABLE]
+
+======================== PAGE 2 [text_layer] ========================
+Please refer to the accompanying ICMJE disclosure forms for further details. [3] Oh TK, Song IA. Long-term glucocorticoid use and cancer risk: a
+population-based cohort study in South Korea. Cancer Prev Res (Phila)
+2020;13(12):1017–1026.
+[4] Grønbæk L, Grønbæk H. Hepatocellular carcinoma in autoimmune hepatitis
+Supplementary data remains rare. J Hepatol 2024;80(1):8–9.
+[5] Zelber-Sagi S, Noureddin M, Shibolet O. Lifestyle and hepatocellular carciSupplementary data to this article can be found online at https://doi.org/10.1016/
+noma what is the evidence and prevention recommendations. Cancers
+j.jhep.2024.03.009.
+(Basel) 2021;14(1).
+[6] DeFrank JT, Barclay C, Sheridan S, et al. The psychological harms of
+References screening: the evidence we have versus the evidence we need. J Gen Intern
+[1] Colapietro F, Maisonneuve P, Lytvyak E, et al. Incidence and predictors of Med 2015;30(2):242–248.
+hepatocellular carcinoma in patients with autoimmune hepatitis. J Hepatol [7] Kubota N, Fujiwara N, Hoshida Y. Clinical and molecular prediction of he-
+2024;80(1):53–61. patocellular carcinoma risk. J Clin Med 2020;9(12).
+[2] Lai SW, Lin CL, Liao KF. Synergistic effect of oral corticosteroids use on risk [8] Liang CW, Yang HC, Islam MM, et al. Predicting hepatocellular carcinoma
+of hepatocellular carcinoma in high risk populations. Eur J Intern Med with minimal features from electronic health records: development of a deep
+2018;52:73–77. learning model. JMIR Cancer 2021;7(4):e19812.
+e130 Journal of Hepatology, September 2024. vol. 81 j e129–e130
+[TABLE 1]
+PleaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | [3] | Oh TK, Song IA. Long-term glucocorticoid use and cancer risk: a
+| | population-based cohort study in South Korea. Cancer Prev Res (Phila)
+| | 2020;13(12):1017–1026.
+| [4] | GrønbækL,GrønbækH.Hepatocellularcarcinomainautoimmunehepatitis
+Supplementarydata | | remainsrare.JHepatol2024;80(1):8–9.
+| [5] | Zelber-SagiS,NoureddinM,ShiboletO.LifestyleandhepatocellularcarciSupplementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | | noma what is the evidence and prevention recommendations. Cancers
+j.jhep.2024.03.009. | |
+| | (Basel)2021;14(1).
+| [6] | DeFrank JT, Barclay C, Sheridan S, et al. The psychological harms of
+References | | screening:theevidencewehaveversustheevidenceweneed.JGenIntern
+[1] ColapietroF,MaisonneuveP,LytvyakE,etal.Incidenceandpredictorsof | | Med2015;30(2):242–248.
+hepatocellular carcinoma in patients with autoimmune hepatitis. J Hepatol | [7] | Kubota N, Fujiwara N,HoshidaY. Clinical and molecular prediction ofhe-
+2024;80(1):53–61. | | patocellularcarcinomarisk.JClinMed2020;9(12).
+[2] LaiSW,LinCL,LiaoKF.Synergisticeffectoforalcorticosteroidsuseonrisk | [8] | LiangCW,YangHC,IslamMM,etal.Predictinghepatocellularcarcinoma
+of hepatocellular carcinoma in high risk populations. Eur J Intern Med | | withminimalfeaturesfromelectronichealthrecords:developmentofadeep
+2018;52:73–77. | | learningmodel.JMIRCancer2021;7(4):e19812.
+e130 JournalofHepatology,Septemb | er | 2024.vol.81je129–e130
+[/TABLE]

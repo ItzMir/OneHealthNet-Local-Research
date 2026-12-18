@@ -1,0 +1,165 @@
+{
+  "source": {
+    "source_code": "PDF-C1B50DBA1E6F",
+    "title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d;",
+    "issuing_organization": "REVIEW_REQUIRED",
+    "version": "REVIEW_REQUIRED",
+    "jurisdiction": "REVIEW_REQUIRED",
+    "source_url": "",
+    "license_note": "STAGING ONLY — confirm source metadata and reuse rights before import.",
+    "reuse_permission_status": "pending_review",
+    "permission_reference": ""
+  },
+  "excerpts": [
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 1",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\nReply to: “Association between antiviral treatments and\nfracture in elderly patients with HBV needs\nfurther evaluation”\nTo the Editor: the foundation for further evaluation of the actual incidence of\nWe would like to express our gratitude to Dr. Wu and col- clinical fracture after switching therapy.\nleagues1 for their insightful comments on our study.2 Our study In response to Dr. Wu et al.’s comment on the effect of age\nwas a territory-wide cohort study recruiting patients captured and sex on the study outcome, it is well-accepted that old age\nby the Clinical Data Analysis and Reporting System (CDARS) of and female sex are risk factors for osteoporosis and fracture. In\nthe Hospital Authority, Hong Kong. Patients were from all tiers our study, otherwise, the effects of ageing and sex were well\nof medical services – from primary care clinics to tertiary hos- balanced after propensity score matching and these were\npitals – and this provided a wide spectrum of patients with equally impacting the ETV and TDF users. Indeed, the similar\nvarious health statuses and comorbidities to our study."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 2",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "s provided a wide spectrum of patients with equally impacting the ETV and TDF users. Indeed, the similar\nvarious health statuses and comorbidities to our study. trend of cumulative incidence of incident fracture across those\nAcknowledging the lack of data on bone mineral density in our aged >−65 years and >−70 years in the sensitivity analyses\nstudy, we adopted the diagnosis codes for osteoporosis and strengthened our study conclusion. We appreciate that\nhistory of fracture, as well as established risk factors of oste- restricted mean survival time analysis would be an alternative\noporosis, such as smoking and drinking statuses, rheumatoid method of tackling the non-proportional hazard of the treatarthritis and endocrinopathies to identify those with underlying ment difference and would provide additional information along\nosteoporosis or at risk of osteoporosis.3 The use of diagnosis with the cumulative incidence functions.10 In our study, we\ncodes from CDARS was highly speciﬁc and accurate with prior utilised the time-dependent hazard ratio method to handle the\ninternal validation.4 Moreover, the use of steroids, calcium and non-proportional hazard, after detecting a time-varying treatvitamin D supplements, and anti-resorptive therapies were ment difference before and after mon"
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 3",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "and non-proportional hazard, after detecting a time-varying treatvitamin D supplements, and anti-resorptive therapies were ment difference before and after month 24 based on the test of\ncaptured at the same time. These parameters were included to subdistribution hazards proportionality. The method aimed to\nestimate the propensity score for subsequent matching be- provide a direct estimate of the treatment difference before and\ntween the entecavir (ETV) and tenofovir disoproxil fumarate after month 24 instead of examining the overall difference in the\n(TDF) groups with the absolute standardised mean difference area under the cumulative incidence functions as measured by\nbelow 0.1 indicating good balance among these parameters restricted mean survival time.\nbetween the two groups.5 Although the above parameters were After all, we echo Dr. Wu et al.’s insightful comments,\nby no means exhaustive for the diagnosis of osteopenia or respectfully comprehending the unanswered parts as a whole,\nosteoporosis, most potential biases were mitigated for a fair and thus we believe further studies on this topic are essential.\nand meaningful analysis."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 4",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "a whole,\nosteoporosis, most potential biases were mitigated for a fair and thus we believe further studies on this topic are essential.\nand meaningful analysis. As a limitation of any retrospective\nstudy, some of the variables were not available, including the Jimmy Che-To Lai1,2,3\nnumber of falls, degree of physical activity or blood selenium Terry Cheuk-Fung Yip1,2,3,*\nlevel, as suggested by Wu et al. We agree that the importance Grace Lai-Hung Wong1,2,3\nof these variables is not to be neglected, yet probably a pro- 1Medical Data Analytics Centre, The Chinese University of Hong Kong,\nspective cohort, instead of the current study design, is needed Hong Kong SAR, China\nto address all facets of the problem, and this may not be 2Department of Medicine and Therapeutics, The Chinese University of\nentirely feasible in such a large cohort and would delay a po- Hong Kong, Hong Kong SAR, China\ntential salient answer to a pressing research question given the 3State Key Laboratory of Digestive Disease, The Chinese University of\ntime required for the events to occur. Hong Kong, Hong Kong SAR, China\nIn our study, most patients (96.1%) were treated with ETV *Corresponding author."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 5",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "rsity of\ntime required for the events to occur. Hong Kong, Hong Kong SAR, China\nIn our study, most patients (96.1%) were treated with ETV *Corresponding author. Address: Department of Medicine and\nand they were on the same therapy throughout the study Therapeutics, 9/F, Lui Che Woo Clinical Sciences Building, Prince of\nperiod. Meanwhile in real-world clinical practice, due to renal Wales Hospital, 30-32 Ngan Shing Street, Shatin, Hong Kong; Tel.:\nand bone side effects, TDF users may switch to tenofovir ala- +852 3505 3125, fax: +852 2637 3852.\nE-mail address: tcfyip@cuhk.edu.hk (T.C.-F. Yip)fenamide (TAF) but rarely would switch to ETV. Conﬁned by the\nrelatively small number of patients who were put on TAF with a Received 1 May 2024; Accepted 3 May 2024; Available online 17 May\nshort duration of treatment, the thoughtful suggestion of the 2024\nanalysis on switching therapy cannot be justiﬁably performed in https://doi.org/10.1016/j.jhep.2024.05.009\nour study. Nonetheless, there have been studies showing\n© 2024 European Association for the Study of the Liver. Published by\nimproved bone mineral density after switching TDF to TAF,6–8\nElsevier B.V."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 6",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "studies showing\n© 2024 European Association for the Study of the Liver. Published by\nimproved bone mineral density after switching TDF to TAF,6–8\nElsevier B.V. All rights are reserved, including those for text and data\nas well as reduced risk of osteoporotic fracture using TAF mining, AI training, and similar technologies.\ninstead of TDF in a treatment-naïve population.9 These serve as\nJournal of Hepatology, September 2024. vol. 81 j e110–e111\n[TABLE 1]\nLetter to the Editor |\nReply to: “Association betwe | en antiviral treatments and\nfracture in elderly pati | ents with HBV needs\nfurther ev | aluation”\nTotheEditor: | the foundation for further evaluation of the actual incidence of\nWe would like to express our gratitude to Dr."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 7",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "h HBV needs\nfurther ev | aluation”\nTotheEditor: | the foundation for further evaluation of the actual incidence of\nWe would like to express our gratitude to Dr. Wu and col- | clinicalfractureafterswitchingtherapy.\nleagues1fortheirinsightfulcommentsonourstudy.2Ourstudy | InresponsetoDr.Wuetal.’scommentontheeffectofage\nwas a territory-wide cohort study recruiting patients captured | andsexonthestudyoutcome,itiswell-acceptedthatoldage\nbytheClinicalDataAnalysisandReportingSystem(CDARS)of | andfemalesexareriskfactorsforosteoporosisandfracture.In\ntheHospitalAuthority,HongKong.Patientswerefromalltiers | our study, otherwise, the effects of ageing and sex were well\nof medical services – from primary care clinics to tertiary hos- | balanced after propensity score matching and these were\npitals – and this provided a wide spectrum of patients with | equally impacting the ETV and TDF users. Indeed, the similar\nvarious health statuses and comorbidities to our study. | trendofcumulativeincidenceofincidentfractureacrossthose\nAcknowledgingthelackofdataonbonemineraldensityinour | aged > −65 years and > −70 years in the sensitivity analyses\nstudy, we adopted the diagnosis codes for osteoporosis and | strengthened our study conclusion."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 8",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "r | aged > −65 years and > −70 years in the sensitivity analyses\nstudy, we adopted the diagnosis codes for osteoporosis and | strengthened our study conclusion. We appreciate that\nhistory of fracture, as well as established risk factors of oste- | restricted mean survival time analysis would be an alternative\noporosis, such as smoking and drinking statuses, rheumatoid | method of tackling the non-proportional hazard of the treatarthritisandendocrinopathiestoidentifythosewithunderlying | mentdifferenceandwouldprovideadditionalinformationalong\nosteoporosis or at risk of osteoporosis.3 The use of diagnosis | with the cumulative incidence functions.10 In our study, we\ncodesfromCDARSwashighlyspecificandaccuratewithprior | utilisedthetime-dependenthazardratiomethod tohandlethe\ninternalvalidation.4Moreover,theuseofsteroids,calciumand | non-proportional hazard, after detecting a time-varying treatvitamin D supplements, and anti-resorptive therapies were | mentdifferencebeforeandaftermonth24basedonthetestof\ncapturedatthesametime.Theseparameterswereincludedto | subdistribution hazards proportionality."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 9",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "rapies were | mentdifferencebeforeandaftermonth24basedonthetestof\ncapturedatthesametime.Theseparameterswereincludedto | subdistribution hazards proportionality. The method aimed to\nestimate the propensity score for subsequent matching be- | provideadirectestimateofthetreatmentdifferencebeforeand\ntween the entecavir (ETV) and tenofovir disoproxil fumarate | aftermonth24insteadofexaminingtheoveralldifferenceinthe\n(TDF) groups with the absolute standardised mean difference | areaunderthecumulativeincidencefunctionsasmeasuredby\nbelow 0.1 indicating good balance among these parameters | restrictedmeansurvivaltime.\nbetweenthetwogroups.5Althoughtheaboveparameterswere | After all, we echo Dr. Wu et al.’s insightful comments,\nby no means exhaustive for the diagnosis of osteopenia or | respectfullycomprehendingtheunansweredpartsasawhole,\nosteoporosis, most potential biases were mitigated for a fair | andthuswebelievefurther studiesonthistopicareessential.\nand meaningful analysis."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 10",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "dpartsasawhole,\nosteoporosis, most potential biases were mitigated for a fair | andthuswebelievefurther studiesonthistopicareessential.\nand meaningful analysis. As a limitation of any retrospective |\nstudy, some of the variables were not available, including the | Jimmy Che-ToLai1,2,3\nnumber of falls, degree of physical activity or blood selenium | TerryCheuk-FungYip1,2,3,*\nlevel,assuggestedbyWuetal.Weagreethattheimportance | GraceLai-HungWong1,2,3\nof these variables is not to be neglected, yet probably a pro- | 1MedicalDataAnalyticsCentre,TheChineseUniversityofHongKong,\nspectivecohort,insteadofthecurrentstudydesign,isneeded | HongKongSAR,China\nto address all facets of the problem, and this may not be | 2DepartmentofMedicineandTherapeutics,TheChineseUniversityof\nentirely feasible in such a large cohort and would delay a po- | HongKong,HongKongSAR,China\ntentialsalientanswertoapressingresearchquestiongiventhe | 3StateKeyLaboratoryofDigestiveDisease,TheChineseUniversityof\ntimerequiredfortheeventstooccur. | HongKong,HongKongSAR,China\nIn our study, most patients (96.1%) were treated with ETV | *Correspondingauthor.Address:DepartmentofMedicineand\nand they were on the same therapy throughout the study | Therapeutics,9/F,LuiCheWooClinicalSciencesBuilding,Princeof\nperiod."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 1 · passage 11",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "hor.Address:DepartmentofMedicineand\nand they were on the same therapy throughout the study | Therapeutics,9/F,LuiCheWooClinicalSciencesBuilding,Princeof\nperiod. Meanwhile in real-world clinical practice, due to renal | WalesHospital,30-32NganShingStreet,Shatin,HongKong;Tel.:\nand bone side effects, TDF users may switch to tenofovir ala- | +85235053125,fax:+85226373852.\nfenamide(TAF)butrarelywouldswitchtoETV.Confinedbythe | E-mailaddress:tcfyip@cuhk.edu.hk(T.C.-F.Yip)\nrelativelysmallnumberofpatientswhowereputonTAFwitha | Received1May2024;Accepted3May2024;Availableonline17May\nshort duration of treatment, the thoughtful suggestion of the | 2024\nanalysisonswitchingtherapycannotbejustifiablyperformedin | https://doi.org/10.1016/j.jhep.2024.05.009\nour study. Nonetheless, there have been studies showing | ©2024EuropeanAssociationfortheStudyoftheLiver.Publishedby\nimproved bone mineral density after switching TDF to TAF,6–8 | ElsevierB.V.Allrightsarereserved,includingthosefortextanddata\nas well as reduced risk of osteoporotic fracture using TAF | mining,AItraining,andsimilartechnologies.\n9 |\ninsteadofTDFinatreatment-naïvepopulation. Theseserveas |\n[/TABLE]"
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 1",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "Letter to the Editor\nFinancial support [2] Yip TC, Lai JC, Yam TF, et al. Long-term use of tenofovir disoproxil fumarate\nincreases fracture risk in elderly patients with chronic hepatitis B. J Hepatol\nThe authors did not receive any ﬁnancial support to produce this manuscript.\n2024;80:553–563.\n[3] LeBoff MS, Greenspan SL, Insogna KL, et al. The clinician’s guide to\nConﬂict of interest prevention and treatment of osteoporosis. Osteoporos Int 2022;33:\nJimmy Lai has served as an advisory committee member and a speaker for Gilead 2049–2102.\nSciences. Grace Wong has served as an advisory committee member for [4] Wong JC, Chan HL, Tse YK, et al. Statins reduce the risk of liver decompenAstraZeneca, Gilead Sciences, GSK and Janssen, and as a speaker for Abbott, sationand death inchronic viralhepatitis:a propensityscoreweightedlandmark\nAbbVie, Ascletis, Bristol-Myers Squibb, Echosens, Gilead Sciences, Janssen, analysis. Aliment Pharmacol Ther 2017;46:1001–1010.\nand Roche. She has also received a research grant from Gilead Sciences. Terry [5] Austin PC. Balance diagnostics for comparing the distribution of baseline\nYip has served as an advisory committee member and a speaker for covariates between treatment groups in propensity-score matched samples.\nGilead Sciences."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 2",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "eline\nYip has served as an advisory committee member and a speaker for covariates between treatment groups in propensity-score matched samples.\nGilead Sciences. Stat Med 2009;28:3083–3107.\nPlease refer to the accompanying ICMJE disclosure forms for further details. [6] Byun KS, Choi J, Kim JH, et al. Tenofovir alafenamide for drug-resistant hepatitis B: a randomized trial for switching from tenofovir disoproxil fumarate. Clin\nAuthors’ contributions Gastroenterol Hepatol 2022;20:427–437 e425.\n[7] Hou J, Ning Q, Duan Z, et al. 3-year treatment of tenofovir alafenamide vs.\nAll authors were responsible for the study concept and design, interpretation of Tenofovir disoproxil fumarate for chronic HBV infection in China. J Clin\ndata, drafting and the critical revision of the manuscript for important intellectual Transl Hepatol 2021;9:324–334.\ncontent, and approved the ﬁnal version of the article. [8] Chan HLY, Buti M, Lim YS, et al. Long-term treatment with tenofovir\nalafenamide for chronic hepatitis B results in high rates of viral suppresSupplementary data sion and favorable renal and bone safety. Am J Gastroenterol\nSupplementary data to this article can be found online at https://doi.org/10.1016/ 2023;119:486–496.\nj.jhep.2024.05.009. [9] Kim E, Lee HW, Kim SS, et al."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 3",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "terol\nSupplementary data to this article can be found online at https://doi.org/10.1016/ 2023;119:486–496.\nj.jhep.2024.05.009. [9] Kim E, Lee HW, Kim SS, et al. Tenofovir disoproxil fumarate versus tenofovir\nalafenamide on risk of osteoporotic fracture in patients with chronic hepatitis\nReferences B: a nationwide claims study in South Korea. Aliment Pharmacol Ther\n2023;58:1185–1193.\nAuthor names in bold designate shared co-ﬁrst authorship [10] Kloecker DE, Davies MJ, Khunti K, et al. Uses and limitations of the restricted\nmean survival time: illustrative examples from cardiovascular outcomes and\nmortality trials in type 2 diabetes. Ann Intern Med 2020;172:\n[1] Wu Jia-Lin, Luo Jun-Yang, Jiang Zai-Bo. Association between antiviral\n541–552.\ntreatments and fracture in elderly patients with HBV needs further evaluation.\nJ Hepatol 2024;81:e108–e109. https://doi.org/10.1016/j.jhep.2024.03.028.\nJournal of Hepatology, September 2024. vol. 81 j e110–e111 e111\n[TABLE 1]\nFina | ncialsupport | [2] | YipTC,LaiJC,YamTF,etal.Long-termuseoftenofovirdisoproxilfumarate\n| fi | | increasesfractureriskinelderlypatientswithchronichepatitisB.JHepatol\nThe | authorsdidnotreceiveany nancialsupporttoproducethismanuscript. | |\n| | | 2024;80:553–563.\n| | [3] | LeBoff MS, Greenspan SL, Insogna KL, et al."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 4",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "B.JHepatol\nThe | authorsdidnotreceiveany nancialsupporttoproducethismanuscript. | |\n| | | 2024;80:553–563.\n| | [3] | LeBoff MS, Greenspan SL, Insogna KL, et al. The clinician’s guide to\nCon | flictofinterest | |\n| | | prevention and treatment of osteoporosis. Osteoporos Int 2022;33:\nJimm | yLaihasservedasanadvisorycommitteememberandaspeakerforGilead | | 2049–2102.\nScie | nces. Grace Wong has served as an advisory committee member for | [4] | WongJC,ChanHL,TseYK,etal.StatinsreducetheriskofliverdecompenAstra | Zeneca,GileadSciences,GSKandJanssen,andasaspeakerforAbbott, | | sationanddeathinchronicviralhepatitis:apropensityscoreweightedlandmark\nAbb | Vie, Ascletis, Bristol-Myers Squibb, Echosens, Gilead Sciences, Janssen, | | analysis.AlimentPharmacolTher2017;46:1001–1010.\nand | Roche.ShehasalsoreceivedaresearchgrantfromGileadSciences.Terry | [5] | AustinPC.Balancediagnosticsfor comparing thedistribution ofbaseline\nYip | has served as an advisory committee member and a speaker for | | covariatesbetweentreatmentgroupsinpropensity-scorematchedsamples.\nGilea | dSciences. | | StatMed2009;28:3083–3107.\nP | leaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 5",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "ntgroupsinpropensity-scorematchedsamples.\nGilea | dSciences. | | StatMed2009;28:3083–3107.\nP | leaserefertotheaccompanyingICMJEdisclosureformsforfurtherdetails. | [6] | ByunKS,ChoiJ,KimJH,etal.Tenofoviralafenamidefordrug-resistanthep-\n| | | atitisB:arandomizedtrialforswitchingfromtenofovirdisoproxilfumarate.Clin\nAut | hors’contributions | | GastroenterolHepatol2022;20:427–437e425.\n| | [7] | HouJ,NingQ,DuanZ,etal.3-yeartreatmentoftenofoviralafenamidevs.\nAlla | uthorswereresponsibleforthestudyconceptanddesign,interpretationof | | Tenofovir disoproxil fumarate for chronic HBV infection in China. J Clin\ndata | ,draftingandthecriticalrevisionofthemanuscriptforimportantintellectual | | TranslHepatol2021;9:324–334.\ncont | ent,andapprovedthefinalversionofthearticle. | [8] | Chan HLY, Buti M, Lim YS, et al. Long-term treatment with tenofovir\n| | | alafenamide for chronic hepatitis B results in high rates of viral suppresSup | plementarydata | | sion and favorable renal and bone safety. Am J Gastroenterol\n| | | –\nSup | plementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | | 2023;119:486 496.\nj.jhe | p.2024.05.009."
+    },
+    {
+      "section_title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d; · PDF page 2 · passage 6",
+      "page_reference": "localpdf://Reply-to--“Association-between-antiviral-treatment.pdf#page=2",
+      "language": "en",
+      "excerpt_text": "bone safety. Am J Gastroenterol\n| | | –\nSup | plementarydatatothisarticlecanbefoundonlineathttps://doi.org/10.1016/ | | 2023;119:486 496.\nj.jhe | p.2024.05.009. | [9] | KimE,LeeHW,KimSS,etal.Tenofovirdisoproxilfumarateversustenofovir\n| | | alafenamideonriskofosteoporoticfractureinpatientswithchronichepatitis\nRef | erences | | B: a nationwide claims study in South Korea. Aliment Pharmacol Ther\n| | | 2023;58:1185–1193.\nAuth | ornamesinbolddesignatesharedco-firstauthorship | [10] | KloeckerDE,DaviesMJ,KhuntiK,etal.Usesandlimitationsoftherestricted\n| | | meansurvivaltime:illustrativeexamplesfromcardiovascularoutcomesand\n| | | mortality trials in type 2 diabetes. Ann Intern Med 2020;172:\n[1] | Wu Jia-Lin, Luo Jun-Yang, Jiang Zai-Bo. Association between antiviral | |\n| | | –\n| | | 541 552.\n| treatmentsandfractureinelderlypatientswithHBVneedsfurtherevaluation. | |\n| JHepatol2024;81:e108–e109.https://doi.org/10.1016/j.jhep.2024.03.028. | |\n[/TABLE]"
+    }
+  ],
+  "recommendations": [],
+  "document_metadata": {
+    "file_name": "Reply-to--“Association-between-antiviral-treatment.pdf",
+    "file_sha256": "c1b50dba1e6f6ee20b04653297cecd669dcde95e43c798be19be070eed891c1c",
+    "file_size_bytes": 323438,
+    "page_count": 2,
+    "pages_with_extractable_text": 2,
+    "pages_ocr": [],
+    "pages_needing_visual_review": [
+      1
+    ],
+    "pages_with_embedded_images": [
+      1
+    ],
+    "total_extracted_characters": 17161,
+    "excerpt_count": 17,
+    "ocr_requested": false,
+    "status": "ok",
+    "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+    "page_details": [
+      {
+        "page_number": 1,
+        "extraction_method": "text_layer",
+        "character_count": 10833,
+        "table_count": 1,
+        "embedded_image_count": 1,
+        "needs_visual_review": true,
+        "ocr_or_render_note": ""
+      },
+      {
+        "page_number": 2,
+        "extraction_method": "text_layer",
+        "character_count": 6328,
+        "table_count": 1,
+        "embedded_image_count": 0,
+        "needs_visual_review": false,
+        "ocr_or_render_note": ""
+      }
+    ],
+    "staging_only": true
+  },
+  "workflow_status": "staging_only_not_importable",
+  "review_flags": {
+    "source_metadata_review_required": true,
+    "reuse_permission_review_required": true,
+    "clinical_excerpt_review_required": true,
+    "flowchart_and_table_visual_review_required": true
+  }
+}

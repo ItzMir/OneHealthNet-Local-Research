@@ -1,0 +1,36 @@
+{
+  "file_name": "7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf",
+  "file_sha256": "0a79832806fe5ca39a0418ee8c398ea0ba6c0d50c7a862c1ee4be66bd3d02058",
+  "file_size_bytes": 681463,
+  "page_count": 2,
+  "pages_with_extractable_text": 2,
+  "pages_ocr": [],
+  "pages_needing_visual_review": [],
+  "pages_with_embedded_images": [],
+  "total_extracted_characters": 20225,
+  "excerpt_count": 18,
+  "ocr_requested": false,
+  "status": "ok",
+  "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+  "page_details": [
+    {
+      "page_number": 1,
+      "extraction_method": "text_layer",
+      "character_count": 13519,
+      "table_count": 3,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "text_layer",
+      "character_count": 6706,
+      "table_count": 1,
+      "embedded_image_count": 0,
+      "needs_visual_review": false,
+      "ocr_or_render_note": ""
+    }
+  ],
+  "staging_only": true
+}

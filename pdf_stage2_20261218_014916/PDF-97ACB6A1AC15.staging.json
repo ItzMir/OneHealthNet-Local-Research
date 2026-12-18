@@ -1,0 +1,58 @@
+{
+  "source": {
+    "source_code": "PDF-97ACB6A1AC15",
+    "title": "Table of Contents",
+    "issuing_organization": "REVIEW_REQUIRED",
+    "version": "REVIEW_REQUIRED",
+    "jurisdiction": "REVIEW_REQUIRED",
+    "source_url": "",
+    "license_note": "STAGING ONLY — confirm source metadata and reuse rights before import.",
+    "reuse_permission_status": "pending_review",
+    "permission_reference": ""
+  },
+  "excerpts": [
+    {
+      "section_title": "Table of Contents · PDF page 1 · passage 1",
+      "page_reference": "localpdf://Table-of-Contents_kint.pdf#page=1",
+      "language": "en",
+      "excerpt_text": "www.kidney-international.org contents\nVOL 105 | ISSUE 4S | APRIL 2024\nKDIGO 2024 Clinical Practice Guideline for the Evaluation\nand Management of Chronic Kidney Disease\nS117 KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management\nof Chronic Kidney Disease\nKidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group OPEN\n[TABLE 1]\n| | | | | | contents\n| | | VOL 1 | 05 | I | SSUE 4S | | APRIL 2024\nKDIGO | 2024 Clinical | Practice | Guideline | for | the Eval | uation\na | nd Managem | ent of C | hronic Kid | ney | Disease |\nKDIGO 2024 | Clinical Practice | Guideline | for the Eval | uatio | n and Ma | nagement\nof Chronic Ki | dney Disease | | | | |\nKidney Disease | : Improving Global | Outcomes | (KDIGO) CKD | Work | Group O | PEN\n[/TABLE]"
+    }
+  ],
+  "recommendations": [],
+  "document_metadata": {
+    "file_name": "Table-of-Contents_kint.pdf",
+    "file_sha256": "97acb6a1ac155830a2d6c27d6254a2441bac86bff502c715b34773691021e43b",
+    "file_size_bytes": 145908,
+    "page_count": 1,
+    "pages_with_extractable_text": 1,
+    "pages_ocr": [],
+    "pages_needing_visual_review": [
+      1
+    ],
+    "pages_with_embedded_images": [],
+    "total_extracted_characters": 767,
+    "excerpt_count": 1,
+    "ocr_requested": false,
+    "status": "ok",
+    "extraction_engine": "PyMuPDF + pdfplumber table extraction",
+    "page_details": [
+      {
+        "page_number": 1,
+        "extraction_method": "text_layer",
+        "character_count": 767,
+        "table_count": 1,
+        "embedded_image_count": 0,
+        "needs_visual_review": true,
+        "ocr_or_render_note": ""
+      }
+    ],
+    "staging_only": true
+  },
+  "workflow_status": "staging_only_not_importable",
+  "review_flags": {
+    "source_metadata_review_required": true,
+    "reuse_permission_review_required": true,
+    "clinical_excerpt_review_required": true,
+    "flowchart_and_table_visual_review_required": true
+  }
+}
